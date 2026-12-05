@@ -1,5 +1,8 @@
 [
   "data/glossary.json",
+  "data/reader/1.json",
+  "data/reader/2.json",
+  "data/reader/3.json",
   "data/reader_data.json",
   "data/search_index.json",
   "granthas/1/shlokas/index.html",

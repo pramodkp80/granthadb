@@ -20,7 +20,16 @@
     shloka:['shloka'], teeka:['teeka'], shloka_teeka:['shloka','teeka'],
     tippani:['tippani'], all:['shloka','teeka','tippani']
   };
-  let data;
+  // Each Grantha's rendered Reader is a separate file, fetched only when selected.
+  const cache = {};
+  let request = 0;
+  function load(gid) {
+    cache[gid] ||= fetch('/data/reader/' + encodeURIComponent(gid) + '.json').then(r => {
+      if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
+      return r.json();
+    });
+    return cache[gid];
+  }
   function show() {
     const params = new URLSearchParams(location.search);
     form.elements.grantha_id.value = params.get('grantha_id') || '';
@@ -38,10 +47,25 @@
       bootstrap.Popover.getInstance(button)?.dispose();
     });
     output.replaceChildren();
+    output.className = '';
     clear.hidden = !params.has('grantha_id');
-    if (!data) return;
-    const grantha = data.granthas.find(g => String(g.id) === form.elements.grantha_id.value);
-    if (!grantha || !sections.length) return;
+    const gid = form.elements.grantha_id.value;
+    if (!gid || !sections.length) return;
+    const mine = ++request;
+    output.innerHTML = '<div class="text-center py-5 text-muted" role="status"><div class="spinner-border mb-2" aria-hidden="true"></div><div>Loading Reader content…</div></div>';
+    load(gid).then(grantha => {
+      if (mine !== request) return;
+      output.replaceChildren();
+      render(grantha, sections, author);
+    }).catch(error => {
+      delete cache[gid];
+      if (mine !== request) return;
+      output.className = 'alert alert-danger';
+      output.textContent = 'Unable to load the reader data. Check your connection and press Show again.';
+      console.error(error);
+    });
+  }
+  function render(grantha, sections, author) {
     const page = new DOMParser().parseFromString(grantha.rendered, 'text/html');
     const results = page.querySelector('#readerResults');
     if (!results) {
@@ -87,12 +111,5 @@
   }
   form.addEventListener('submit', event => { event.preventDefault(); submit(); });
   window.addEventListener('popstate', show);
-  fetch('/data/reader_data.json').then(r => {
-    if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
-    return r.json();
-  }).then(value => { data = value; show(); }).catch(error => {
-    output.className = 'alert alert-danger';
-    output.textContent = 'Unable to load the reader data. Please reload the page.';
-    console.error(error);
-  });
+  show();
 })();

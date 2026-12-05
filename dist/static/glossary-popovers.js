@@ -1,41 +1,48 @@
-// Glossary popovers that open on tap/click (iOS Safari never focuses <button> on tap,
-// so the 'focus' trigger fails on phones). Only one popover stays open at a time.
+// Glossary popovers for the Reader. Popovers are created lazily on the first tap/click
+// (large Granthas have thousands of terms) and use the 'click' trigger because iOS
+// Safari never focuses a <button> on tap. Only one popover stays open at a time.
 (() => {
-  const open = new Set();
-  function hideAll(except) {
-    open.forEach(button => {
-      if (button === except) return;
-      const popover = bootstrap.Popover.getInstance(button);
-      if (popover) popover.hide(); else open.delete(button);
-    });
+  let current = null;
+  function hide() {
+    if (current) bootstrap.Popover.getInstance(current)?.hide();
+    current = null;
+  }
+  function contentFor(button) {
+    const id = button.dataset.glossaryTerm;
+    const template = Array.from(document.querySelectorAll('template[data-glossary-content]'))
+      .find(t => t.dataset.glossaryContent === id);
+    return template ? template.innerHTML : '';
   }
   document.addEventListener('click', event => {
-    if (event.target.closest('.glossary-term, .glossary-popover')) return;
-    hideAll();
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') hideAll();
-  });
-  window.initGlossaryPopovers = root => {
-    root.querySelectorAll('.glossary-term').forEach(button => {
-      if (bootstrap.Popover.getInstance(button)) return;
-      new bootstrap.Popover(button, {
-        trigger: 'click',
+    const button = event.target.closest('.glossary-term');
+    if (!button) {
+      if (!event.target.closest('.glossary-popover')) hide();
+      return;
+    }
+    event.preventDefault();
+    let popover = bootstrap.Popover.getInstance(button);
+    if (!popover) {
+      popover = new bootstrap.Popover(button, {
+        trigger: 'manual',
         // Side placements cannot shift back into a narrow viewport, so phones use top/bottom.
         placement: () => (window.innerWidth < 576 ? 'bottom' : 'auto'),
+        fallbackPlacements: ['bottom', 'top'],
         container: 'body',
         html: true,
         customClass: 'glossary-popover',
-        fallbackPlacements: ['bottom', 'top'],
-        content() {
-          const card = button.closest('.reader-card');
-          const template = Array.from(card.querySelectorAll('template[data-glossary-content]'))
-            .find(t => t.dataset.glossaryContent === button.dataset.glossaryTerm);
-          return template ? template.innerHTML : '';
-        }
+        content: () => contentFor(button)
       });
-      button.addEventListener('show.bs.popover', () => { hideAll(button); open.add(button); });
-      button.addEventListener('hidden.bs.popover', () => open.delete(button));
-    });
+    }
+    if (current === button) { hide(); return; }
+    hide();
+    current = button;
+    popover.show();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') hide();
+  });
+  // Kept for callers that re-render Reader results; disposes popovers of removed buttons.
+  window.initGlossaryPopovers = () => {
+    if (current && !document.body.contains(current)) hide();
   };
 })();
