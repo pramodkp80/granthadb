@@ -24,6 +24,10 @@
 .glossary-popover { --bs-popover-max-width: min(360px, calc(100vw - 24px)); }
 .glossary-popover .popover-body { max-height: min(60vh, 480px); overflow-y: auto; }
 
+/* Collapsed navbar: visible toggler on the dark-brown bar. */
+.navbar-toggler { border-color: rgba(245, 222, 179, .6); }
+.navbar-toggler:focus { box-shadow: 0 0 0 .2rem rgba(245, 222, 179, .4); }
+
 @media (max-width: 575.98px) {
   .container { padding-left: 12px; padding-right: 12px; }
   h2 { font-size: 1.5rem; }
