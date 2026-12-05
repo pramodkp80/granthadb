@@ -9,7 +9,7 @@
   clear.className = 'btn btn-outline-secondary';
   clear.innerHTML = '<i class="bi bi-x-lg me-1"></i>Clear';
   clear.hidden = true;
-  form.querySelector('.d-flex.gap-2').append(clear);
+  form.querySelector('button[type="submit"]').parentElement.append(clear);
   const labels = {
     'Original Text':'original_text', 'Transliteration (IAST)':'transliteration',
     'Kannada Transliteration':'kannada_transliteration',
@@ -25,7 +25,11 @@
     const params = new URLSearchParams(location.search);
     form.elements.grantha_id.value = params.get('grantha_id') || '';
     form.elements.level.value = params.get('level') || 'shloka';
-    const sections = params.getAll('sections');
+    if (!form.elements.level.value) form.elements.level.value = 'shloka';
+    window.syncTippaniAuthors(params.get('tippani_author') || '');
+    const author = form.elements.tippani_author.disabled ? '' : form.elements.tippani_author.value;
+    let sections = params.getAll('sections');
+    if (params.get('grantha_id') && !sections.length) sections = Object.values(labels);
     form.querySelectorAll('input[name="sections"]').forEach(c => {
       c.checked = sections.includes(c.value);
       c.closest('.form-check').style.background = c.checked ? '#fff3cd' : '#fff';
@@ -46,9 +50,7 @@
     }
     let count = 0;
     results.querySelectorAll('.reader-card').forEach(card => {
-      const icon = card.querySelector('.card-header i');
-      const kind = icon.classList.contains('bi-file-earmark-text') ? 'shloka' :
-        icon.classList.contains('bi-journals') ? 'teeka' : 'tippani';
+      const kind = card.dataset.kind;
       let visible = false;
       card.querySelectorAll('.reader-body > .section-label').forEach(label => {
         const section = labels[label.textContent.trim()];
@@ -58,7 +60,8 @@
         label.nextElementSibling.hidden = !keep;
         visible ||= keep;
       });
-      card.hidden = !visible || !(levels[form.elements.level.value] || []).includes(kind);
+      card.hidden = !visible || !(levels[form.elements.level.value] || []).includes(kind) ||
+        (kind === 'tippani' && author && card.dataset.author !== author);
       if (!card.hidden) count++;
     });
     results.querySelectorAll('.reader-group').forEach(group => {
@@ -68,12 +71,13 @@
       output.innerHTML = '<div class="text-center py-5 text-muted border rounded"><i class="bi bi-inbox fs-1 d-block mb-2"></i>No content found for the selected sections and level.</div>';
       return;
     }
-    const header = results.previousElementSibling;
+    const controls = page.querySelector('.reader-export-controls');
+    const header = controls.previousElementSibling;
     header.querySelector('h5').replaceChildren(
       document.createTextNode(count + ' result(s) — '),
       Object.assign(document.createElement('span'), {className:'fw-normal', textContent:grantha.grantha_name})
     );
-    output.append(header, results);
+    output.append(header, controls, results);
     output.querySelectorAll('.glossary-term').forEach(button => {
       new bootstrap.Popover(button, {
         trigger:'focus', placement:'auto', container:'body', html:true,

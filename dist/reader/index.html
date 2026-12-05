@@ -96,7 +96,7 @@
         <!-- Grantha -->
         <div class="col-md-4">
           <label class="form-label fw-semibold">Grantha <span class="text-danger">*</span></label>
-          <select name="grantha_id" class="form-select" required>
+          <select name="grantha_id" id="reader_grantha" class="form-select" required>
             <option value="">— choose —</option>
             
               <option value="1" >
@@ -117,7 +117,7 @@
         <!-- Level -->
         <div class="col-md-3">
           <label class="form-label fw-semibold">Show content from</label>
-          <select name="level" class="form-select">
+          <select name="level" id="reader_level" class="form-select">
             <option value="shloka"       selected>Shloka only</option>
             <option value="teeka"        >Teeka only</option>
             <option value="tippani"      >Tippani only</option>
@@ -125,6 +125,15 @@
             <option value="all"          >All (Shloka + Teeka + Tippani)</option>
           </select>
         </div>
+        <div class="col-md-4" id="tippani_author_field" hidden>
+          <label for="tippani_author" class="form-label fw-semibold">Tippani author</label>
+          <select id="tippani_author" name="tippani_author" class="form-select" disabled>
+            <option value="">All authors</option>
+            
+          </select>
+          <div class="form-text" data-tippani-author-help>Filters Tippanis only; Shlokas and Teekas remain governed by the level.</div>
+        </div>
+        <script type="application/json" id="tippani_authors_by_grantha">{"2": ["Bidarahalli Srinivasa Tirtha", "Sri Kashi Timmanacharya", "Sri Pandurangi Keshava Bhattaraka", "Sri Raghavendra Tirtha (Rayaru)", "Sri Satyadharma Teertharu"], "3": ["Sri Kashi Timmanacharya"]}</script>
       </div>
 
       <!-- Section checkboxes -->
@@ -245,22 +254,38 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
+<script src="/static/reader-export.js" defer></script>
 <script>
+window.syncTippaniAuthors = (() => {
+  const grantha = document.getElementById('reader_grantha');
+  const level = document.getElementById('reader_level');
+  const field = document.getElementById('tippani_author_field');
+  const select = document.getElementById('tippani_author');
+  const help = field.querySelector('[data-tippani-author-help]');
+  const authorsByGrantha = JSON.parse(document.getElementById('tippani_authors_by_grantha').textContent);
+  function sync(selected = select.value) {
+    const authors = authorsByGrantha[grantha.value] || [];
+    select.replaceChildren(new Option('All authors', ''), ...authors.map(a => new Option(a, a)));
+    select.value = authors.includes(selected) ? selected : '';
+    const show = ['tippani', 'all'].includes(level.value) && Boolean(grantha.value);
+    field.hidden = !show;
+    select.disabled = !show || !authors.length;
+    help.textContent = authors.length
+      ? 'Filters Tippanis only; Shlokas and Teekas remain governed by the level.'
+      : 'No Tippanis are available for this Grantha.';
+  }
+  grantha.addEventListener('change', () => sync());
+  level.addEventListener('change', () => sync());
+  sync();
+  return sync;
+})();
+
 function toggleCard(header) {
   const body = header.nextElementSibling;
   const icon = header.querySelector('.toggle-icon');
   const hidden = body.style.display === 'none';
   body.style.display = hidden ? '' : 'none';
   icon.className = 'bi toggle-icon ' + (hidden ? 'bi-chevron-up' : 'bi-chevron-down');
-}
-
-function toggleAll(expand) {
-  document.querySelectorAll('.reader-card').forEach(card => {
-    const body = card.querySelector('.reader-body');
-    const icon = card.querySelector('.toggle-icon');
-    body.style.display = expand ? '' : 'none';
-    icon.className = 'bi toggle-icon ' + (expand ? 'bi-chevron-up' : 'bi-chevron-down');
-  });
 }
 
 document.querySelectorAll('.glossary-term').forEach(button => {

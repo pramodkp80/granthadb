@@ -75,5 +75,6 @@
   "shlokas/9/index.html",
   "static/export-knowledge.js",
   "static/export-reader.js",
-  "static/export-search.js"
+  "static/export-search.js",
+  "static/reader-export.js"
 ]
