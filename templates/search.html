@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}– Search{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center mb-4">
+  <div class="col-lg-8">
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Search Shlokas</h2>
+    <p class="text-muted small">Search across transliteration, translation, word meanings and summary</p>
+    <form method="get" action="{{ url_for('search') }}">
+      <div class="input-group search-bar mb-3">
+        <input type="text" name="q" class="form-control form-control-lg"
+               placeholder="e.g. mercy, raghupate, lotus feet…"
+               value="{{ keyword }}">
+        <button type="submit" class="btn btn-lg px-4"><i class="bi bi-search"></i></button>
+      </div>
+      <div class="row g-2 align-items-center">
+        <div class="col-auto">
+          <label class="col-form-label text-muted small">Filter by Grantha:</label>
+        </div>
+        <div class="col-sm-6">
+          <select name="grantha_id" class="form-select form-select-sm" onchange="this.form.submit()">
+            <option value="">— All Granthas —</option>
+            {% for g in granthas %}
+              <option value="{{ g.id }}" {% if selected_grantha == g.id|string %}selected{% endif %}>
+                {{ g.grantha_name }}
+              </option>
+            {% endfor %}
+          </select>
+        </div>
+        {% if keyword %}
+          <div class="col-auto">
+            <a href="{{ url_for('search') }}" class="btn btn-sm btn-outline-secondary">
+              <i class="bi bi-x"></i> Clear
+            </a>
+          </div>
+        {% endif %}
+      </div>
+    </form>
+  </div>
+</div>
+
+{% if keyword %}
+  <div class="row justify-content-center">
+    <div class="col-lg-9">
+      {% if results %}
+        <p class="text-muted small mb-3">
+          <strong>{{ results|length }}</strong> shloka(s) matching
+          "<strong>{{ keyword }}</strong>"
+        </p>
+        {% for s in results %}
+          <div class="card mb-3 result-card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div>
+                  <span class="badge badge-grantha text-white me-2">{{ s.grantha.grantha_name }}</span>
+                  <span class="badge bg-secondary">Shloka #{{ s.shloka_number }}</span>
+                </div>
+                <a href="{{ url_for('shloka_view', sid=s.id) }}"
+                   class="btn btn-sm btn-outline-primary">
+                  <i class="bi bi-eye me-1"></i>View
+                </a>
+              </div>
+              {% if s.transliteration %}
+                <div class="shloka-text small mb-2">{{ s.transliteration[:200] }}{% if s.transliteration|length > 200 %}…{% endif %}</div>
+              {% endif %}
+              {% if s.overall_summary %}
+                <p class="text-muted small mb-0">{{ s.overall_summary[:180] }}{% if s.overall_summary|length > 180 %}…{% endif %}</p>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      {% else %}
+        <div class="text-center py-5 text-muted">
+          <i class="bi bi-search fs-1 d-block mb-2"></i>
+          No results found for "<strong>{{ keyword }}</strong>"
+        </div>
+      {% endif %}
+    </div>
+  </div>
+{% else %}
+  <div class="row justify-content-center mt-4">
+    <div class="col-lg-8 text-center text-muted">
+      <i class="bi bi-bookmarks fs-1 d-block mb-3" style="color:#c8860a"></i>
+      <p>Enter a keyword above to search across all shlokas, or
+        <a href="{{ url_for('grantha_list') }}">browse by Grantha</a>.
+      </p>
+    </div>
+  </div>
+{% endif %}
+{% endblock %}

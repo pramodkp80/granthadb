@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Tattvasankhyana Shlokas</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item active">Tattvasankhyana</li>
+  </ol>
+</nav>
+
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Tattvasankhyana</h2>
+    
+      <p class="text-muted mb-0"><i class="bi bi-person me-1"></i>Sri Madhwacharya</p>
+    
+  </div>
+  
+</div>
+
+
+  <div class="row g-3">
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #1</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  15 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Svatantramasvatantraṃ ca dvividhaṃ tatvamiṣyate |
+Svatantro bhagavān viṣṇurbhāvābhāvau dvidhetarat |</div>
+            
+            
+              <p class="text-muted small mb-0">According to the scriptures, Reality (Tattva) is accepted to be fundamentally of two kinds: Independent (Svatantra) and …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/33/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #2</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  4 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Prākpradhvaṃsasadātvena trividho&#39;bhāva iṣyate |
+Cetanācetanatvena bhāvo&#39;pi dvividho mataḥ |</div>
+            
+            
+              <p class="text-muted small mb-0">According to the philosophical doctrine, Non-existence (Abhāva) is classified into three categories: Prior non-existence…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/34/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #3</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  2 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Duḥkhaspṛṣṭaṃ tadaspṛṣṭamiti dvedhaiva cetanam |
+Nityāduḥkhā ramā&#39;nye tu spṛṣṭaduḥkhāḥ samastaśaḥ |</div>
+            
+            
+              <p class="text-muted small mb-0">According to the philosophy, Sentient reality (Cetana) is strictly classified into two categories: those touched by sorr…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/35/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #4</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  2 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Spṛṣṭaduḥkhā vimuktāśca duḥkhasaṃsthā iti dvidhā |
+Duḥkhasaṃsthā muktiyogyā ayogyā iti ca dvidhā |</div>
+            
+            
+              <p class="text-muted small mb-0">Those sentient beings who are touched by sorrow (Spṛṣṭa-duḥkha) are further classified into two categories: the Liberate…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/36/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #5</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  2 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Devarṣipitṛpanarā iti muktāstu pañcadhā |
+Evaṃ vimuktiyogyāśca tamogāḥ sṛtisaṃsthitāḥ |</div>
+            
+            
+              <p class="text-muted small mb-0">The liberated souls (Muktās) are classified into five distinct categories: Gods (Devas), Sages (Rishis), Ancestors (Pitr…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/37/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #6</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  2 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Iti dvidhāmuktyayogyā daityarakṣaḥpiśācakāḥ |
+Martyādhamāścaturdhaiva tamoyogyāḥ prakīrtitāḥ |</div>
+            
+            
+              <p class="text-muted small mb-0">Thus, as previously established, the souls entirely ineligible for liberation (Muktyayogyas) are of two primary kinds: t…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/38/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #7</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Iti dvidhāmuktyayogyā daityarakṣaḥpiśācakāḥ |
+Martyādhamāścaturdhaiva tamoyogyāḥ prakīrtitāḥ |</div>
+            
+            
+              <p class="text-muted small mb-0">Thus, as previously established, the souls entirely ineligible for liberation (Muktyayogyas) are of two primary kinds: t…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/39/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #8</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  3 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Te ca prāptāndhatamasaḥ sṛtisaṃsthā iti dvidhā |
+Nityānityavibhāgena dvidhaivācetanaṃ matam |</div>
+            
+            
+              <p class="text-muted small mb-0">Those souls destined for eternal darkness (Tamoyogyas) are further divided into two states: those who have already attai…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/40/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #9</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  2 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Nityā vedāḥ purāṇādyāḥ kālaḥ prakṛtireva ca |
+Nityānityaṃ tridhā proktamanityaṃ dvividhaṃ matam |</div>
+            
+            
+              <p class="text-muted small mb-0">Among the Insentient realities (Acetana), the Vedas, the original Puranas (and similar scriptures), Time (Kāla), and Pri…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/41/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #10</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Asaṃsṛṣṭaṃ ca saṃsṛṣṭamasaṃsṛṣṭaṃ mahānaham |
+Buddhirmanaḥ khāni daśa mātrā bhūtāni pañca ca |</div>
+            
+            
+              <p class="text-muted small mb-0">The entirely non-eternal reality (Anitya), which was mentioned in the previous verse, is categorized into two types: Unc…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/42/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #11</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Saṃsṛṣṭamaṇḍaṃ tadaṅgaṃ ca samastaṃ samprakīrtitam |</div>
+            
+            
+              <p class="text-muted small mb-0">The &#39;Compounded&#39; (Saṃsṛṣṭa) reality—which is formed by the complex mixing of the uncompounded primary elements (like Mah…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/43/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #12</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Sṛṣṭiḥ sthitiḥ saṃhṛtiśca niyamo&#39;jñānabodhane |</div>
+            
+            
+              <p class="text-muted small mb-0">This specific line begins the formal enumeration of the Ashtakartrutva (ಅಷ್ಟಕರ್ತೃತ್ವ)—the eight-fold cosmic dispensation…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/44/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #13</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Bandho mokṣaḥ sukhaṃ duḥkhamāvṛttirjyotireva ca |
+Viṣṇunā&#39;sya samastasya samāsavyāsayogataḥ |</div>
+            
+            
+              <p class="text-muted small mb-0">Bondage (Bandha) and Liberation (Moksha) complete the eight-fold cosmic dispensations of the Supreme Lord. Furthermore, …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/45/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+  </div>
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Sri Ramastavataravali Shlokas</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item active">Sri Ramastavataravali</li>
+  </ol>
+</nav>
+
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Sri Ramastavataravali</h2>
+    
+      <p class="text-muted mb-0"><i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya</p>
+    
+  </div>
+  
+</div>
+
+
+  <div class="row g-3">
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #1</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Namastubhyaṃ deva praṇatajanakāruṇyajaladhe
+Vidhehi svīye mayyaviduṣi dayāleśamaniśam |
+Kṣamasva svāmin me sakalamaparādhaṃ raghupate
+Na santyājyo rājye pitṛbhiraparādhyannapi ś…</div>
+            
+            
+              <p class="text-muted small mb-0">O Lord, the ocean of mercy for those who surrender unto You! My salutations to You. Please constantly bestow at least a …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/1/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #2</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Pitā me mātā me gururapi ca me bandhurapi me
+Sakhā me svāmī me sakalamapi me tvaṃ raghupate |
+Tvadanyaṃ no jāne tava caraṇapāthojaśapatha-
+stvamantaḥsākṣī sannakhilamapi jānāsi …</div>
+            
+            
+              <p class="text-muted small mb-0">O Lord of the Raghus (Sri Rama)! You are my father, my mother, my guru, my relative, my friend, and my master. You are m…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/2/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #3</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Bhavantaṃ gāyanti sphuṭamakuṭilārthopaniṣado
+Jagat sarvaṃ vyāpya sthitamaniśamantarbahirapi |
+Api sthūlaḥ sthūleṣvaṇuraṇuṣu bhūtvā viharata-
+stava dhyātuṃ ko vā jagati mahimānaṃ…</div>
+            
+            
+              <p class="text-muted small mb-0">The Upanishads, which possess clear and straightforward meanings, explicitly sing of You as the One who constantly perva…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/4/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #4</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Kutastvaṃ kīdṛk tvaṃ katama iti vā nādhyavasitaṃ
+Kutaḥ kīdṛk ko&#39;haṃ tadapi na mayā sādhu viditam |
+Tathā&#39;pi tvāṃ cetaḥ kalayitumalaṃ nātha yatate
+Vicitrā te śaktiḥ svayamaviṣaya…</div>
+            
+            
+              <p class="text-muted small mb-0">I have not been able to comprehend where You are from, what Your true nature is, or who You really are. Similarly, I do …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/5/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #5</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Durūho yastarkairdṛḍhamaviṣayo vāṅmanasayo-
+rguṇaste sarveṣāṃ harati hṛdayaṃ cañcalamapi |
+Yayā śaktyā yacca śrayati vapuretat tadubhayaṃ
+Savā sāvā tadvā sakalabhuvanaślāghanapa…</div>
+            
+            
+              <p class="text-muted small mb-0">Your divine nature and qualities are exceedingly difficult to deduce through logic and are firmly beyond the reach of bo…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/6/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #6</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Samartho yatrāsau niyataviṣayo nendriyagaṇo
+Yathākāmā yasmāt prakaraṇasamā nūnamanumā |
+Athāmnāyaḥ svavyāhatavacanabhāvena viṣamo
+Guṇastomo na syādamitaguṇa śakyo&#39;dhyavasitum ||…</div>
+            
+            
+              <p class="text-muted small mb-0">O Lord of boundless qualities! The multitude of Your divine attributes can never be fully ascertained. In attempting to …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/7/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #7</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Yadāmnāyā nityaṃ nijagaduraṇīyāṃsamaṇuto
+Mahīyāṃsaṃ ca tvāṃ paramamahato&#39;nanyaviṣayāḥ |
+Anaśnantaṃ ca tvāmakhilajagadattāramaditiṃ
+Janaḥ ko jānīyājjagati hṛdayaṃ vedavacasām || …</div>
+            
+            
+              <p class="text-muted small mb-0">The Vedas, whose ultimate and sole focus is You, eternally proclaim You to be smaller than the smallest atom, yet greate…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/8/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #8</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Api draṣṭavyaṃ tvāmabhidadhati cādreśyamiti vā
+Api śrotavyaṃ tvāṃ śravaṇavacanānāmaviṣayam |
+Apīme durjñeyā niyatamamitā nātha nigamā
+Nirastā dūre tadgahanataratattvārthakalanā …</div>
+            
+            
+              <p class="text-muted small mb-0">The Vedas declare You as the One who must be seen, yet simultaneously describe You as entirely invisible. They state tha…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/9/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #9</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Pramāṇairakṣādyastribhirapi na te jātu bhagavan
+Jano&#39;pyantarvāṇaḥ prabhavati guṇānadhyavasitum |
+Akalpaḥ kenāhaṃ jagati jaḍakalpaḥ prabhavitā-
+smyataste cāruśrīcaraṇakaruṇaiveha…</div>
+            
+            
+              <p class="text-muted small mb-0">O Supreme Lord! Even the most profoundly learned scholars are never able to fully comprehend Your qualities using the th…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/10/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #10</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Bhavāneva svāminnanagha vṛṇute yaṃ karuṇayā
+Paraṃ tenaiva tvaṃ guṇanilaya labhyaḥ sukṛtinā |
+Sa eva draṣṭā te tanumatanucitsatsukhamayīṃ
+Tataḥ kaḥ saṃsāraḥ kva ca paribhavānāmav…</div>
+            
+            
+              <p class="text-muted small mb-0">O Lord! O faultless one! O abode of all auspicious qualities! You are attainable only by that fortunate soul whom You Yo…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/11/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #11</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Pragāḍhaṃ bhidyante pracurahṛdayagranthitimirā-
+ṇyathāpi chidyante&#39;khilaviṣayarāgāḥ khalu dṛḍhāḥ |
+Kṣaṇena kṣīyante kṛtaviṣamadoṣāśca bhavati
+Svabimbe sandṛṣṭe śaśitaraṇidṛṣṭe b…</div>
+            
+            
+              <p class="text-muted small mb-0">When the Supreme Lord—who has the sun and moon as His eyes and who is the ultimate Original Form (Bimba) residing within…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/12/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #12</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Ataste no yāvadbhavati karuṇā kā&#39;pi bhagavan
+Na tāvadrūpaṃ te vapuṣi paripaśyanti kavayaḥ |
+Na yāvat paśyanti śravaṇamananadhyānanipuṇā
+Na tāvadbandho&#39;yaṃ praṇatajanabandho viga…</div>
+            
+            
+              <p class="text-muted small mb-0">O Supreme Lord! Therefore, as long as Your special, inexplicable compassion is not bestowed upon them, even the most pro…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/13/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #13</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Athāmnātaṃ yadyat tava khalu dayāsādhanatayā
+Viraktirbhaktiścetyakhilamavinābhāvi dayayā |
+Iti drāganyonyāśrayiṇi karuṇāsādhana dhane
+Na jāne śrījāne kṛtiṣu kuruṣe kena karuṇām …</div>
+            
+            
+              <p class="text-muted small mb-0">Moreover, the scriptures declare that detachment, devotion, and similar virtues are the absolute means to attain Your di…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/14/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #14</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Svabhāvāt saṃsakto viṣayasamudāyeṣu ca dṛḍhaṃ
+Vimūḍho&#39;yaṃ lokaḥ kathamiha virajyeta sahasā |
+Asānidhyaṃ yāvadbhavati viṣayāṇāṃ tanubhṛto
+virāgo vā tāvat tadanu vivaśo&#39;yaṃ nanu j…</div>
+            
+            
+              <p class="text-muted small mb-0">By its very nature, this deluded world is firmly and deeply attached to the endless multitude of worldly sense objects. …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/15/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #15</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Balādeke karṣantyapi nipuṇamāpātamadhurāḥ
+Vayaḥ kāntākāladraviṇaguṇakarmaprabhṛtayaḥ |
+Tadāyattaṃ cittaṃ bhṛśamiha yadāyattamakhilaṃ
+Parādhīno jantuḥ kimapi na vidhātuṃ prabhava…</div>
+            
+            
+              <p class="text-muted small mb-0">Worldly factors such as youth, women, time, wealth, innate qualities, and past karmas appear sweet and pleasing only ini…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/16/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #16</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Baddhaivaṃ saṃsāre vikalasakalopāyakatayā
+Pramṛṣṭe vijñāne pracarati ca mohāndhatamasi |
+Dadhāne vaimukhyaṃ tvayi punarakasmādiva vibho
+Jano&#39;yaṃ dīnaḥ kaṃ vrajatu jagatīnātha śa…</div>
+            
+            
+              <p class="text-muted small mb-0">O Lord of the Universe! Bound thus in this cycle of worldly existence, with all my means of escape rendered entirely use…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/17/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #17</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Yamugraṃ brahmāṇaṃ yamṛṣimapi kartuṃ spṛhayate
+Tamugraṃ brahmāṇaṃ tamṛṣimapi yā nāma kurute |
+Svayaṃ yastādṛśyā&#39;dhyudadhi nijayonirnijagade
+Sa ca tvaṃ sā ceyaṃ raghutilaka yasyā…</div>
+            
+            
+              <p class="text-muted small mb-0">O ornament of the Raghu dynasty (Sri Rama)! That Supreme Goddess (Mahalakshmi) who, by her mere desire, creates Ugra (Sh…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/18/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #18</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Yayāvatāro&#39;vatatārapārakāruṇya
+Pāthodhipāramataradyadīyaśaktyā |
+Mahātmanaḥ śrīraghuvīrapatnyā-
+statpādapadmamavalambya taranti pāram || 18 ||</div>
+            
+            
+              <p class="text-muted small mb-0">By whose divine will the incarnation of boundless mercy (Sri Rama) descended, and by whose supreme power He successfully…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/19/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #19</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Yadīhā sargo&#39;yaṃ bhavati yadupekṣyaiva vilayo
+Yadanvekṣāmokṣo yadavamatirevāndhatamasam |
+Yadādau yanmadhye vilasati yadante ca jagatāṃ
+Tadeva tvaṃ devottama kimapi tattvaṃ para…</div>
+            
+            
+              <p class="text-muted small mb-0">O Supreme among the Gods! By whose mere will this entire creation comes into existence, and by whose mere indifference i…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/20/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #20</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Vijijñāsyaśca tvaṃ vijitaviṣayaiḥ sadguṇatayā
+Guṇānāṃ sarveṣāṃ tvamasi śaraṇaṃ śāstraviditam |
+Tvamevāmnāyānāṃ hṛdayamabhidheyaṃ ca paramam
+Tvamevānandātmā niyamayasi yacceṣṭaya…</div>
+            
+            
+              <p class="text-muted small mb-0">You are the ultimate subject of inquiry for those wise sages who have conquered their senses. The scriptures clearly dec…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/21/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #21</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Tvamantastvaṃ prāṇastvamakhilamatastvaṃ nikhilabhuk
+Tvamagnistvaṃ dyubhvādyāyatanamatha bhūmā&#39;kṣaramapi |
+Tvamavyaktaṃ jyotiḥ prakṛtirasadādistvayi pare
+Vimuhyantyanye tvāṃ tvay…</div>
+            
+            
+              <p class="text-muted small mb-0">You are the inner controller, You are the vital breath (Prana), and You are the entire universe. Therefore, You are the …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/22/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #22</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Prasūte yadvastu svata iva yato yasya ca yadā
+Yathā yasmin yasmai yadiva yadidaṃ yena niyatam |
+Samāsavyāsābhyāṃ samaviṣamabhājāṃ prakṛtibhi-
+rniyantā sarveṣāṃ tvamasi khalu teṣ…</div>
+            
+            
+              <p class="text-muted small mb-0">Whatever entity appears to be produced by itself—from whatever source, to whomever it belongs, at whatever time, in what…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/23/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #23</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Athaitāvānasya sphurati mahimā te guṇagaṇai-
+rato&#39;pi jyāyāṃstvaṃ puruṣa nahi śakyaḥ kalayitum |
+Paraṃ rāmetyuccairnama iti ca vāgeva śaraṇaṃ
+Kva cāhaṃ mandātmā kva ca punarapārā…</div>
+            
+            
+              <p class="text-muted small mb-0">O Supreme Person! By the sheer multitude of Your divine qualities, Your glory shines forth just as the Vedas declare: &#39;T…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/24/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #24</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Gaṇayitumasau doṣodreko mameha na śakyate
+Laghurapi guṇaḥ kaścinmṛgyo na caiva mayi prabho |
+Svayamava dayāsindho bandho bhavābdhiṣu sīdatāṃ
+Varada śaraṇaṃ bhūyo bhūyastvameva n…</div>
+            
+            
+              <p class="text-muted small mb-0">O Lord! The immense multitude of my faults and sins cannot possibly be counted. And not even a single, tiny virtue is to…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/25/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #25</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Mohāvartabhayānake paradhanāsatkāminīkardame
+Lobhakrodhatimiṅgile ca vividhakleśormimālākule |
+Durvārendriyatīvravegaviṣame saṃsārapāthonidhau
+Sīdantaṃ karuṇānidhe raghupate mām…</div>
+            
+            
+              <p class="text-muted small mb-0">O Ocean of Mercy! O Lord of the Raghus! This grand ocean of worldly existence (Samsara) is terrifying, filled with the d…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/26/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #26</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">So&#39;haṃ nūnaṃ yadapi vimukhastvatpadābjānuṣaṅgāt
+Kāmaṃ kāmairahaha nibhṛto&#39;pyaṃhasāṃ saṃhatiśca |
+Tvaṃ tu svāmin sahajasaralo vatsalaścitsukhātmā
+Lakṣmīnāthastrijagadavitā mayyup…</div>
+            
+            
+              <p class="text-muted small mb-0">Alas! Even though I am certainly averse to remaining devoted to Your lotus feet, and even though I am completely filled …</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/27/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #27</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Doṣāneva vitarkayadbhirakhilaiḥ snehāt dṛḍhaṃ vārito&#39;-
+pyābaddhāñjalaye tavāhamiti samprāptāya sadyaḥ prabhuḥ |
+Yaḥ śatrorapi sodarāya vipulaṃ laṅkādhipatyaṃ dadau
+Tasminneva ma…</div>
+            
+            
+              <p class="text-muted small mb-0">When Vibhishana approached You, folding his hands in reverence and declaring, &#39;I am Yours&#39;, everyone else (Sugriva and t…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/28/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #28</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Kalyāṇānāṃ kimapi sadanaṃ bhājanaṃ sadguṇānāṃ
+Sūtyāgāraṃ sakalatapasāṃ lābhamāścaryasindhum |
+Prāṇaṃ devyāḥ pracurakaruṇāmūrtimojaḥ śarīraṃ
+Sarvasvaṃ me kimapi bhuvanakṣemadhāma…</div>
+            
+            
+              <p class="text-muted small mb-0">I surrender myself completely to that indescribable Supreme Lord, who is the ultimate abode of all auspiciousness and th…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/29/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #29</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Vācādakṣeṇa hi śrīmaccharmaṇeyaṃ samarpitā |
+Stavatārāvalī rāmacandre diśatu maṅgalam || 29 ||</div>
+            
+            
+              <p class="text-muted small mb-0">May this &#39;Stava-Taravali&#39; (a beautiful garland of stars in the form of a hymn)—humbly offered unto Sri Ramachandra by th…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/30/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #30</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Tatkṣamyatāmaviduṣo mama yadduruktaṃ
+Bhūyaḥ prasīda puruṣottama tāvako&#39;ham |
+Loke vyavasyati janaḥ sakalo&#39;pi vaktuṃ
+Kastatra veda tava rūpanirūpaṇāni || 30 ||</div>
+            
+            
+              <p class="text-muted small mb-0">O Supreme Person! Please forgive whatever flaws or inadequate words have been spoken by an ignorant soul like me. Be ple…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/31/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #31</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">Sarvasya nityānityasya vividhasya ca karmaṇaḥ |
+Ādāvante ca yo bhāti sa devaḥ sa gururmama || 31 ||</div>
+            
+            
+              <p class="text-muted small mb-0">He who brilliantly shines and manifests at both the beginning and the end of all actions—whether they be eternal, non-et…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/32/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+  </div>
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+</body>
+</html>

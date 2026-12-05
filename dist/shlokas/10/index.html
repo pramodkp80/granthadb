@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #9</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/1/shlokas/">Sri Ramastavataravali</a></li>
+    <li class="breadcrumb-item active">Shloka #9</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #9</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">ಪ್ರಮಾಣೈರಕ್ಷಾದ್ಯೈಸ್ತ್ರಿಭಿರಪಿ ನ ತೇ ಜಾತು ಭಗವನ್
+ಜನೋಽಪ್ಯಂತರ್ವಾಣಃ ಪ್ರಭವತಿ ಗುಣಾನಧ್ಯವಸಿತುಮ್ |
+ಅಕಲ್ಪಃ ಕೇನಾಹಂ ಜಗತಿ ಜಡಕಲ್ಪಃ ಪ್ರಭವಿತಾ-
+ಸ್ಮ್ಯತಸ್ತೇ ಚಾರುಶ್ರೀಚರಣಕರುಣೈವೇಹ ಶರಣಮ್ || ೯ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Pramāṇairakṣādyastribhirapi na te jātu bhagavan
+Jano&#39;pyantarvāṇaḥ prabhavati guṇānadhyavasitum |
+Akalpaḥ kenāhaṃ jagati jaḍakalpaḥ prabhavitā-
+smyataste cāruśrīcaraṇakaruṇaiveha śaraṇam || 9 ||</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಎಲೈ ಭಗವಂತನೇ! ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಮತ್ತು ಆಗಮ (ವೇದ) ಎಂಬ ಮೂರು ಪ್ರಮಾಣಗಳಿಂದಲೂ ಸಹ, ಎಂತಹ ಮಹಾಪಂಡಿತನೂ ನಿನ್ನ ಗುಣಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅರಿಯಲು (ನಿರ್ಧರಿಸಲು) ಎಂದಿಗೂ ಸಮರ್ಥನಾಗುವುದಿಲ್ಲ. ಹೀಗಿರುವಾಗ, ಈ ಜಗತ್ತಿನಲ್ಲಿ ಜಡ ವಸ್ತುವಿನಂತಿರುವ (ಮಹಾಮೂರ್ಖನಾದ) ಹಾಗೂ ಸಂಪೂರ್ಣ ಅಸಮರ್ಥನಾದ ನಾನು ನಿನ್ನನ್ನು ಅರಿಯಲು ಹೇಗೆ ತಾನೇ ಸಮರ್ಥನಾದೇನು? ಆದ್ದರಿಂದ, ನಿನ್ನ ಸುಂದರವಾದ ದಿವ್ಯ ಪಾದಕಮಲಗಳ ಕರುಣೆಯೊಂದೇ ನನಗೆ ಏಕಮಾತ್ರ ಆಶ್ರಯವಾಗಿದೆ (ಶರಣಾಗಿದೆ).&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Pramāṇair</strong>
+            <span class="text-muted"> (ಪ್ರಮಾಣೈರ್ = ಪ್ರಮಾಣೈಃ)</span>
+            — by the valid means of knowledge / ಪ್ರಮಾಣಗಳಿಂದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Akṣādyais</strong>
+            <span class="text-muted"> (ಅಕ್ಷಾದ್ಯೈಸ್ = ಅಕ್ಷಾದ್ಯೈಃ)</span>
+            — beginning with the senses (perception/pratyaksha) / ಪ್ರತ್ಯಕ್ಷವೇ ಮುಂತಾದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tribhirapi</strong>
+            <span class="text-muted"> (ತ್ರಿಭಿರಪಿ = ತ್ರಿಭಿಃ + ಅಪಿ)</span>
+            — even by the three (pratyaksha, anumana, agama) / ಮೂರರಿಂದಲೂ ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Na</strong>
+            <span class="text-muted"> (ನ)</span>
+            — not / ಇಲ್ಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Te</strong>
+            <span class="text-muted"> (ತೇ)</span>
+            — Your / ನಿನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jātu</strong>
+            <span class="text-muted"> (ಜಾತು)</span>
+            — ever / at any time / ಎಂದಿಗೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Bhagavan</strong>
+            <span class="text-muted"> (ಭಗವನ್)</span>
+            — O Supreme Lord! / ಎಲೈ ಭಗವಂತನೇ!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jano&#39;pi</strong>
+            <span class="text-muted"> (ಜನೋಽಪಿ = ಜನಃ + ಅಪಿ)</span>
+            — even a person / ಮನುಷ್ಯನೂ (ಜನನೂ) ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Antarvāṇaḥ</strong>
+            <span class="text-muted"> (ಅಂತರ್ವಾಣಃ)</span>
+            — who is highly learned (a great scholar) / ಮಹಾಪಂಡಿತನಾದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Prabhavati</strong>
+            <span class="text-muted"> (ಪ್ರಭವತಿ)</span>
+            — is capable / ಸಮರ್ಥನಾಗುತ್ತಾನೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Guṇān</strong>
+            <span class="text-muted"> (ಗುಣಾನ್)</span>
+            — qualities / ಗುಣಗಳನ್ನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Adhyavasitum</strong>
+            <span class="text-muted"> (ಅಧ್ಯವಸಿತುಮ್)</span>
+            — to fully comprehend / determine / ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿಯಲು (ನಿರ್ಧರಿಸಲು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Akalpaḥ</strong>
+            <span class="text-muted"> (ಅಕಲ್ಪಃ)</span>
+            — entirely incapable / powerless / ಅಸಮರ್ಥನಾದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kena</strong>
+            <span class="text-muted"> (ಕೇನ)</span>
+            — by what means / how / ಯಾವ ರೀತಿಯಿಂದ (ಹೇಗೆ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Ahaṃ</strong>
+            <span class="text-muted"> (ಅಹಂ)</span>
+            — I / ನಾನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jagati</strong>
+            <span class="text-muted"> (ಜಗತಿ)</span>
+            — in this world / ಈ ಜಗತ್ತಿನಲ್ಲಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jaḍakalpaḥ</strong>
+            <span class="text-muted"> (ಜಡಕಲ್ಪಃ)</span>
+            — almost like an inert/ignorant object / ಜಡ ವಸ್ತುವಿನಂತಿರುವ (ಮಹಾಮೂರ್ಖನಾದ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Prabhavitāsmi</strong>
+            <span class="text-muted"> (ಪ್ರಭವಿತಾಸ್ಮಿ = ಪ್ರಭವಿತಾ + ಅಸ್ಮಿ)</span>
+            — will I be capable / ನಾನು ಸಮರ್ಥನಾದೇನು?
+          </span>
+        
+          <span class="word-pill">
+            <strong>Atas</strong>
+            <span class="text-muted"> (ಅತಸ್ = ಅತಃ)</span>
+            — therefore / ಆದ್ದರಿಂದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Te</strong>
+            <span class="text-muted"> (ತೇ)</span>
+            — Your / ನಿನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Cāru-śrī-caraṇa</strong>
+            <span class="text-muted"> (ಚಾರುಶ್ರೀಚರಣ)</span>
+            — beautiful and divine lotus feet / ಸುಂದರವಾದ ದಿವ್ಯ ಪಾದಕಮಲಗಳ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Karuṇaiva</strong>
+            <span class="text-muted"> (ಕರುಣೈವ = ಕರುಣಾ + ಏವ)</span>
+            — compassion / mercy alone / ಕರುಣೆಯೊಂದೇ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Iha</strong>
+            <span class="text-muted"> (ಇಹ)</span>
+            — here (in this situation) / ಇಲ್ಲಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Śaraṇam</strong>
+            <span class="text-muted"> (ಶರಣಮ್)</span>
+            — ultimate refuge / shelter / ಶರಣು (ಏಕಮಾತ್ರ ಆಶ್ರಯ)
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"O Supreme Lord! Even the most profoundly learned scholars are never able to fully comprehend Your qualities using the three valid means of knowledge (sense perception, logical inference, and scriptural testimony). Given this, how could I—who am entirely incapable and almost like an ignorant, inert stone in this world—possibly be capable of understanding You? Therefore, the compassion of Your beautiful and divine lotus feet is my sole refuge."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            pramāṇa · प्रमाण
+             · ಪ್ರಮಾಣ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">A means or source of valid knowledge. In Dvaita discussions, claims about reality are examined through reliable cognition, including perception, inference, and scriptural testimony.</p>
+            <p class="mb-2" lang="kn">ಯಥಾರ್ಥಜ್ಞಾನವನ್ನು ಪಡೆಯುವ ಸಾಧನ ಅಥವಾ ಪ್ರಮಾಣ. ದ್ವೈತ ಚರ್ಚೆಯಲ್ಲಿ ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಮತ್ತು ಶಾಸ್ತ್ರವಾಕ್ಯಗಳಂತಹ ಜ್ಞಾನಮಾರ್ಗಗಳಿಂದ ವಾಸ್ತವದ ಕುರಿತು ನಿರ್ಣಯಿಸಲಾಗುತ್ತದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The Tattvasankhyana commentary discusses how perception and scriptural statements bear on claims about reality.</p>
+              <p class="small text-muted mb-2">This is a summary of the discussion, not a quotation.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Do not confuse pramāṇa (the means/source of knowledge) with pramā or pramiti (valid cognition) or prameya (the object known).</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> प्रमाण (pramāṇa) is a neuter noun; in philosophical usage it names a means or standard of valid cognition.
+                <span class="text-muted">Its precise definition varies by philosophical context; use the definition supported by the passage being read.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 1, Tippani 11; GranthaDB Tippani id 11
+                    <span class="text-muted">(Primary context concerning valid knowledge and scriptural teaching.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; discussion of perception, inference, and scriptural knowledge
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            pratyakṣa · प्रत्यक्ष
+             · ಪ್ರತ್ಯಕ್ಷ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Perception: cognition arising through direct presentation to a knower. In the Madhva epistemology overview, ordinary perception is treated as a valid way of knowing plurality and difference.</p>
+            <p class="mb-2" lang="kn">ಪ್ರತ್ಯಕ್ಷವಾಗಿ ತಿಳಿಯುವ ಜ್ಞಾನ. ಮಾಧ್ವ ಸಿದ್ಧಾಂತದ ಕುರಿತು ಶೈಕ್ಷಣಿಕ ವಿವರಣೆಯಲ್ಲಿ, ಭೇದ ಮತ್ತು ಬಹುತ್ವವನ್ನು ತಿಳಿಸುವ ಸಾಮಾನ್ಯ ಪ್ರತ್ಯಕ್ಷಜ್ಞಾನಕ್ಕೆ ಮಾನ್ಯತೆ ನೀಡಲಾಗಿದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The commentary appeals to ordinary perception when considering whether differences between things can simply be dismissed.</p>
+              <p class="small text-muted mb-2">The exact role of perception depends on the argument in the passage.</p>
+            
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> प्रत्यक्ष (pratyakṣa) is commonly used as a neuter noun/adjective for perception or what is directly perceived.
+                <span class="text-muted">The word&#39;s role in a sentence depends on its case ending and construction.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Jayateertharu, Teeka
+                    
+                     — Tattvasankhyana 1, Teeka 3; associated discussion in Sri Kashi Timmanacharya, Tippani 1, GranthaDB Tippani id 21
+                    <span class="text-muted">(Primary argument refers to perception and evidence.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; perception as a means of knowledge
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=pratyakza&amp;input=slp1&amp;output=deva" target="_blank" rel="noopener noreferrer">Monier-Williams Sanskrit-English Dictionary</a>
+                    
+                     — Entry for प्रत्यक्ष
+                    <span class="text-muted">(Lexical reference; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            anumāna · अनुमान
+             · ಅನುಮಾನ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Inference: cognition reached through a reasoned relation between evidence and what it establishes. The passage&#39;s own inference must be followed step by step; the term is not simply a guess.</p>
+            <p class="mb-2" lang="kn">ಹೇತು ಮತ್ತು ಅದು ಸ್ಥಾಪಿಸುವ ವಿಷಯದ ಸಂಬಂಧದ ಆಧಾರದ ಮೇಲೆ ದೊರೆಯುವ ಜ್ಞಾನ ಅನುಮಾನ. ಇದು ಊಹಾಪೋಹವಲ್ಲ; ಪಠ್ಯದಲ್ಲಿನ ಹೇತು-ಸಾಧ್ಯ ಸಂಬಂಧವನ್ನು ಗಮನಿಸಬೇಕು.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The Tippani refers to inference from what remains after alternatives are excluded (pariśeṣa-anumāna).</p>
+              <p class="small text-muted mb-2">This names a reasoning form in the source; each use should be checked against its local argument.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> When reading an inference, identify the claim to be proved, the stated reason, and the connection that makes the reason relevant.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> अनुमान (anumāna) is a neuter noun. अनुगम्यते/अनुमीयते and related forms may express inferring, depending on the passage.
+                <span class="text-muted">Translate the actual verb form and its subject rather than treating every occurrence as the noun.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 3, Tippani 2; GranthaDB Tippani id 22
+                    <span class="text-muted">(Primary context includes anumāna and pariśeṣa reasoning.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; discussion of inference as a means of knowledge
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=anumAna&amp;input=slp1&amp;output=deva" target="_blank" rel="noopener noreferrer">Monier-Williams Sanskrit-English Dictionary</a>
+                    
+                     — Entry for अनुमान
+                    <span class="text-muted">(Lexical reference; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            āgama / śabda · आगम / शब्द
+             · ಆಗಮ / ಶಬ್ದ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Authoritative verbal testimony, especially scripture in the context of Vedānta. Dvaita arguments use scriptural teaching alongside valid perception and inference; the sources should be read together rather than treated as rivals.</p>
+            <p class="mb-2" lang="kn">ವಿಶ್ವಾಸಾರ್ಹ ವಾಕ್ಯಪ್ರಮಾಣ, ವಿಶೇಷವಾಗಿ ವೇದಾಂತದಲ್ಲಿ ಶಾಸ್ತ್ರವಾಕ್ಯ. ದ್ವೈತ ವಾದದಲ್ಲಿ ಶಾಸ್ತ್ರದ ಜೊತೆಗೆ ಯಥಾರ್ಥ ಪ್ರತ್ಯಕ್ಷ ಮತ್ತು ಅನುಮಾನಗಳನ್ನೂ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The opening teeka says the subject is to be understood from the teaching of the śāstras.</p>
+              <p class="small text-muted mb-2">This is a paraphrase of the source passage; a particular statement&#39;s authority and interpretation must be examined in context.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Do not equate every use of śabda (&#39;word/sound&#39;) with śabda-pramāṇa; confirm from syntax and argument whether the passage means verbal testimony or ordinary word/sound.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> आगम (āgama) is a masculine noun; शब्द (śabda) is masculine. Their inflected forms vary with case and number.
+                <span class="text-muted">A compound such as शास्त्रप्रमाण must be parsed before assigning the role of either member.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Jayateertharu, Teeka
+                    
+                     — Tattvasankhyana 1, Teeka 9; related Kashi Tippani 1, GranthaDB Tippani id 59
+                    <span class="text-muted">(Primary discussion includes āgama and scriptural teaching.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; interpretation of the Vedas and relation to experience/inference
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            jaḍa · जड
+             · ಜಡ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Insentient or non-conscious reality, such as matter, distinguished from selves and the Lord in the Dvaita account.</p>
+            <p class="mb-2" lang="kn">ಚೇತನರಹಿತ ಅಥವಾ ಜಡ ವಾಸ್ತವ; ದ್ವೈತದ ವಿವರಣೆಯಲ್ಲಿ ಇದು ಜೀವ ಮತ್ತು ಭಗವಂತನಿಂದ ಭಿನ್ನವಾಗಿದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> A pot is an example of a material (jaḍa) entity, distinct from the knowing self.</p>
+              <p class="small text-muted mb-2">Learner-created illustration.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Jaḍa means insentient in this philosophical contrast; it does not mean unreal or nonexistent.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> जड (jaḍa) is an adjective and may be used substantively. अचेतन (acetana) is a related term meaning non-sentient.
+                <span class="text-muted">Read the ending to determine whether the word qualifies a noun or stands in its place.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; description of jada as lifeless/insentient matter
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 2, Tippani 1; GranthaDB Tippani id 16
+                    <span class="text-muted">(Uses the cetana/acetana distinction.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

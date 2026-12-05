@@ -1,0 +1,530 @@
+#!/usr/bin/env python3
+"""Export the configured GranthaDB database as a read-only Cloudflare Pages site.
+
+Run with the project's Python environment: .venv/bin/python export_static.py
+The output is written to dist/. Existing files not created by this exporter are
+preserved; conflicting unmanaged files cause the export to fail.
+"""
+
+import json
+import re
+import shutil
+import tempfile
+from html.parser import HTMLParser
+from pathlib import Path
+from unittest.mock import patch
+from urllib.parse import quote, urlsplit, urlunsplit
+
+from sqlalchemy import create_engine
+from sqlalchemy.engine import make_url
+from sqlalchemy.orm import subqueryload
+
+from config import get_db_url
+from models import Grantha, Shloka, Teeka
+
+ROOT = Path(__file__).resolve().parent
+DIST = ROOT / "dist"
+MANIFEST = ".granthadb-export.json"
+SECTIONS = (
+    "original_text", "transliteration", "kannada_transliteration",
+    "english_translation", "kannada_anuvada", "word_meanings",
+    "overall_summary",
+)
+
+
+def readonly_engine():
+    """Avoid init_db/create_all and open SQLite without write permission."""
+    url = make_url(get_db_url())
+    if url.drivername.startswith("sqlite"):
+        if not url.database or url.database == ":memory:":
+            raise ValueError("The static exporter requires an existing SQLite file.")
+        path = Path(url.database).resolve(strict=True)
+        uri = f"sqlite:///file:{quote(str(path), safe='/')}?mode=ro&uri=true"
+        return create_engine(uri)
+    return create_engine(url)
+
+
+def clean_url(value):
+    parts = urlsplit(value)
+    path = parts.path
+    if not parts.scheme and not parts.netloc and path.startswith("/"):
+        if re.fullmatch(r"/(?:granthas|reader|knowledge-base|shlokas/\d+|granthas/\d+/shlokas)", path):
+            path += "/"
+    return urlunsplit((parts.scheme, parts.netloc, path, parts.query, parts.fragment))
+
+
+class StaticHTML(HTMLParser):
+    """Preserve rendered markup while removing write controls and fixing URLs."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.output = []
+        self.skipping = 0
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        if self.skipping:
+            if tag not in {"area", "base", "br", "col", "embed", "hr", "img",
+                           "input", "link", "meta", "param", "source", "track", "wbr"}:
+                self.skipping += 1
+            return
+        target = values.get("href") or values.get("action") or ""
+        path = urlsplit(target).path.rstrip("/")
+        if (tag == "a" and re.search(r"/(?:new|edit|delete)$", path)) or (
+            tag == "form" and (values.get("method", "").lower() == "post"
+                               or re.search(r"/(?:new|edit|delete)$", path))
+        ):
+            self.skipping = 1
+            return
+        raw = self.get_starttag_text()
+        if tag in {"a", "form"}:
+            raw = re.sub(
+                r"""(\b(?:href|action)\s*=\s*)(["'])(.*?)\2""",
+                lambda m: m.group(1) + m.group(2) + clean_url(m.group(3)) + m.group(2),
+                raw, flags=re.IGNORECASE,
+            )
+        self.output.append(raw)
+
+    def handle_startendtag(self, tag, attrs):
+        if not self.skipping:
+            self.output.append(self.get_starttag_text())
+
+    def handle_endtag(self, tag):
+        if self.skipping:
+            self.skipping -= 1
+        else:
+            self.output.append(f"</{tag}>")
+
+    def handle_data(self, data):
+        if not self.skipping:
+            self.output.append(data)
+
+    def handle_entityref(self, name):
+        if not self.skipping:
+            self.output.append(f"&{name};")
+
+    def handle_charref(self, name):
+        if not self.skipping:
+            self.output.append(f"&#{name};")
+
+    def handle_comment(self, data):
+        if not self.skipping:
+            self.output.append(f"<!--{data}-->")
+
+    def handle_decl(self, decl):
+        if not self.skipping:
+            self.output.append(f"<!{decl}>")
+
+
+def static_html(html, script=None):
+    parser = StaticHTML()
+    parser.feed(html)
+    parser.close()
+    if parser.skipping:
+        raise ValueError("Unclosed write control in rendered HTML")
+    result = "".join(parser.output)
+    result = result.replace(
+        "</head>",
+        '<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>',
+        1,
+    )
+    if script:
+        result = result.replace("</body>", f'<script src="/static/{script}"></script></body>', 1)
+    return result
+
+
+def write_text(stage, relative, text):
+    path = stage / relative
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
+def write_json(stage, relative, value):
+    write_text(stage, relative, json.dumps(value, ensure_ascii=False, separators=(",", ":")))
+
+
+def fields(record):
+    return {name: getattr(record, name) for name in SECTIONS}
+
+
+def export(stage, web):
+    app = web.app
+    db = web.get_db()
+    try:
+        granthas = db.query(Grantha).options(
+            subqueryload(Grantha.shlokas).subqueryload(Shloka.teekas)
+            .subqueryload(Teeka.tippani_list)
+        ).order_by(Grantha.grantha_name).all()
+        terms = web.load_dvaita_terms()
+        client = app.test_client()
+
+        def render(route):
+            response = client.get(route)
+            if response.status_code != 200:
+                raise RuntimeError(f"Rendering {route} returned HTTP {response.status_code}")
+            return response.get_data(as_text=True)
+
+        for route, output, script in (
+            ("/", "index.html", "export-search.js"),
+            ("/granthas", "granthas/index.html", None),
+            ("/reader", "reader/index.html", "export-reader.js"),
+            ("/knowledge-base", "knowledge-base/index.html", "export-knowledge.js"),
+        ):
+            write_text(stage, output, static_html(render(route), script))
+
+        search_granthas = []
+        search_shlokas = []
+        reader_granthas = []
+        for grantha in granthas:
+            g = {"id": grantha.id, "grantha_name": grantha.grantha_name,
+                 "author": grantha.author, "description": grantha.description}
+            search_granthas.append(g)
+            write_text(stage, f"granthas/{grantha.id}/shlokas/index.html",
+                       static_html(render(f"/granthas/{grantha.id}/shlokas")))
+            reader_shlokas = []
+            for shloka in grantha.shlokas:
+                write_text(stage, f"shlokas/{shloka.id}/index.html",
+                           static_html(render(f"/shlokas/{shloka.id}")))
+                s = {"id": shloka.id, "grantha_id": grantha.id,
+                     "shloka_number": shloka.shloka_number, **fields(shloka)}
+                search_shlokas.append(s)
+                s = {**s, "related_terms": [t["id"] for t in web.related_dvaita_terms(shloka, terms)]}
+                s["teekas"] = []
+                for teeka in shloka.teekas:
+                    t = {"id": teeka.id, "shloka_id": shloka.id,
+                         "teeka_number": teeka.teeka_number, "teeka_author": teeka.teeka_author,
+                         **fields(teeka),
+                         "related_terms": [x["id"] for x in web.related_dvaita_terms(teeka, terms)]}
+                    t["tippanis"] = [
+                        {"id": tp.id, "teeka_id": teeka.id,
+                         "tippani_number": tp.tippani_number, "tippani_author": tp.tippani_author,
+                         **fields(tp),
+                         "related_terms": [x["id"] for x in web.related_dvaita_terms(tp, terms)]}
+                        for tp in teeka.tippani_list
+                    ]
+                    s["teekas"].append(t)
+                reader_shlokas.append(s)
+            query = "&".join(f"sections={s}" for s in SECTIONS)
+            rendered = static_html(render(f"/reader?grantha_id={grantha.id}&level=all&{query}"))
+            reader_granthas.append({**g, "shlokas": reader_shlokas, "rendered": rendered})
+
+        search_shlokas.sort(key=lambda s: (
+            next(g["grantha_name"] for g in search_granthas if g["id"] == s["grantha_id"]),
+            s["shloka_number"],
+        ))
+        write_json(stage, "data/search_index.json", {"granthas": search_granthas, "shlokas": search_shlokas})
+        write_json(stage, "data/reader_data.json", {"granthas": reader_granthas, "terms": terms})
+        write_json(stage, "data/glossary.json", terms)
+        if (ROOT / "static").is_dir():
+            shutil.copytree(ROOT / "static", stage / "static", dirs_exist_ok=True)
+        for name, source in (
+            ("export-search.js", SEARCH_JS), ("export-reader.js", READER_JS),
+            ("export-knowledge.js", KNOWLEDGE_JS),
+        ):
+            write_text(stage, "static/" + name, source)
+        print(f"Rendered {len(granthas)} granthas and {len(search_shlokas)} shlokas.")
+    finally:
+        db.close()
+
+
+SEARCH_JS = r"""
+(() => {
+  const form = document.querySelector('.search-bar').closest('form');
+  const input = form.elements.q;
+  const select = form.elements.grantha_id;
+  select.removeAttribute('onchange');
+  const clear = document.createElement('a');
+  clear.href = '/';
+  clear.className = 'btn btn-sm btn-outline-secondary';
+  clear.innerHTML = '<i class="bi bi-x"></i> Clear';
+  form.querySelector('.row').append(clear);
+  const initial = form.closest('.row').nextElementSibling;
+  const results = document.createElement('div');
+  results.className = 'row justify-content-center';
+  results.innerHTML = '<div class="col-lg-9"></div>';
+  initial.after(results);
+  const area = results.firstElementChild;
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c =>
+    ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const excerpt = (value, n) => {
+    const chars = Array.from(value || '');
+    return esc(chars.slice(0, n).join('')) + (chars.length > n ? '…' : '');
+  };
+  let index;
+  function show() {
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') || '';
+    select.value = params.get('grantha_id') || '';
+    const q = input.value.trim().toLocaleLowerCase();
+    clear.hidden = !q && !select.value;
+    initial.hidden = !!q;
+    area.innerHTML = '';
+    if (!q || !index) return;
+    const granthas = new Map(index.granthas.map(g => [g.id, g]));
+    const matches = index.shlokas.filter(s => {
+      const g = granthas.get(s.grantha_id);
+      const text = [g.grantha_name, g.author, g.description, s.shloka_number,
+        s.original_text, s.transliteration, s.kannada_transliteration,
+        s.english_translation, s.kannada_anuvada, s.overall_summary,
+        JSON.stringify(s.word_meanings || [])].join('\n').toLocaleLowerCase();
+      return (!select.value || String(s.grantha_id) === select.value) && text.includes(q);
+    });
+    const books = index.granthas.filter(g =>
+      (!select.value || String(g.id) === select.value) &&
+      [g.grantha_name, g.author, g.description].join('\n').toLocaleLowerCase().includes(q));
+    if (!matches.length && !books.length) {
+      area.innerHTML = `<div class="text-center py-5 text-muted"><i class="bi bi-search fs-1 d-block mb-2"></i>No results found for "<strong>${esc(input.value.trim())}</strong>"</div>`;
+      return;
+    }
+    area.innerHTML = (books.length ? `<p class="text-muted small mb-3"><strong>${books.length}</strong> grantha(s) matching "<strong>${esc(input.value.trim())}</strong>"</p>` +
+      books.map(g => `<div class="card mb-3 result-card"><div class="card-body"><span class="badge badge-grantha text-white me-2">${esc(g.grantha_name)}</span>
+        <a href="/granthas/${g.id}/shlokas/" class="btn btn-sm btn-outline-primary"><i class="bi bi-list-ul me-1"></i>Shlokas</a>
+        ${g.author ? `<p class="text-muted small mt-2 mb-0">${esc(g.author)}</p>` : ''}</div></div>`).join('') : '') +
+      `<p class="text-muted small mb-3"><strong>${matches.length}</strong> shloka(s) matching "<strong>${esc(input.value.trim())}</strong>"</p>` +
+      matches.map(s => `<div class="card mb-3 result-card"><div class="card-body">
+        <div class="d-flex justify-content-between align-items-start mb-2"><div>
+        <span class="badge badge-grantha text-white me-2">${esc(granthas.get(s.grantha_id).grantha_name)}</span>
+        <span class="badge bg-secondary">Shloka #${esc(s.shloka_number)}</span></div>
+        <a href="/shlokas/${s.id}/" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye me-1"></i>View</a></div>
+        ${s.transliteration ? `<div class="shloka-text small mb-2">${excerpt(s.transliteration, 200)}</div>` : ''}
+        ${s.overall_summary ? `<p class="text-muted small mb-0">${excerpt(s.overall_summary, 180)}</p>` : ''}
+        </div></div>`).join('');
+  }
+  function submit() {
+    const params = new URLSearchParams();
+    if (input.value.trim()) params.set('q', input.value.trim());
+    if (select.value) params.set('grantha_id', select.value);
+    history.pushState(null, '', '/' + (params.size ? '?' + params : ''));
+    show();
+  }
+  form.addEventListener('submit', event => { event.preventDefault(); submit(); });
+  select.addEventListener('change', submit);
+  window.addEventListener('popstate', show);
+  fetch('/data/search_index.json').then(r => {
+    if (!r.ok) throw new Error(`Search index: HTTP ${r.status}`);
+    return r.json();
+  }).then(data => { index = data; show(); }).catch(error => {
+    area.textContent = 'Unable to load the search index. Please reload the page.';
+    area.className = 'col-lg-9 alert alert-danger';
+    console.error(error);
+  });
+})();
+"""
+
+
+READER_JS = r"""
+(() => {
+  const form = document.querySelector('select[name="grantha_id"]').closest('form');
+  const filterCard = form.closest('.card');
+  const output = document.createElement('div');
+  filterCard.after(output);
+  const clear = document.createElement('a');
+  clear.href = '/reader/';
+  clear.className = 'btn btn-outline-secondary';
+  clear.innerHTML = '<i class="bi bi-x-lg me-1"></i>Clear';
+  clear.hidden = true;
+  form.querySelector('.d-flex.gap-2').append(clear);
+  const labels = {
+    'Original Text':'original_text', 'Transliteration (IAST)':'transliteration',
+    'Kannada Transliteration':'kannada_transliteration',
+    'English Translation':'english_translation', 'Kannada Anuvada':'kannada_anuvada',
+    'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary'
+  };
+  const levels = {
+    shloka:['shloka'], teeka:['teeka'], shloka_teeka:['shloka','teeka'],
+    tippani:['tippani'], all:['shloka','teeka','tippani']
+  };
+  let data;
+  function show() {
+    const params = new URLSearchParams(location.search);
+    form.elements.grantha_id.value = params.get('grantha_id') || '';
+    form.elements.level.value = params.get('level') || 'shloka';
+    const sections = params.getAll('sections');
+    form.querySelectorAll('input[name="sections"]').forEach(c => {
+      c.checked = sections.includes(c.value);
+      c.closest('.form-check').style.background = c.checked ? '#fff3cd' : '#fff';
+    });
+    output.querySelectorAll('.glossary-term').forEach(button => {
+      bootstrap.Popover.getInstance(button)?.dispose();
+    });
+    output.replaceChildren();
+    clear.hidden = !params.has('grantha_id');
+    if (!data) return;
+    const grantha = data.granthas.find(g => String(g.id) === form.elements.grantha_id.value);
+    if (!grantha || !sections.length) return;
+    const page = new DOMParser().parseFromString(grantha.rendered, 'text/html');
+    const results = page.querySelector('#readerResults');
+    if (!results) {
+      output.innerHTML = '<div class="text-center py-5 text-muted border rounded">No content found for the selected sections and level.</div>';
+      return;
+    }
+    let count = 0;
+    results.querySelectorAll('.reader-card').forEach(card => {
+      const icon = card.querySelector('.card-header i');
+      const kind = icon.classList.contains('bi-file-earmark-text') ? 'shloka' :
+        icon.classList.contains('bi-journals') ? 'teeka' : 'tippani';
+      let visible = false;
+      card.querySelectorAll('.reader-body > .section-label').forEach(label => {
+        const section = labels[label.textContent.trim()];
+        if (!section) throw new Error('Unrecognised reader section: ' + label.textContent);
+        const keep = sections.includes(section);
+        label.hidden = !keep;
+        label.nextElementSibling.hidden = !keep;
+        visible ||= keep;
+      });
+      card.hidden = !visible || !(levels[form.elements.level.value] || []).includes(kind);
+      if (!card.hidden) count++;
+    });
+    results.querySelectorAll('.reader-group').forEach(group => {
+      group.hidden = !Array.from(group.querySelectorAll('.reader-card')).some(c => !c.hidden);
+    });
+    if (!count) {
+      output.innerHTML = '<div class="text-center py-5 text-muted border rounded"><i class="bi bi-inbox fs-1 d-block mb-2"></i>No content found for the selected sections and level.</div>';
+      return;
+    }
+    const header = results.previousElementSibling;
+    header.querySelector('h5').replaceChildren(
+      document.createTextNode(count + ' result(s) — '),
+      Object.assign(document.createElement('span'), {className:'fw-normal', textContent:grantha.grantha_name})
+    );
+    output.append(header, results);
+    output.querySelectorAll('.glossary-term').forEach(button => {
+      new bootstrap.Popover(button, {
+        trigger:'focus', placement:'auto', container:'body', html:true,
+        customClass:'glossary-popover',
+        content() {
+          const templates = button.closest('.reader-card').querySelectorAll('template[data-glossary-content]');
+          const template = Array.from(templates).find(t => t.dataset.glossaryContent === button.dataset.glossaryTerm);
+          return template ? template.innerHTML : '';
+        }
+      });
+    });
+  }
+  function submit() {
+    const params = new URLSearchParams(new FormData(form));
+    history.pushState(null, '', '/reader/' + (params.size ? '?' + params : ''));
+    show();
+  }
+  form.addEventListener('submit', event => { event.preventDefault(); submit(); });
+  window.addEventListener('popstate', show);
+  fetch('/data/reader_data.json').then(r => {
+    if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
+    return r.json();
+  }).then(value => { data = value; show(); }).catch(error => {
+    output.className = 'alert alert-danger';
+    output.textContent = 'Unable to load the reader data. Please reload the page.';
+    console.error(error);
+  });
+})();
+"""
+
+
+KNOWLEDGE_JS = r"""
+(() => {
+  const input = document.querySelector('#knowledge-query');
+  const form = input.closest('form');
+  const clear = document.createElement('a');
+  clear.href = '/knowledge-base/';
+  clear.className = 'btn btn-outline-secondary';
+  clear.textContent = 'Clear';
+  form.querySelector('.input-group').append(clear);
+  const wrappers = Array.from(document.querySelectorAll('div[id^="term-"]'));
+  const count = form.nextElementSibling;
+  const empty = document.createElement('div');
+  empty.className = 'text-center py-5 text-muted';
+  empty.textContent = 'No reference entries found.';
+  form.after(empty);
+  let terms;
+  function searchable(t) {
+    const fields = [t.term, t.script, t.kannada, t.category, ...(t.aliases || [])];
+    for (const key of ['definition', 'example', 'grammar']) {
+      const value = t[key];
+      if (typeof value === 'string') fields.push(value);
+      else if (value) fields.push(...Object.values(value).filter(v => typeof v === 'string'));
+    }
+    for (const s of t.sources || []) fields.push([s.title, s.locator, s.note].join(' '));
+    return fields.join(' ').toLocaleLowerCase();
+  }
+  function show() {
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') || '';
+    const q = input.value.trim().toLocaleLowerCase();
+    const selected = (params.get('term') || '').trim();
+    clear.hidden = !q && !selected;
+    let visible = 0;
+    wrappers.forEach(wrapper => {
+      const id = wrapper.id.slice(5);
+      const term = terms.get(id);
+      const match = term && (!q || searchable(term).includes(q)) && (!selected || id === selected);
+      wrapper.hidden = !match;
+      const card = wrapper.querySelector('article');
+      card.classList.toggle('border', !!selected && id === selected);
+      card.classList.toggle('border-2', !!selected && id === selected);
+      card.classList.toggle('border-warning', !!selected && id === selected);
+      if (match) visible++;
+    });
+    count.textContent = `${visible} reference entries`;
+    empty.hidden = visible !== 0;
+  }
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const params = new URLSearchParams();
+    if (input.value.trim()) params.set('q', input.value.trim());
+    history.pushState(null, '', '/knowledge-base/' + (params.size ? '?' + params : ''));
+    show();
+  });
+  window.addEventListener('popstate', show);
+  fetch('/data/glossary.json').then(r => {
+    if (!r.ok) throw new Error(`Glossary data: HTTP ${r.status}`);
+    return r.json();
+  }).then(data => { terms = new Map(data.map(t => [t.id, t])); show(); }).catch(error => {
+    empty.hidden = false;
+    empty.className = 'alert alert-danger';
+    empty.textContent = 'Unable to load the glossary. Please reload the page.';
+    console.error(error);
+  });
+})();
+"""
+
+
+def publish(stage):
+    generated = {p.relative_to(stage).as_posix() for p in stage.rglob("*") if p.is_file()}
+    manifest_path = DIST / MANIFEST
+    previous = set()
+    if manifest_path.exists():
+        previous = set(json.loads(manifest_path.read_text(encoding="utf-8")))
+        if any(Path(p).is_absolute() or ".." in Path(p).parts for p in previous):
+            raise ValueError("Invalid path in previous export manifest.")
+    for relative in generated:
+        target = DIST / relative
+        if target.exists() and relative not in previous:
+            raise FileExistsError(f"Refusing to overwrite unmanaged file: {target}")
+    DIST.mkdir(exist_ok=True)
+    for relative in sorted(generated):
+        target = DIST / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(stage / relative, target)
+    for relative in previous - generated:
+        target = DIST / relative
+        if target.is_file():
+            target.unlink()
+    manifest_path.write_text(json.dumps(sorted(generated), indent=2) + "\n", encoding="utf-8")
+    print(f"Exported {len(generated)} files to {DIST}")
+
+
+def main():
+    engine = readonly_engine()
+    try:
+        # app.py normally calls init_db on import; the exporter must not modify the database.
+        with patch("models.init_db", return_value=engine):
+            import app as web
+        with tempfile.TemporaryDirectory(prefix="granthadb-export-") as directory:
+            stage = Path(directory)
+            export(stage, web)
+            publish(stage)
+    finally:
+        engine.dispose()
+
+
+if __name__ == "__main__":
+    main()

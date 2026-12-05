@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Reader</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h2 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journal-text me-2"></i>Reader
+  </h2>
+</div>
+
+<!-- Filter form -->
+<div class="card mb-4">
+  <div class="card-header">
+    <i class="bi bi-funnel me-2"></i>Select Grantha, Level &amp; Sections
+  </div>
+  <div class="card-body">
+    <form method="get" action="/reader/">
+      <div class="row g-3 mb-3">
+
+        <!-- Grantha -->
+        <div class="col-md-4">
+          <label class="form-label fw-semibold">Grantha <span class="text-danger">*</span></label>
+          <select name="grantha_id" class="form-select" required>
+            <option value="">— choose —</option>
+            
+              <option value="1" >
+                Sri Ramastavataravali (Sri Kashi Timmannacharya)
+              </option>
+            
+              <option value="2" >
+                Tattvasankhyana (Sri Madhwacharya)
+              </option>
+            
+              <option value="3" >
+                Upadi Kandana (Sri Madhwacharya)
+              </option>
+            
+          </select>
+        </div>
+
+        <!-- Level -->
+        <div class="col-md-3">
+          <label class="form-label fw-semibold">Show content from</label>
+          <select name="level" class="form-select">
+            <option value="shloka"       selected>Shloka only</option>
+            <option value="teeka"        >Teeka only</option>
+            <option value="tippani"      >Tippani only</option>
+            <option value="shloka_teeka" >Shloka + Teeka</option>
+            <option value="all"          >All (Shloka + Teeka + Tippani)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Section checkboxes -->
+      <label class="form-label fw-semibold">Sections to display</label>
+      <div class="row g-2 mb-3">
+        
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="original_text" id="sec_original_text"
+                     >
+              <label class="form-check-label small" for="sec_original_text">
+                <i class="bi bi-file-earmark-text me-1"></i>Original Text
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="transliteration" id="sec_transliteration"
+                     >
+              <label class="form-check-label small" for="sec_transliteration">
+                <i class="bi bi-alphabet me-1"></i>Transliteration (IAST)
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="kannada_transliteration" id="sec_kannada_transliteration"
+                     >
+              <label class="form-check-label small" for="sec_kannada_transliteration">
+                <i class="bi bi-translate me-1"></i>Kannada Transliteration
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="english_translation" id="sec_english_translation"
+                     >
+              <label class="form-check-label small" for="sec_english_translation">
+                <i class="bi bi-globe me-1"></i>English Translation
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="kannada_anuvada" id="sec_kannada_anuvada"
+                     >
+              <label class="form-check-label small" for="sec_kannada_anuvada">
+                <i class="bi bi-chat-square-text me-1"></i>Kannada Anuvada
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="word_meanings" id="sec_word_meanings"
+                     >
+              <label class="form-check-label small" for="sec_word_meanings">
+                <i class="bi bi-list-ul me-1"></i>Word-by-Word
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="overall_summary" id="sec_overall_summary"
+                     >
+              <label class="form-check-label small" for="sec_overall_summary">
+                <i class="bi bi-blockquote-left me-1"></i>Overall Summary
+              </label>
+            </div>
+          </div>
+        
+      </div>
+
+      <div class="d-flex gap-2">
+        <button type="submit" class="btn btn-primary">
+          <i class="bi bi-eye me-1"></i>Show
+        </button>
+        
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Results -->
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleCard(header) {
+  const body = header.nextElementSibling;
+  const icon = header.querySelector('.toggle-icon');
+  const hidden = body.style.display === 'none';
+  body.style.display = hidden ? '' : 'none';
+  icon.className = 'bi toggle-icon ' + (hidden ? 'bi-chevron-up' : 'bi-chevron-down');
+}
+
+function toggleAll(expand) {
+  document.querySelectorAll('.reader-card').forEach(card => {
+    const body = card.querySelector('.reader-body');
+    const icon = card.querySelector('.toggle-icon');
+    body.style.display = expand ? '' : 'none';
+    icon.className = 'bi toggle-icon ' + (expand ? 'bi-chevron-up' : 'bi-chevron-down');
+  });
+}
+
+document.querySelectorAll('.glossary-term').forEach(button => {
+  new bootstrap.Popover(button, {
+    trigger: 'focus',
+    placement: 'auto',
+    container: 'body',
+    html: true,
+    customClass: 'glossary-popover',
+    content() {
+      const card = button.closest('.reader-card');
+      const termTemplate = Array.from(
+        card.querySelectorAll('template[data-glossary-content]')
+      ).find(template => template.dataset.glossaryContent === button.dataset.glossaryTerm);
+      return termTemplate ? termTemplate.innerHTML : '';
+    }
+  });
+});
+</script>
+
+<script src="/static/export-reader.js"></script></body>
+</html>

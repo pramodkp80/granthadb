@@ -1,0 +1,95 @@
+{
+  "status": "in_progress",
+  "started": "2026-10-20",
+  "last_updated": "2026-10-20",
+  "scope": "All current GranthaDB shloka, teeka, and tippani records across all granthas",
+  "inventory_at_start": {
+    "granthas": {
+      "Sri Ramastavataravali": {
+        "shloka": 31,
+        "teeka": 0,
+        "tippani": 0
+      },
+      "Tattvasankhyana": {
+        "shloka": 13,
+        "teeka": 32,
+        "tippani": 179
+      },
+      "Upadi Kandana": {
+        "shloka": 20,
+        "teeka": 1,
+        "tippani": 12
+      }
+    },
+    "totals": {
+      "shloka": 64,
+      "teeka": 33,
+      "tippani": 191,
+      "records": 288
+    }
+  },
+  "completed_record_keys": [],
+  "candidate_scan_record_keys": [
+    "shloka:33",
+    "shloka:34",
+    "shloka:35",
+    "shloka:36",
+    "shloka:37",
+    "shloka:40",
+    "shloka:41",
+    "shloka:42",
+    "shloka:43",
+    "shloka:44",
+    "shloka:45"
+  ],
+  "open_issues": [
+    {
+      "record_keys": [
+        "shloka:38",
+        "shloka:39"
+      ],
+      "issue": "Tattvasankhyana Shlokas 6 and 7 currently contain identical Sanskrit text in the database. Verify against the source edition before treating this as intended or proposing a correction.",
+      "verification_note": "The PDF did not expose searchable text for the matching verse during text extraction; source comparison remains pending.",
+      "status": "needs_source_verification"
+    }
+  ],
+  "pending_candidate_terms": [
+    "mahān, ahaṃkāra, buddhi, manas, indriya, tanmātra, bhūta",
+    "sṛṣṭi, sthiti, saṃhāra, niyama, ajñāna, bodha, bandha, āvṛtti, jyoti",
+    "samāsa / vyāsa and the compounds in verses 5-13"
+  ],
+  "notes": [
+    "The original 17-entry starter glossary was concentrated on Tattvasankhyana Shloka 1 and its related commentary; it was not an exhaustive corpus review.",
+    "The glossary currently has 32 curated entries. No record is marked fully reviewed yet. Review must cover source text and its hierarchy context, and record candidate outcomes by technical vocabulary, grammar, and difficult reasoning.",
+    "The root-shloka candidate pass added or expanded notes on bhāva/abhāva, prāk/pradhvaṃsa/sadā absence, cetana/acetana, nitya/anitya/nityānitya, and asaṃsṛṣṭa/saṃsṛṣṭa. These remain candidates pending full hierarchy-context review.",
+    "A candidate scan of Tattvasankhyana root Shlokas 1-13 is underway. Shlokas 6 and 7 are withheld from completion because their database text is identical and needs source verification.",
+    "2026-10-20: glossary expanded from 32 to 46 entries from a partial Tattvasankhyana Shlokas 1-5 audit (all root verses and Teeka headings read; Tippani read only in part: ids 15, 31, 37, 53, 60, 89-91, 107-111, 146-149 and others by keyword scan). Still unread in full: most of the 93 Shloka 1 Tippani (e.g. ids 1-10, 16-30, 74-88) and Shloka 2-5 Tippani beyond those cited. No record is marked complete.",
+    "Open questions: Shloka 5 translation names tamoga/sṛtisaṃsthita as ayogya classes but no Tippani found supports it; Teeka 33.7 heading mixes scripts; Tippani 91 has a stray Latin fragment; all 13 Tattvasankhyana shlokas have empty transliteration; PDF comparison not done; quoted verses inside Tippani 61, 147, 149 and the Panini rule in 76 are untraced.",
+    "2026-10-20 batch 2: Tippani ids 16-25 (Shloka 1, Teekas 2-3) extracted by a cheaper model (claude-haiku-5.5) with verbatim quotes, all 23 quotes machine-verified against the DB, key contexts read; 5 entries added (prekshavat, vyabhichara-varana, siddha-sadhana, nimitta-upadana, mumuksu-san), glossary now 51. Withheld: anubandha-catushtaya (named but not explained in the passage), khalu, paramarsha/idam gender point, upadeya-evakara. Still unread in full: Shloka 1 Tippani ids 1-15 (except 15 partly), 26-52, 54-59, 61-88, 92-93, and Shloka 2-5 Tippani beyond those cited.",
+    "2026-10-20 batch 3: Tippani ids 26-35 (Shloka 1, Teekas 3-4) extracted by claude-haiku-5.5 under read-only DB rules; 15 quotes machine-verified; 4 entries added (prasajya-paryudasa, kurmaroma-adhishthana, vibhagena-tritiya, tattva-tasya-bhava), glossary now 55. Candidates withheld pending fuller reading: mangala three-fold classification and anumana chain (26-30), yogyanupalambha, vyapya-vyapaka, hetvasiddhi, atha-sutra analogy, 'ādi' in tattvatā, adhisthana verse (untraced). Tippani ids 26-30 were extracted by the cheaper model only and not re-read by the reviewer. The database was not modified (read-only access).",
+    "2026-10-20 batch 4: Tippani ids 36-45 (Shloka 1, Teekas 4-6) extracted by claude-haiku-5.5 under read-only DB rules; 15 quotes machine-verified; 4 entries added (rudhi-yaugika, anyathakhyati-nyaya-dvaita, tadatmya-samsarga-aropa, yad-dhi-yatha-bhasate), glossary now 59. Ids 43-45 were extracted only; not re-read. Withheld: ullekhyatva, tattvaviveka objection, Sudha citation, sannikarsha, samskara, arthapatti-type proof, Sriharsha objection, pra-prefix in prameya. Database not modified.",
+    "2026-10-20 batch 5: Tippani ids 46-55 (Shloka 1, Teekas 6-8) extracted by claude-haiku-5.5 under read-only DB rules; 17 quotes machine-verified; 4 entries added (bhavi-paka-raga, ishtapatti, vidheya-linga, bhranti-adhishthana-niravadhi-badha), glossary now 63. The last entry is only partly read (continuation of Tippani 55 unread). Ids 47-50, 52 extracted only; not re-read. Withheld: dharmin as 'idam' locus, svanyanadhinatva compound, tadrupavishishta definition, Harsha references. Database not modified.",
+    "2026-10-20 batch 6: Tippani ids 56-65 (Shloka 1, Teekas 8-10) extracted by claude-haiku-5.5 under read-only DB rules; 13 checked quotes, 2 failed verification and were dropped (id 61 andha-pangu analogy, id 63 upajivya-pratyaksha phrase); 3 entries added (four-rival-views-on-tattva, vinigamaka, anyathanupapatti), glossary now 66. Ids 58, 59, 60, 62, 65 extracted only; not re-read. Withheld: Thak-suffix derivation of pramanika, sutra citations vaidharmyac ca na svapnadivat and anavasthiteh (untraced), maxim mulakshayakarim, andha-pangu analogy, apatarama-niyavidya, anuvyakhyana reference. Database not modified.",
+    "2026-10-20 batch 7: Tippani ids 66-75 (Shloka 1, Teekas 10-12) extracted by claude-haiku-5.5 read-only; 9 quotes checked, 1 failed (id 69 uddesha-lakshana objection, dropped). 3 entries added (uddesha-yathoddesham-lakshana, shringagrahika, prakara-prakari), glossary now 69. Ids 66-68, 70, 73-74 extracted only; not re-read. Withheld: Panini sutra derivation in id 66, six-guna verse in id 71, vishnu etymology, dvitva, karyagamyatva, bhavabhava verse in 74. Garbled in id 66: gangagata-sikata passage. Database not modified.",
+    "2026-10-20 batch 8: Tippani ids 76-85 (Shloka 1, Teekas 12-14) extracted by claude-haiku-5.5 read-only; context of key quotes confirmed in the DB. 3 entries added (svarupa-sattva, pradhanya-sarvaviviktatva, yathanyasam-avyayibhava), glossary now 72. Ids 77-78, 82-84 extracted only; not re-read. Withheld: abhyarhita vartika, Yuktidipika quote, yatnagaurava, purusharthasadhanatva, adhikaranatirikta-abhava (Mimamsa view), vadi-vipratipatti. Database not modified.",
+    "2026-10-20 batch 9: Tippani ids 86-93 (Shloka 1, Teekas 14-15; completes the Shloka 1 range) extracted by claude-haiku-5.5 read-only; all 8 checked quotes verified. 2 entries added (laghava, abhava-adhikarana-virodha), glossary now 74. Ids 86-87, 89, 91 extracted only; not re-read. Withheld: chakraka (circularity), sannikarsha, dosha-adhina pratiti, anyathasiddhi, vadi-vipratipatti, bhava-pratikshepa. id 91 has a stray Latin fragment 'his'. Database not modified.",
+    "2026-10-20 batch 10: Tippani ids 94-103 are NOT Tattvasankhyana: they belong to Upadi Khandana Shloka 01 (DB shloka id 46), Teeka 1, Tippani 1-10 (all by Kashi Timmanacharya). Extracted by claude-haiku-5.5 read-only; 8 checked quotes verified. 3 entries added (nirvishesha-brahma-pramana, avacchinna, upadhi-bandha-moksha), glossary now 77. Ids 94-95, 98-101, 103 extracted only; not re-read. Withheld: sarvajnatva objection, antahkarana-bheda, gaurava, aprayojanatva. Tattvasankhyana Shlokas 2-5 tippanis are therefore not in ids 94+; the id-order assumption in earlier notes needs rechecking. Database not modified.",
+    "2026-10-20 batch 11: Tippani ids 104-113 (104-105 Upadi Khandana Shloka 01 Teeka 1 Tippani 11-12; 106-113 Tattvasankhyana Shloka 2 Teekas 1-2) extracted by claude-haiku-5.5 read-only; 8 checked quotes verified, 2 planned quotes failed and were dropped. 3 entries added (avadhi-savadhika-niravadhika, unmajjana, sadrishya-samya-na-abheda), glossary now 80. Mostly covered by earlier entries: pragabhava, pradhvamsabhava, sadabhava, sucikataha-nyaya, upalakshana. Withheld: turiya-abhava (fourth absence), tadatmya-pratiyogikatva, tvat-pratyaya, one garbled passage in id 108. Ids 106-109, 111 extracted only; not re-read. Database not modified.",
+    "2026-10-20 batch 12: Tippani ids 114-123 (Tattvasankhyana Shloka 2, Teekas 2-4) extracted by claude-haiku-5.5 read-only; 8 checked quotes verified. 2 entries added (abhava-vibhaga-two-four, chetana-nirukti-nic-lyut), glossary now 82. Ids 114-115, 117, 120, 122-123 extracted only; not re-read. Withheld: anta-bhava subsumption detail, pravaha, objection-frame openers, redundancy of ca (id 123), Tattvaviveka verse (untraced). Database not modified.",
+    "2026-10-20 batch 13: Tippani ids 124-133 (124-125 Tattvasankhyana Shloka 2 Teeka 4; 126-133 Shloka 3 Teekas 1-2) extracted by claude-haiku-5.5 read-only; 9 checked quotes verified. 3 entries added (nityamukta-samsriti-division, ayoga-anyayoga-vyavaccheda, vyashti-samashti), glossary now 85. Ids 124-126, 131, 133 extracted only; not re-read. Withheld: abhimani-vyapadesha sutra, sarva-chaitanya-mata, Gita 15.16 quotation, ahitagnyadi-gana, anuvyakhyana citation, rama-ramaramana dilemma, nitya-mukta overlap detail. Database not modified.",
+    "2026-10-20 batch 14: Tippani ids 134-143 (134-135 Tattvasankhyana Shloka 3 Teeka 2; 136-143 Shloka 4 Teekas 1-2) extracted by claude-haiku-5.5 read-only; 9 checked quotes verified, one extra candidate (vi-shabda) dropped by the agent. 3 entries added (atyantika-duhkha-nivritti, yogyata-mukti-yogya-ayogya, nirupaka-krama), glossary now 88. Ids 136, 137, 139, 143 extracted only; not re-read. Withheld: dukhasamstha compound analysis (id 138, read, not entered), apavada, ishtapatti-rejection, atidesha, ardhangikara, purvapaksha-vaiyarthya, ahitagnyadi rule. Database not modified.",
+    "2026-10-20 batch 15: Tippani ids 144-153 (144-145 Tattvasankhyana Shloka 4 Teeka 2; 146-153 Shloka 5 Teekas 1-2) extracted by claude-haiku-5.5 read-only; 9 checked quotes verified, 1 dropped (id 150). 2 entries added (mukta-five-classes-taratamya, pa-raksane-pachadyach), glossary now 90. Id 145 mukti-yogyatva definition (drdha-bhakti-adi-rupatva) read but not added (could extend yogyata entry). Ids 144, 148, 152, 153 extracted only; not re-read. Withheld: bahuvrihi/devarshyadi compound, tu-shabda, atideshas, krama-ullanghana. Tippani id 151 not in extractor output; check. Database not modified.",
+    "2026-10-20 batch 16: Tippani ids 151, 154-162 (Tattvasankhyana Shloka 5 Teeka 2; Shloka 6 Teekas 1-2) extracted by claude-haiku-5.5 read-only; 10 checked quotes verified. 2 entries added (tamoga-tamoyogya, iti-sabda-chaturvidhya-bhrama), glossary now 92. This partly addresses the open Shloka 5 tamoga issue: tamoga/tamoyogya are discussed in Shloka 6 Tippanis, not Shloka 5. Ids 151, 154-155, 158, 160-161 extracted only; not re-read. Withheld: nitya-samsari, mishra-jnana (mixed result), nan senses, ishat, brihat-samhita citation, anukarsha. Database not modified.",
+    "2026-10-20 batch 17: Tippani ids 163-172 (163-164 Tattvasankhyana Shloka 6 Teeka 2; 165-172 Shloka 8 Teekas 1-2) extracted by claude-haiku-5.5 read-only; 8 checked quotes verified. 2 entries added (srtisamstha-prapta-andhatamas, dvandva-ekavadbhava), glossary now 94. Ids 163, 165-167, 170-171 extracted only; not re-read. Withheld: samasanta/ac rule on prapta-andhatamas (id 167, 169), ashvadi-gana, kutsa-ka suffix, ashraddheyatva objection, sankarya objection reply, bhava-pradhana. Database not modified.",
+    "2026-10-20 batch 18: Tippani ids 173-182 (173-179 Tattvasankhyana Shloka 8 Teeka 2-3; 180-182 Shloka 9 Teeka 1) extracted by claude-haiku-5.5 read-only; 8 checked quotes verified. 2 entries added (kutastha, kshanikatva), glossary now 96. Ids 173, 175-178, 182 extracted only; not re-read. Withheld: satkarya cause-effect argument (id 175), nityatva definition and ativyapti to Puranas (id 182), pravaha-anaditva detail, sajatiyanupurvikatva, karmadharaya/bhava-pradhana analysis of nityanitya, utpatti-uttara-pada point. Id 177 contains garbled Kannada spans (UNCLEAR). Database not modified.",
+    "2026-10-20 batch 19: Tippani ids 183-191 (Tattvasankhyana Shloka 9, Teeka 1 tippani 4-7, Teeka 2 tippani 1-5) extracted by claude-haiku-5.5 read-only. 2 entries added (abhyupagama-vada, samyavastha-pralaya), glossary now 98. Tippani sweep of ids 1-191 complete to varying depth. Ids 183-191 mostly extracted only; withheld: shakti-avirbhava, vyasajyavritti, abhinnabhinna rule, sankalpaka-krama, jadopadana-prakriti, ajamekam citation, vyavaharika classification, gunavaishamya-srishti, valukapinda example, sankarya objection, vishesyabhaga. Database not modified.",
+    "2026-10-20 shloka batch 1: Shloka ids 1-10 (Sri Ramastavataravali, grantha 1; DB id 3 absent) extracted by claude-haiku-5.5 read-only. 2 entries added (antahsakshi, avishaya-vang-manasayoh), glossary now 100. Shlokas 2, 4, 5, 6 read by me; others extracted only. Withheld: prakarana-sama and svavyahata-vachana (id 7 context unread), apradha, durooha, kalpa compounds. Unclear readings: Shloka 5 last pada 'sava sava tadva', Shloka 9 'antarvana'. Database not modified.",
+    "2026-10-20 shloka batch 2: Shloka ids 11-22 (Sri Ramastavataravali numbers 10-21) extracted by claude-haiku-5.5 read-only. 1 entry added (upanishad-names-in-ramastavavali-21), glossary now 101. Shlokas 13, 17, 21 read by me; others extracted only. Withheld: avinabhavi and anyonyasraya in shloka 13 (the verse names the fallacy; existing anyonyasraya entry applies), nijayoni (shloka 17, text read but meaning unsettled), sarga, abhidheya, samsakta. english_translation column was empty in the sampled rows. Database not modified.",
+    "2026-10-20 shloka batch 3: Shloka ids 23-32 (Ramastavataravali numbers 22-31, end of grantha 1) extracted by claude-haiku-5.5 read-only. 1 entry added (niyanta-avishama), glossary now 102. Shlokas 22 and 31 read by me; others extracted only. Mostly devotional verses; remaining candidates are sandhi/samasa points (e.g. durvarendriya compound in 25, tvatpadabjanushanga in 26) not yet written up. Grantha 1 shloka pass complete at extraction depth. Database not modified.",
+    "2026-10-20 shloka/teeka batch 4: Shloka ids 33-39 and Teekas 1-5 extracted by claude-haiku-5.5 read-only. 1 entry added (shukti-rajata-tattva-objection), glossary now 103. Teeka 5 and Shloka 3 read by me; others extracted only. Withheld: dukha-sprishta / nitya-duhkha classes (Shloka 3), dukha-samstha (4), daitya-rakshah-pishacha (6, 7 duplicate text), mangalacharana objection chain (Teeka 3), khandana-anavakasha (Teeka 4). Teeka 2 quote avipratipannorthah failed substring check and was dropped. Database not modified.",
+    "2026-10-20 shloka/teeka batch 5: Shloka ids 40-45 and Teekas 6-15 extracted by claude-haiku-5.5 read-only. 1 entry added (vaiyarthya-tattva-vibhaga-nyayya), glossary now 104. Teeka 10 read by me; others extracted only. Withheld: prakriti/mahat tattva list (Shlokas 9-10), srishti-sthiti-samhriti, vidhi-nishedha (Teeka 12), samagri, durapahnavatva and sa-ghatam ellipsis (Teeka 15), vadi-vipratipatti (Teeka 14), shesha supplied-word notes (Teekas 8, 11). One quote (Shloka 45) failed and was dropped. Shloka 39 duplicate of 38 still open. Database not modified.",
+    "2026-10-20 teeka batch 6: Teekas ids 16-33 extracted by claude-haiku-5.5 read-only. 2 entries added (anartha-paramartha-vs-aparamartha, teeka-31-nityanitya-rivals), glossary now 106. Teekas 16 and 31 read by me; others extracted only. Withheld: satkaryavada, apaurusheya contrast (33), ishvara-prasada, brahma-mimamsa as upakarana, kalpita-duhkha (21), anukarshana and shesha ca/tu notes (23, 25, 26), pramanantara-nityatva (30). Four quotes failed and were dropped. Teeka 31 parent shloka link was inferred and needs verification. Phase status: Tippanis 1-191 swept; Shlokas ids 1-45 and Teekas 1-33 swept at extraction depth; Upadi Khandana shlokas (ids 46-65) not yet reviewed. Database not modified.",
+    "2026-10-20 shloka batch 7 (final extraction): Shlokas ids 46-65 (Upadi Khandana, grantha 3) extracted by claude-haiku-5.5 read-only. 2 entries added (chakraka-jnapaka-karaka, durghatatva-bhushana-reductio), glossary now 108. Verses 03, 04, 17 read by me; others extracted only. Withheld: sarvaga/ekadesha upadhi dilemma (06-07), yogi many-bodies analogy (08-09), karmabheda (10), chestalinga inference (12), ishaguna-viruddhi (13), mithyatva and Veda citations (14-15), shashashringa (16), Vedic quotations 14 and 18 (untraced). Unclear: shloka 02 spelling ajnata, shloka 11 vidoshatvena. Shloka id 46 (number 01) failed verification and is not covered. Whole-corpus status: every record has had an extraction pass (Tippanis 1-191, Shlokas 1-65, Teekas 1-33) but most only extracted, not re-read; glossary is not exhaustive. Database not modified.",
+    "Continue in stable grantha/kind/record-id order using the granthadb-dvaita-knowledge-base skill. Recompute the inventory before each audit so records added after this snapshot are included."
+  ]
+}

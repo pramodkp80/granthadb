@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Upadi Kandana Shlokas</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item active">Upadi Kandana</li>
+  </ol>
+</nav>
+
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Upadi Kandana</h2>
+    
+      <p class="text-muted mb-0"><i class="bi bi-person me-1"></i>Sri Madhwacharya</p>
+    
+  </div>
+  
+</div>
+
+
+  <div class="row g-3">
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #01</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  1 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">nārāyaṇo&#39;gaṇyaguṇanityaikanilayākṛtiḥ |
+aśeṣadoṣarahitaḥ prīyatāṃ kamalālayaḥ || 01 ||</div>
+            
+            
+              <p class="text-muted small mb-0">This opening invocation establishes two foundational attributes of the Supreme Being, Lord Narayana: 1. Guṇa-Pūrṇatva (F…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/46/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #02</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">ajñātā&#39;khilasaṃvetturghaṭate na kutaścana |
+upādhibhedādghaṭata iti cet sa svabhāvataḥ || 02 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya presents a direct refutation of the Advaita doctrine of Avidya (ignorance obscuring Brahman) and Upādhi…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/47/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #03</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">ajñānato vā dvaitasya satyatā svata eva cet |
+anavasthitirajñānahetau vā&#39;nyonyasiddhitā || 03 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Continuing his critique of Upādhi and Avidya, Sri Madhvacharya trapped the opponent in an inescapable logical dilemma re…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/48/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #04</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">cakrakāpattirathavā bhedaścopādhitaḥ kutaḥ |
+vidyamānasya bhedasya jñāpako naiva kārakaḥ || 04 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya establishes two vital logical principles: 1. Multi-step loops in explaining ignorance lead to Circulari…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/49/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #05</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">upādhir dṛṣṭapūrvo hi khe&#39;pi deśāntarasya saḥ |
+jñāpako vidyamānasya mūḍhabuddhivyapekṣayā || 05 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya refutes the famous Advaita analogy of Ghaṭākāśa (space enclosed in a pot): 1. An Upādhi can only operat…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/50/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #06</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">na ched upādhisambandha ekadeśo&#39;tha sarvagaḥ |
+ekadeśo&#39;navasthā syāt sarvagaścen na bhedakaḥ || 06 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya analyzes how an Upādhi could connect with partless Brahman: 1. Partial Connection (Ekadeśa): Partless B…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/51/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #07</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">sukhaduḥkhādibhogaśca svarūpaikye na bhedakaḥ |
+dṛṣṭo hyupādhibhede&#39;pi hastapādādigo yathā || 07 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya delivers an empirical refutation of the claim that distinct bodies (Upādhis) keep feelings of joy and p…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/52/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #08</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">nānādehagabhogānusandhānaṃ yogino yathā |
+na ced bhogānusandhānaṃ tadicchā yoginaḥ kutaḥ || 08 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya reinforces his critique using the example of Yogis: 1. An advanced Yogi can assume multiple bodies (Kāy…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/53/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #09</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">anusandhānarahitadehabāhulyamanyathā |
+siddhameva hi tatpakṣe viśeṣo yoginaḥ kutaḥ || 09 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya delivers the final blow to the Advaita argument regarding the Yogi: 1. If Advaitins claim that a Yogi&#39;s…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/54/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #10</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">siddhau hi karmabhedasya syādupādhivibhinnatā |
+tatsiddhau caiva tatsiddhirityanyonyavyapāśrayaḥ || 10 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya refutes the Advaita attempt to explain Upādhi differences through individual Karma (action): 1. The Opp…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/55/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #11</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">ātmasvabhāva bhedasya vidoṣatvena cākhilaḥ |
+pratyakṣādivirodhācca duṣṭaḥ pakṣo&#39;yamañjasā || 11 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya summarizes the failure of the Upādhi doctrine and affirms intrinsic difference: 1. Flawlessness of Natu…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/56/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #12</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">ceṣṭāliṅgena sātmatve paradehasya sādhite |
+anyatvaṃ svātmanastasmāt sarvairevānubhūyate || 12 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya explains how the distinctness of other individual souls is established through everyday inference and e…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/57/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #13</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">ajñātā cālpaśaktitvaṃ duḥkhitvaṃ svalpakartṛtā |
+sarvajñatādīśaguṇaviruddhā hyanubhūtigāḥ || 13 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya highlights the stark, unbridgeable contrast between the individual soul (Jīva) and God (Ishvara): 1. At…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/58/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #14</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">sārvajñādiguṇā viṣṇoḥ śrutīṣu pratipāditāḥ |
+satyaḥ so asya mahimetyādivākyānmṛṣā na ca || 14 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Advaitins claim that scriptures only describe God&#39;s attributes (sarvajñatā, etc.) metaphorically or illusory within Māyā…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/59/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #15</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">na ca vedoktamithyātve mānaṃ tanmānatā&#39;pi na |
+ato&#39;jñānasambhavādeva nādhikāryaikyavādinām || 15 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya delivers the concluding statement of Upādhi Khaṇḍanam: 1. No Proof for World Falsity: There exists no v…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/60/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #16</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">ato nājñātamiti ca viṣayo viṣayāntare |
+ajñābhāvāt phalaṃ kasya yogaḥ śaśanṛśṛṅgayoḥ || 16 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya demonstrates the complete logical collapse of the Advaita framework: 1. Absence of Ignorance: Since Bra…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/61/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #17</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">durghaṭatvaṃ bhūṣaṇaṃ cet syādavidyātvamātmanaḥ |
+andhantamo&#39;pyalaṅkāro nityaduḥkhaṃ śiromaṇiḥ || 17 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya delivers a sharp, witty refutation of the famous Advaita defense: &#34;Durghaṭatvam avidyāyāḥ bhūṣaṇaṃ na t…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/62/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #18</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">ataḥ paro mātrayeti pūrvaśrutinidarśitaḥ |
+anyamīśamiti śrutyā bhinnajīvadṛśaṃ gataḥ ||
+bhinnatvenātmasādṛśyado yadeti śruteḥ sadā || 18 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya establishes the ultimate truth of Dvaita (Duality) using supreme Vedic authority (Shruti): 1. God&#39;s Tra…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/63/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #19</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">māyāvādatamovyāptamiti tattvadṛśā jagat |
+bhātaṃ sarvajñasūryeṇa prītaye śrīpateḥ sadā || 19 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya declares the spiritual purpose of authoring Upādhi Khaṇḍanam: 1. Dispelling Darkness: The world was hea…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/64/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #20</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  0 Teeka(s)
+                </span>
+              </div>
+            </div>
+            
+              <div class="shloka-text small mb-2">namo&#39;mandanijānandasāndrasundaramūrtaye |
+indirāpataye nityānandabhojanadāyine || 20 ||</div>
+            
+            
+              <p class="text-muted small mb-0">Sri Madhvacharya concludes Upādhi Khaṇḍanam with a grand, blissful Mangalacharana (benediction): 1. Divine Nature of God…</p>
+            
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="/shlokas/65/" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            
+            
+          </div>
+        </div>
+      </div>
+    
+  </div>
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+</body>
+</html>

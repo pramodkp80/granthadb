@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+{% block title %}{{ action }} Tippani{% endblock %}
+
+{% block breadcrumb %}
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="{{ url_for('grantha_list') }}">Granthas</a></li>
+    <li class="breadcrumb-item">
+      <a href="{{ url_for('shloka_list', gid=teeka.shloka.grantha_id) }}">{{ teeka.shloka.grantha.grantha_name }}</a>
+    </li>
+    <li class="breadcrumb-item">
+      <a href="{{ url_for('shloka_view', sid=teeka.shloka_id) }}">Shloka #{{ teeka.shloka.shloka_number }}</a>
+    </li>
+    <li class="breadcrumb-item active">{{ action }} Tippani</li>
+  </ol>
+</nav>
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-9">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center" style="background:#6b3a6b;color:#fff;">
+        <span><i class="bi bi-pencil-square me-2"></i>{{ action }} Tippani
+        <small class="ms-2 opacity-75">for Teeka #{{ teeka.teeka_number }}
+          {% if teeka.teeka_author %}({{ teeka.teeka_author }}){% endif %}
+        </small></span>
+        <button class="btn btn-sm btn-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#pastePanel">
+          <i class="bi bi-clipboard-plus me-1"></i>Paste &amp; Auto-fill
+        </button>
+      </div>
+
+      <!-- Bulk paste panel -->
+      <div class="collapse show" id="pastePanel">
+        <div class="card-body border-bottom bg-light">
+          <p class="small text-muted mb-2">Paste the full structured text block and click <strong>Parse</strong> to auto-fill all fields below. Accepted section headers: <em>Kannada Text (Original)</em> or <em>Transcription (Devanagari)</em>, <em>English Transliteration</em>, <em>English Translation</em> or <em>English Summary</em>, <em>Kannada Transliteration</em>, <em>Kannada Anuvada</em>, <em>Word-by-Word Meaning</em>, <em>Overall Meaning</em>.</p>
+          <textarea id="pasteInput" class="form-control mb-2" rows="10"
+                    placeholder="Transcription (Devanagari)&#10;...&#10;English Transliteration (IAST)&#10;...&#10;English Translation&#10;...&#10;Kannada Transliteration&#10;...&#10;Kannada Anuvada&#10;...&#10;Word-by-Word Meaning&#10;...&#10;Overall Meaning&#10;..."></textarea>
+          <button type="button" class="btn btn-sm btn-primary" onclick="parsePaste()">
+            <i class="bi bi-magic me-1"></i>Parse &amp; Fill
+          </button>
+        </div>
+      </div>
+
+      <div class="card-body">
+        <form method="post">
+          <div class="row g-3 mb-3">
+            <div class="col-md-4">
+              <label class="form-label fw-semibold">Tippani Number <span class="text-danger">*</span></label>
+              <input type="text" name="tippani_number" id="f_tippani_number" class="form-control"
+                     value="{{ tippani.tippani_number if tippani else (next_number if next_number is defined else '') }}" required placeholder="e.g. 1">
+            </div>
+            <div class="col-md-8">
+              <label class="form-label fw-semibold">Tippani Author</label>
+              <input type="text" name="tippani_author" id="f_tippani_author" class="form-control"
+                     list="author-list"
+                     value="{{ tippani.tippani_author if tippani else '' }}"
+                     placeholder="e.g. Sri Raghavendra Teertha"
+                     autocomplete="off">
+              <datalist id="author-list">
+                {% for a in authors %}<option value="{{ a }}">{% endfor %}
+              </datalist>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Original Text (Devanagari / Source Script)</label>
+            <textarea name="original_text" id="f_original_text" class="form-control sanskrit" rows="4"
+                      placeholder="Sanskrit / source-script original lines">{{ tippani.original_text if tippani else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Transliteration (IAST / Roman)</label>
+            <textarea name="transliteration" id="f_transliteration" class="form-control sanskrit" rows="4"
+                      placeholder="Roman transliteration lines">{{ tippani.transliteration if tippani else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">English Translation</label>
+            <textarea name="english_translation" id="f_english_translation" class="form-control" rows="4"
+                      placeholder="Full English meaning of this annotation">{{ tippani.english_translation if tippani else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Kannada Transliteration</label>
+            <textarea name="kannada_transliteration" id="f_kannada_transliteration" class="form-control" rows="3"
+                      placeholder="ಕನ್ನಡ ಲಿಪ್ಯಂತರಣ…">{{ tippani.kannada_transliteration if tippani else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Kannada Anuvada</label>
+            <textarea name="kannada_anuvada" id="f_kannada_anuvada" class="form-control" rows="4"
+                      placeholder="ಕನ್ನಡ ಅನುವಾದ…">{{ tippani.kannada_anuvada if tippani else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Word-by-Word Meanings</label>
+            <small class="text-muted d-block mb-1">One word per line:
+              <code>• Word (script): meaning</code></small>
+            <textarea name="word_meanings_text" id="f_word_meanings" class="form-control sanskrit" rows="10"
+                      placeholder="• Namah (ನಮಸ್): Salutations">{{ words_text }}</textarea>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fw-semibold">Overall Summary</label>
+            <textarea name="overall_summary" id="f_overall_summary" class="form-control" rows="4"
+                      placeholder="Paragraph summary of this tippani">{{ tippani.overall_summary if tippani else '' }}</textarea>
+          </div>
+
+          <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-primary">
+              <i class="bi bi-save me-1"></i>Save Tippani
+            </button>
+            <a href="{{ url_for('shloka_view', sid=teeka.shloka_id) }}" class="btn btn-outline-secondary">
+              <i class="bi bi-x-lg me-1"></i>Cancel
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function parsePaste() {
+  const raw = document.getElementById('pasteInput').value;
+  const lines = raw.split('\n');
+  const secs = [
+    [/transcription\s*[\(\uff08]/i,                  'original'],
+    [/devanagari/i,                                   'original'],
+    [/kannada\s+text/i,                               'original'],
+    [/original\s+text/i,                              'original'],
+    [/english\s+transliteration/i,                   'translit'],
+    [/shloka\s+transliteration/i,                    'translit'],
+    [/roman\s+transliteration/i,                     'translit'],
+    [/kannada\s+transliteration/i,                   'kn_translit'],
+    [/kannada\s+lipy/i,                              'kn_translit'],
+    [/english\s+(?:translation|meaning)/i,           'english'],
+    [/english\s+summary/i,                           'summary'],
+    [/kannada\s+(?:anuvada|translation|meaning|\u0c85\u0ca8\u0cc1\u0cb5\u0cbe\u0ca6)/i, 'kn_anuvada'],
+    [/word.by.word/i,                                'wordword'],
+    [/\u0caa\u0ca6\u0cb6\u0c83/,                      'wordword'],
+    [/overall\s+(?:meaning|summary|purport)/i,       'summary'],
+    [/purport/i,                                     'summary'],
+  ];
+  let sections = {original:[], translit:[], kn_translit:[], english:[], kn_anuvada:[], wordword:[], summary:[]};
+  let cur = null;
+  for (const line of lines) {
+    const trimmed = line.trim();
+    const isHeaderCandidate = trimmed.length > 0 && trimmed.length <= 80;
+    let matched = false;
+    if (isHeaderCandidate) {
+      for (const [re, key] of secs) {
+        if (re.test(trimmed)) { cur = key; matched = true; break; }
+      }
+    }
+    if (!matched && cur && trimmed) sections[cur].push(line);
+  }
+  if (sections.original.length) {
+    document.getElementById('f_original_text').value = sections.original.map(l => l.trim()).join('\n');
+  } else if (sections.translit.length) {
+    let origLines = [], trLines = [];
+    for (const l of sections.translit) {
+      const s = l.trim(); if (!s) continue;
+      const ratio = [...s].filter(c => c.charCodeAt(0) < 128).length / s.length;
+      (ratio > 0.75 ? trLines : origLines).push(s);
+    }
+    document.getElementById('f_original_text').value = origLines.join('\n');
+    document.getElementById('f_transliteration').value = trLines.join('\n');
+  }
+  if (sections.translit.length && sections.original.length) {
+    document.getElementById('f_transliteration').value = sections.translit.map(l => l.trim()).join('\n');
+  }
+  document.getElementById('f_english_translation').value =
+    sections.english.map(l => l.trim()).join(' ').trim();
+  document.getElementById('f_kannada_transliteration').value =
+    sections.kn_translit.map(l => l.trim()).join('\n').trim();
+  document.getElementById('f_kannada_anuvada').value =
+    sections.kn_anuvada.map(l => l.trim()).join(' ').trim();
+  document.getElementById('f_word_meanings').value = sections.wordword.join('\n').trim();
+  document.getElementById('f_overall_summary').value =
+    sections.summary.map(l => l.trim()).join(' ').replace(/^["']+|["']+$/g, '').trim();
+  bootstrap.Collapse.getInstance(document.getElementById('pastePanel'))?.hide();
+}
+</script>
+{% endblock %}

@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #7</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/2/shlokas/">Tattvasankhyana</a></li>
+    <li class="breadcrumb-item active">Shloka #7</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #7</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Tattvasankhyana
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Madhwacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">इति द्विधामुक्त्ययोग्या दैत्यरक्षःपिशाचकाः ।
+मर्त्याधमाश्चतुर्धैव तमोयोग्याः प्रकीर्तिताः ।
+Kannada Script Equivalent:
+ಇತಿ ದ್ವಿಧಾಮುಕ್ತ್ಯಯೋಗ್ಯಾ ದೈತ್ಯರಕ್ಷಃಪಿಶಾಚಕಾಃ |
+ಮರ್ತ್ಯಾಧಮಾಶ್ಚತುರ್ಧೈವ ತಮೋಯೋಗ್ಯಾಃ ಪ್ರಕೀರ್ತಿತಾಃ |</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Iti dvidhāmuktyayogyā daityarakṣaḥpiśācakāḥ |
+Martyādhamāścaturdhaiva tamoyogyāḥ prakīrtitāḥ |</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಹೀಗೆ, ಮೋಕ್ಷಕ್ಕೆ ಅನರ್ಹರಾದವರು (ಮುಕ್ತ್ಯಯೋಗ್ಯರು) &#39;ತಮೋಗರು&#39; ಮತ್ತು &#39;ನಿತ್ಯಸಂಸಾರಿಗಳು&#39; ಎಂದು ಎರಡು ವಿಧ. ಇವರಲ್ಲಿ ಶಾಶ್ವತವಾಗಿ ನರಕಕ್ಕೆ (ಅಂಧತಮಸ್ಸಿಗೆ) ತಳ್ಳಲ್ಪಡುವ &#39;ತಮೋಯೋಗ್ಯರನ್ನು&#39; ದೈತ್ಯರು, ರಾಕ್ಷಸರು, ಪಿಶಾಚಿಗಳು ಮತ್ತು ಮನುಷ್ಯಾಧಮರು (ಮನುಷ್ಯರಲ್ಲಿ ಅತ್ಯಂತ ನೀಚರು) ಎಂದು ನಾಲ್ಕು ವಿಧವಾಗಿ ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ವಿಂಗಡಿಸಿ ಹೇಳಲಾಗಿದೆ.&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Iti</strong>
+            <span class="text-muted"> (इति / ಇತಿ)</span>
+            — Thus (as explained before) / ಈ ರೀತಿಯಾಗಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Dvidhā</strong>
+            <span class="text-muted"> (द्विधा / ದ್ವಿಧಾ)</span>
+            — of two kinds (Tamoyogyas and Nityasamsarins) / ಎರಡು ವಿಧವಾಗಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Muktyayogyā</strong>
+            <span class="text-muted"> (मुक्त्ययोग्या = मुक्ति + अयोग्याः / ಮುಕ್ತ್ಯಯೋಗ್ಯಾ)</span>
+            — those who are ineligible for liberation / ಮುಕ್ತಿಗೆ (ಮೋಕ್ಷಕ್ಕೆ) ಅನರ್ಹರಾದವರು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Daitya-rakṣaḥ-piśācakāḥ</strong>
+            <span class="text-muted"> (दैत्यरक्षःपिशाचकाः / ದೈತ್ಯರಕ್ಷಃಪಿಶಾಚಕಾಃ)</span>
+            — Daityas (demons), Rakshasas (ogres), and Pishachas (ghouls/evil spirits) / ದೈತ್ಯರು, ರಾಕ್ಷಸರು ಮತ್ತು ಪಿಶಾಚಿಗಳು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Martyādhamāś</strong>
+            <span class="text-muted"> (मर्त्याधमाश्च = मर्त्य + अधमाः + च / ಮರ್ತ್ಯಾಧಮಾಶ್ಚ)</span>
+            — and the lowest/most degraded among mortals (humans) / ಮತ್ತು ಮನುಷ್ಯರಲ್ಲಿ ಅತ್ಯಂತ ಕೀಳುಮಟ್ಟದವರು (ಅಧಮರು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Caturdhaiva</strong>
+            <span class="text-muted"> (चतुर्धैव = चतुर्धा + एव / ಚತುರ್ಧೈವ)</span>
+            — are indeed of four types / ಖಂಡಿತವಾಗಿಯೂ ನಾಲ್ಕು ವಿಧ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tamo-yogyāḥ</strong>
+            <span class="text-muted"> (तमोयोग्याः / ತಮೋಯೋಗ್ಯಾಃ)</span>
+            — those destined for/eligible for eternal darkness (hell) / ಅಂಧತಮಸ್ಸಿಗೆ (ನರಕಕ್ಕೆ) ಯೋಗ್ಯರಾದವರು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Prakīrtitāḥ</strong>
+            <span class="text-muted"> (प्रकीर्तिताः / ಪ್ರಕೀರ್ತಿತಾಃ)</span>
+            — are declared / proclaimed / ಹೇಳಲ್ಪಟ್ಟಿದ್ದಾರೆ (ಘೋಷಿಸಲ್ಪಟ್ಟಿದ್ದಾರೆ)
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"Thus, as previously established, the souls entirely ineligible for liberation (Muktyayogyas) are of two primary kinds: those bound for darkness (Tamoyogyas) and those eternally bound to the cycle of birth and death (Nityasamsarins). This specific verse categorizes the Tamoyogyas (the souls destined for eternal darkness/hell) into four distinct types: the Daityas (Demons), Rakshasas (Ogres), Pishachas (Evil spirits), and the Martyadhamas (the most vile and degraded among human beings)."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            -dhā / -vidha (dvidhā, dvividha) · द्विधा
+             · ದ್ವಿಧಾ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Suffixes meaning &#39;in n ways / n-fold&#39;: dvidhā or dvedhā = in two ways, pañcadhā = in five ways, dvividha = two-fold.</p>
+            <p class="mb-2" lang="kn">&#39;n ವಿಧದಲ್ಲಿ&#39; ಎಂಬರ್ಥದ ಪ್ರತ್ಯಯಗಳು: ದ್ವಿಧಾ/ದ್ವೇಧಾ = ಎರಡು ವಿಧ, ಪಞ್ಚಧಾ = ಐದು ವಿಧ.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Tippani 107 and 108 note that the -dhā word signals a further sub-division: otherwise the verse would simply say &#39;bhāva and abhāva, the two&#39;. dvedhā and dvidhā are forms of the same suffix.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> द्वेधा + एव → द्वेधैव (vṛddhi sandhi) in Shloka 3.
+                <span class="text-muted">Counting the types, not the individuals (Tippani 77).</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Bidarahalli Srinivasa Tirtha and Sri Satyadharma Teertharu, Tippani
+                    
+                     — Tattvasankhyana 2, Teeka 1, Tippani 2 and 3 (GranthaDB Tippani ids 107, 108)
+                    <span class="text-muted">(Role of the dhā suffix.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            yogyatā (eligibility) and the division into mukti-yogya and ayogya · योग्यता / मुक्तियोग्य / अयोग्य
+             · ಯೋಗ್ಯತೆ / ಮುಕ್ತಿಯೋಗ್ಯ / ಅಯೋಗ್ಯ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Among those still in sorrow (duḥkha-saṃsthāḥ), the text divides souls into those fit for liberation (mukti-yogya) and those unfit (ayogya). Tippani 1 (Teeka 2 of Shloka 4) says eligibility is by nature (svabhāva), so even the liberated are eligible for liberation, and this is why a statement distinguishing the eligible raises no contradiction. Tippani 2 explains why the eligible are named first: they are the primary group (prādhānya), and the later &#39;ayogya&#39; is supplied with &#39;ca&#39;.</p>
+            <p class="mb-2" lang="kn">ದುಃಖಸಂಸ್ಥರಲ್ಲಿ ಮುಕ್ತಿಯೋಗ್ಯರು ಮತ್ತು ಅಯೋಗ್ಯರು ಎಂಬ ವಿಭಾಗ. ಯೋಗ್ಯತೆ ಸ್ವಭಾವವಾದ್ದರಿಂದ ಮುಕ್ತರಿಗೂ ಮುಕ್ತಿಯೋಗ್ಯತೆ ಇದೆ ಎಂದು ಟಿಪ್ಪಣಿ ೧; ಯೋಗ್ಯರು ಪ್ರಧಾನರಾದ್ದರಿಂದ ಮೊದಲು ಹೇಳಲ್ಪಟ್ಟರು ಎಂದು ಟಿಪ್ಪಣಿ ೨.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 2, Teeka 2): in the verse&#39;s list the word &#39;ayogya&#39; is understood with &#39;ca&#39; (and) to show a division &#39;between the eligible and the ineligible for liberation&#39;.</p>
+              <p class="small text-muted mb-2">The question of which souls are ineligible is a larger topic and the passages above only show the structure of the division.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Partly read. The text treats yogyatā as a nature, not something a soul acquires. For the doctrine on the three classes of souls, read the later Teekas of Shloka 4.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Raghavendra Tirtha (Rayaru), Tippani
+                    
+                     — Tattvasankhyana 4, Teeka 2, Tippani 1 (GranthaDB Tippani id 141)
+                    <span class="text-muted">(Passage read in full (short).)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Sri Srinivasa Tirtha, Tippani
+                    
+                     — Tattvasankhyana 4, Teeka 2, Tippani 2 (GranthaDB Tippani id 142)
+                    <span class="text-muted">(Opening read.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            tamoga and tamoyogya (those headed for darkness) · तमोग / तमोयोग्य
+             · ತಮೋಗ / ತಮೋಯೋಗ್ಯ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">In Tattvasankhyana Shloka 6 the commentators discuss the word &#39;tamoga&#39;. Tippani 2 (Teeka 1) says it means &#39;tamoyogya&#39;, those fit for darkness (tamas), as the later verse&#39;s wording says; and not &#39;those who have already reached darkness&#39; (prāpta-tamasaḥ), since the later division of tamoyogyas into the classes of daityas, rākṣasas and piśācas (dairya-rakṣaḥ-piśācakāḥ) would then contradict it. Tippani 3 reads the word as formed with the suffix &#39;ḍa&#39; by the &#39;bāhulaka&#39; rule in the sense of &#39;worthy of&#39;. Tippani 5 defines tamoyogyatā as being in the form of a firm hatred (dṛḍha-dveṣa) and the like that leads to darkness, the counterpart to the firm devotion that marks a soul fit for liberation.</p>
+            <p class="mb-2" lang="kn">&#39;ತಮೋಗ&#39; ಎಂದರೆ &#39;ತಮೋಯೋಗ್ಯ&#39;, ಅಂಧಂತಮಸ್ಸಿಗೆ ಯೋಗ್ಯರು; ಈಗಾಗಲೇ ತಮಸ್ಸು ಪಡೆದವರು ಎಂದಲ್ಲ. ದೃಢದ್ವೇಷಾದಿಗಳೇ ತಮೋಯೋಗ್ಯತೆ. ಬಾಹುಲಕದಿಂದ &#39;ಡ&#39; ಪ್ರತ್ಯಯ ಎಂದು ಟಿಪ್ಪಣಿ ೩.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 2, Teeka 1): the reading &#39;prāpta-tamasaḥ&#39; is rejected because of the later verse&#39;s division of the tamoyogyas into daityas, rākṣasas and piśācas.</p>
+              <p class="small text-muted mb-2">Tippani 5 then asks why the saṃsāra-dwellers (sṛti-saṃsthitāḥ) are listed separately if they too are fit for darkness; the reply is that tamoyogyas are of lower rank and so not primary. The commentary also uses &#39;nitya-liṅga-āliṅgitatva&#39; for another point; that was not read in full.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Partly read. Related to an open issue in the audit notes: the Shloka 5 translation names tamoga and sṛtisaṃsthita as ayogya classes. Tippani 4 here (id 158) was only extracted, not re-read.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Bidarahalli Srinivasa Tirtha, Tippani
+                    
+                     — Tattvasankhyana 6, Teeka 1, Tippani 2 (GranthaDB Tippani id 156)
+                    <span class="text-muted">(Passage read in part.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Sri Satyadharma Teertha, Tippani
+                    
+                     — Tattvasankhyana 6, Teeka 1, Tippani 3 (GranthaDB Tippani id 157)
+                    <span class="text-muted">(Opening read.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 6, Teeka 1, Tippani 5 (GranthaDB Tippani id 159)
+                    <span class="text-muted">(Opening read.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            the fourfold-reading error in &#39;martyādhamāḥ&#39; (iti as a separating word) · मर्त्याधम / चातुर्विध्य
+             · ಮರ್ತ್ಯಾಧಮ / ಚಾತುರ್ವಿಧ್ಯ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Tippani 3 (Teeka 2) of Tattvasankhyana Shloka 6 says that a plain reading of the verse makes the &#39;martyādhamas&#39; (lowest of mortals) seem to fall into four classes. The commentary rejects this, since the verse does not go on to divide them into four, and the classes named later (daityas, rākṣasas, piśācas) are not linked to it. It supplies the word &#39;martyādhamāḥ iti&#39; and explains that the &#39;iti&#39; belongs to the earlier word, which removes the false impression of a fourfold division. Tippani 2 names the same error as &#39;caturvidhya-anvaya-bhrama&#39;.</p>
+            <p class="mb-2" lang="kn">ಶ್ಲೋಕ ೬ರಲ್ಲಿ ಮರ್ತ್ಯಾಧಮರು ನಾಲ್ಕು ವಿಧ ಎಂಬ ಭ್ರಮೆಯನ್ನು &#39;ಇತಿ&#39; ಶಬ್ದವನ್ನು ಸರಿಯಾಗಿ ಅನ್ವಯಿಸಿ ನಿವಾರಿಸುವ ಚರ್ಚೆ (ಟಿಪ್ಪಣಿ ೨, ೩).</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Partly read; the sentence on &#39;eva&#39; that follows in Tippani 3 was not read.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> मर्त्याधमा इति
+                <span class="text-muted">The word &#39;iti&#39; closes the quoted phrase and keeps it from being joined with what follows; this is the same supplied-iti device in the earlier entry on &#39;iti-adhyāhāra&#39;, used here to prevent a wrong count of classes.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Satyadharma Teertha, Tippani
+                    
+                     — Tattvasankhyana 6, Teeka 2, Tippani 3 (GranthaDB Tippani id 162)
+                    <span class="text-muted">(Passage read in part.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Sri Bidarahalli Srinivasa Tirtha, Tippani
+                    
+                     — Tattvasankhyana 6, Teeka 2, Tippani 2 (GranthaDB Tippani id 161)
+                    <span class="text-muted">(Phrase confirmed only.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

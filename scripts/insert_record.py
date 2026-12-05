@@ -1,0 +1,143 @@
+"""Insert/update a Shloka, Teeka or Tippani from a JSON file, covering ALL columns.
+
+Usage:
+  python scripts/insert_record.py record.json            # dry run (default)
+  python scripts/insert_record.py record.json --apply    # backup DB, then write
+  python scripts/insert_record.py --lookup "Tattva"      # list granthas/shlokas/teekas ids
+
+The file may hold one record (object) or a list of records applied in order.
+JSON keys: type (shloka|teeka|tippani), parent, number, author (teeka/tippani),
+  original_text, transliteration, kannada_transliteration, english_translation,
+  kannada_anuvada, overall_summary, word_meanings [{word, script_word, meaning}]
+  parent: shloka -> {"grantha": "name", "author": "", "description": ""}
+          teeka  -> {"shloka_id": N}  or {"grantha": "name", "shloka_number": "1"}
+          tippani-> {"teeka_id": N}   or {"grantha", "shloka_number", "teeka_number"}
+  Natural-key parents can point at records created earlier in the same list.
+Flags: --apply (write, one backup per run), --insert-only (fail instead of updating existing)
+"""
+import argparse, json, shutil, sys
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from config import get_db_url, SQLITE_PATH, DB_TYPE  # noqa: E402
+from models import init_db, get_session, Grantha, Shloka, Teeka, Tippani  # noqa: E402
+
+CONTENT = ["original_text", "transliteration", "kannada_transliteration",
+           "english_translation", "kannada_anuvada", "overall_summary"]
+
+
+def lookup(s, term):
+    t = term.lower()
+    for g in s.query(Grantha).order_by(Grantha.id):
+        if t in g.grantha_name.lower():
+            print(f"Grantha {g.id}: {g.grantha_name}  (shlokas={len(g.shlokas)})")
+            for sh in sorted(g.shlokas, key=lambda x: x.id):
+                print(f"  Shloka id={sh.id} no={sh.shloka_number} teekas={len(sh.teekas)}")
+                for tk in sh.teekas:
+                    print(f"    Teeka id={tk.id} no={tk.teeka_number} by {tk.teeka_author!r} tippani={len(tk.tippani_list)}")
+
+
+def validate(d):
+    errs = []
+    if d.get("type") not in ("shloka", "teeka", "tippani"):
+        errs.append("type must be shloka|teeka|tippani")
+    if not str(d.get("number", "")).strip():
+        errs.append("number is required")
+    if not any(d.get(k) for k in CONTENT):
+        errs.append("no content fields provided")
+    for w in d.get("word_meanings", []):
+        if not {"word", "script_word", "meaning"} <= set(w):
+            errs.append(f"bad word_meanings entry: {w}")
+    return errs
+
+
+def resolve_parent(s, typ, p):
+    if typ == "shloka":
+        return p.get("grantha", "")
+    if typ == "teeka":
+        if "shloka_id" in p:
+            return s.get(Shloka, p["shloka_id"])
+        g = s.query(Grantha).filter_by(grantha_name=p.get("grantha", "")).first()
+        return g and s.query(Shloka).filter_by(
+            grantha_id=g.id, shloka_number=str(p.get("shloka_number", ""))).first()
+    if "teeka_id" in p:
+        return s.get(Teeka, p["teeka_id"])
+    sh = resolve_parent(s, "teeka", p)
+    return sh and s.query(Teeka).filter_by(
+        shloka_id=sh.id, teeka_number=str(p.get("teeka_number", ""))).first()
+
+
+def upsert(s, d, insert_only):
+    errs = validate(d)
+    if errs:
+        raise ValueError("; ".join(errs))
+    typ, num, p = d["type"], str(d["number"]).strip(), d.get("parent", {})
+    if typ == "shloka":
+        g = s.query(Grantha).filter_by(grantha_name=p.get("grantha", "")).first()
+        if not g:
+            if not p.get("grantha"):
+                raise ValueError("parent.grantha required")
+            g = Grantha(grantha_name=p["grantha"], author=p.get("author", ""),
+                        description=p.get("description", ""))
+            s.add(g); s.flush()
+            print(f"+ new Grantha '{g.grantha_name}'")
+        model, key = Shloka, dict(grantha_id=g.id, shloka_number=num)
+    else:
+        parent = resolve_parent(s, typ, p)
+        if not parent:
+            raise ValueError(f"parent not found: {p}")
+        if typ == "teeka":
+            model, key = Teeka, dict(shloka_id=parent.id, teeka_number=num)
+        else:
+            model, key = Tippani, dict(teeka_id=parent.id, tippani_number=num)
+    obj = s.query(model).filter_by(**key).first()
+    if obj and insert_only:
+        raise ValueError(f"{typ} #{num} already exists (--insert-only)")
+    action = "UPDATE" if obj else "INSERT"
+    if not obj:
+        obj = model(**key); s.add(obj)
+    for k in CONTENT:
+        if k in d:
+            setattr(obj, k, d[k])
+    if "word_meanings" in d:
+        obj.word_meanings = d["word_meanings"]
+    if typ != "shloka" and "author" in d:
+        setattr(obj, "teeka_author" if typ == "teeka" else "tippani_author", d["author"])
+    s.flush()
+    print(f"{action} {typ} #{num} id={obj.id} words={len(d.get('word_meanings', []))}")
+    return obj
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("file", nargs="?")
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--insert-only", action="store_true")
+    ap.add_argument("--lookup")
+    a = ap.parse_args()
+    if DB_TYPE != "sqlite":
+        sys.exit("Only sqlite backup is supported by this script.")
+    engine = init_db(get_db_url())
+    s = get_session(engine)
+    if a.lookup is not None:
+        return lookup(s, a.lookup)
+    data = json.loads(Path(a.file).read_text(encoding="utf-8"))
+    records = data if isinstance(data, list) else [data]
+    try:
+        for i, d in enumerate(records, 1):
+            upsert(s, d, a.insert_only)
+    except ValueError as e:
+        s.rollback()
+        sys.exit(f"Record {i} rejected, nothing written: {e}")
+    if not a.apply:
+        s.rollback(); print("Dry run only. Re-run with --apply to write."); return
+    bak = ROOT / "Backup" / f"granthadb.pre-insert-{datetime.now():%Y%m%d-%H%M%S}.sqlite"
+    shutil.copy2(SQLITE_PATH, bak)
+    s.commit()
+    print(f"Committed {len(records)} record(s). Backup: {bak.name}")
+
+
+if __name__ == "__main__":
+    main()

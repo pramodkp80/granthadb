@@ -1,0 +1,230 @@
+{% extends "base.html" %}
+{% block title %}– {{ action }} Shloka{% endblock %}
+
+{% block content %}
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="{{ url_for('grantha_list') }}">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="{{ url_for('shloka_list', gid=grantha.id) }}">{{ grantha.grantha_name }}</a></li>
+    <li class="breadcrumb-item active">{{ action }} Shloka</li>
+  </ol>
+</nav>
+
+<div class="row justify-content-center">
+  <div class="col-lg-9">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0"><i class="bi bi-file-earmark-text me-2"></i>{{ action }} Shloka — {{ grantha.grantha_name }}</h5>
+        <button class="btn btn-sm btn-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#pastePanel">
+          <i class="bi bi-clipboard-plus me-1"></i>Paste &amp; Auto-fill
+        </button>
+      </div>
+
+      <!-- Bulk paste panel -->
+      <div class="collapse show" id="pastePanel">
+        <div class="card-body border-bottom bg-light">
+          <p class="small text-muted mb-2">Paste the full structured text block and click <strong>Parse</strong> to auto-fill all fields below. Accepted section headers: <em>Kannada Text (Original)</em> or <em>Transcription (Devanagari)</em>, <em>English Transliteration</em>, <em>English Translation</em> or <em>English Summary</em>, <em>Kannada Transliteration</em>, <em>Kannada Anuvada</em>, <em>Word-by-Word Meaning</em>, <em>Overall Meaning</em>.</p>
+          <textarea id="pasteInput" class="form-control mb-2" rows="10"
+                    placeholder="Transcription (Devanagari)&#10;...&#10;English Transliteration (IAST)&#10;...&#10;English Translation&#10;...&#10;Kannada Transliteration&#10;...&#10;Kannada Anuvada&#10;...&#10;Word-by-Word Meaning&#10;...&#10;Overall Meaning&#10;..."></textarea>
+          <button type="button" class="btn btn-sm btn-primary" onclick="parsePaste()">
+            <i class="bi bi-magic me-1"></i>Parse &amp; Fill
+          </button>
+        </div>
+      </div>
+
+      <div class="card-body">
+        <form method="post">
+          <div class="row g-3 mb-3">
+            <div class="col-sm-4">
+              <label class="form-label fw-semibold section-label">Shloka Number <span class="text-danger">*</span></label>
+              <input type="text" name="shloka_number" class="form-control" required
+                     id="f_shloka_number"
+                     value="{{ shloka.shloka_number if shloka else (next_number if next_number is defined else '') }}"
+                     placeholder="e.g. 1, 2, 1.1">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold section-label">Original Text (Devanagari / Source Script)</label>
+            <textarea name="original_text" class="form-control" rows="3"
+                      id="f_original_text"
+                      placeholder="Sanskrit / Kannada original…">{{ shloka.original_text if shloka else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold section-label">Shloka Transliteration</label>
+            <textarea name="transliteration" class="form-control" rows="4"
+                      id="f_transliteration"
+                      placeholder="IAST / Roman transliteration…">{{ shloka.transliteration if shloka else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold section-label">English Translation</label>
+            <textarea name="english_translation" class="form-control" rows="4"
+                      id="f_english_translation"
+                      placeholder="Full English meaning of the shloka…">{{ shloka.english_translation if shloka else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold section-label">Kannada Transliteration</label>
+            <textarea name="kannada_transliteration" class="form-control" rows="3"
+                      id="f_kannada_transliteration"
+                      placeholder="ಕನ್ನಡ ಲಿಪ್ಯಂತರಣ…">{{ shloka.kannada_transliteration if shloka else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold section-label">Kannada Anuvada</label>
+            <textarea name="kannada_anuvada" class="form-control" rows="4"
+                      id="f_kannada_anuvada"
+                      placeholder="ಕನ್ನಡ ಅನುವಾದ…">{{ shloka.kannada_anuvada if shloka else '' }}</textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold section-label">
+              Word-by-Word Meanings
+              <small class="text-muted fw-normal ms-1">(one per line: • Word (script): meaning)</small>
+            </label>
+            <textarea name="word_meanings_text" class="form-control" rows="12"
+                      id="f_word_meanings"
+                      placeholder="• Namah (ನಮಸ್): Salutations / Bowing down&#10;• Tubhyam (ತುಭ್ಯಂ): to You">{{ words_text }}</textarea>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fw-semibold section-label">Overall Summary</label>
+            <textarea name="overall_summary" class="form-control" rows="5"
+                      id="f_overall_summary"
+                      placeholder="Paragraph summary in English…">{{ shloka.overall_summary if shloka else '' }}</textarea>
+          </div>
+
+          <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-primary">
+              <i class="bi bi-check-lg me-1"></i>Save Shloka
+            </button>
+            {% if shloka %}
+              <a href="{{ url_for('shloka_view', sid=shloka.id) }}" class="btn btn-outline-secondary">Cancel</a>
+            {% else %}
+              <a href="{{ url_for('shloka_list', gid=grantha.id) }}" class="btn btn-outline-secondary">Cancel</a>
+            {% endif %}
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function parsePaste() {
+  const raw = document.getElementById('pasteInput').value;
+  const lines = raw.split('\n');
+
+  // Section keys; order matters — first match wins.
+  // These are ONLY tested on short header-like lines (≤ 80 chars) to prevent
+  // content lines (e.g. word-by-word entries) from hijacking the current section.
+  const secs = [
+    // Original script (Devanagari / Kannada / source)
+    [/transcription\s*[\(\（]/i,                      'original'],
+    [/devanagari/i,                                    'original'],
+    [/kannada\s+text/i,                                'original'],
+    [/original\s+text/i,                               'original'],
+    // Transliteration (IAST / Roman) — must come before generic "english" and "kannada"
+    [/english\s+transliteration/i,                    'translit'],
+    [/shloka\s+transliteration/i,                     'translit'],
+    [/roman\s+transliteration/i,                      'translit'],
+    // NOTE: bare /iast/i removed — too greedy, matches content words
+    // Kannada transliteration — must come before generic "kannada"
+    [/kannada\s+transliteration/i,                    'kn_translit'],
+    [/kannada\s+lipy/i,                               'kn_translit'],
+    [/ಕನ್ನಡ\s+ಲಿಪ್ಯಂತರಣ/,                              'kn_translit'],
+    // English meaning / translation (NOT summary — that goes to overall summary below)
+    [/english\s+(?:translation|meaning)/i,            'english'],
+    // Overall summary — "English Summary" also counts as overall summary
+    [/english\s+summary/i,                            'summary'],
+    [/overall\s+(?:meaning|summary|purport)/i,        'summary'],
+    [/ಕನ್ನಡ\s+(?:ಅನುವಾದ|ಅರ್ಥ)/,                        'kn_anuvada'],
+    // Word-by-word
+    [/word.by.word/i,                                 'wordword'],
+    [/ಪದಶಃ/,                                           'wordword'],
+    [/ಪದ.ಅರ್ಥ/,                                        'wordword'],
+    // Overall summary — tested last so content lines never accidentally match
+    [/overall\s+(?:meaning|summary|purport)/i,        'summary'],
+    [/purport/i,                                      'summary'],
+    [/tātparya/i,                                     'summary'],
+    // Legacy "Title Translation" block (old CLI format)
+    [/title\s+translation/i,                          'title'],
+  ];
+
+  let sections = {title:[], original:[], translit:[], kn_translit:[], english:[], kn_anuvada:[], wordword:[], summary:[]};
+  let cur = null;
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+    // Only test section-header patterns on short lines (≤ 80 chars).
+    // This prevents content lines (translations, word-by-word entries, etc.)
+    // from accidentally switching the active section.
+    const isHeaderCandidate = trimmed.length > 0 && trimmed.length <= 80;
+    let matched = false;
+    if (isHeaderCandidate) {
+      for (const [re, key] of secs) {
+        if (re.test(trimmed)) { cur = key; matched = true; break; }
+      }
+    }
+    if (!matched && cur && trimmed) sections[cur].push(line);
+  }
+
+  // ── Original text ──────────────────────────────────────────────────────────
+  if (sections.original.length) {
+    document.getElementById('f_original_text').value = sections.original.map(l => l.trim()).join('\n');
+  } else if (sections.translit.length) {
+    // Legacy: split single 'shloka' block by ASCII ratio
+    let origLines = [], trLines = [];
+    for (const l of sections.translit) {
+      const s = l.trim(); if (!s) continue;
+      const ratio = [...s].filter(c => c.charCodeAt(0) < 128).length / s.length;
+      (ratio > 0.75 ? trLines : origLines).push(s);
+    }
+    document.getElementById('f_original_text').value = origLines.join('\n');
+    document.getElementById('f_transliteration').value = trLines.join('\n');
+  }
+
+  // ── Transliteration ────────────────────────────────────────────────────────
+  if (sections.translit.length && sections.original.length) {
+    // Both sections present — translit section is purely transliteration
+    const trText = sections.translit.map(l => l.trim()).join('\n');
+    document.getElementById('f_transliteration').value = trText;
+    // Shloka number from || N || in transliteration
+    const mn = trText.match(/\|\|?\s*(\d+(?:\.\d+)?)\s*\|\|?/);
+    if (mn) document.getElementById('f_shloka_number').value = mn[1];
+  } else if (sections.translit.length) {
+    // Already handled above (legacy split)
+    const trText = document.getElementById('f_transliteration').value;
+    const mn = trText.match(/\|\|?\s*(\d+(?:\.\d+)?)\s*\|\|?/);
+    if (mn) document.getElementById('f_shloka_number').value = mn[1];
+  }
+
+  // ── English translation ────────────────────────────────────────────────────
+  document.getElementById('f_english_translation').value =
+    sections.english.map(l => l.trim()).join(' ').trim();
+
+  // ── Kannada transliteration ───────────────────────────────────────────────
+  document.getElementById('f_kannada_transliteration').value =
+    sections.kn_translit.map(l => l.trim()).join('\n').trim();
+
+  // ── Kannada anuvada ───────────────────────────────────────────────────────
+  document.getElementById('f_kannada_anuvada').value =
+    sections.kn_anuvada.map(l => l.trim()).join(' ').trim();
+
+  // ── Word-by-word ───────────────────────────────────────────────────────────
+  document.getElementById('f_word_meanings').value = sections.wordword.join('\n').trim();
+
+  // ── Summary ────────────────────────────────────────────────────────────────
+  document.getElementById('f_overall_summary').value =
+    sections.summary.map(l => l.trim()).join(' ').replace(/^["']+|["']+$/g, '').trim();
+
+  // Close the paste panel
+  bootstrap.Collapse.getInstance(document.getElementById('pastePanel'))?.hide();
+}
+</script>
+{% endblock %}

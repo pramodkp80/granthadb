@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ತತ್ತ್ವಸಂಖ್ಯಾನ · ಶ್ಲೋಕ ೧ · ಶ್ರೀ ಕಾಶೀ ತಮ್ಮನಾಚಾರ್ಯರ ಟಿಪ್ಪಣಿ</title>
+<style>
+:root{--ink:#172c39;--muted:#58707d;--paper:#f5f2e9;--white:#fffdf7;--teal:#167d78;--teal2:#d8eeea;--saffron:#c77d24;--gold:#eed9ae;--red:#a94d3f;--line:#d7ded9;--shadow:0 24px 70px #102b3830}
+*{box-sizing:border-box}
+body{margin:0;background:#132a36;color:var(--ink);font-family:"Noto Sans Kannada","Kannada Sangam MN",sans-serif}
+.deck{height:100svh;overflow:hidden;display:grid;place-items:center;padding:24px}
+.slide{display:none;position:relative;overflow:auto;width:min(1200px,96vw);height:min(675px,88vh);min-height:490px;background:var(--paper);border-radius:22px;box-shadow:var(--shadow);padding:40px 54px 44px}
+.slide.active{display:flex;flex-direction:column;animation:appear .22s ease-out}
+@keyframes appear{from{opacity:.5;transform:translateY(7px)}to{opacity:1;transform:none}}
+.slide:after{content:"";position:absolute;inset:auto 0 0;height:8px;background:linear-gradient(90deg,var(--teal) 0 65%,var(--saffron) 65% 100%)}
+.top{display:flex;justify-content:space-between;gap:18px;align-items:center;color:var(--muted);font-size:14px;font-weight:700}
+.brand{display:flex;align-items:center;gap:9px}.mark{width:10px;height:10px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 5px var(--teal2)}
+.num{border:1px solid var(--line);border-radius:30px;padding:6px 12px;white-space:nowrap}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(38px,5vw,66px);line-height:1.17;margin:26px 0 14px;letter-spacing:-.03em}
+h2{font-size:clamp(26px,3vw,39px);line-height:1.25;margin:18px 0 12px;letter-spacing:-.02em}
+h3{font-size:19px;line-height:1.35;margin:0 0 8px}
+p,li{font-size:16px;line-height:1.65}
+.lead{font-size:20px;line-height:1.65;color:#344c58;max-width:900px}
+.kicker{margin-top:26px;color:var(--teal);font-weight:800;font-size:14px}
+.footer{margin-top:auto;display:flex;justify-content:space-between;align-items:end;gap:16px;padding-top:12px;color:var(--muted);font-size:12px}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:12px 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:12px 0}
+.card{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:15px 18px;box-shadow:0 5px 18px #1938440a}
+.card.teal{border-top:4px solid var(--teal)}.card.gold{border-top:4px solid var(--saffron)}.card.red{border-top:4px solid var(--red)}
+.card p:last-child{margin-bottom:0}
+.quote{font-family:"Noto Serif Devanagari","Devanagari Sangam MN","Noto Sans Kannada",serif;font-size:21px;line-height:1.72;background:#e8efea;border-left:5px solid var(--teal);border-radius:4px 14px 14px 4px;padding:14px 21px;margin:12px 0}
+.quote.small{font-size:16px}
+.parent{font-family:"Noto Serif Devanagari","Devanagari Sangam MN",serif;font-size:14px;line-height:1.55;color:#415b62;background:#e8efea;border-radius:10px;padding:8px 12px;margin:0 0 9px}
+.parent b{font-family:"Noto Sans Kannada","Kannada Sangam MN",sans-serif;color:var(--teal);font-size:12px;margin-right:7px}
+.pill{display:inline-block;border-radius:999px;background:var(--teal2);color:#155852;padding:5px 11px;font-size:13px;font-weight:800;margin:3px}
+.flow{display:flex;align-items:stretch;gap:9px;margin:15px 0}
+.node{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center;background:var(--white);border:1px solid var(--line);border-radius:13px;padding:13px 10px;font-weight:700;min-height:70px}
+.node.focus{background:var(--teal);color:white;border-color:var(--teal)}.arrow{align-self:center;color:var(--saffron);font-size:23px;font-weight:800}
+.stage-picker{display:flex;align-items:stretch;gap:9px;margin:15px 0 10px}
+.stage-choice{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:4px;min-height:76px;padding:11px 9px;border:1px solid var(--line);border-radius:13px;background:var(--white);color:var(--ink);font:700 16px "Noto Sans Kannada","Kannada Sangam MN",sans-serif;cursor:pointer}
+.stage-choice .smalltext{color:var(--muted)}
+.stage-choice:hover{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal2)}
+.stage-choice[aria-pressed="true"]{background:var(--teal);color:white;border-color:var(--teal)}
+.stage-choice[aria-pressed="true"] .smalltext{color:#e2f5f1}
+.stage-choice:focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+.stage-detail{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:12px;padding:13px 17px;margin:10px 0 12px;min-height:92px}
+.stage-detail h3{color:var(--teal);margin-bottom:4px}
+.stage-detail p{margin:0}
+.deck-choice{position:relative;cursor:pointer;transition:border-color .15s ease,box-shadow .15s ease,background-color .15s ease}
+.deck-choice:hover{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal2)}
+.deck-choice:focus-visible{outline:0;box-shadow:inset 0 0 0 3px var(--saffron)}
+.deck-choice[aria-pressed="true"]{border-color:var(--teal);box-shadow:inset 0 0 0 2px var(--teal),0 0 0 2px var(--teal2);background:#f2faf7}
+.deck-choice[aria-pressed="true"]:focus-visible{box-shadow:inset 0 0 0 3px var(--saffron)}
+.smalltext{font-size:13px;line-height:1.5;color:var(--muted);font-weight:400}
+.tree{display:grid;grid-template-columns:1fr 1fr;gap:13px;align-items:start;margin:12px 0}
+.tree-root{grid-column:1/-1;max-width:420px;width:100%;margin:auto;background:var(--ink);color:white;text-align:center;border-radius:13px;padding:13px;font-size:19px;font-weight:800}
+.branch{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:16px}
+.branch h3{color:var(--teal)}
+.branch .leaf{background:#f0eee5;border-radius:9px;padding:9px 11px;margin-top:8px}
+.compare{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:13px;overflow:hidden;margin:14px 0}
+.compare>div{padding:14px 18px;background:var(--white)}.compare>div+div{border-left:1px solid var(--line)}.compare strong{display:block;margin-bottom:5px;color:var(--teal)}
+.steps{counter-reset:step;display:grid;gap:8px;margin:10px 0}.step{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:10px 13px}.step:before{counter-increment:step;content:counter(step);width:29px;height:29px;background:var(--teal);color:white;display:grid;place-items:center;border-radius:50%;font-weight:800}
+.note{border:1px dashed #bd9d62;border-radius:11px;background:#fff8e9;padding:11px 14px;font-size:14px;line-height:1.55;color:#62491f}
+.key{background:var(--gold);padding:2px 6px;border-radius:5px;font-weight:700}
+.cover{background:radial-gradient(circle at 84% 18%,#e3c485 0 7%,transparent 7.2%),radial-gradient(circle at 87% 20%,#1a9186 0 17%,transparent 17.2%),linear-gradient(125deg,#f6f1e4 0 58%,#e7eee6 58% 100%)}
+.cover h1{max-width:760px}.cover .lead{max-width:760px}
+.end{background:linear-gradient(145deg,#eaf3ed,#f5f2e9)}
+.controls{position:fixed;right:22px;bottom:17px;display:flex;align-items:center;gap:9px;z-index:5}
+button{font:700 14px "Noto Sans Kannada","Kannada Sangam MN",sans-serif;color:white;background:#244654;border:1px solid #ffffff3a;border-radius:30px;padding:9px 14px;cursor:pointer}
+button:hover{background:var(--teal)}button:disabled{opacity:.45;cursor:default}
+.progress{color:#eef5ef;font-size:13px;min-width:55px;text-align:center}
+@media(max-width:760px){.deck{padding:7px}.slide{width:100%;height:calc(100svh - 70px);min-height:0;padding:23px 19px 32px;border-radius:13px}.columns,.three,.tree{grid-template-columns:1fr}.tree-root{grid-column:auto}.flow{flex-direction:column}.arrow{transform:rotate(90deg)}.compare{grid-template-columns:1fr}.compare>div+div{border-left:0;border-top:1px solid var(--line)}p{font-size:15px}.quote{font-size:18px}.controls{right:8px;bottom:7px}}
+@media(max-width:760px){.stage-picker{display:grid;grid-template-columns:1fr 1fr}.stage-choice{min-height:68px}.stage-picker .arrow{display:none}}
+@media print{body{background:white}.deck{display:block;height:auto;overflow:visible;padding:0}.slide,.slide.active{display:flex!important;page-break-after:always;width:100%;height:100vh;min-height:0;border-radius:0;box-shadow:none;overflow:hidden}.controls{display:none}}
+@page{size:landscape;margin:0}
+</style>
+</head>
+<body>
+<main class="deck">
+<section class="slide active cover">
+  <div class="top"><span class="brand"><i class="mark"></i> ತತ್ತ್ವಸಂಖ್ಯಾನ · ಅಧ್ಯಯನ ದೃಶ್ಯಾವಳಿ</span><span class="num">ಶ್ಲೋಕ ೧</span></div>
+  <div class="kicker">ಜಯತೀರ್ಥರ ಟೀಕೆ · ಕಾಶೀ ತಮ್ಮನಾಚಾರ್ಯರ ಟಿಪ್ಪಣಿ</div>
+  <h1>ತತ್ತ್ವವನ್ನು ಹೇಗೆ ತಿಳಿಯಬೇಕು?</h1>
+  <p class="lead">“ಸ್ವತಂತ್ರ” ಮತ್ತು “ಅಸ್ವತಂತ್ರ” ಎಂಬ ವಿಭಾಗದ ತರ್ಕವನ್ನು ಮೂಲ ಶ್ಲೋಕದಿಂದ ಆರಂಭಿಸಿ, ಎದುರಾಗುವ ಆಕ್ಷೇಪಗಳ ಮೂಲಕ ಹಂತ ಹಂತವಾಗಿ ಅರಿಯೋಣ.</p>
+  <div class="footer"><span>ವಾದಕ್ರಮದಂತೆ ಜೋಡಿಸಿದ ಅಧ್ಯಯನ ಸಹಾಯಕ</span><span>← → ಕೀಗಳಿಂದ ಮುಂದುವರಿಯಿರಿ</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಓದುವ ಮಾರ್ಗ</span><span class="num">02 / 18</span></div>
+  <h2>ಯಾವ ಪಠ್ಯ ಯಾವ ಕೆಲಸ ಮಾಡುತ್ತದೆ?</h2>
+  <div class="flow" id="reading-path" role="group" aria-label="ಪಠ್ಯದ ಹಂತವನ್ನು ಆರಿಸಿ">
+    <div class="node focus">ಮೂಲ ಶ್ಲೋಕ<br><span class="smalltext">ವಿಭಾಗವನ್ನು ಹೇಳುತ್ತದೆ</span></div><div class="arrow">→</div>
+    <div class="node">ಜಯತೀರ್ಥರ ಟೀಕೆ<br><span class="smalltext">ಶ್ಲೋಕದ ಅರ್ಥವನ್ನು ವಿವರಿಸುತ್ತದೆ</span></div><div class="arrow">→</div>
+    <div class="node">ಕಾಶೀ ತಮ್ಮನಾಚಾರ್ಯರ ಟಿಪ್ಪಣಿ<br><span class="smalltext">ಆಕ್ಷೇಪ, ವಿವರಣೆ, ಸೂಕ್ಷ್ಮ ವಿಶ್ಲೇಷಣೆ</span></div>
+  </div>
+  <div class="stage-detail" id="reading-detail" aria-live="polite">
+    <h3>ಮೂಲ ಶ್ಲೋಕ · ವಿಷಯವನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ</h3>
+    <p>ಶ್ಲೋಕವು ತತ್ತ್ವವನ್ನು ಸ್ವತಂತ್ರ ಮತ್ತು ಅಸ್ವತಂತ್ರ ಎಂದು ವಿಭಾಗಿಸುವ ಮೂಲ ಹೇಳಿಕೆಯನ್ನು ನೀಡುತ್ತದೆ.</p>
+  </div>
+  <div class="card gold"><h3>ಈ ಡೆಕ್ಕಿನ ವಿಧಾನ</h3><p>ಸಂಸ್ಕೃತ ಉಲ್ಲೇಖಗಳು ಮೂಲಪಠ್ಯದಿಂದ. ಕನ್ನಡ ವಿವರಣೆಗಳು ಅಧ್ಯಯನಕ್ಕಾಗಿ ರೂಪಿಸಿದ ಸಾರಾಂಶ. ಉದಾಹರಣೆಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಗುರುತಿಸಲಾಗಿದೆ; ಅವುಗಳನ್ನು ಮೂಲದ ಉಲ್ಲೇಖವೆಂದು ಪರಿಗಣಿಸಬಾರದು.</p></div>
+  <p class="smalltext">ಸಂಬಂಧಿತ ಟಿಪ್ಪಣಿ ಸಂಖ್ಯೆ / DB id ಅನ್ನು ಅಡಿಯಲ್ಲಿ ನೀಡಿದ್ದೇವೆ, ಇದರಿಂದ ಮೂಲದಾಖಲೆಗೆ ಮರಳಬಹುದು.</p>
+  <div class="footer"><span>ಮೂರು ಪಠ್ಯಹಂತಗಳನ್ನು ಗೊಂದಲಗೊಳಿಸಬೇಡಿ</span><span>ಪಠ್ಯಸಂಬಂಧದ ನಕ್ಷೆ</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಮೂಲ ಶ್ಲೋಕ · ಕೇಂದ್ರ ಪ್ರಶ್ನೆ</span><span class="num">03 / 18</span></div>
+  <h2>ವಿಭಾಗದ ಮೂಲ ಹೇಳಿಕೆ</h2>
+  <div class="quote">स्वतन्त्रमस्वतन्त्रं च द्विविधं तत्वमिष्यते ।<br>स्वतन्त्रो भगवान् विष्णुर्भावाभावौ द्विधेतरत् ।</div>
+  <div class="columns">
+    <article class="card teal"><h3>ಸರಳಾರ್ಥ</h3><p>ತತ್ತ್ವವು ಸ್ವತಂತ್ರ ಮತ್ತು ಅಸ್ವತಂತ್ರ ಎಂದು ಎರಡು ವಿಧ. ಭಗವಾನ್ ವಿಷ್ಣು ಸ್ವತಂತ್ರ; ಅಸ್ವತಂತ್ರವು ಭಾವ ಮತ್ತು ಅಭಾವ ಎಂದು ಎರಡು ವಿಧ.</p></article>
+    <article class="card gold"><h3>ನಮ್ಮ ಮಾರ್ಗದರ್ಶಕ ಪ್ರಶ್ನೆ</h3><p>ಈ ವಿಭಾಗವು ವಾಸ್ತವವನ್ನು ಸರಿಯಾಗಿ ಹಿಡಿಯುತ್ತದೆಯೇ, ಮತ್ತು ಈ ವಿಭಾಗಕ್ಕೇನು ವಿಶೇಷ ಪ್ರಯೋಜನ?</p></article>
+  </div>
+  <div class="footer"><span>ಶ್ಲೋಕದ ಅಕ್ಷರರೂಪ DBಯಲ್ಲಿರುವ ಪಾಠಕ್ಕೆ ಅನುಗುಣ</span><span>ಮೂಲಾಧಾರ: ಶ್ಲೋಕ ೧</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಹಿನ್ನೆಲೆ · ಟೀಕೆ ೨ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">04 / 18</span></div>
+  <h2>ಈ ತತ್ತ್ವಗಳನ್ನು ಒಟ್ಟಾಗಿ ತಿಳಿಯುವುದೇಕೆ?</h2>
+  <div class="parent"><b>ಟೀಕೆಯ ಮೂಲವಾಕ್ಯ</b> मुमुक्षुणा खलु परमात्मा जगदुदयादिनिमित्तत्वेन अवश्यमवगन्तव्यः ।</div>
+  <div class="steps">
+    <div class="step"><div>ಮೋಕ್ಷವನ್ನು ಬಯಸುವವನು ಪರಮಾತ್ಮನನ್ನು ಜಗತ್ತಿನ ಕಾರಣನಾಗಿ ತಿಳಿಯಬೇಕು.</div></div>
+    <div class="step"><div>ಜಗತ್ತು ಅನೇಕ ಭೇದಗಳನ್ನು ಹೊಂದಿದೆ; ಆ ಭೇದಗಳನ್ನು ತಿಳಿಯದೇ ಅದರ ಸಂಬಂಧವನ್ನೂ ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಯಲಾಗದು.</div></div>
+    <div class="step"><div>ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ಚದುರಿದ ವಿವರಣೆಯನ್ನು ಈ ಪ್ರಕರಣೆ ವಿದ್ಯಾರ್ಥಿಗಾಗಿ ಒಟ್ಟುಗೂಡಿಸುತ್ತದೆ.</div></div>
+  </div>
+  <div class="note"><b>ವಿವರಣಾತ್ಮಕ ಉಪಮೆ:</b> ಹಲವು ಪುಸ್ತಕಗಳಲ್ಲಿ ಹರಡಿರುವ ಪಾಠಗಳನ್ನು ಒಂದೇ ಮಾರ್ಗದರ್ಶಿಯಲ್ಲಿ ಸೇರಿಸುವುದು, ವಿದ್ಯಾರ್ಥಿಗೆ ಅವುಗಳ ಸಂಬಂಧವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ನೆರವಾಗುತ್ತದೆ.</div>
+  <div class="footer"><span>ಮುಖ್ಯ ಸಂಬಂಧ: ಜಗತ್ತಿನ ಭೇದಗಳು ↔ ಪರಮಾತ್ಮನೊಂದಿಗಿನ ಸಂಬಂಧ</span><span>DB ಟಿಪ್ಪಣಿ id 20</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ತತ್ತ್ವದ ಲಕ್ಷಣ · ಟೀಕೆ ೪ / ಟಿಪ್ಪಣಿ ೭</span><span class="num">05 / 18</span></div>
+  <h2>ವಿಭಾಗಿಸುವ ಮೊದಲು, “ತತ್ತ್ವ”ವನ್ನು ಗುರುತಿಸಬೇಕು</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> तत्त्वमनारोपितम् । प्रमितिविषय इति यावत् ।</div>
+  <div class="stage-picker" role="group" aria-label="ತತ್ತ್ವವಿಚಾರಣೆಯ ಹಂತವನ್ನು ಆಯ್ಕೆಮಾಡಿ">
+    <button class="stage-choice" type="button" data-stage="uddeśa" aria-pressed="false"><span>ಉದ್ದೇಶ</span><span class="smalltext">ವಿಷಯವನ್ನು ಸೂಚಿಸು</span></button><span class="arrow" aria-hidden="true">→</span>
+    <button class="stage-choice" type="button" data-stage="lakṣaṇa" aria-pressed="true"><span>ಲಕ್ಷಣ</span><span class="smalltext">ಗುರುತಿಸುವ ಗುಣ</span></button><span class="arrow" aria-hidden="true">→</span>
+    <button class="stage-choice" type="button" data-stage="vibhāga" aria-pressed="false"><span>ವಿಭಾಗ</span><span class="smalltext">ಬಗೆಗಳಾಗಿ ವಿಂಗಡಿಸು</span></button><span class="arrow" aria-hidden="true">→</span>
+    <button class="stage-choice" type="button" data-stage="parīkṣā" aria-pressed="false"><span>ಪರೀಕ್ಷೆ</span><span class="smalltext">ಆಕ್ಷೇಪಗಳನ್ನು ಪರಿಶೀಲಿಸು</span></button>
+  </div>
+  <div class="stage-detail" id="stage-detail" aria-live="polite">
+    <h3>ಲಕ್ಷಣ · ಯಾವುದು ತತ್ತ್ವ?</h3>
+    <p><b>ಪ್ರಮಿತಿ</b> ಎಂದರೆ ಪ್ರಮಾಣದಿಂದ ಬರುವ ಯಥಾರ್ಥಜ್ಞಾನ. “ತತ್ತ್ವವು ಆರೋಪವಲ್ಲದ್ದು; ಪ್ರಮಿತಿಯ ವಿಷಯ” ಎಂಬ ಲಕ್ಷಣವು ಭ್ರಮೆಯಲ್ಲಿ ಕಂಡದ್ದನ್ನೂ ನಿಜವೆಂದು ಒಪ್ಪಿಕೊಳ್ಳಬಾರದೆಂದು ಸೂಚಿಸುತ್ತದೆ. ಮುಂದಿನ ಉದಾಹರಣೆಗಳು ಈ ಲಕ್ಷಣವನ್ನು ಪರೀಕ್ಷಿಸುತ್ತವೆ.</p>
+  </div>
+  <div class="footer"><span>ತಾಂತ್ರಿಕ ಪದಗಳು: ಆರೋಪ · ಪ್ರಮಿತಿ · ಲಕ್ಷಣ</span><span>DB ಟಿಪ್ಪಣಿ id 37</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಲಕ್ಷಣ ಪರೀಕ್ಷೆ ೧ · ಟೀಕೆ ೫ / ಟಿಪ್ಪಣಿ ೬</span><span class="num">06 / 18</span></div>
+  <h2>ಭ್ರಮೆಯಲ್ಲಿ ಕಾಣಿಸಿಕೊಂಡದ್ದೆಲ್ಲ ತತ್ತ್ವವೇ?</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> शुक्तिरजतादिकं कथं न तत्त्वम्? ... अत्यन्तासदेव रजतं दोषवशाच्छुक्तिकायामारोप्यते ।</div>
+  <div class="flow"><div class="node">ಶಂಖ<br><span class="smalltext">ಅಧಿಷ್ಠಾನ — ಆಧಾರ</span></div><div class="arrow">→</div><div class="node focus">“ಇದು ಬೆಳ್ಳಿ”<br><span class="smalltext">ಭ್ರಮೆಯ ಗ್ರಹಿಕೆ</span></div><div class="arrow">→</div><div class="node">ಪರಿಶೀಲನೆ<br><span class="smalltext">ಬೆಳ್ಳಿ ನಿಜವಾಗಿ ಅಲ್ಲಿ ಇದೆಯೇ?</span></div></div>
+  <div class="columns">
+    <article class="card red"><h3>ಆಕ್ಷೇಪ</h3><p>“ಇದು” ಎಂಬ ವಸ್ತು ತಿಳಿಯುತ್ತದೆ; “ಬೆಳ್ಳಿ” ಎಂಬ ರೂಪವೂ ಕಾಣುತ್ತದೆ. ಹಾಗಾದರೆ ಈ ಅನುಭವದ ಎಲ್ಲ ಅಂಶಗಳೂ ತತ್ತ್ವವಲ್ಲವೇ?</p></article>
+    <article class="card teal"><h3>ಟಿಪ್ಪಣಿಯ ಪರಿಶೀಲನೆ</h3><p>ಗ್ರಹಿಕೆಯಲ್ಲಿ ಸೇರಿರುವ ಆಧಾರ, ತಪ್ಪಾಗಿ ಆರೋಪಿಸಿದ ರೂಪ, ಮತ್ತು ಅವುಗಳ ಸಂಬಂಧವನ್ನು ಬೇರ್ಪಡಿಸಬೇಕು. ಕಾಣಿಸಿಕೊಂಡದ್ದು ಒಂದೇ ಕಾರಣಕ್ಕೆ ಅಲ್ಲಿ ನಿಜವಾಗಿ ಇದೆ ಎಂದಾಗುವುದಿಲ್ಲ.</p></article>
+  </div>
+  <div class="footer"><span>ಅಧಿಷ್ಠಾನ = ಭ್ರಮೆಗೆ ಆಧಾರವಾಗಿರುವುದು</span><span>DB ಟಿಪ್ಪಣಿ id 43</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಲಕ್ಷಣ ಪರೀಕ್ಷೆ ೨ · ಟೀಕೆ ೬ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">07 / 18</span></div>
+  <h2>ಕಾಲಭೇದವೂ ಮುಖ್ಯ</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> भाविनः प्रमेयत्वेऽपि पूर्वस्यातथात्वात् ।</div>
+  <div class="card gold"><h3>ಟೀಕೆಯ ಉದಾಹರಣೆ</h3><p>ಪಿತ್ತದೋಷದಿಂದ ಬಿಳಿ ಮಡಕೆ ಕೆಂಪಾಗಿ ಕಾಣುತ್ತದೆ. ಮುಂದೆ ಕೆಂಪು ಮಡಕೆ ನಿಜವಾಗಿಯೇ ಇದ್ದರೂ, ಅದರಿಂದ ಮೊದಲು ಕಂಡ ಕೆಂಪು ಬಣ್ಣದ ಭ್ರಮೆ ಯಥಾರ್ಥವಾಗುವುದಿಲ್ಲ.</p></div>
+  <div class="compare"><div><strong>ತಪ್ಪಾದ ತೀರ್ಮಾನ</strong><p>“ನಂತರ ಕೆಂಪು ಮಡಕೆ ಇದೆ; ಆದ್ದರಿಂದ ಮೊದಲು ಕಂಡದ್ದೂ ಸತ್ಯ.”</p></div><div><strong>ಟಿಪ್ಪಣಿಯ ಪರೀಕ್ಷೆ</strong><p>ಯಾವ ಕಾಲದ ಜ್ಞಾನ? ಯಾವ ರೂಪದಲ್ಲಿ ವಸ್ತು ತಿಳಿಯಿತು? ನಂತರದ ಪ್ರಮಾಣವು ಹಿಂದಿನ ಗ್ರಹಿಕೆಯನ್ನು ಬಾಧಿಸುತ್ತದೆಯೇ?</p></div></div>
+  <p><b>ಅತಿವ್ಯಾಪ್ತಿ:</b> ಲಕ್ಷಣವು ನಿಜವಲ್ಲದ ಉದಾಹರಣೆಗಳಿಗೂ ಅನ್ವಯಿಸುವ ದೋಷ. ಕಾಲ ಮತ್ತು ಗ್ರಹಿಸಿದ ರೂಪವನ್ನು ನಿರ್ಲಕ್ಷಿಸಿದರೆ ಈ ದೋಷ ಬರಬಹುದು.</p>
+  <div class="footer"><span>ತಾಂತ್ರಿಕ ಪದ: ಬಾಧ = ಪ್ರಮಾಣಯುಕ್ತ ಜ್ಞಾನದಿಂದ ಹಿಂದಿನ ಗ್ರಹಿಕೆಯ ಖಂಡನೆ</span><span>DB ಟಿಪ್ಪಣಿ id 48</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ತತ್ತ್ವನಿರಾಕರಣೆಯ ಪರೀಕ್ಷೆ · ಟೀಕೆ ೮ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">08 / 18</span></div>
+  <h2>“ಯಾವ ತತ್ತ್ವವೂ ಇಲ್ಲ” ಎಂಬ ವಾದವನ್ನು ಹೇಗೆ ಪರೀಕ್ಷಿಸಬೇಕು?</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> यदि तत्त्वमेव नास्तीति ब्रूयात्तदा प्रत्यक्षादिविरोधः ।</div>
+  <div class="steps">
+    <div class="step"><div><b>ವಾದ:</b> ತತ್ತ್ವವೇ ಇಲ್ಲ.</div></div>
+    <div class="step"><div><b>ಪ್ರಶ್ನೆ:</b> ಈ ನಿರಾಕರಣೆಯ ಜ್ಞಾನ ಪ್ರಮಿತವೇ, ಅಪ್ರಮಿತವೇ?</div></div>
+    <div class="step"><div>ಪ್ರಮಿತವೆಂದರೆ ನಿರಾಕರಣೆಯನ್ನೇ ಯಾವುದೋ ಅರ್ಥದಲ್ಲಿ ಸತ್ಯಜ್ಞಾನವೆಂದು ಒಪ್ಪಬೇಕು; ಅಪ್ರಮಿತವೆಂದರೆ ಅದು ಸ್ಥಾಪಿತ ಜ್ಞಾನವಲ್ಲ.</div></div>
+  </div>
+  <div class="card teal"><h3>ಅಧಿಷ್ಠಾನದ ಪಾತ್ರ</h3><p>ಭ್ರಮೆಯೂ ಸಾಮಾನ್ಯವಾಗಿ ಯಾವುದೋ ಆಧಾರಕ್ಕೆ ಸಂಬಂಧಿಸುತ್ತದೆ—ಶಂಖವನ್ನು ಬೆಳ್ಳಿಯೆಂದು ತಪ್ಪಾಗಿ ಗ್ರಹಿಸುವಂತೆ. ಆದ್ದರಿಂದ “ಎಲ್ಲವೂ ಭ್ರಮೆ” ಎನ್ನುವುದೂ ಆಧಾರ ಮತ್ತು ಖಂಡಕದ ಪ್ರಶ್ನೆಗಳನ್ನು ಎದುರಿಸಬೇಕು.</p></div>
+  <div class="footer"><span>ಈ ಸ್ಲೈಡ್ ವಾದದ ರೂಪವನ್ನು ಸರಳಗೊಳಿಸುತ್ತದೆ</span><span>DB ಟಿಪ್ಪಣಿ id 58</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಏಕತ್ವದ ವಾದ · ಟೀಕೆ ೯ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">09 / 18</span></div>
+  <h2>“ಒಂದೇ ತತ್ತ್ವ; ಭೇದವೆಲ್ಲ ಭ್ರಮೆ” ಎಂದರೆ?</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> यदि चैकमेव तत्त्वं तदा भेदोपलम्भविरोधः ।</div>
+  <div class="flow"><div class="node">ಮಡಕೆ ≠ ಬಟ್ಟೆ<br><span class="smalltext">ಭೇದದ ನೇರ ಅನುಭವ</span></div><div class="arrow">→</div><div class="node focus">“ಭೇದ ಭ್ರಮೆ”<br><span class="smalltext">ಪೂರ್ವಪಕ್ಷದ ವಾದ</span></div><div class="arrow">→</div><div class="node">ಯಾವ ಪ್ರಮಾಣ ಖಂಡಿಸುತ್ತದೆ?<br><span class="smalltext">ಬಾಧಕ ಬೇಕು</span></div></div>
+  <p>ಟಿಪ್ಪಣಿ ಭೇದಜ್ಞಾನವನ್ನು ಭ್ರಮೆ ಎಂದು ಹೇಳುವವರಿಗೆ, ಆ ಜ್ಞಾನವನ್ನು ಖಂಡಿಸುವ ಕಾರಣವನ್ನು ತೋರಿಸುವ ಹೊಣೆ ನೀಡುತ್ತದೆ. ನೇರ ಅನುಭವವನ್ನು ಕೇವಲ ಒಂದು ಹೇಳಿಕೆಯಿಂದ ತಳ್ಳಿಹಾಕಲಾಗುವುದಿಲ್ಲ.</p>
+  <div class="note"><b>ಉದಾಹರಣೆ ಮೂಲಪಾಠಕ್ಕೆ ಹೊಂದಿದೆ:</b> ಘಟ–ಪಟ (ಮಡಕೆ–ಬಟ್ಟೆ) ಭೇದದ ಅನುಭವ.</div>
+  <div class="footer"><span>ತಾಂತ್ರಿಕ ಪದ: ಬಾಧಕ = ಒಂದು ಜ್ಞಾನವನ್ನು ಖಂಡಿಸುವ ಪ್ರಮಾಣ</span><span>DB ಟಿಪ್ಪಣಿ id 63</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ವಿಭಾಗದ ಪ್ರಯೋಜನ · ಟೀಕೆ ೧೦ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">10 / 18</span></div>
+  <h2>ಇಷ್ಟೆಲ್ಲ ವಿಭಾಗಗಳ ನಡುವೆ ಇದನ್ನೇ ಏಕೆ ಆಯ್ಕೆ ಮಾಡಬೇಕು?</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> परतन्त्रप्रमेयं स्वतन्त्रप्रमेयायत्ततया विदितं हि निःश्रेयसाय भवति ।</div>
+  <div class="compare"><div><strong>ಬೇರೆ ಸಾಧ್ಯ ವಿಭಾಗಗಳು</strong><p>ಭಾವ / ಅಭಾವ<br>ಚೇತನ / ಅಚೇತನ<br>ನಿತ್ಯ / ಅನಿತ್ಯ</p></div><div><strong>ಈ ವಿಭಾಗದ ವಿಶೇಷತೆ</strong><p>ಯಾವುದು ಅಂತಿಮವಾಗಿ ಸ್ವತಂತ್ರ, ಯಾವುದು ಪರತಂತ್ರ ಎಂದು ತಿಳಿದು ಅವಲಂಬನೆಯ ಸಂಬಂಧವನ್ನು ಗ್ರಹಿಸುವುದು.</p></div></div>
+  <div class="flow"><div class="node">ಯಾವುದು ಯಾವುದನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ?</div><div class="arrow">→</div><div class="node focus">ಅವಲಂಬನೆಯ ಸ್ವರೂಪ ತಿಳಿಯುವುದು</div><div class="arrow">→</div><div class="node">ಮೋಕ್ಷಜ್ಞಾನಕ್ಕೆ ಸಂಬಂಧ</div></div>
+  <div class="footer"><span>ಮುಖ್ಯ ಕಾರಣ: ಈ ವಿಭಾಗದ ಮೋಕ್ಷೋಪಯೋಗಿತೆ</span><span>DB ಟಿಪ್ಪಣಿ id 68</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಮೂಲ ವಿಭಾಗದ ಅರ್ಥ · ಟೀಕೆ ೭ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">11 / 18</span></div>
+  <h2>ಸ್ವತಂತ್ರ ಮತ್ತು ಅಸ್ವತಂತ್ರ ಎಂದರೇನು?</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> स्वरूपप्रमितिप्रवृत्तिलक्षणसत्तात्रैविध्ये परानपेक्षं स्वतन्त्रं । परापेक्षमस्वतन्त्रम् ।</div>
+  <div class="compare"><div><strong>ಸ್ವತಂತ್ರ</strong><p>ಸ್ವರೂಪ, ತಿಳಿಯುವಿಕೆ ಅಥವಾ ಕಾರ್ಯದಲ್ಲಿ ಮತ್ತೊಂದನ್ನು ಅಂತಿಮವಾಗಿ ಅವಲಂಬಿಸದಿರುವುದು.</p></div><div><strong>ಅಸ್ವತಂತ್ರ / ಪರತಂತ್ರ</strong><p>ಸ್ವರೂಪ, ತಿಳಿಯುವಿಕೆ ಅಥವಾ ಕಾರ್ಯದಲ್ಲಿ ಮತ್ತೊಂದು ತತ್ತ್ವವನ್ನು ಅವಲಂಬಿಸಿರುವುದು.</p></div></div>
+  <div class="note"><b>ಕಲ್ಪನೆಗೆ ನೆರವಾಗುವ ಉಪಮೆ ಮಾತ್ರ:</b> ಒಂದು ವ್ಯವಸ್ಥೆಯ ಅಂತಿಮ ನಿಯಂತ್ರಕ ಮತ್ತು ಅದರ ನಿಯಮಗಳನ್ನು ಅನುಸರಿಸುವ ಘಟಕಗಳು ಸಮಾನ ಸ್ಥಾನದಲ್ಲಿಲ್ಲ. ಈ ಹೋಲಿಕೆ ತತ್ತ್ವಕ್ಕೆ ಪ್ರಮಾಣವಲ್ಲ; “ಅವಲಂಬನೆ” ಎಂಬ ಸಂಬಂಧವನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ.</div>
+  <div class="footer"><span>ಪರನಿರಪೇಕ್ಷತೆ ↔ ಪರಾಪೇಕ್ಷತೆ</span><span>DB ಟಿಪ್ಪಣಿ id 53</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ನಿರೂಪಣಾಕ್ರಮ · ಟೀಕೆ ೧೧ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">12 / 18</span></div>
+  <h2>ಸ್ವತಂತ್ರನನ್ನು ಮೊದಲು ಹೇಳುವುದೇಕೆ?</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> स्वतन्त्रतत्त्वस्य प्राधान्यात्तदेवादावुद्दिष्टम् ।</div>
+  <div class="flow"><div class="node focus">ಸ್ವತಂತ್ರ<br><span class="smalltext">ಮೂಲಾಧಾರ</span></div><div class="arrow">→</div><div class="node">ಅಸ್ವತಂತ್ರ<br><span class="smalltext">ಅವಲಂಬಿತ ತತ್ತ್ವಗಳು</span></div></div>
+  <p>ಇದು ಅಸ್ತಿತ್ವದಲ್ಲಿ “ಮೊದಲು” ಎಂಬ ಹೇಳಿಕೆಯಲ್ಲ; ಪಾಠದ ನಿರೂಪಣಾಕ್ರಮದ ಕುರಿತು ಪ್ರಶ್ನೆ. ಅವಲಂಬಿತವನ್ನು ವಿವರಿಸುವಾಗ ಅದರ ಆಧಾರವನ್ನು ಮೊದಲೇ ಸ್ಪಷ್ಟಪಡಿಸುವುದು ವಿಚಾರವನ್ನು ಸುಲಭಗೊಳಿಸುತ್ತದೆ.</p>
+  <div class="note"><b>ಸಂಪಾದಕೀಯ ಉದಾಹರಣೆ:</b> ನಿಯಮದ ಪರಿಣಾಮವನ್ನು ಕಲಿಸುವ ಮೊದಲು, ಅದನ್ನು ನಿರ್ಧರಿಸುವ ಮೂಲ ನಿಯಮವನ್ನು ತಿಳಿಸುವುದು ಸಹಾಯಕವಾಗಬಹುದು.</div>
+  <div class="footer"><span>ಟಿಪ್ಪಣಿಯ ಕೇಂದ್ರೀಕರಣ: ಪ್ರಾಧಾನ್ಯ ಮತ್ತು ಉದ್ದೇಶಕ್ರಮ</span><span>DB ಟಿಪ್ಪಣಿ id 73</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಸ್ವತಂತ್ರನ ಗುರುತು · ಟೀಕೆ ೧೨ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">13 / 18</span></div>
+  <h2>“ಸ್ವತಂತ್ರೋ ಭಗವಾನ್ ವಿಷ್ಣುಃ” — ನಿರ್ದಿಷ್ಟ ಉತ್ತರ</h2>
+  <div class="parent"><b>ಮೂಲ ಶ್ಲೋಕ</b> स्वतन्त्रो भगवान् विष्णुः</div>
+  <div class="steps">
+    <div class="step"><div><b>“ವಿಷ್ಣು”</b> ಸ್ವತಂತ್ರ ತತ್ತ್ವವನ್ನು ನಿರ್ದಿಷ್ಟಪಡಿಸುತ್ತದೆ.</div></div>
+    <div class="step"><div><b>“ಭಗವಾನ್”</b> ಸಮಗ್ರ ಐಶ್ವರ್ಯ ಮೊದಲಾದ ಗುಣಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ ಎಂದು ಟಿಪ್ಪಣಿ ವಿವರಿಸುತ್ತದೆ.</div></div>
+    <div class="step"><div>ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಅಂತಿಮ ಸ್ವತಂತ್ರ ತತ್ತ್ವಗಳಿರಬಹುದೆಂಬ ಆಕ್ಷೇಪಕ್ಕೆ ಉತ್ತರವಾಗಿ, ವಾಕ್ಯದಲ್ಲಿನ ಏಕತ್ವ ಮತ್ತು ಪದವ್ಯಾಪ್ತಿಯನ್ನು ಟಿಪ್ಪಣಿ ವಿಶ್ಲೇಷಿಸುತ್ತದೆ.</div></div>
+  </div>
+  <p>ಟಿಪ್ಪಣಿ ಪ್ರತಿಸ್ಪರ್ಧಿ ಮತಗಳಲ್ಲಿ ಶಿವ ಅಥವಾ ಪ್ರಧಾನವನ್ನು ಸ್ವತಂತ್ರವೆಂದು ಹೇಳುವ ಅಭಿಪ್ರಾಯವನ್ನೂ ಉಲ್ಲೇಖಿಸಿ, ತನ್ನ ನಿಲುವಿನ ವ್ಯತ್ಯಾಸವನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತದೆ.</p>
+  <div class="footer"><span>ತಾಂತ್ರಿಕ ಗಮನ: ಪದಾರ್ಥ ಮತ್ತು ವಾಕ್ಯವ್ಯಾಪ್ತಿ</span><span>DB ಟಿಪ್ಪಣಿ id 78</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ವಿಭಾಗದ ವ್ಯಾಪ್ತಿ · ಟೀಕೆ ೧೩ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">14 / 18</span></div>
+  <h2>“ಇತರೆ” ಎಂಬ ಪದದ ವ್ಯಾಪ್ತಿ ಎಲ್ಲಿಗೆ?</h2>
+  <div class="parent"><b>ಟೀಕೆಯ ವಾಕ್ಯ</b> स्वतन्त्रतत्त्वं भावोऽभावोऽन्यद्वा ।</div>
+  <div class="card gold"><h3>ಆಕ್ಷೇಪ</h3><p>ಭಾವ–ಅಭಾವ ವಿಭಾಗವು “ಅಸ್ವತಂತ್ರ”ಕ್ಕೆ ಮಾತ್ರ ಅನ್ವಯಿಸಿದರೆ, ಸ್ವತಂತ್ರನು ಭಾವವಲ್ಲವೇ? ವಾಕ್ಯದ ಮೇಲ್ಮೈ ಓದು ಇಂತಹ ಗೊಂದಲ ಹುಟ್ಟಿಸಬಹುದೇ?</p></div>
+  <div class="flow"><div class="node">ಪದದ ಮೇಲ್ಮೈ ಅರ್ಥ</div><div class="arrow">→</div><div class="node focus">ವಾಕ್ಯವ್ಯಾಪ್ತಿ ಪರಿಶೀಲನೆ</div><div class="arrow">→</div><div class="node">ವಿಭಾಗದ ಹಂತವನ್ನು ಸ್ಪಷ್ಟಪಡಿಸು</div></div>
+  <p>ಟಿಪ್ಪಣಿ, ಪದದ ನಿಯತಾರ್ಥ ಮತ್ತು ವಿಭಾಗದ ತಾರ್ಕಿಕ ಉದ್ದೇಶವನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ. ವ್ಯಾಕರಣದ ಒಂದು ಮೇಲ್ಮೈ ಓದನ್ನೇ ಹಿಡಿದು ಸಂಪೂರ್ಣ ತತ್ತ್ವವ್ಯವಸ್ಥೆಯನ್ನು ನಿರ್ಧರಿಸಬಾರದು.</p>
+  <div class="footer"><span>ಮುಂದಿನ ಪ್ರಶ್ನೆ: ಅಸ್ವತಂತ್ರದ ಒಳವಿಭಾಗ ಯಾವುದು?</span><span>DB ಟಿಪ್ಪಣಿ id 83</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಅಸ್ವತಂತ್ರದ ಒಳವಿಭಾಗ · ಟೀಕೆ ೧೪ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">15 / 18</span></div>
+  <h2>ಏಕೆ ಭಾವ ಮತ್ತು ಅಭಾವ?</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> अथ अस्वतन्त्रं चेतनत्वादिनैव विभज्यताम् ।</div>
+  <div class="compare"><div><strong>ಆಕ್ಷೇಪ</strong><p>ಅಸ್ವತಂತ್ರವನ್ನು ಚೇತನ/ಅಚೇತನ ಅಥವಾ ನಿತ್ಯ/ಅನಿತ್ಯವೆಂದು ವಿಭಾಗಿಸಬಹುದಲ್ಲವೇ?</p></div><div><strong>ಟಿಪ್ಪಣಿಯ ಚರ್ಚೆ</strong><p>ವಿಭಾಗಕ್ಕೆ ಯಾವ ನಿಯಾಮಕ? ಯಾವ ವಿಭಾಗ ಮುಖ್ಯ, ಮತ್ತು ಅದು ಶ್ಲೋಕದ ಉದ್ದೇಶಕ್ಕೆ ಹೇಗೆ ಹೊಂದಿಕೊಳ್ಳುತ್ತದೆ?</p></div></div>
+  <div class="flow"><div class="node focus">ಅಸ್ವತಂತ್ರ</div><div class="arrow">→</div><div class="node">ಭಾವ<br><span class="smalltext">ಇರುವಿಕೆ</span></div><div class="arrow">+</div><div class="node">ಅಭಾವ<br><span class="smalltext">ನಿರ್ದಿಷ್ಟ ಇಲ್ಲದಿರುವಿಕೆ</span></div></div>
+  <p>ಟಿಪ್ಪಣಿ ಪ್ರಾಧಾನ್ಯ ಮತ್ತು ವಾದಿಗಳ ನಡುವೆ ಇರುವ ನಿಜವಾದ ಭಿನ್ನಾಭಿಪ್ರಾಯವನ್ನು ಗಮನಿಸುತ್ತದೆ; ಅಭಾವದ ಸ್ವರೂಪದ ಬಗ್ಗೆ ಚರ್ಚೆ ಇರುವುದರಿಂದ ಅದನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ವಿವರಿಸುವ ಅಗತ್ಯವೂ ಇದೆ.</p>
+  <div class="footer"><span>ಮುಂದಿನ ಸ್ಲೈಡ್: “ಇಲ್ಲ” ಎಂಬ ಜ್ಞಾನವನ್ನು ವಿಶ್ಲೇಷಿಸೋಣ</span><span>DB ಟಿಪ್ಪಣಿ id 88</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಅಭಾವದ ವಿಚಾರ · ಟೀಕೆ ೧೫ / ಟಿಪ್ಪಣಿ ೫</span><span class="num">16 / 18</span></div>
+  <h2>“ನೆಲದ ಮೇಲೆ ಮಡಕೆ ಇಲ್ಲ” — ಏನು ತಿಳಿಯುತ್ತದೆ?</h2>
+  <div class="parent"><b>ಟೀಕೆಯ ಆರಂಭ</b> अभाव एव नास्तीति केचित् । तदसत्, नास्तीति प्रतीतेर्दुरपह्नवत्वात् ।</div>
+  <div class="quote small">भूतले घटो नास्ति — ನೆಲದ ಮೇಲೆ ಮಡಕೆ ಇಲ್ಲ</div>
+  <div class="flow"><div class="node">ಅಧಿಕರಣ<br><span class="smalltext">ನೆಲ — ಎಲ್ಲಿ?</span></div><div class="arrow">+</div><div class="node">ಪ್ರತಿಯೋಗಿ<br><span class="smalltext">ಮಡಕೆ — ಯಾವುದು ಇಲ್ಲ?</span></div><div class="arrow">→</div><div class="node focus">ಅಭಾವಜ್ಞಾನ<br><span class="smalltext">ಅಲ್ಲಿ ಮಡಕೆ ಇಲ್ಲವೆಂಬ ಅರಿವು</span></div></div>
+  <div class="columns">
+    <article class="card gold"><h3>ಒಂದು ವಿವರಣೆ</h3><p>ನಾವು ನೆಲವನ್ನು ಮಾತ್ರ ತಿಳಿಯುತ್ತೇವೆ.</p><p>ಟಿಪ್ಪಣಿ ಕೇಳುತ್ತದೆ: ಈ ವಿವರಣೆ ಇತರ ಸಂದರ್ಭಗಳಲ್ಲೂ ಸರಿಹೊಂದುತ್ತದೆಯೇ?</p></article>
+    <article class="card teal"><h3>ಇನ್ನೊಂದು ಕಷ್ಟ</h3><p>ಅಭಾವವನ್ನು ಮತ್ತೊಂದು “ವಸ್ತು” ಎಂದರೆ, ಅದು ಸ್ಥಳದೊಡನೆ ಹೇಗೆ ಸಂಬಂಧಿಸಿದೆ ಎಂದು ವಿವರಿಸಬೇಕು; ಅದರಿಂದ ವೃತ್ತ ಅಥವಾ ಅನಂತ ಅವಲಂಬನೆಯ ದೋಷ ಬರಬಹುದೇ?</p></article>
+  </div>
+  <div class="footer"><span>ಅಧಿಕರಣ = ಆಧಾರಸ್ಥಳ · ಪ್ರತಿಯೋಗಿ = ಇಲ್ಲವೆಂದು ಹೇಳುವ ವಸ್ತು</span><span>DB ಟಿಪ್ಪಣಿ id 93</span></div>
+</section>
+
+<section class="slide end">
+  <div class="top"><span class="brand"><i class="mark"></i> ಸಂಗ್ರಹ</span><span class="num">17 / 18</span></div>
+  <h2>ಒಂದು ಶ್ಲೋಕದ ವಾದಪ್ರಯಾಣ</h2>
+  <div class="steps">
+    <div class="step"><div><b>ಉದ್ದೇಶ:</b> ಲೋಕದ ವಿಭಿನ್ನತೆ ಮತ್ತು ಅದರ ಪರಮಾತ್ಮನೊಂದಿಗಿನ ಸಂಬಂಧವನ್ನು ತಿಳಿಯುವುದು.</div></div>
+    <div class="step"><div><b>ಪರೀಕ್ಷೆ:</b> ಕಾಣಿಸಿಕೊಂಡದ್ದೆಲ್ಲ ತತ್ತ್ವವಲ್ಲ; ಭ್ರಮೆ, ಕಾಲ ಮತ್ತು ಖಂಡಕ ಪ್ರಮಾಣವನ್ನು ಪರಿಶೀಲಿಸಬೇಕು.</div></div>
+    <div class="step"><div><b>ಮೂಲ ವಿಭಾಗ:</b> ಸ್ವತಂತ್ರ ಮತ್ತು ಅಸ್ವತಂತ್ರ—ತತ್ತ್ವದ ಅವಲಂಬನೆಯನ್ನು ತೋರಿಸುತ್ತದೆ.</div></div>
+    <div class="step"><div><b>ಒಳವಿಭಾಗ:</b> ಅಸ್ವತಂತ್ರದಲ್ಲಿ ಭಾವ ಮತ್ತು ಅಭಾವ; “ಇಲ್ಲ” ಎಂಬ ಜ್ಞಾನವೂ ತಾರ್ಕಿಕ ವಿಶ್ಲೇಷಣೆಗೆ ಒಳಪಡುತ್ತದೆ.</div></div>
+  </div>
+  <p><b>ಪದಕೋಶ:</b> ಪ್ರಮಾಣ — ಜ್ಞಾನಸಾಧನ · ಪ್ರಮಿತಿ — ಯಥಾರ್ಥಜ್ಞಾನ · ಆರೋಪ — ತಪ್ಪಾಗಿ ಮತ್ತೊಂದನ್ನು ಕಲ್ಪಿಸುವುದು · ಅಧಿಷ್ಠಾನ — ಆಧಾರ · ಅತಿವ್ಯಾಪ್ತಿ — ಲಕ್ಷಣ ಅನರ್ಹಕ್ಕೂ ಅನ್ವಯಿಸುವುದು · ಬಾಧಕ — ಖಂಡಿಸುವ ಪ್ರಮಾಣ.</p>
+  <div class="footer"><span>ಇದು ಪಾಠವನ್ನು ಓದಲು ನೆರವಾಗುವ ಸಾರಾಂಶ; ಮೂಲ ಟೀಕೆಗೆ ಪರ್ಯಾಯವಲ್ಲ.</span><span>ಮುಂದೆ: ಪರಿಶಿಷ್ಟ · ಮಂಗಳಾಚರಣೆ</span></div>
+</section>
+
+<section class="slide">
+  <div class="top"><span class="brand"><i class="mark"></i> ಪರಿಶಿಷ್ಟ · ಟೀಕೆ ೧ / ಟಿಪ್ಪಣಿ ೧೫</span><span class="num">18 / 18</span></div>
+  <h2>ಮಂಗಳಾಚರಣೆ: ಮುಖ್ಯ ವಾದಕ್ಕೆ ಹಿನ್ನೆಲೆ</h2>
+  <div class="parent"><b>ಜಯತೀರ್ಥರ ಟೀಕೆ</b> ननु प्रकरणादौ मङ्गलं किमपि कस्मान्नानुष्ठितम्?</div>
+  <div class="three">
+    <article class="card teal"><h3>ಮಾನಸಿಕ</h3><p>ಮನಸ್ಸಿನಲ್ಲಿನ ಸ್ಮರಣೆ ಅಥವಾ ಸ್ತುತಿ.</p></article>
+    <article class="card gold"><h3>ಕರ್ಮರೂಪ</h3><p>ಆಚರಣೆಯ ರೂಪದ ಮಂಗಳ.</p></article>
+    <article class="card teal"><h3>ಶಬ್ದರೂಪ</h3><p>ಉಚ್ಚರಿತ ಅಥವಾ ಬರಹದ ಸ್ತುತಿ.</p></article>
+  </div>
+  <p>ಕಾಶೀ ತಮ್ಮನಾಚಾರ್ಯರ ಚರ್ಚೆಯ ಪ್ರಕಾರ, ಗ್ರಂಥದಲ್ಲಿ ವಾಚಿಕ ಸ್ತುತಿ ಕಾಣದಿರುವುದರಿಂದಲೇ ಮಂಗಳಾಚರಣೆ ಆಗಿಲ್ಲವೆಂದು ತೀರ್ಮಾನಿಸಲಾಗುವುದಿಲ್ಲ; ಅದು ಮಾನಸಿಕ ರೂಪದಲ್ಲಿರಬಹುದು.</p>
+  <div class="note">ಈ ಚರ್ಚೆ ಗ್ರಂಥಾರಂಭದ ಹಿನ್ನೆಲೆ. ಸ್ವತಂತ್ರ–ಅಸ್ವತಂತ್ರ ವಿಭಾಗದ ಮುಖ್ಯ ವಾದವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಇದು ಪೂರ್ವಸಿದ್ಧತೆ, ಅದರ ಮಧ್ಯದ ಹಂತವಲ್ಲ.</div>
+  <div class="footer"><span>ಈ ಕಾರಣಕ್ಕೆ ಮಂಗಳಾಚರಣೆಯನ್ನು ಮುಖ್ಯ ವಾದದ ಕೊನೆಯಲ್ಲಿ ಪರಿಶಿಷ್ಟವಾಗಿ ಇಟ್ಟಿದ್ದೇವೆ.</span><span>DB ಟಿಪ್ಪಣಿ ids 15, 29, 30</span></div>
+</section>
+</main>
+<nav class="controls" aria-label="ಸ್ಲೈಡ್ ನಿಯಂತ್ರಣಗಳು">
+  <button id="prev" aria-label="ಹಿಂದಿನ ಸ್ಲೈಡ್">← ಹಿಂದೆ</button><span class="progress" id="progress">1 / 18</span><button id="next" aria-label="ಮುಂದಿನ ಸ್ಲೈಡ್">ಮುಂದೆ →</button>
+</nav>
+<script>
+const slides=[...document.querySelectorAll(".slide")], progress=document.getElementById("progress"), prev=document.getElementById("prev"), next=document.getElementById("next");let current=0;
+function show(i){current=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,n)=>s.classList.toggle("active",n===current));progress.textContent=`${current+1} / ${slides.length}`;prev.disabled=current===0;next.disabled=current===slides.length-1}
+prev.addEventListener("click",()=>show(current-1));next.addEventListener("click",()=>show(current+1));
+const stageDetails={
+  "uddeśa":["ಉದ್ದೇಶ · ಯಾವ ವಿಷಯವನ್ನು ತಿಳಿಯಬೇಕು?","ಮೊದಲು ವಿಚಾರದ ವಿಷಯವನ್ನು ಹೆಸರಿಸುತ್ತೇವೆ. ಈ ಶ್ಲೋಕದಲ್ಲಿ ವಿಚಾರವಾಗುವ ಸಾಮಾನ್ಯ ವಿಷಯ “ತತ್ತ್ವ”; ಉದ್ದೇಶದ ಹಂತದಲ್ಲಿ ಅದರ ಪೂರ್ಣ ಲಕ್ಷಣವನ್ನು ಇನ್ನೂ ಸಾಬೀತುಪಡಿಸುವುದಿಲ್ಲ."],
+  "lakṣaṇa":["ಲಕ್ಷಣ · ಯಾವುದು ತತ್ತ್ವ?","ಪ್ರಮಿತಿ ಎಂದರೆ ಪ್ರಮಾಣದಿಂದ ಬರುವ ಯಥಾರ್ಥಜ್ಞಾನ. “ತತ್ತ್ವವು ಆರೋಪವಲ್ಲದ್ದು; ಪ್ರಮಿತಿಯ ವಿಷಯ” ಎಂಬ ಲಕ್ಷಣವು ಭ್ರಮೆಯಲ್ಲಿ ಕಂಡದ್ದನ್ನೂ ನಿಜವೆಂದು ಒಪ್ಪಿಕೊಳ್ಳಬಾರದೆಂದು ಸೂಚಿಸುತ್ತದೆ. ಮುಂದಿನ ಉದಾಹರಣೆಗಳು ಈ ಲಕ್ಷಣವನ್ನು ಪರೀಕ್ಷಿಸುತ್ತವೆ."],
+  "vibhāga":["ವಿಭಾಗ · ತತ್ತ್ವದ ಬಗೆಗಳು ಯಾವುವು?","ಮೂಲ ಶ್ಲೋಕ ತತ್ತ್ವವನ್ನು ಸ್ವತಂತ್ರ ಮತ್ತು ಅಸ್ವತಂತ್ರ ಎಂದು ವಿಭಜಿಸುತ್ತದೆ. ಅಸ್ವತಂತ್ರವನ್ನು ಭಾವ ಮತ್ತು ಅಭಾವ ಎಂದು ಹೇಳುತ್ತದೆ. ಈ ಹಂತದಲ್ಲಿ ಸಾಮಾನ್ಯ ವಿಷಯವನ್ನು ಅದರ ಬಗೆಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗುತ್ತದೆ."],
+  "parīkṣā":["ಪರೀಕ್ಷೆ · ಲಕ್ಷಣ ಮತ್ತು ವಿಭಾಗವು ಆಕ್ಷೇಪ ತಡೆದುಕೊಳ್ಳುತ್ತವೆಯೇ?","ಶಂಖ–ಬೆಳ್ಳಿ ಭ್ರಮೆ, ಕಾಲಭೇದ, ಮತ್ತು “ಎಲ್ಲ ಭೇದವೂ ಭ್ರಮೆ” ಎಂಬ ವಾದಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ, ಲಕ್ಷಣ ಅತಿವ್ಯಾಪ್ತಿಯಾಗುತ್ತದೆಯೇ ಹಾಗೂ ವಿಭಾಗ ತಾರ್ಕಿಕವಾಗಿ ತಾಳುತ್ತದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುತ್ತೇವೆ."]
+};
+const stageChoices=[...document.querySelectorAll(".stage-choice")], stageDetail=document.getElementById("stage-detail");
+stageChoices.forEach(button=>button.addEventListener("click",()=>{
+  stageChoices.forEach(choice=>choice.setAttribute("aria-pressed",String(choice===button)));
+  const [heading,description]=stageDetails[button.dataset.stage];
+  const title=document.createElement("h3"), body=document.createElement("p");
+  title.textContent=heading;body.textContent=description;stageDetail.replaceChildren(title,body);
+}));
+const readingDetails=[
+  ["ಮೂಲ ಶ್ಲೋಕ · ವಿಷಯವನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ","ಶ್ಲೋಕವು ತತ್ತ್ವವನ್ನು ಸ್ವತಂತ್ರ ಮತ್ತು ಅಸ್ವತಂತ್ರ ಎಂದು ವಿಭಾಗಿಸುವ ಮೂಲ ಹೇಳಿಕೆಯನ್ನು ನೀಡುತ್ತದೆ."],
+  ["ಜಯತೀರ್ಥರ ಟೀಕೆ · ಶ್ಲೋಕವನ್ನು ವಿವರಿಸುತ್ತದೆ","ಟೀಕೆ ಶ್ಲೋಕದ ಪದಗಳು ಮತ್ತು ವಾಕ್ಯಾರ್ಥವನ್ನು ಬಿಡಿಸಿ, ಈ ವಿಭಾಗದ ಅರ್ಥವನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತದೆ."],
+  ["ಕಾಶೀ ತಮ್ಮನಾಚಾರ್ಯರ ಟಿಪ್ಪಣಿ · ಸೂಕ್ಷ್ಮವಾಗಿ ಪರಿಶೀಲಿಸುತ್ತದೆ","ಟಿಪ್ಪಣಿ ಟೀಕೆಯ ವಿಷಯವನ್ನು ಇನ್ನಷ್ಟು ವಿಶ್ಲೇಷಿಸಿ, ಆಕ್ಷೇಪಗಳು ಮತ್ತು ಅವುಗಳ ಉತ್ತರಗಳನ್ನು ಗಮನಕ್ಕೆ ತರುತ್ತದೆ."]
+];
+const readingPath=document.getElementById("reading-path"), readingDetail=document.getElementById("reading-detail");
+const readingChoices=[...readingPath.querySelectorAll(".node")];
+readingChoices.forEach((choice,index)=>{
+  choice.classList.add("deck-choice");
+  choice.setAttribute("role","button");
+  choice.setAttribute("tabindex","0");
+  choice.setAttribute("aria-pressed",String(index===0));
+  choice.addEventListener("click",()=>{
+    readingChoices.forEach(option=>option.setAttribute("aria-pressed",String(option===choice)));
+    const [heading,description]=readingDetails[index];
+    const title=document.createElement("h3"), body=document.createElement("p");
+    title.textContent=heading;body.textContent=description;readingDetail.replaceChildren(title,body);
+  });
+  choice.addEventListener("keydown",event=>{
+    if(event.key==="Enter"||event.key===" "){event.preventDefault();choice.click();}
+    if(event.key==="ArrowRight"||event.key==="ArrowDown"){event.preventDefault();event.stopPropagation();readingChoices[(index+1)%readingChoices.length].focus();}
+    if(event.key==="ArrowLeft"||event.key==="ArrowUp"){event.preventDefault();event.stopPropagation();readingChoices[(index-1+readingChoices.length)%readingChoices.length].focus();}
+  });
+});
+const optionGroups=[...document.querySelectorAll(".compare,.three,.tree,.columns")];
+optionGroups.forEach(group=>{
+  const choices=[...group.querySelectorAll(":scope > div,:scope > article.card")].filter(choice=>!choice.classList.contains("tree-root"));
+  if(choices.length<2)return;
+  group.setAttribute("role","group");
+  if(!group.hasAttribute("aria-label"))group.setAttribute("aria-label","ವಿವರವನ್ನು ಆರಿಸಿ");
+  choices.forEach((choice,index)=>{
+    choice.classList.add("deck-choice");
+    choice.setAttribute("role","button");
+    choice.setAttribute("tabindex","0");
+    choice.setAttribute("aria-pressed","false");
+    choice.addEventListener("click",()=>{
+      choices.forEach(option=>option.setAttribute("aria-pressed",String(option===choice)));
+    });
+    choice.addEventListener("keydown",event=>{
+      if(event.key==="Enter"||event.key===" "){
+        event.preventDefault();
+        choice.click();
+      }
+      if(event.key==="ArrowRight"||event.key==="ArrowDown"){
+        event.preventDefault();event.stopPropagation();choices[(index+1)%choices.length].focus();
+      }
+      if(event.key==="ArrowLeft"||event.key==="ArrowUp"){
+        event.preventDefault();event.stopPropagation();choices[(index-1+choices.length)%choices.length].focus();
+      }
+    });
+  });
+});
+document.addEventListener("keydown",e=>{if(e.key===" "&&e.target.closest("button,[role='button']"))return;if(["ArrowRight","PageDown"," "].includes(e.key)){e.preventDefault();show(current+1)}else if(["ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();show(current-1)}else if(e.key==="Home")show(0);else if(e.key==="End")show(slides.length-1)});
+show(0);
+</script>
+</body>
+</html>

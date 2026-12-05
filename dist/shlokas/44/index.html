@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #12</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/2/shlokas/">Tattvasankhyana</a></li>
+    <li class="breadcrumb-item active">Shloka #12</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #12</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Tattvasankhyana
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Madhwacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">सृष्टिः स्थितिः संहृतिश्च नियमोऽज्ञानबोधने ।
+Kannada Script Equivalent:
+ಸೃಷ್ಟಿಃ ಸ್ಥಿತಿಃ ಸಂಹೃತಿಶ್ಚ ನಿಯಮೋಽಜ್ಞಾನಬೋಧನೇ |</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Sṛṣṭiḥ sthitiḥ saṃhṛtiśca niyamo&#39;jñānabodhane |</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಸ್ವತಂತ್ರ ತತ್ತ್ವನಾದ ಪರಮಾತ್ಮನ ಎಂಟು ವ್ಯಾಪಾರಗಳೆಂದರೆ (ಅಷ್ಟಕರ್ತೃತ್ವ): ಸೃಷ್ಟಿ, ಸ್ಥಿತಿ (ರಕ್ಷಣೆ), ಸಂಹಾರ, ನಿಯಮನ (ನಿಯಂತ್ರಣ), ಅಜ್ಞಾನವನ್ನು ಉಂಟುಮಾಡುವುದು ಮತ್ತು ಜ್ಞಾನವನ್ನು ಕರುಣಿಸುವುದು.&#34; (ಉಳಿದ ಎರಡು ವ್ಯಾಪಾರಗಳಾದ ಬಂಧ ಮತ್ತು ಮೋಕ್ಷಗಳು ಮುಂದಿನ ಸಾಲಿನಲ್ಲಿ ಬರುತ್ತವೆ).</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Sṛṣṭiḥ</strong>
+            <span class="text-muted"> (सृष्टिः / ಸೃಷ್ಟಿಃ)</span>
+            — Creation / ಸೃಷ್ಟಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sthitiḥ</strong>
+            <span class="text-muted"> (स्थितिः / ಸ್ಥಿತಿಃ)</span>
+            — Maintenance / Sustenance / ಸ್ಥಿತಿ (ರಕ್ಷಣೆ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Saṃhṛtiśca</strong>
+            <span class="text-muted"> (संहृतिश्च = संहृतिः + च / ಸಂಹೃತಿಶ್ಚ)</span>
+            — and Destruction / ಮತ್ತು ಸಂಹಾರ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Niyamo</strong>
+            <span class="text-muted"> (नियमो = नियमः / ನಿಯಮೋ)</span>
+            — Regulation / Control / ನಿಯಮನ (ನಿಯಂತ್ರಣ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>&#39;jñāna</strong>
+            <span class="text-muted"> (अज्ञान / ಅಜ್ಞಾನ)</span>
+            — (bestowing) Ignorance / Obscuration / ಅಜ್ಞಾನವನ್ನು ಉಂಟುಮಾಡುವುದು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Bodhane</strong>
+            <span class="text-muted"> (बोधने / ಬೋಧನೇ)</span>
+            — (bestowing) Knowledge / Enlightenment / ಜ್ಞಾನವನ್ನು ಕರುಣಿಸುವುದು
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"This specific line begins the formal enumeration of the Ashtakartrutva (ಅಷ್ಟಕರ್ತೃತ್ವ)—the eight-fold cosmic dispensations of the Independent Reality, Supreme Lord Vishnu. It lists the first six of these eight functions: &#34;Creation, Sustenance, Destruction, Regulation (Control), obscuring with Ignorance, and bestowing Knowledge.&#34; The final two functions, Bondage (Bandha) and Liberation (Moksha), naturally follow in the subsequent line of the treatise."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            svatantra · स्वतन्त्र
+             · ಸ್ವತಂತ್ರ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Independent. In this verse, Bhagavan Vishnu alone is named as svatantra.</p>
+            <p class="mb-2" lang="kn">ಸ್ವತಂತ್ರ. ಈ ಶ್ಲೋಕದಲ್ಲಿ ಭಗವಾನ್ ವಿಷ್ಣುವನ್ನೇ ಸ್ವತಂತ್ರನೆಂದು ಹೇಳಲಾಗಿದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The verse states: स्वतन्त्रो भगवान् विष्णुः — Bhagavan Vishnu is independent.</p>
+              <p class="small text-muted mb-2">A direct example from the source verse.</p>
+            
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> स्वतन्त्रः (svatantraḥ) is masculine nominative singular, agreeing with भगवान् विष्णुः (bhagavān viṣṇuḥ). Before भगवान्, visarga sandhi gives स्वतन्त्रो भगवान् (svatantro bhagavān).
+                <span class="text-muted">The verse&#39;s written form shows the sandhi result.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Tattvasankhyana, Shloka 1
+                    
+                     — Second pāda; GranthaDB Shloka id 33
+                    <span class="text-muted">(Primary text in the app.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; description of svatantra as independent reality
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            mokṣa · मोक्ष
+             · ಮೋಕ್ಷ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Liberation, the release from saṃsāra and attainment of the spiritual goal. In Dvaita, the liberated self remains distinct from and dependent on Viṣṇu.</p>
+            <p class="mb-2" lang="kn">ಸಂಸಾರದಿಂದ ಮುಕ್ತಿ ಹೊಂದಿ ಪರಮ ಗುರಿಯನ್ನು ಪಡೆಯುವುದು ಮೋಕ್ಷ. ದ್ವೈತದಲ್ಲಿ ಮುಕ್ತ ಜೀವವು ವಿಷ್ಣುವಿನಿಂದ ಭಿನ್ನವಾಗಿಯೇ ಮತ್ತು ಅವನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿಯೇ ಇರುತ್ತದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The opening teeka says a seeker of liberation must understand the Supreme Lord and the world&#39;s relation to Him.</p>
+              <p class="small text-muted mb-2">Paraphrase of Tattvasankhyana 1, Teeka 2.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Do not interpret liberation as identity with Viṣṇu in a Dvaita passage; check how the author describes the liberated self&#39;s relation to the Lord.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> मोक्ष (mokṣa) is a masculine noun. मोक्षार्थिन् (mokṣārthin) means one seeking liberation.
+                <span class="text-muted">The compound form is built from mokṣa and arthin (&#39;seeking/desiring&#39;).</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Jayateertharu, Teeka
+                    
+                     — Tattvasankhyana 1, Teeka 2; related Sri Kashi Timmanacharya, Teeka 1, Tippani 8 (GranthaDB Tippani id 8)
+                    <span class="text-muted">(Opening argument addresses the mumukṣu and knowledge for liberation.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; liberation and the soul&#39;s dependence on Viṣṇu
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

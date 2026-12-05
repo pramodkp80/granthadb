@@ -1,0 +1,63 @@
+{% if terms %}
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      {% for term in terms %}
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            {{ term.term }}{% if term.script %} · {{ term.script }}{% endif %}
+            {% if term.kannada %} · {{ term.kannada }}{% endif %}
+          </summary>
+          <div class="pt-2">
+            {% if term.definition.en %}<p class="mb-1">{{ term.definition.en }}</p>{% endif %}
+            {% if term.definition.kn %}<p class="mb-2" lang="kn">{{ term.definition.kn }}</p>{% endif %}
+            {% if term.example %}
+              <p class="mb-1"><strong>Example:</strong> {{ term.example.text }}</p>
+              {% if term.example.explanation %}<p class="small text-muted mb-2">{{ term.example.explanation }}</p>{% endif %}
+            {% endif %}
+            {% if term.reading_note %}
+              <p class="small mb-2"><strong>Reading note:</strong> {{ term.reading_note }}</p>
+            {% endif %}
+            {% if term.subtypes %}
+              <div class="small mb-2">
+                <strong>Related divisions:</strong>
+                <ul class="mb-0">
+                  {% for subtype in term.subtypes %}
+                    <li>
+                      <em>{{ subtype.term }}</em>{% if subtype.script %} ({{ subtype.script }}){% endif %}: {{ subtype.meaning }}
+                      {% if subtype.meaning_kn %}<div lang="kn">{{ subtype.meaning_kn }}</div>{% endif %}
+                    </li>
+                  {% endfor %}
+                </ul>
+              </div>
+            {% endif %}
+            {% if term.grammar %}
+              <div class="small mb-2">
+                <strong>Grammar:</strong> {{ term.grammar.sanskrit }}
+                {% if term.grammar.explanation %}<span class="text-muted">{{ term.grammar.explanation }}</span>{% endif %}
+              </div>
+            {% endif %}
+            {% if term.sources %}
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                {% for source in term.sources %}
+                  <div>
+                    {% if source.url and source.url.startswith('http') %}
+                      <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
+                    {% else %}
+                      {{ source.title }}
+                    {% endif %}
+                    {% if source.locator %} — {{ source.locator }}{% endif %}
+                    {% if source.note %}<span class="text-muted">({{ source.note }})</span>{% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        </details>
+      {% endfor %}
+    </div>
+  </aside>
+{% endif %}

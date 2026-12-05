@@ -1,0 +1,31 @@
+{
+  "authors": [
+    {
+      "abbr": "Sa.Ti",
+      "canonical": "Sri Satyadharma Teertharu",
+      "role": "tippani",
+      "book": "*",
+      "source": "user stated 2026-10-20: 'Sa.Ti' = Sathyadharma Teerthara tippani; canonical spelling copied from existing DB tippani authors"
+    }
+  ],
+  "notes": [
+    {
+      "text": "Author abbreviations in the PDF (e.g. 'Sa.Ti') mark the author of the following tippani/teeka. Never assume an unlisted abbreviation; ask.",
+      "book": "*",
+      "category": "layout",
+      "source": "user, 2026-10-20"
+    },
+    {
+      "text": "When a presentation or deck displays selectable-looking options, make every such group work and test every interactive group across all slides before delivery; do not validate only the first example.",
+      "book": "*",
+      "category": "layout",
+      "source": "user request, 2026-10-20"
+    },
+    {
+      "text": "For every incremental shloka, teeka, or tippani update, actively identify key Dvaita technical terms, grammar points, and difficult concepts; verify them against cited Dvaita sources, record glossary candidates/references, and make relevant explanations and examples available while reading.",
+      "book": "*",
+      "category": "other",
+      "source": "user, 2026-10-20"
+    }
+  ]
+}

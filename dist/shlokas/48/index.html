@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #03</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/3/shlokas/">Upadi Kandana</a></li>
+    <li class="breadcrumb-item active">Shloka #03</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #03</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Upadi Kandana
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Madhwacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">अज्ञानतो वा द्वैतस्य सत्यता स्वतः एव चेत् ।
+अनवस्थितिरज्ञानहेतौ वाऽन्योन्यसिद्धिता ॥ ०३ ॥</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">ajñānato vā dvaitasya satyatā svata eva cet |
+anavasthitirajñānahetau vā&#39;nyonyasiddhitā || 03 ||</div>
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Transliteration</p>
+      <div class="shloka-text mb-3">ಅಜ್ಞಾನತೋ ವಾ ದ್ವೈತಸ್ಯ ಸತ್ಯತಾ ಸ್ವತ ಏವ ಚೇತ್ |
+ಅನವಸ್ಥಿತಿರಾಜ್ಞಾನಹೇತೌ ವಾಽನ್ಯೋನ್ಯಸಿದ್ಧಿತಾ || ೦೩ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">ದ್ವೈತವು (ಜೀವ-ಬ್ರಹ್ಮ ಭೇದ ಅಥವಾ ಉಪಾಧಿಯು) ಸ್ವಭಾವತಃ ಸತ್ಯವೋ ಅಥವಾ ಅಜ್ಞಾನದಿಂದ ಉಂಟಾದುದೋ? ೧. ಒಂದು ವೇಳೆ ದ್ವೈತವು &#39;ಸ್ವತಃ ಸತ್ಯ&#39; ಎಂದಾದರೆ (ಸ್ವತಃ ಏವ ಸತ್ಯತಾ), ಸತ್ಯವಾದ ದ್ವೈತವನ್ನು ಒಪ್ಪಿಕೊಂಡಂತಾಗಿ ಅದ್ವೈತ ಸಿದ್ಧಾಂತವು ಸಂಪೂರ್ಣವಾಗಿ ಭಂಗವಾಗುತ್ತದೆ. ೨. ಒಂದು ವೇಳೆ ದ್ವೈತವು &#39;ಅಜ್ಞಾನದಿಂದ&#39; ಉಂಟಾಗಿದೆ ಎಂದಾದರೆ (ಅಜ್ಞಾನತಃ), ಆ ಅಜ್ಞಾನಕ್ಕೆ ಕಾರಣವೇನು? * ಅಜ್ಞಾನಕ್ಕೆ ಮತ್ತೊಂದು ಅಜ್ಞಾನವೇ ಕಾರಣವೆಂದರೆ &#39;ಅನವಸ್ಥಾ ದೋಷ&#39; (ಅನವಸ್ಥಿತಿಃ) ಉಂಟಾಗುತ್ತದೆ. * ಅಜ್ಞಾನಕ್ಕೆ ದ್ವೈತವೇ ಕಾರಣ, ದ್ವೈತಕ್ಕೆ ಆ ಅಜ್ಞಾನವೇ ಕಾರಣವೆಂದರೆ &#39;ಅನ್ಯೋನ್ಯಾಶ್ರಯ ದೋಷ&#39; (ಅನ್ಯೋನ್ಯಸಿದ್ಧಿತಾ) ಉಂಟಾಗುತ್ತದೆ.</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>अज्ञानतः</strong>
+            <span class="text-muted"> (ajñānataḥ)</span>
+            — Due to ignorance / Avidya.
+          </span>
+        
+          <span class="word-pill">
+            <strong>वा</strong>
+            <span class="text-muted"> (vā)</span>
+            — Or else / if it is argued.
+          </span>
+        
+          <span class="word-pill">
+            <strong>द्वैतस्य</strong>
+            <span class="text-muted"> (dvaitasya)</span>
+            — Of duality (or the limiting adjunct / Upādhi).
+          </span>
+        
+          <span class="word-pill">
+            <strong>सत्यता</strong>
+            <span class="text-muted"> (satyatā)</span>
+            — Real existence / truth.
+          </span>
+        
+          <span class="word-pill">
+            <strong>स्वतः एव</strong>
+            <span class="text-muted"> (svataḥ eva)</span>
+            — Naturally / intrinsically / inherently.
+          </span>
+        
+          <span class="word-pill">
+            <strong>चेत्</strong>
+            <span class="text-muted"> (cet)</span>
+            — If it is so assumed.
+          </span>
+        
+          <span class="word-pill">
+            <strong>अनवस्थितिः</strong>
+            <span class="text-muted"> (anavasthitiḥ)</span>
+            — Infinite regress (Anavasthā doṣa).
+          </span>
+        
+          <span class="word-pill">
+            <strong>अज्ञान-हेतौ</strong>
+            <span class="text-muted"> (ajñāna-hetau)</span>
+            — In the cause/origin of that ignorance.
+          </span>
+        
+          <span class="word-pill">
+            <strong>वा</strong>
+            <span class="text-muted"> (vā)</span>
+            — Or.
+          </span>
+        
+          <span class="word-pill">
+            <strong>अन्योन्य-सिद्धिता</strong>
+            <span class="text-muted"> (anyonyasiddhitā)</span>
+            — Mutual dependence / circularity (Anyonyāśraya doṣa).
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"Continuing his critique of Upādhi and Avidya, Sri Madhvacharya trapped the opponent in an inescapable logical dilemma regarding duality (Dvaita): 1. Intrinsically Real Duality: If duality/Upādhi is inherently real (svataḥ eva satyatā), then non-duality collapses because duality is proven real. 2. Duality Caused by Ignorance: If duality is unreal and caused by ignorance (ajñānataḥ), what causes that ignorance? * If a prior ignorance causes this ignorance, it leads to Infinite Regress (Anavasthā). * If ignorance causes duality, and duality simultaneously causes ignorance, it leads to Mutual Dependence (Anyonyāśraya)."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            anavasthā · अनवस्था
+             · ಅನವಸ್ಥಾ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">A regress with no justified stopping point. In the cited argument, repeatedly treating a defeater as itself requiring another defeater leads to an anavasthā-prasaṅga.</p>
+            <p class="mb-2" lang="kn">ನಿರ್ಧರಿತ ಅಂತಿಮ ಆಧಾರವಿಲ್ಲದೆ ಕಾರಣ ಅಥವಾ ಖಂಡನೆ ಹೀಗೆ ಮುಂದುವರಿಯುವ ಅನಂತ ಹಿಂಜರಿತ ಅನವಸ್ಥಾ. ಉಲ್ಲೇಖಿತ ವಾದದಲ್ಲಿ ಪ್ರತಿ ಬಾಧಕಕ್ಕೂ ಮತ್ತೊಂದು ಬಾಧಕ ಬೇಕೆಂದರೆ ಈ ದೋಷ ಬರುತ್ತದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> If every cognition that corrects an earlier one must itself be corrected by a further cognition, and so on without end, the proposed account faces an infinite regress.</p>
+              <p class="small text-muted mb-2">This paraphrases the argument in the Tippani; it is not a claim that every chain of reasoning is defective.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Ask what each step depends on and whether the text supplies a warranted terminus. A sequence alone is not yet an anavasthā defect.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> अनवस्था-प्रसङ्ग (anavasthā-prasaṅga) means &#39;the consequence/charge of regress without a stable stopping point&#39;.
+                <span class="text-muted">प्रसङ्ग marks the consequence that would follow if the opponent&#39;s position were accepted.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 8, Tippani 2; GranthaDB Tippani id 55
+                    <span class="text-muted">(Uses अनवस्था-प्रसङ्ग in the regress argument about successive defeaters.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            pañcabheda · पञ्चभेद
+             · ಪಂಚಭೇದ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">The fivefold distinction (pañcabheda) in Madhva&#39;s philosophy: distinctions between Viṣṇu and selves, Viṣṇu and matter, selves and matter, one self and another, and one material entity and another.</p>
+            <p class="mb-2" lang="kn">ಮಾಧ್ವ ದರ್ಶನದ ಪಂಚಭೇದ: ವಿಷ್ಣು-ಜೀವ, ವಿಷ್ಣು-ಜಡ, ಜೀವ-ಜಡ, ಒಂದು ಜೀವ ಮತ್ತೊಂದು ಜೀವ, ಮತ್ತು ಒಂದು ಜಡವಸ್ತು ಮತ್ತೊಂದು ಜಡವಸ್ತುವಿನ ನಡುವಿನ ಭೇದಗಳು.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> A pot and a cloth are distinct material entities; the distinction is one member of the fivefold framework.</p>
+              <p class="small text-muted mb-2">Illustrative example. The fivefold enumeration is from the cited academic overview.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> The five distinctions are not five temporary appearances in this account. Read them as the article&#39;s summary of Madhva&#39;s realist ontology, and consult the relevant primary commentary for a particular argument.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> पञ्च (pañca, &#39;five&#39;) + भेद (bheda, &#39;difference/distinction&#39;) forms the compound पञ्चभेद (pañcabheda).
+                <span class="text-muted">The first member states the number of distinctions.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; enumeration of the fivefold difference (pañcabheda)
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            jīva · जीव
+             · ಜೀವ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">An individual living self. In Madhva&#39;s Dvaita account, selves are distinct from Viṣṇu and remain dependent on Him.</p>
+            <p class="mb-2" lang="kn">ವೈಯಕ್ತಿಕ ಜೀವಾತ್ಮ. ಮಾಧ್ವ ದ್ವೈತದಲ್ಲಿ ಜೀವಗಳು ವಿಷ್ಣುವಿನಿಂದ ಭಿನ್ನವಾಗಿದ್ದು, ಅವನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿವೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The soul (jīva) is not identical with the independent Lord in the Dvaita account.</p>
+              <p class="small text-muted mb-2">A doctrinal summary of the cited academic source.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Do not confuse the individual jīva with the supreme independent reality; the dependence/difference relation is central to the school&#39;s reading.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> जीवः (jīvaḥ) is masculine nominative singular; जीवाः (jīvāḥ) is nominative plural.
+                <span class="text-muted">Translate number from the actual ending in the passage.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; distinction between atman and Brahman and dependent selves
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 4, Tippani 7; GranthaDB Tippani id 37
+                    <span class="text-muted">(The passage refers to jīva in the context of the tattva discussion.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            anyonyāśraya · अन्योन्याश्रय
+             · ಅನ್ಯೋನ್ಯಾಶ್ರಯ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Mutual dependence: A needs B and B needs A, so neither can be established first. Related to ātmāśraya (self-dependence).</p>
+            <p class="mb-2" lang="kn">ಪರಸ್ಪರಾಶ್ರಯ: A ಗೆ B ಬೇಕು, B ಗೆ A ಬೇಕು; ಆದ್ದರಿಂದ ಯಾವುದೂ ಮೊದಲು ಸಿದ್ಧವಾಗುವುದಿಲ್ಲ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source context: the opponent charges that &#39;ground with the absence of a pot&#39; makes the ground and the absence depend on each other.</p>
+              <p class="small text-muted mb-2">As reported in the commentary on the abhāva debate; the Teeka then answers it.</p>
+            
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Raghavendra Tirtha (Rayaru) and Bidarahalli Srinivasa Tirtha, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 15, Tippani 1 and 2 (GranthaDB Tippani ids 89, 90)
+                    <span class="text-muted">(Mentions the objection.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            bheda and the three-way test · भेद
+             · ಭೇದ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Difference. Against the claim that bheda is unreal, the commentary asks whether bheda is different from, identical with, or both different and identical with the things it relates, and shows each option fails or leads to a defect.</p>
+            <p class="mb-2" lang="kn">ಭೇದ ಎಂದರೆ ವ್ಯತ್ಯಾಸ. ಭೇದ ಮಿಥ್ಯೆ ಎಂಬ ವಾದಕ್ಕೆ, ಭೇದವು ಭಿನ್ನವೋ, ಅಭಿನ್ನವೋ, ಭಿನ್ನಾಭಿನ್ನವೋ ಎಂದು ಪರೀಕ್ಷಿಸಿ ಪ್ರತಿ ಪಕ್ಷದ ದೋಷವನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Tippani 60 notes that the &#39;different&#39; option leads to anavasthā and the &#39;identical&#39; option makes two words synonyms. The third option was not read in full. A verse quoted in Tippani 61 is untraced; do not quote it without a source.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Bidarahalli Srinivasa Tirtha, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 9, Tippani 2 (GranthaDB Tippani id 60)
+                    <span class="text-muted">(Partial full-text check.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            upādhi-sambandha and the two ways of describing bondage and liberation · उपाधिसम्बन्ध / बन्धमोक्ष
+             · ಉಪಾಧಿಸಂಬಂಧ / ಬಂಧಮೋಕ್ಷ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Upādhi is a limiting adjunct. Tippani 3 (Teeka 1) records an opponent&#39;s reply that bondage (being the enjoyer of results of karma) and liberation (final dissolution in Brahman) belong to the qualified Brahman and not to the pure one. The commentary rejects this: a dissolution in the form of oneness does not belong to the qualified Brahman, and a dissolution that is a counter-positive of destruction would be a transient property and so could not be liberation. It then speaks of bondage and liberation as defined by the connection with an upādhi and its destruction.</p>
+            <p class="mb-2" lang="kn">ಉಪಾಧಿ = ಸೀಮಿತಗೊಳಿಸುವ ಅಂಶ. ಬಂಧ-ಮೋಕ್ಷ ವಿಶಿಷ್ಟ ಬ್ರಹ್ಮಕ್ಕೆ, ಶುದ್ಧಕ್ಕಲ್ಲ ಎಂಬ ವಾದವನ್ನು ಟಿಪ್ಪಣಿ ೩ ನಿರಾಕರಿಸುತ್ತದೆ; ಉಪಾಧಿಸಂಬಂಧ ಮತ್ತು ಅದರ ಧ್ವಂಸವೇ ಬಂಧ-ಮೋಕ್ಷ ಎಂಬ ವಿವರಣೆಯ ಚರ್ಚೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 3, Teeka 1): bondage and liberation are said to occur only with the qualified, not the pure Brahman, and the commentary answers that oneness-as-dissolution cannot belong to the qualified one.</p>
+              <p class="small text-muted mb-2">Only this first stage was read; the later steps of the argument were not.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Partly read. It reports an argument inside the commentary, in which the Advaita position is first stated and then rejected.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Upadi Khandana, Shloka 1, Teeka 1, Tippani 3 (GranthaDB Tippani id 96)
+                    <span class="text-muted">(Passage read in part.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

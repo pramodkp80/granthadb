@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #1</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/1/shlokas/">Sri Ramastavataravali</a></li>
+    <li class="breadcrumb-item active">Shloka #1</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #1</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">ನಮಸ್ತುಭ್ಯಂ ದೇವ ಪ್ರಣತಜನಕಾರುಣ್ಯಜಲಧೇ
+ವಿಧೇಹಿ ಸ್ವೀಯೇ ಮಯ್ಯವಿದುಷಿ ದಯಾಲೇಶಮನಿಶಮ್ |
+ಕ್ಷಮಸ್ವ ಸ್ವಾಮಿನ್ ಮೇ ಸಕಲಮಪರಾಧಂ ರಘುಪತೇ
+ನ ಸಂತ್ಯಾಜ್ಯೋ ರಾಜ್ಯೇ ಪಿತೃಭಿರಪರಾಧ್ಯನ್ನಪಿ ಶಿಶುಃ || ೧ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Namastubhyaṃ deva praṇatajanakāruṇyajaladhe
+Vidhehi svīye mayyaviduṣi dayāleśamaniśam |
+Kṣamasva svāmin me sakalamaparādhaṃ raghupate
+Na santyājyo rājye pitṛbhiraparādhyannapi śiśuḥ || 1 ||</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಶರಣಾಗತರ ಪಾಲಿಗೆ ಕರುಣಾಸಾಗರನಾದ ಎಲೈ ದೇವನೇ, ನಿನಗೆ ನನ್ನ ಅನಂತ ನಮಸ್ಕಾರಗಳು. ನಿನ್ನವನೇ ಆದ ಮತ್ತು ಅಜ್ಞಾನಿಯಾಗಿರುವ ನನ್ನ ಮೇಲೆ ನಿರಂತರವಾಗಿ ನಿನ್ನ ದಯೆಯ ಲವಲೇಶವನ್ನಾದರೂ ಕರುಣಿಸು. ಎಲೈ ಸ್ವಾಮಿಯಾದ ರಘುಪತಿಯೇ, ನನ್ನ ಸಕಲ ಅಪರಾಧಗಳನ್ನು ಕ್ಷಮಿಸು. ಏಕೆಂದರೆ, ಮಗುವು ಎಷ್ಟೇ ತಪ್ಪುಗಳನ್ನು ಮಾಡಿದ್ದರೂ, ಈ ಲೋಕದಲ್ಲಿ ತಂದೆ-ತಾಯಿಗಳು ಆ ಮಗುವನ್ನು ಎಂದಿಗೂ ತ್ಯಜಿಸುವುದಿಲ್ಲವಷ್ಟೇ.&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Namastubhyaṃ</strong>
+            <span class="text-muted"> (ನಮಸ್ತುಭ್ಯಂ)</span>
+            — Salutations to You / ನಿನಗೆ ನಮಸ್ಕಾರಗಳು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Deva</strong>
+            <span class="text-muted"> (ದೇವ)</span>
+            — O Lord! / ಎಲೈ ದೇವನೇ!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Praṇata-jana</strong>
+            <span class="text-muted"> (ಪ್ರಣತಜನ)</span>
+            — to those who surrender (bow down) / ಶರಣಾಗತರಾದ ಜನರಿಗೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kāruṇya</strong>
+            <span class="text-muted"> (ಕಾರುಣ್ಯ)</span>
+            — of compassion/mercy / ಕರುಣೆಯ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jaladhe</strong>
+            <span class="text-muted"> (ಜಲಧೇ)</span>
+            — O Ocean! / ಸಾಗರನೇ! (Together: O ocean of mercy for those who surrender! / ಶರಣಾಗತರ ಪಾಲಿನ ಕರುಣಾಸಾಗರನೇ!)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Vidhehi</strong>
+            <span class="text-muted"> (ವಿಧೇಹಿ)</span>
+            — bestow / grant / ಕರುಣಿಸು (ನೀಡು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Svīye</strong>
+            <span class="text-muted"> (ಸ್ವೀಯೇ)</span>
+            — upon Your own / ನಿನ್ನವನೇ ಆದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Mayi</strong>
+            <span class="text-muted"> (ಮಯಿ)</span>
+            — upon me / ನನ್ನ ಮೇಲೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Aviduṣi</strong>
+            <span class="text-muted"> (ಅವಿದುಷಿ)</span>
+            — who is ignorant / ಅಜ್ಞಾನಿಯಾದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Dayā-leśam</strong>
+            <span class="text-muted"> (ದಯಾಲೇಶಮ್)</span>
+            — a trace (drop) of mercy / ದಯೆಯ ಒಂದು ಲವಲೇಶವನ್ನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Aniśam</strong>
+            <span class="text-muted"> (ಅನಿಶಮ್)</span>
+            — always / constantly / ನಿರಂತರವಾಗಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kṣamasva</strong>
+            <span class="text-muted"> (ಕ್ಷಮಸ್ವ)</span>
+            — forgive / ಕ್ಷಮಿಸು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Svāmin</strong>
+            <span class="text-muted"> (ಸ್ವಾಮಿನ್)</span>
+            — O Master! / ಎಲೈ ಸ್ವಾಮಿಯೇ!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sakalam</strong>
+            <span class="text-muted"> (ಸಕಲಮ್)</span>
+            — all / ಎಲ್ಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Aparādhaṃ</strong>
+            <span class="text-muted"> (ಅಪರಾಧಂ)</span>
+            — faults / offenses / ಅಪರಾಧಗಳನ್ನು (ತಪ್ಪುಗಳನ್ನು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Raghupate</strong>
+            <span class="text-muted"> (ರಘುಪತೇ)</span>
+            — O Lord of the Raghus (Sri Rama)! / ಎಲೈ ರಘುಪತಿಯೇ (ಶ್ರೀರಾಮನೇ)!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Na</strong>
+            <span class="text-muted"> (ನ)</span>
+            — not / ಇಲ್ಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Santyājyo</strong>
+            <span class="text-muted"> (ಸನ್ತ್ಯಾಜ್ಯೋ)</span>
+            — to be abandoned / forsaken / ತ್ಯಜಿಸಲು ಯೋಗ್ಯನಲ್ಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Rājye</strong>
+            <span class="text-muted"> (ರಾಜ್ಯೇ)</span>
+            — in this world / kingdom / ಈ ಲೋಕದಲ್ಲಿ (ರಾಜ್ಯದಲ್ಲಿ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Pitṛbhir</strong>
+            <span class="text-muted"> (ಪಿತೃಭಿಃ)</span>
+            — by parents / ತಂದೆ-ತಾಯಿಗಳಿಂದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Aparādhyannapi</strong>
+            <span class="text-muted"> (ಅಪರಾಧ್ಯನ್ + ಅಪಿ)</span>
+            — even if committing offenses / ತಪ್ಪುಗಳನ್ನು ಮಾಡಿದ್ದರೂ ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Śiśuḥ</strong>
+            <span class="text-muted"> (ಶಿಶುಃ)</span>
+            — a child / ಮಗು
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"O Lord, the ocean of mercy for those who surrender unto You! My salutations to You. Please constantly bestow at least a trace of Your compassion upon me, Your own ignorant devotee. O Master, Lord of the Raghus (Sri Rama), please forgive all my offenses. After all, even if a child commits mistakes, parents do not abandon their child in this world."</p>
+    
+  </div>
+</div>
+
+  
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

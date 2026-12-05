@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #23</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/1/shlokas/">Sri Ramastavataravali</a></li>
+    <li class="breadcrumb-item active">Shloka #23</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #23</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">ಅಥೈತಾವಾನಸ್ಯ ಸ್ಫುರತಿ ಮಹಿಮಾ ತೇ ಗುಣಗಣೈ-
+ರತೋಽಪಿ ಜ್ಯಾಯಾಂಸ್ತ್ವಂ ಪುರುಷ ನಹಿ ಶಕ್ಯಃ ಕಲಯಿತುಮ್ |
+ಪರಂ ರಾಮೇತ್ಯುಚ್ಚೈರ್ನಮ ಇತಿ ಚ ವಾಗೇವ ಶರಣಂ
+ಕ್ವ ಚಾಹಂ ಮಂದಾತ್ಮಾ ಕ್ವ ಚ ಪುನರಪಾರಾಸ್ತವ ಗುಣಾಃ || ೨೩ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Athaitāvānasya sphurati mahimā te guṇagaṇai-
+rato&#39;pi jyāyāṃstvaṃ puruṣa nahi śakyaḥ kalayitum |
+Paraṃ rāmetyuccairnama iti ca vāgeva śaraṇaṃ
+Kva cāhaṃ mandātmā kva ca punarapārāstava guṇāḥ || 23 ||
+Philosophical Note / ವಿಶೇಷ ಟಿಪ್ಪಣಿ
+Before looking at the meaning, it is important to note the poetic brilliance of this verse. Sri Kashi Timmannacharya has beautifully woven the exact phrasing of the famous Purusha Sukta mantra directly into the shloka: &#34;ಏತಾವಾನಸ್ಯ ಮಹಿಮಾ ಅತೋ ಜ್ಯಾಯಾಗ್‍ಶ್ಚ ಪೂರುಷಃ&#34; (etāvānasya mahimā ato jyāyāṃśca pūruṣaḥ). By doing this, he philosophically establishes that Sri Rama is the very same Supreme Purusha (Absolute Truth) glorified in the Vedas.</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಎಲೈ ಪುರುಷೋತ್ತಮನೇ! &#39;ಏತಾವಾನಸ್ಯ ಮಹಿಮಾ&#39; (ಇದಿಷ್ಟು ಇವನ ಮಹಿಮೆ) ಎಂದು ಪುರುಷಸೂಕ್ತವು ಸಾರುವಂತೆ, ನಿನ್ನ ಅನಂತ ಗುಣಗಣಗಳಿಂದ ನಿನ್ನ ಮಹಿಮೆಯು ಸ್ಫುರಿಸುತ್ತಿದೆ. ಆದರೂ, ನೀನು ಅದಕ್ಕಿಂತಲೂ ಮಿಗಿಲಾದವನು (ಅತೋ ಜ್ಯಾಯಾನ್). ಹಾಗಾಗಿ ನಿನ್ನನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅರಿಯಲು (ಅಳೆಯಲು) ಖಂಡಿತವಾಗಿಯೂ ಯಾರಿಗೂ ಸಾಧ್ಯವಿಲ್ಲ. ಆದಕಾರಣ, ಉಚ್ಚಸ್ವರದಲ್ಲಿ &#39;ರಾಮ&#39; ಮತ್ತು &#39;ನಮಃ&#39; ಎಂದು ಜಪಿಸುವ ಆ ಮಾತುಗಳೇ (ವಾಕ್ಯಗಳೇ) ನನಗೆ ಏಕಮಾತ್ರ ಶರಣು. ಎಲ್ಲಿ ಮಂದಬುದ್ಧಿಯಾದ ನಾನು, ಮತ್ತು ಎಲ್ಲಿ ಅಪಾರವಾದ ನಿನ್ನ ಗುಣಗಳು! (ನಿನ್ನ ಅಪಾರ ಮಹಿಮೆಯನ್ನು ವರ್ಣಿಸಲು ನಾನು ತೀರ ಅಸಮರ್ಥನು ಎಂಬ ಭಾವ).&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Athaitāvānasya</strong>
+            <span class="text-muted"> (ಅಥೈತಾವಾನಸ್ಯ = ಅಥ + ಏತಾವಾನ್ + ಅಸ್ಯ)</span>
+            — Thus (atha), &#34;this much is His&#34; (etāvān asya - quoting the Purusha Sukta) / &#34;ಇದಿಷ್ಟು ಇವನ&#34; ಎಂದು (ಪುರುಷಸೂಕ್ತವು ಸಾರುವಂತೆ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sphurati</strong>
+            <span class="text-muted"> (ಸ್ಫುರತಿ)</span>
+            — shines forth / manifests / ಸ್ಫುರಿಸುತ್ತಿದೆ (ಹೊಮ್ಮುತ್ತಿದೆ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Mahimā</strong>
+            <span class="text-muted"> (ಮಹಿಮಾ)</span>
+            — glory / greatness / ಮಹಿಮೆಯು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Te</strong>
+            <span class="text-muted"> (ತೇ)</span>
+            — Your / ನಿನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Guṇa-gaṇaiḥ</strong>
+            <span class="text-muted"> (ಗುಣಗಣೈ- = ಗುಣಗಣೈಃ)</span>
+            — by the multitudes of qualities / ಗುಣಗಳ ಸಮೂಹದಿಂದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Ato&#39;pi</strong>
+            <span class="text-muted"> (ರತೋಽಪಿ = ಅತಃ + ಅಪಿ)</span>
+            — even than this (sandhi with previous word &#39;guṇagaṇair-ato&#39;pi&#39;) / ಇದಕ್ಕಿಂತಲೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jyāyāṃs</strong>
+            <span class="text-muted"> (ಜ್ಯಾಯಾಂಸ್ = ಜ್ಯಾಯಾನ್)</span>
+            — greater / superior / ಮಿಗಿಲಾದವನು (ಶ್ರೇಷ್ಠನಾದವನು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tvaṃ</strong>
+            <span class="text-muted"> (ತ್ವಂ)</span>
+            — You are / ನೀನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Puruṣa</strong>
+            <span class="text-muted"> (ಪುರುಷ)</span>
+            — O Supreme Person! / ಎಲೈ ಪುರುಷೋತ್ತಮನೇ!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Nahi</strong>
+            <span class="text-muted"> (ನಹಿ)</span>
+            — not indeed / ಖಂಡಿತವಾಗಿಯೂ ಇಲ್ಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Śakyaḥ</strong>
+            <span class="text-muted"> (ಶಕ್ಯಃ)</span>
+            — possible / ಸಾಧ್ಯ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kalayitum</strong>
+            <span class="text-muted"> (ಕಲಯಿತುಮ್)</span>
+            — to be comprehended / measured / ಅರಿಯಲು (ಅಳೆಯಲು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Paraṃ</strong>
+            <span class="text-muted"> (ಪರಂ)</span>
+            — however / only / ಆದಕಾರಣ (ಕೇವಲ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Rāmetyuccair</strong>
+            <span class="text-muted"> (ರಾಮೇತ್ಯುಚ್ಚೈರ್ = ರಾಮ + ಇತಿ + ಉಚ್ಚೈಃ)</span>
+            — loudly (uccaiḥ) crying out &#34;Rama&#34; thus (iti) / ಉಚ್ಚಸ್ವರದಲ್ಲಿ &#34;ರಾಮ&#34; ಎಂದು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Nama iti</strong>
+            <span class="text-muted"> (ನಮ ಇತಿ = ನಮಃ + ಇತಿ)</span>
+            — &#34;Namah&#34; (salutations) thus / &#34;ನಮಃ&#34; (ನಮಸ್ಕಾರ) ಎಂದು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Ca</strong>
+            <span class="text-muted"> (ಚ)</span>
+            — and / ಮತ್ತು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Vāg eva</strong>
+            <span class="text-muted"> (ವಾಗೇವ = ವಾಕ್ + ಏವ)</span>
+            — that speech/word alone / ಆ ಮಾತುಗಳೇ (ಉಚ್ಚಾರಣೆಯೇ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Śaraṇaṃ</strong>
+            <span class="text-muted"> (ಶರಣಂ)</span>
+            — the ultimate refuge / ಶರಣು (ಆಶ್ರಯ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kva ca</strong>
+            <span class="text-muted"> (ಕ್ವ ಚ)</span>
+            — and where / ಎಲ್ಲಿದೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Ahaṃ</strong>
+            <span class="text-muted"> (ಅಹಂ)</span>
+            — I am / ನಾನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Mandātmā</strong>
+            <span class="text-muted"> (ಮಂದಾತ್ಮಾ)</span>
+            — dull-witted / ignorant soul / ಮಂದಬುದ್ಧಿಯುಳ್ಳವನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kva ca punar</strong>
+            <span class="text-muted"> (ಕ್ವ ಚ ಪುನರ = ಕ್ವ + ಚ + ಪುನಃ)</span>
+            — and where again / ಮತ್ತು ಎಲ್ಲಿವೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Apārās</strong>
+            <span class="text-muted"> (ಅಪಾರಾಸ್ = ಅಪಾರಾಃ)</span>
+            — boundless / infinite / ಅಪಾರವಾದ (ಮಿತಿಯಿಲ್ಲದ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tava</strong>
+            <span class="text-muted"> (ತವ)</span>
+            — Your / ನಿನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Guṇāḥ</strong>
+            <span class="text-muted"> (ಗುಣಾಃ)</span>
+            — qualities / ಗುಣಗಳು
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"O Supreme Person! By the sheer multitude of Your divine qualities, Your glory shines forth just as the Vedas declare: &#39;This much is His greatness&#39; (Etavanasya Mahima). Yet, You are even greater than all of this, and thus it is entirely impossible for anyone to fully comprehend or measure You. Therefore, loudly crying out the words &#39;O Rama!&#39; and &#39;Namah&#39; (Salutations) is my only true refuge. After all, what a vast contrast exists: where am I, a dull-witted and ignorant soul, and where are Your boundless, infinite qualities!"</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            bhāva · भाव
+             · ಭಾವ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">The existent or positive side of the verse&#39;s twofold division of the dependent (asvatantra) category. Its exact scope should be read in context rather than reduced to an everyday sense of &#39;feeling&#39;.</p>
+            <p class="mb-2" lang="kn">ಅಸ್ವತಂತ್ರದ ಎರಡು ವಿಭಾಗಗಳಲ್ಲಿ ಇರುವಿಕೆ ಅಥವಾ ಭಾವಪಕ್ಷ. ಇದನ್ನು ದೈನಂದಿನ &#39;ಭಾವನೆ&#39; ಎಂಬ ಅರ್ಥಕ್ಕೆ ಮಾತ್ರ ಸೀಮಿತಗೊಳಿಸದೆ ಸಂದರ್ಭದಂತೆ ಓದಬೇಕು.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The verse pairs bhāva with abhāva as the two divisions of itarat.</p>
+              <p class="small text-muted mb-2">The paired categories are stated in the source verse.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Here bhāva is a technical category paired with abhāva, not the everyday meaning &#39;emotion&#39;.</p>
+            
+            
+              <div class="small mb-2">
+                <strong>Related divisions:</strong>
+                <ul class="mb-0">
+                  
+                    <li>
+                      <em>cetana</em> (चेतन): Sentient or conscious beings; the verse contrasts them with acetana.
+                      <div lang="kn">ಚೇತನ ಅಥವಾ ಜ್ಞಾನಸ್ವರೂಪವುಳ್ಳ ಜೀವಿಗಳು; ಶ್ಲೋಕವು ಇವುಗಳನ್ನು ಅಚೇತನದಿಂದ ಭಿನ್ನಗೊಳಿಸುತ್ತದೆ.</div>
+                    </li>
+                  
+                    <li>
+                      <em>acetana</em> (अचेतन): Insentient or non-conscious entities; the verse contrasts them with cetana.
+                      <div lang="kn">ಜ್ಞಾನಸ್ವರೂಪವಿಲ್ಲದ ಅಚೇತನ ವಸ್ತುಗಳು; ಶ್ಲೋಕವು ಇವುಗಳನ್ನು ಚೇತನದಿಂದ ಭಿನ್ನಗೊಳಿಸುತ್ತದೆ.</div>
+                    </li>
+                  
+                </ul>
+              </div>
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> In भावाभावौ (bhāvābhāvau), भाव (bhāva) is the first member of a paired compound.
+                <span class="text-muted">The dual ending -au marks the two members together in the verse.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Tattvasankhyana, Shloka 1
+                    
+                     — Second pāda; GranthaDB Shloka id 33
+                    <span class="text-muted">(Primary text in the app.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

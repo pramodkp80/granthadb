@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #17</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/3/shlokas/">Upadi Kandana</a></li>
+    <li class="breadcrumb-item active">Shloka #17</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #17</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Upadi Kandana
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Madhwacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">दुर्घटत्वं भूषणं चेत् स्यादविद्यात्वमात्मनः ।
+अन्धन्तमोऽप्यलङ्कारो नित्यदुःखं शिरोमणिः ॥ १७ ॥</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">durghaṭatvaṃ bhūṣaṇaṃ cet syādavidyātvamātmanaḥ |
+andhantamo&#39;pyalaṅkāro nityaduḥkhaṃ śiromaṇiḥ || 17 ||</div>
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Transliteration</p>
+      <div class="shloka-text mb-3">ದುರ್ಘಟತ್ವಂ ಭೂಷಣಂ ಚೇತ್ ಸ್ಯಾಮದವಿದ್ಯಾತ್ವಮಾತ್ಮನಃ |
+ಅಂಧಂತಮೋಽಪ್ಯಲಂಕಾರೋ ನಿತ್ಯದುಃಖಂ ಶಿರೋಮಣಿಃ || ೧೭ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">ಅದ್ವೈತಿಗಳು ತಮ್ಮ ವಾದವನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳಲು &#34;ತರ್ಕಕ್ಕೆ ಸಿಗದಿರುವುದು ಹಾಗೂ ಅಸಂಭವವಾಗಿರುವುದೇ (ದುರ್ಘಟತ್ವಮ್) ನಮ್ಮ ಅವಿದ್ಯೆಗೆ ಶೃಂಗಾರ/ಆಭೂಷಣ&#34; (ಭೂಷಣಮ್) ಎಂದು ವಾದಿಸಿದರೆ: ಹಾಗಾದರೆ, ಸರ್ವಜ್ಞನಾದ ಬ್ರಹ್ಮನಿಗೇ ಅಜ್ಞಾನ ಬಂದಿದೆ (ಅವಿದ್ಯಾತ್ವಮಾತ್ಮನಃ) ಎನ್ನುವುದೂ ಆತನಿಗೆ ದೊಡ್ಡ ಭೂಷಣವೇ ಆಗಬೇಕಾಗುತ್ತದೆ! ಅಷ್ಟೇ ಅಲ್ಲದೆ, ಜೀವರನ್ನು ಮುಳುಗಿಸುವ ಮಹಾ ಅಂಧಕಾರವೂ (ಅಂಧಂತಮಃ) ಅವರಿಗೆ ಸುಂದರವಾದ ಅಲಂಕಾರವಾಗಬೇಕಾಗುತ್ತದೆ (ಅಲಂಕಾರಃ) ಮತ್ತು ನಿರಂತರವಾದ ದುಃಖವೂ (ನಿತ್ಯದುಃಖಮ್) ಅವರಿಗೆ ಅತ್ಯುನ್ನತ ಶಿಖಾಮಣಿಯಾಗಬೇಕಾಗುತ್ತದೆ (ಶಿರೋಮಣಿಃ)! ಇದು ತೀವ್ರ ಹಾಸ್ಯಾಸ್ಪದ ತರ್ಕವಾಗಿದೆ.</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>दुर्घटत्वम्</strong>
+            <span class="text-muted"> (durghaṭatvam)</span>
+            — &#34;Logical inexplicability&#34; / being logically impossible to reconcile.
+          </span>
+        
+          <span class="word-pill">
+            <strong>भूषणम्</strong>
+            <span class="text-muted"> (bhūṣaṇam)</span>
+            — An ornament / a badge of honor / a merit.
+          </span>
+        
+          <span class="word-pill">
+            <strong>चेत्</strong>
+            <span class="text-muted"> (cet)</span>
+            — If it is so argued.
+          </span>
+        
+          <span class="word-pill">
+            <strong>स्यात्</strong>
+            <span class="text-muted"> (syāt)</span>
+            — Then it would follow that.
+          </span>
+        
+          <span class="word-pill">
+            <strong>अविद्यात्वम्</strong>
+            <span class="text-muted"> (avidyātvam)</span>
+            — Ignorance / state of being illusory.
+          </span>
+        
+          <span class="word-pill">
+            <strong>आत्मनः</strong>
+            <span class="text-muted"> (ātmanaḥ)</span>
+            — Of the Self / Brahman.
+          </span>
+        
+          <span class="word-pill">
+            <strong>अन्धन्तमः</strong>
+            <span class="text-muted"> (andhantamaḥ)</span>
+            — Blinding darkness / hell (Andhantamas).
+          </span>
+        
+          <span class="word-pill">
+            <strong>अपि</strong>
+            <span class="text-muted"> (api)</span>
+            — Even.
+          </span>
+        
+          <span class="word-pill">
+            <strong>अलङ्कारः</strong>
+            <span class="text-muted"> (alaṅkāraḥ)</span>
+            — An adornment / decoration.
+          </span>
+        
+          <span class="word-pill">
+            <strong>नित्य-दुःखम्</strong>
+            <span class="text-muted"> (nitya-duḥkham)</span>
+            — Eternal suffering / perpetual misery.
+          </span>
+        
+          <span class="word-pill">
+            <strong>शिरोमणिः</strong>
+            <span class="text-muted"> (śiromaṇiḥ)</span>
+            — The crest-jewel / supreme virtue.
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"Sri Madhvacharya delivers a sharp, witty refutation of the famous Advaita defense: &#34;Durghaṭatvam avidyāyāḥ bhūṣaṇaṃ na tu dūṣaṇam&#34; (Inexplicability and logical absurdity are the very ornaments of Avidya, not flaws): 1. Refutation of Logical Absurdity as Merit: If logical impossibility (durghaṭatvam) is considered an &#34;ornament&#34; (bhūṣaṇam) that validates a doctrine, then by that same warped logic, one would have to accept that Brahman itself is ignorant (avidyātvamātmanaḥ)! 2. Sarcastically Absurd Consequences: * Blinding spiritual darkness (Andhantamas) would have to be considered a grand adornment (alaṅkāraḥ). * Eternal, unending suffering (nitya-duḥkham) would have to be celebrated as the supreme crest-jewel (śiromaṇiḥ) of human goal! 3. Conclusion: A philosophy that glorifies logical contradictions rather than resolving them abandons rational thought altogether."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            nitya / anitya / nityānitya · नित्य / अनित्य / नित्यानित्य
+             · ನಿತ್ಯ / ಅನಿತ್ಯ / ನಿತ್ಯಾನಿತ್ಯ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Eternal (nitya), non-eternal (anitya), and both eternal/non-eternal in the classification named nityānitya. Tattvasankhyana 1 uses these categories to classify insentient reality; the referent and respect in which something is eternal must be checked in its commentary.</p>
+            <p class="mb-2" lang="kn">ನಿತ್ಯ, ಅನಿತ್ಯ ಮತ್ತು ನಿತ್ಯಾನಿತ್ಯ ಎಂಬುದು ಅಚೇತನ ತತ್ತ್ವಗಳ ಕಾಲಸಂಬಂಧಿ ವಿಭಾಗ. ಯಾವುದನ್ನು ಯಾವ ದೃಷ್ಟಿಯಿಂದ ನಿತ್ಯವೆಂದು ಹೇಳಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸಂಬಂಧಿತ ಟೀಕೆಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸಬೇಕು.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Verse 9 names the Vedas, time, and prakṛti among nitya entities and says nityānitya is threefold and anitya twofold.</p>
+              <p class="small text-muted mb-2">This reports the verse&#39;s classification without enumerating all subcategories.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> These labels are used in a specific chapter taxonomy. Do not map them automatically to other schools&#39; classifications without checking the author and commentary.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> नित्यानित्य (nityānitya) is a compound of नित्य (nitya) and अनित्य (anitya).
+                <span class="text-muted">The compound signals a combined or qualified category here; the precise relation is context-dependent.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Tattvasankhyana, Shloka 8
+                    
+                     — Second pāda; GranthaDB Shloka id 40
+                    <span class="text-muted">(Begins the nitya/anitya classification of acetana.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Tattvasankhyana, Shloka 9
+                    
+                     — Both pādas; GranthaDB Shloka id 41
+                    <span class="text-muted">(Lists examples of nitya and names nityānitya and anitya divisions.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            reductio by irony: &#39;if difficulty is an ornament…&#39; (Upādi Khaṇḍana 17) · दुर्घटत्वं भूषणं चेत्
+             · ದುರ್ಘಟತ್ವಂ ಭೂಷಣಂ ಚೇತ್
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Verse 17 answers an Advaita defence that the theory&#39;s being hard to make consistent (durghaṭatva) is not a fault but an ornament. The verse says: if difficulty-of-making-it-fit is an ornament, then the self&#39;s being of the nature of ignorance (avidyātva) would be an ornament; thick darkness (andhantamas) too would be an ornament, and eternal suffering a crest-jewel. The effect is a reductio ad absurdum by irony: the same reasoning would praise things no one counts as virtues. Read the &#39;ornament&#39; words as sarcasm, not as the author&#39;s own praise.</p>
+            <p class="mb-2" lang="kn">&#39;ಅಸಂಗತಿಯೇ ಭೂಷಣ&#39; ಎಂಬ ವಾದಕ್ಕೆ ವ್ಯಂಗ್ಯದ ಉತ್ತರ: ಹಾಗಾದರೆ ಅವಿದ್ಯಾತ್ವ, ಅಂಧಂತಮಸ್ಸು, ನಿತ್ಯದುಃಖಗಳೂ ಭೂಷಣವೇ ಆಗುತ್ತವೆ!</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source line: &#39;durghaṭatvaṃ bhūṣaṇaṃ cet syād avidyātvam ātmanaḥ&#39; (verse 17).</p>
+              <p class="small text-muted mb-2">Accepting the premise forces acceptance of absurd consequences, so the premise is rejected.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Only the verse text was read; the Advaita opponent&#39;s exact wording is not in the database record. The translation field is empty.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Upadi Khandana, verse 17
+                    
+                     — GranthaDB Shloka id 62 (grantha 3)
+                    <span class="text-muted">(Primary passage read.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

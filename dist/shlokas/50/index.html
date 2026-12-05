@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #05</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/3/shlokas/">Upadi Kandana</a></li>
+    <li class="breadcrumb-item active">Shloka #05</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #05</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Upadi Kandana
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Madhwacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">उपाधिर्दृष्टपूर्वो हि खेऽपि देशान्तरस्य सः ।
+ज्ञापको विद्यमानस्य मूढबुद्धिव्यपेक्षया ॥ ०५ ॥</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">upādhir dṛṣṭapūrvo hi khe&#39;pi deśāntarasya saḥ |
+jñāpako vidyamānasya mūḍhabuddhivyapekṣayā || 05 ||</div>
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Transliteration</p>
+      <div class="shloka-text mb-3">ಉಪಾಧಿರ್ದೃಷ್ಟಪೂರ್ವೋ ಹಿ ಖೇಽಪಿ ದೇಶಾಂತರಸ್ಯ ಸಃ |
+ಜ್ಞಾಪಕೋ ವಿದ್ಯಮಾನಸ್ಯ ಮೂಢಬುದ್ಧಿವ್ಯಪೇಕ್ಷಯಾ || ೦೫ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">ಆಕಾಶದ ಉದಾಹರಣೆಯಲ್ಲೂ (ಘಟಾಕಾಶ ಮುಂತಾದ ಕಡೆ) ಉಪಾಧಿಯು (ಘಟವು) ಆಕಾಶದ ಒಂದು ಭಾಗವನ್ನು ಮತ್ತೊಂದು ಭಾಗಕ್ಕಿಂತ (ದೇಶಾಂತರಸ್ಯ) ಪ್ರತ್ಯೇಕಿಸಿ ತೋರಿಸಲು &#39;ಹಿಂದೆಯೇ ಸಿದ್ಧವಾದ/ದೃಷ್ಟವಾದ&#39; ಭೇದವನ್ನೇ ಆಶ್ರಯಿಸುತ್ತದೆ. ಅಂದರೆ, ಉಪಾಧಿಯು ಈಗಾಗಲೇ ಸತ್ಯವಾಗಿ ಇರುವ ನೈಜ ಭೇದವನ್ನು (ವಿದ್ಯಮಾನಸ್ಯ) ಮಂದಮತಿಗಳಿಗೆ/ಮೂಢಬುದ್ಧಿಯುಳ್ಳವರಿಗೆ ತಿಳಿಸಿಕೊಡುವ &#39;ಜ್ಞಾಪಕ&#39; (ಜ್ಞಾಪಕಃ) ಮಾತ್ರವಾಗಿದೆ. (ಜ್ಞಾನಿಗಳಿಗೆ ಉಪಾಧಿಯಿಲ್ಲದೆಯೂ ಸಹಜ ಭೇದದ ಅರಿವಿರುತ್ತದೆ. ಆದ್ದರಿಂದ ಆಕಾಶದ ಉದಾಹರಣೆಯಿಂದಲೂ ಅಭೇದವು ಸಿದ್ಧಿಸುವುದಿಲ್ಲ; ಭೇದವೇ ಸತ್ಯ ಹಾಗೂ ಸಹಜವಾಗಿದೆ.)</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>उपाधिः</strong>
+            <span class="text-muted"> (upādhiḥ)</span>
+            — Limiting adjunct (e.g., pot, mirror).
+          </span>
+        
+          <span class="word-pill">
+            <strong>दृष्टपूर्वः</strong>
+            <span class="text-muted"> (dṛṣṭapūrvaḥ)</span>
+            — Established through prior experience.
+          </span>
+        
+          <span class="word-pill">
+            <strong>हि</strong>
+            <span class="text-muted"> (hi)</span>
+            — Indeed / certainly.
+          </span>
+        
+          <span class="word-pill">
+            <strong>खे अपि</strong>
+            <span class="text-muted"> (khe api)</span>
+            — Even in space / sky (ākāśa).
+          </span>
+        
+          <span class="word-pill">
+            <strong>देशान्तरस्य</strong>
+            <span class="text-muted"> (deśāntarasya)</span>
+            — Of a different region / distinct part of space.
+          </span>
+        
+          <span class="word-pill">
+            <strong>सः</strong>
+            <span class="text-muted"> (saḥ)</span>
+            — That limiting adjunct (Upādhi).
+          </span>
+        
+          <span class="word-pill">
+            <strong>ज्ञापकः</strong>
+            <span class="text-muted"> (jñāpako)</span>
+            — Indicator / revealer.
+          </span>
+        
+          <span class="word-pill">
+            <strong>विद्यमानस्य</strong>
+            <span class="text-muted"> (vidyamānasya)</span>
+            — Of an already existing / real (difference).
+          </span>
+        
+          <span class="word-pill">
+            <strong>मूढबुद्धि-व्यपेक्षया</strong>
+            <span class="text-muted"> (mūḍhabuddhi-vyapekṣayā)</span>
+            — For the sake of deluded minds or dull intellects.
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"Sri Madhvacharya refutes the famous Advaita analogy of Ghaṭākāśa (space enclosed in a pot): 1. An Upādhi can only operate based on a distinction that is already known or established (dṛṣṭapūrvaḥ). 2. Even in continuous space (khe&#39;pi), different regions of space possess real spatial distinctions (deśāntarasya). A pot does not create space division; it merely highlights an existing spatial distinction (vidyamānasya jñāpakaḥ). 3. This revealing role is required only for unrefined intellects (mūḍhabuddhi) who cannot perceive subtle intrinsic distinctions without visual delimiters."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            upādhi-sambandha and the two ways of describing bondage and liberation · उपाधिसम्बन्ध / बन्धमोक्ष
+             · ಉಪಾಧಿಸಂಬಂಧ / ಬಂಧಮೋಕ್ಷ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Upādhi is a limiting adjunct. Tippani 3 (Teeka 1) records an opponent&#39;s reply that bondage (being the enjoyer of results of karma) and liberation (final dissolution in Brahman) belong to the qualified Brahman and not to the pure one. The commentary rejects this: a dissolution in the form of oneness does not belong to the qualified Brahman, and a dissolution that is a counter-positive of destruction would be a transient property and so could not be liberation. It then speaks of bondage and liberation as defined by the connection with an upādhi and its destruction.</p>
+            <p class="mb-2" lang="kn">ಉಪಾಧಿ = ಸೀಮಿತಗೊಳಿಸುವ ಅಂಶ. ಬಂಧ-ಮೋಕ್ಷ ವಿಶಿಷ್ಟ ಬ್ರಹ್ಮಕ್ಕೆ, ಶುದ್ಧಕ್ಕಲ್ಲ ಎಂಬ ವಾದವನ್ನು ಟಿಪ್ಪಣಿ ೩ ನಿರಾಕರಿಸುತ್ತದೆ; ಉಪಾಧಿಸಂಬಂಧ ಮತ್ತು ಅದರ ಧ್ವಂಸವೇ ಬಂಧ-ಮೋಕ್ಷ ಎಂಬ ವಿವರಣೆಯ ಚರ್ಚೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 3, Teeka 1): bondage and liberation are said to occur only with the qualified, not the pure Brahman, and the commentary answers that oneness-as-dissolution cannot belong to the qualified one.</p>
+              <p class="small text-muted mb-2">Only this first stage was read; the later steps of the argument were not.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Partly read. It reports an argument inside the commentary, in which the Advaita position is first stated and then rejected.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Upadi Khandana, Shloka 1, Teeka 1, Tippani 3 (GranthaDB Tippani id 96)
+                    <span class="text-muted">(Passage read in part.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            cakraka (circularity) and jñāpaka vs kāraka (indicator vs producer) · चक्रक, ज्ञापक, कारक
+             · ಚಕ್ರಕ, ಜ್ಞಾಪಕ, ಕಾರಕ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Upādi Khaṇḍana verse 03 (stored as shloka number 03) asks of the Advaitin: is the reality of duality self-established or from ignorance? If from ignorance, there is regress (anavasthā) in the cause of ignorance, or mutual dependence (anyonyasiddhatā). Verse 04 continues: &#39;or there is the fault of circularity (cakraka); and how can difference arise from an upādhi (limiting adjunct)?&#39; The reason given is that an upādhi can only make known (jñāpaka) a difference that already exists, it cannot produce (kāraka) it. A jñāpaka reveals a thing that is already there; a kāraka brings it into being. Cakraka is the fault where A depends on B, B on C and C on A, a longer loop than the two-term mutual dependence.</p>
+            <p class="mb-2" lang="kn">ಉಪಾಧಿಯು ಈಗಾಗಲೇ ಇರುವ ಭೇದವನ್ನು ತಿಳಿಸಬಲ್ಲದು (ಜ್ಞಾಪಕ), ಹುಟ್ಟಿಸಲಾರದು (ಕಾರಕ). ಚಕ್ರಕ = ಮೂರು ಅಥವಾ ಹೆಚ್ಚು ಪದಗಳ ವೃತ್ತಾಕಾರದ ಅವಲಂಬನೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source line: &#39;vidyamānasya bhedasya jñāpako naiva kārakaḥ&#39; (verse 04).</p>
+              <p class="small text-muted mb-2">A lamp reveals a pot that is already in the room but does not create it (learner-created illustration of jñāpaka).</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Verse text read; the explanation of cakraka as a longer loop than anyonyāśraya is standard Nyāya usage, not cited here to the Upādi Khaṇḍana commentary. The translation field for these verses is empty in the database.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Upadi Khandana, verses 03 and 04
+                    
+                     — GranthaDB Shloka ids 48 and 49 (grantha 3)
+                    <span class="text-muted">(Primary passages read.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #11</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/1/shlokas/">Sri Ramastavataravali</a></li>
+    <li class="breadcrumb-item active">Shloka #11</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #11</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">ಪ್ರಗಾಢಂ ಭಿದ್ಯಂತೇ ಪ್ರಚುರಹೃದಯಗ್ರಂಥಿತಿಮಿರಾ-
+ಣ್ಯಥಾಪಿ ಛಿದ್ಯಂತೇಽಖಿಲವಿಷಯರಾಗಾಃ ಖಲು ದೃಢಾಃ |
+ಕ್ಷಣೇನ ಕ್ಷೀಯಂತೇ ಕೃತವಿಷಮದೋಷಾಶ್ಚ ಭವತಿ
+ಸ್ವಬಿಂಬೇ ಸಂದೃಷ್ಟೇ ಶಶಿತರಣಿದೃಷ್ಟೇ ಭಗವತಿ || ೧೧ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Pragāḍhaṃ bhidyante pracurahṛdayagranthitimirā-
+ṇyathāpi chidyante&#39;khilaviṣayarāgāḥ khalu dṛḍhāḥ |
+Kṣaṇena kṣīyante kṛtaviṣamadoṣāśca bhavati
+Svabimbe sandṛṣṭe śaśitaraṇidṛṣṭe bhagavati || 11 ||</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಸೂರ್ಯ-ಚಂದ್ರರನ್ನೇ ಕಣ್ಣುಗಳನ್ನಾಗಿ ಉಳ್ಳವನೂ ಹಾಗೂ ತನ್ನ ಅಂತರಂಗದ ಬಿಂಬರೂಪಿಯೂ ಆದ ಭಗವಂತನ ಸ್ಪಷ್ಟವಾದ ದರ್ಶನವಾದೊಡನೆ (ಸಾಕ್ಷಾತ್ಕಾರವಾದಾಗ), ಹೃದಯದಲ್ಲಿರುವ ಅಜ್ಞಾನವೆಂಬ ಕತ್ತಲೆಯ ಗಂಟುಗಳು ಗಾಢವಾಗಿ ಭೇದಿಸಲ್ಪಡುತ್ತವೆ. ಅಷ್ಟೇ ಅಲ್ಲದೆ, ಅತ್ಯಂತ ದೃಢವಾದ ಸಮಸ್ತ ಲೌಕಿಕ ವಿಷಯಗಳ ಮೇಲಿನ ವ್ಯಾಮೋಹಗಳು ಕತ್ತರಿಸಲ್ಪಡುತ್ತವೆ ಮತ್ತು ಈ ಹಿಂದೆ ಮಾಡಿದ ಘೋರವಾದ ಪಾಪಗಳೆಲ್ಲವೂ ಕ್ಷಣಮಾತ್ರದಲ್ಲಿ ನಾಶವಾಗುತ್ತವೆ.&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Pragāḍhaṃ</strong>
+            <span class="text-muted"> (ಪ್ರಗಾಢಂ)</span>
+            — deeply / intensely / ಗಾಢವಾಗಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Bhidyante</strong>
+            <span class="text-muted"> (ಭಿದ್ಯಂತೇ)</span>
+            — are broken / pierced / ಭೇದಿಸಲ್ಪಡುತ್ತವೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Pracura-hṛdaya-granthi-timirāṇi</strong>
+            <span class="text-muted"> (ಪ್ರಚುರಹೃದಯಗ್ರಂಥಿತಿಮಿರಣಿ)</span>
+            — the abundant (pracura) darkness (timira) of the knots of the heart (hṛdaya-granthi - indicating ignorance/attachments) / ಹೃದಯದ ಅಜ್ಞಾನವೆಂಬ ಕತ್ತಲೆಯ ಗಂಟುಗಳು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Athāpi</strong>
+            <span class="text-muted"> (ಅಥಾಪಿ = ಅಥ + ಅಪಿ)</span>
+            — moreover / and also / ಮತ್ತೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Chidyante</strong>
+            <span class="text-muted"> (ಛಿದ್ಯಂತೇ)</span>
+            — are cut off / severed / ಕತ್ತರಿಸಲ್ಪಡುತ್ತವೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Akhila-viṣaya-rāgāḥ</strong>
+            <span class="text-muted"> (ಅಖಿಲವಿಷಯರಾಗಾಃ = ಅಖಿಲ + ವಿಷಯ + ರಾಗಾಃ)</span>
+            — all desires/attachments for worldly objects / ಸಮಸ್ತ ಲೌಕಿಕ ವಿಷಯಗಳ ಮೇಲಿನ ವ್ಯಾಮೋಹಗಳು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Khalu</strong>
+            <span class="text-muted"> (ಖಲು)</span>
+            — indeed / certainly / ಖಂಡಿತವಾಗಿಯೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Dṛḍhāḥ</strong>
+            <span class="text-muted"> (ದೃಢಾಃ)</span>
+            — firm / deeply rooted / ದೃಢವಾದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kṣaṇena</strong>
+            <span class="text-muted"> (ಕ್ಷಣೇನ)</span>
+            — in an instant / ಕ್ಷಣಮಾತ್ರದಲ್ಲಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kṣīyante</strong>
+            <span class="text-muted"> (ಕ್ಷೀಯಂತೇ)</span>
+            — are destroyed / diminish / ನಾಶವಾಗುತ್ತವೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kṛta-viṣama-doṣāśca</strong>
+            <span class="text-muted"> (ಕೃತವಿಷಮದೋಷಾಶ್ಚ = ಕೃತ + ವಿಷಮ + ದೋಷಾಃ + ಚ)</span>
+            — and the terrible sins/faults committed in the past / ಮತ್ತು ಮಾಡಲ್ಪಟ್ಟ ಘೋರವಾದ ಪಾಪಗಳು (ದೋಷಗಳು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Bhavati</strong>
+            <span class="text-muted"> (ಭವತಿ)</span>
+            — in the Lord (connects to &#39;Bhagavati&#39; in the locative case) / ಭಗವಂತನಲ್ಲಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Svabimbe</strong>
+            <span class="text-muted"> (ಸ್ವಬಿಂಬೇ)</span>
+            — in one&#39;s own Original Form (the inner controller / Bimba) / ತನ್ನ ಬಿಂಬರೂಪಿಯಾದವನಲ್ಲಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sandṛṣṭe</strong>
+            <span class="text-muted"> (ಸಂದೃಷ್ಟೇ)</span>
+            — when clearly seen (realized) / ಸ್ಪಷ್ಟವಾಗಿ ದರ್ಶನವಾದಾಗ (ಸಾಕ್ಷಾತ್ಕಾರವಾದಾಗ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Śaśi-taraṇi-dṛṣṭe</strong>
+            <span class="text-muted"> (ಶಶಿತರಣಿದೃಷ್ಟೇ = ಶಶಿ + ತರಣಿ + ದೃಷ್ಟೇ)</span>
+            — in the One who has the moon (shashi) and sun (tarani) as His eyes (drishti) / ಚಂದ್ರ ಮತ್ತು ಸೂರ್ಯರನ್ನು ಕಣ್ಣುಗಳನ್ನಾಗಿ ಉಳ್ಳವನಾದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Bhagavati</strong>
+            <span class="text-muted"> (ಭಗವತಿ)</span>
+            — the Supreme Lord / ಭಗವಂತನ
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"When the Supreme Lord—who has the sun and moon as His eyes and who is the ultimate Original Form (Bimba) residing within—is clearly realized, the profound darkness of the knots of the heart (ignorance) is pierced entirely. Moreover, all deeply rooted desires and attachments for worldly objects are firmly cut off, and the terrible sins committed in the past are destroyed in a mere instant."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            pañcabheda · पञ्चभेद
+             · ಪಂಚಭೇದ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">The fivefold distinction (pañcabheda) in Madhva&#39;s philosophy: distinctions between Viṣṇu and selves, Viṣṇu and matter, selves and matter, one self and another, and one material entity and another.</p>
+            <p class="mb-2" lang="kn">ಮಾಧ್ವ ದರ್ಶನದ ಪಂಚಭೇದ: ವಿಷ್ಣು-ಜೀವ, ವಿಷ್ಣು-ಜಡ, ಜೀವ-ಜಡ, ಒಂದು ಜೀವ ಮತ್ತೊಂದು ಜೀವ, ಮತ್ತು ಒಂದು ಜಡವಸ್ತು ಮತ್ತೊಂದು ಜಡವಸ್ತುವಿನ ನಡುವಿನ ಭೇದಗಳು.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> A pot and a cloth are distinct material entities; the distinction is one member of the fivefold framework.</p>
+              <p class="small text-muted mb-2">Illustrative example. The fivefold enumeration is from the cited academic overview.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> The five distinctions are not five temporary appearances in this account. Read them as the article&#39;s summary of Madhva&#39;s realist ontology, and consult the relevant primary commentary for a particular argument.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> पञ्च (pañca, &#39;five&#39;) + भेद (bheda, &#39;difference/distinction&#39;) forms the compound पञ्चभेद (pañcabheda).
+                <span class="text-muted">The first member states the number of distinctions.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; enumeration of the fivefold difference (pañcabheda)
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            bheda and the three-way test · भेद
+             · ಭೇದ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Difference. Against the claim that bheda is unreal, the commentary asks whether bheda is different from, identical with, or both different and identical with the things it relates, and shows each option fails or leads to a defect.</p>
+            <p class="mb-2" lang="kn">ಭೇದ ಎಂದರೆ ವ್ಯತ್ಯಾಸ. ಭೇದ ಮಿಥ್ಯೆ ಎಂಬ ವಾದಕ್ಕೆ, ಭೇದವು ಭಿನ್ನವೋ, ಅಭಿನ್ನವೋ, ಭಿನ್ನಾಭಿನ್ನವೋ ಎಂದು ಪರೀಕ್ಷಿಸಿ ಪ್ರತಿ ಪಕ್ಷದ ದೋಷವನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Tippani 60 notes that the &#39;different&#39; option leads to anavasthā and the &#39;identical&#39; option makes two words synonyms. The third option was not read in full. A verse quoted in Tippani 61 is untraced; do not quote it without a source.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Bidarahalli Srinivasa Tirtha, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 9, Tippani 2 (GranthaDB Tippani id 60)
+                    <span class="text-muted">(Partial full-text check.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

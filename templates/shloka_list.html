@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}– {{ grantha.grantha_name }} Shlokas{% endblock %}
+
+{% block content %}
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="{{ url_for('grantha_list') }}">Granthas</a></li>
+    <li class="breadcrumb-item active">{{ grantha.grantha_name }}</li>
+  </ol>
+</nav>
+
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">{{ grantha.grantha_name }}</h2>
+    {% if grantha.author %}
+      <p class="text-muted mb-0"><i class="bi bi-person me-1"></i>{{ grantha.author }}</p>
+    {% endif %}
+  </div>
+  <a href="{{ url_for('shloka_new', gid=grantha.id) }}" class="btn btn-primary">
+    <i class="bi bi-plus-lg me-1"></i>Add Shloka
+  </a>
+</div>
+
+{% if shlokas %}
+  <div class="row g-3">
+    {% for s in shlokas %}
+      <div class="col-md-6">
+        <div class="card result-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary">Shloka #{{ s.shloka_number }}</span>
+              <div class="d-flex gap-1">
+                <span class="badge bg-light text-muted border">
+                  {{ s.teekas|length }} Teeka(s)
+                </span>
+              </div>
+            </div>
+            {% if s.transliteration %}
+              <div class="shloka-text small mb-2">{{ s.transliteration[:180] }}{% if s.transliteration|length > 180 %}…{% endif %}</div>
+            {% endif %}
+            {% if s.overall_summary %}
+              <p class="text-muted small mb-0">{{ s.overall_summary[:120] }}{% if s.overall_summary|length > 120 %}…{% endif %}</p>
+            {% endif %}
+          </div>
+          <div class="card-footer bg-transparent d-flex gap-2">
+            <a href="{{ url_for('shloka_view', sid=s.id) }}" class="btn btn-sm btn-outline-primary flex-fill">
+              <i class="bi bi-eye me-1"></i>View
+            </a>
+            <a href="{{ url_for('shloka_edit', sid=s.id) }}" class="btn btn-sm btn-outline-secondary">
+              <i class="bi bi-pencil"></i>
+            </a>
+            <form method="post" action="{{ url_for('shloka_delete', sid=s.id) }}" class="d-inline">
+              <button type="submit" class="btn btn-sm btn-outline-danger"
+                      data-confirm="Delete Shloka #{{ s.shloka_number }}?">
+                <i class="bi bi-trash"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <div class="text-center py-5 text-muted">
+    <i class="bi bi-file-earmark-text fs-1 d-block mb-2"></i>
+    No shlokas yet. <a href="{{ url_for('shloka_new', gid=grantha.id) }}">Add the first one</a>.
+  </div>
+{% endif %}
+{% endblock %}

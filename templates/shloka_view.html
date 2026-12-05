@@ -1,0 +1,297 @@
+{% extends "base.html" %}
+{% block title %}– Shloka #{{ shloka.shloka_number }}{% endblock %}
+
+{% block content %}
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="{{ url_for('grantha_list') }}">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="{{ url_for('shloka_list', gid=shloka.grantha.id) }}">{{ shloka.grantha.grantha_name }}</a></li>
+    <li class="breadcrumb-item active">Shloka #{{ shloka.shloka_number }}</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #{{ shloka.shloka_number }}</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>{{ shloka.grantha.grantha_name }}
+      {% if shloka.grantha.author %} &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>{{ shloka.grantha.author }}{% endif %}
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    <a href="{{ url_for('shloka_edit', sid=shloka.id) }}" class="btn btn-outline-primary btn-sm">
+      <i class="bi bi-pencil me-1"></i>Edit
+    </a>
+    <form method="post" action="{{ url_for('shloka_delete', sid=shloka.id) }}" class="d-inline">
+      <button type="submit" class="btn btn-outline-danger btn-sm"
+              data-confirm="Delete Shloka #{{ shloka.shloka_number }} and all its teekas?">
+        <i class="bi bi-trash me-1"></i>Delete
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    {% if shloka.original_text %}
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">{{ shloka.original_text }}</div>
+    {% endif %}
+
+    {% if shloka.transliteration %}
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">{{ shloka.transliteration }}</div>
+    {% endif %}
+
+    {% if shloka.english_translation %}
+      <p class="section-label mb-1">English Translation</p>
+      <p class="mb-3">{{ shloka.english_translation }}</p>
+    {% endif %}
+
+    {% if shloka.kannada_transliteration %}
+      <p class="section-label mb-1">Kannada Transliteration</p>
+      <div class="shloka-text mb-3">{{ shloka.kannada_transliteration }}</div>
+    {% endif %}
+
+    {% if shloka.kannada_anuvada %}
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">{{ shloka.kannada_anuvada }}</p>
+    {% endif %}
+
+    {% if shloka.word_meanings %}
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        {% for w in shloka.word_meanings %}
+          <span class="word-pill">
+            <strong>{{ w.word }}</strong>
+            {% if w.script_word %}<span class="text-muted"> ({{ w.script_word }})</span>{% endif %}
+            — {{ w.meaning }}
+          </span>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {% if shloka.overall_summary %}
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"{{ shloka.overall_summary }}"</p>
+    {% endif %}
+  </div>
+</div>
+{% with terms=related_terms.shloka %}
+  {% include "_related_terms.html" %}
+{% endwith %}
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">{{ shloka.teekas|length }}</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    <a href="{{ url_for('teeka_new', sid=shloka.id) }}" class="btn btn-sm btn-primary">
+      <i class="bi bi-plus-lg me-1"></i>Add Teeka
+    </a>
+  </div>
+</div>
+
+{% if shloka.teekas %}
+  <div class="accordion mb-4" id="teekaAccordion">
+    {% for teeka in shloka.teekas %}
+      <div class="accordion-item teeka-card mb-2 rounded">
+        <h2 class="accordion-header">
+          <button class="accordion-button {% if not loop.first %}collapsed{% endif %} rounded"
+                  type="button" data-bs-toggle="collapse"
+                  data-bs-target="#teeka{{ teeka.id }}">
+            <span>
+              Teeka #{{ teeka.teeka_number }}
+              {% if teeka.teeka_author %}
+                <span class="text-muted fw-normal ms-2 small">— {{ teeka.teeka_author }}</span>
+              {% endif %}
+              <span class="badge bg-light text-muted border ms-2">
+                {{ teeka.tippani_list|length }} Tippani(s)
+              </span>
+            </span>
+          </button>
+        </h2>
+        <div id="teeka{{ teeka.id }}"
+             class="accordion-collapse collapse {% if loop.first %}show{% endif %}">
+          <div class="accordion-body">
+
+            {% if teeka.transliteration %}
+              <p class="section-label mb-1">Transliteration</p>
+              <div class="shloka-text small mb-3">{{ teeka.transliteration }}</div>
+            {% endif %}
+            {% if teeka.english_translation %}
+              <p class="section-label mb-1">English Translation</p>
+              <p class="mb-3">{{ teeka.english_translation }}</p>
+            {% endif %}
+            {% if teeka.kannada_transliteration %}
+              <p class="section-label mb-1">Kannada Transliteration</p>
+              <div class="shloka-text small mb-3">{{ teeka.kannada_transliteration }}</div>
+            {% endif %}
+            {% if teeka.kannada_anuvada %}
+              <p class="section-label mb-1">Kannada Anuvada</p>
+              <p class="mb-3">{{ teeka.kannada_anuvada }}</p>
+            {% endif %}
+            {% if teeka.word_meanings %}
+              <p class="section-label mb-2">Word-by-Word Meanings</p>
+              <div class="mb-3">
+                {% for w in teeka.word_meanings %}
+                  <span class="word-pill">
+                    <strong>{{ w.word }}</strong>
+                    {% if w.script_word %}<span class="text-muted"> ({{ w.script_word }})</span>{% endif %}
+                    — {{ w.meaning }}
+                  </span>
+                {% endfor %}
+              </div>
+            {% endif %}
+            {% if teeka.overall_summary %}
+              <p class="section-label mb-1">Overall Summary</p>
+              <p class="fst-italic text-muted mb-3">"{{ teeka.overall_summary }}"</p>
+            {% endif %}
+            {% with terms=related_terms.teekas[teeka.id] %}
+              {% include "_related_terms.html" %}
+            {% endwith %}
+
+            <div class="d-flex gap-2 mb-4">
+              <a href="{{ url_for('teeka_edit', tid=teeka.id) }}" class="btn btn-sm btn-outline-secondary">
+                <i class="bi bi-pencil me-1"></i>Edit Teeka
+              </a>
+              <form method="post" action="{{ url_for('teeka_delete', tid=teeka.id) }}" class="d-inline">
+                <button type="submit" class="btn btn-sm btn-outline-danger"
+                        data-confirm="Delete Teeka #{{ teeka.teeka_number }}?">
+                  <i class="bi bi-trash me-1"></i>Delete
+                </button>
+              </form>
+              <a href="{{ url_for('tippani_new', tid=teeka.id) }}" class="btn btn-sm btn-primary ms-auto">
+                <i class="bi bi-plus-lg me-1"></i>Add Tippani
+              </a>
+            </div>
+
+            <!-- Tippani list -->
+            {% if teeka.tippani_list %}
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h6 class="fw-bold mb-0" style="color:#6b3d14">Tippani</h6>
+                <div class="d-flex gap-1">
+                  <button class="btn btn-xs btn-outline-secondary" style="font-size:.75rem;padding:2px 8px"
+                          onclick="toggleAccordion('tippaniAccordion{{ teeka.id }}', true)">
+                    <i class="bi bi-arrows-expand"></i> All
+                  </button>
+                  <button class="btn btn-xs btn-outline-secondary" style="font-size:.75rem;padding:2px 8px"
+                          onclick="toggleAccordion('tippaniAccordion{{ teeka.id }}', false)">
+                    <i class="bi bi-arrows-collapse"></i> All
+                  </button>
+                </div>
+              </div>
+              <div class="accordion" id="tippaniAccordion{{ teeka.id }}">
+                {% for tp in teeka.tippani_list %}
+                  <div class="accordion-item tippani-card mb-2 rounded">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed rounded" type="button"
+                              data-bs-toggle="collapse"
+                              data-bs-target="#tp{{ tp.id }}">
+                        Tippani #{{ tp.tippani_number }}
+                        {% if tp.tippani_author %}
+                          <span class="text-muted fw-normal ms-2 small">— {{ tp.tippani_author }}</span>
+                        {% endif %}
+                      </button>
+                    </h2>
+                    <div id="tp{{ tp.id }}" class="accordion-collapse collapse">
+                      <div class="accordion-body">
+                        {% if tp.transliteration %}
+                          <p class="section-label mb-1">Transliteration</p>
+                          <div class="shloka-text small mb-3">{{ tp.transliteration }}</div>
+                        {% endif %}
+                        {% if tp.english_translation %}
+                          <p class="section-label mb-1">English Translation</p>
+                          <p class="mb-3">{{ tp.english_translation }}</p>
+                        {% endif %}
+                        {% if tp.kannada_transliteration %}
+                          <p class="section-label mb-1">Kannada Transliteration</p>
+                          <div class="shloka-text small mb-3">{{ tp.kannada_transliteration }}</div>
+                        {% endif %}
+                        {% if tp.kannada_anuvada %}
+                          <p class="section-label mb-1">Kannada Anuvada</p>
+                          <p class="mb-3">{{ tp.kannada_anuvada }}</p>
+                        {% endif %}
+                        {% if tp.word_meanings %}
+                          <p class="section-label mb-2">Word-by-Word Meanings</p>
+                          <div class="mb-3">
+                            {% for w in tp.word_meanings %}
+                              <span class="word-pill">
+                                <strong>{{ w.word }}</strong>
+                                {% if w.script_word %}<span class="text-muted"> ({{ w.script_word }})</span>{% endif %}
+                                — {{ w.meaning }}
+                              </span>
+                            {% endfor %}
+                          </div>
+                        {% endif %}
+                        {% if tp.overall_summary %}
+                          <p class="section-label mb-1">Overall Summary</p>
+                          <p class="fst-italic text-muted mb-3">"{{ tp.overall_summary }}"</p>
+                        {% endif %}
+                        {% with terms=related_terms.tippanis[tp.id] %}
+                          {% include "_related_terms.html" %}
+                        {% endwith %}
+                        <div class="d-flex gap-2">
+                          <a href="{{ url_for('tippani_edit', tpid=tp.id) }}" class="btn btn-sm btn-outline-secondary">
+                            <i class="bi bi-pencil me-1"></i>Edit
+                          </a>
+                          <form method="post" action="{{ url_for('tippani_delete', tpid=tp.id) }}" class="d-inline">
+                            <button type="submit" class="btn btn-sm btn-outline-danger"
+                                    data-confirm="Delete Tippani #{{ tp.tippani_number }}?">
+                              <i class="bi bi-trash me-1"></i>Delete
+                            </button>
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. <a href="{{ url_for('teeka_new', sid=shloka.id) }}">Add the first Teeka</a>.
+  </div>
+{% endif %}
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+{% endblock %}

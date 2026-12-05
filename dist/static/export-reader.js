@@ -1,0 +1,104 @@
+
+(() => {
+  const form = document.querySelector('select[name="grantha_id"]').closest('form');
+  const filterCard = form.closest('.card');
+  const output = document.createElement('div');
+  filterCard.after(output);
+  const clear = document.createElement('a');
+  clear.href = '/reader/';
+  clear.className = 'btn btn-outline-secondary';
+  clear.innerHTML = '<i class="bi bi-x-lg me-1"></i>Clear';
+  clear.hidden = true;
+  form.querySelector('.d-flex.gap-2').append(clear);
+  const labels = {
+    'Original Text':'original_text', 'Transliteration (IAST)':'transliteration',
+    'Kannada Transliteration':'kannada_transliteration',
+    'English Translation':'english_translation', 'Kannada Anuvada':'kannada_anuvada',
+    'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary'
+  };
+  const levels = {
+    shloka:['shloka'], teeka:['teeka'], shloka_teeka:['shloka','teeka'],
+    tippani:['tippani'], all:['shloka','teeka','tippani']
+  };
+  let data;
+  function show() {
+    const params = new URLSearchParams(location.search);
+    form.elements.grantha_id.value = params.get('grantha_id') || '';
+    form.elements.level.value = params.get('level') || 'shloka';
+    const sections = params.getAll('sections');
+    form.querySelectorAll('input[name="sections"]').forEach(c => {
+      c.checked = sections.includes(c.value);
+      c.closest('.form-check').style.background = c.checked ? '#fff3cd' : '#fff';
+    });
+    output.querySelectorAll('.glossary-term').forEach(button => {
+      bootstrap.Popover.getInstance(button)?.dispose();
+    });
+    output.replaceChildren();
+    clear.hidden = !params.has('grantha_id');
+    if (!data) return;
+    const grantha = data.granthas.find(g => String(g.id) === form.elements.grantha_id.value);
+    if (!grantha || !sections.length) return;
+    const page = new DOMParser().parseFromString(grantha.rendered, 'text/html');
+    const results = page.querySelector('#readerResults');
+    if (!results) {
+      output.innerHTML = '<div class="text-center py-5 text-muted border rounded">No content found for the selected sections and level.</div>';
+      return;
+    }
+    let count = 0;
+    results.querySelectorAll('.reader-card').forEach(card => {
+      const icon = card.querySelector('.card-header i');
+      const kind = icon.classList.contains('bi-file-earmark-text') ? 'shloka' :
+        icon.classList.contains('bi-journals') ? 'teeka' : 'tippani';
+      let visible = false;
+      card.querySelectorAll('.reader-body > .section-label').forEach(label => {
+        const section = labels[label.textContent.trim()];
+        if (!section) throw new Error('Unrecognised reader section: ' + label.textContent);
+        const keep = sections.includes(section);
+        label.hidden = !keep;
+        label.nextElementSibling.hidden = !keep;
+        visible ||= keep;
+      });
+      card.hidden = !visible || !(levels[form.elements.level.value] || []).includes(kind);
+      if (!card.hidden) count++;
+    });
+    results.querySelectorAll('.reader-group').forEach(group => {
+      group.hidden = !Array.from(group.querySelectorAll('.reader-card')).some(c => !c.hidden);
+    });
+    if (!count) {
+      output.innerHTML = '<div class="text-center py-5 text-muted border rounded"><i class="bi bi-inbox fs-1 d-block mb-2"></i>No content found for the selected sections and level.</div>';
+      return;
+    }
+    const header = results.previousElementSibling;
+    header.querySelector('h5').replaceChildren(
+      document.createTextNode(count + ' result(s) — '),
+      Object.assign(document.createElement('span'), {className:'fw-normal', textContent:grantha.grantha_name})
+    );
+    output.append(header, results);
+    output.querySelectorAll('.glossary-term').forEach(button => {
+      new bootstrap.Popover(button, {
+        trigger:'focus', placement:'auto', container:'body', html:true,
+        customClass:'glossary-popover',
+        content() {
+          const templates = button.closest('.reader-card').querySelectorAll('template[data-glossary-content]');
+          const template = Array.from(templates).find(t => t.dataset.glossaryContent === button.dataset.glossaryTerm);
+          return template ? template.innerHTML : '';
+        }
+      });
+    });
+  }
+  function submit() {
+    const params = new URLSearchParams(new FormData(form));
+    history.pushState(null, '', '/reader/' + (params.size ? '?' + params : ''));
+    show();
+  }
+  form.addEventListener('submit', event => { event.preventDefault(); submit(); });
+  window.addEventListener('popstate', show);
+  fetch('/data/reader_data.json').then(r => {
+    if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
+    return r.json();
+  }).then(value => { data = value; show(); }).catch(error => {
+    output.className = 'alert alert-danger';
+    output.textContent = 'Unable to load the reader data. Please reload the page.';
+    console.error(error);
+  });
+})();

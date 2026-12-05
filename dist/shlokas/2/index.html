@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #2</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/1/shlokas/">Sri Ramastavataravali</a></li>
+    <li class="breadcrumb-item active">Shloka #2</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #2</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">ಪಿತಾ ಮೇ ಮಾತಾ ಮೇ ಗುರುರಪಿ ಚ ಮೇ ಬಂಧುರಪಿ ಮೇ
+ಸಖಾ ಮೇ ಸ್ವಾಮೀ ಮೇ ಸಕಲಮಪಿ ಮೇ ತ್ವಂ ರಘುಪತೇ |
+ತ್ವದನ್ಯಂ ನೋ ಜಾನೇ ತವ ಚರಣಪಾಥೋಜಶಪಥ-
+ಸ್ತ್ವಮಂತಃಸಾಕ್ಷೀ ಸನ್ನಖಿಲಮಪಿ ಜಾನಾಸಿ ಭಗವನ್ || ೨ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Pitā me mātā me gururapi ca me bandhurapi me
+Sakhā me svāmī me sakalamapi me tvaṃ raghupate |
+Tvadanyaṃ no jāne tava caraṇapāthojaśapatha-
+stvamantaḥsākṣī sannakhilamapi jānāsi bhagavan || 2 ||</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಎಲೈ ರಘುಪತಿಯೇ! ನೀನೇ ನನ್ನ ತಂದೆ, ನೀನೇ ನನ್ನ ತಾಯಿ, ನೀನೇ ನನ್ನ ಗುರು, ನೀನೇ ನನ್ನ ಬಂಧು, ನೀನೇ ನನ್ನ ಸ್ನೇಹಿತ, ಮತ್ತು ನೀನೇ ನನ್ನ ಒಡೆಯ. ನೀನೇ ನನ್ನ ಸರ್ವಸ್ವವು. ನಿನ್ನ ಪಾದಕಮಲಗಳ ಮೇಲೆ ಆಣೆ ಮಾಡಿ ಹೇಳುತ್ತೇನೆ, ನಿನ್ನನ್ನು ಹೊರತುಪಡಿಸಿ ಬೇರಾರನ್ನೂ ನಾನು ಅರಿಯೆನು. ಎಲೈ ಭಗವಂತನೇ, ಅಂತರಂಗದ ಸಾಕ್ಷಿಯಾಗಿರುವ ನೀನು ಇದೆಲ್ಲವನ್ನೂ ಬಲ್ಲೆಯಷ್ಟೇ.&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Pitā</strong>
+            <span class="text-muted"> (ಪಿತಾ)</span>
+            — Father / ತಂದೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Mātā</strong>
+            <span class="text-muted"> (ಮಾತಾ)</span>
+            — Mother / ತಾಯಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Gururapi</strong>
+            <span class="text-muted"> (ಗುರುರಪಿ = ಗುರುಃ + ಅಪಿ)</span>
+            — Guru (teacher) also / ಗುರುವೂ ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Ca</strong>
+            <span class="text-muted"> (ಚ)</span>
+            — and / ಮತ್ತು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Bandhurapi</strong>
+            <span class="text-muted"> (ಬಂಧುರಪಿ = ಬಂಧುಃ + ಅಪಿ)</span>
+            — relative / kinsman also / ಬಂಧುವೂ ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sakhā</strong>
+            <span class="text-muted"> (ಸಖಾ)</span>
+            — friend / ಸ್ನೇಹಿತ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Svāmī</strong>
+            <span class="text-muted"> (ಸ್ವಾಮೀ)</span>
+            — Master / Lord / ಒಡೆಯ (ಸ್ವಾಮಿ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sakalamapi</strong>
+            <span class="text-muted"> (ಸಕಲಮಪಿ = ಸಕಲಂ + ಅಪಿ)</span>
+            — everything indeed / ಸರ್ವಸ್ವವೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Me</strong>
+            <span class="text-muted"> (ಮೇ)</span>
+            — my / ನನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tvaṃ</strong>
+            <span class="text-muted"> (ತ್ವಂ)</span>
+            — You (are) / ನೀನೇ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Raghupate</strong>
+            <span class="text-muted"> (ರಘುಪತೇ)</span>
+            — O Lord of the Raghus (Sri Rama)! / ಎಲೈ ರಘುಪತಿಯೇ (ಶ್ರೀರಾಮನೇ)!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tvadanyaṃ</strong>
+            <span class="text-muted"> (ತ್ವದನ್ಯಂ = ತ್ವತ್ + ಅನ್ಯಂ)</span>
+            — anyone other than You / ನಿನ್ನನ್ನು ಹೊರತುಪಡಿಸಿ ಬೇರಾರನ್ನೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>No</strong>
+            <span class="text-muted"> (ನೋ)</span>
+            — not / ಇಲ್ಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jāne</strong>
+            <span class="text-muted"> (ಜಾನೇ)</span>
+            — I know / ನಾನು ಅರಿಯೆನು (ನನಗೆ ತಿಳಿದಿಲ್ಲ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tava</strong>
+            <span class="text-muted"> (ತವ)</span>
+            — Your / ನಿನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Caraṇa-pāthoja</strong>
+            <span class="text-muted"> (ಚರಣಪಾಥೋಜ)</span>
+            — lotus feet (caraṇa = feet, pāthoja = lotus) / ಪಾದಕಮಲಗಳ ಮೇಲೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Śapathaḥ</strong>
+            <span class="text-muted"> (ಶಪಥಃ)</span>
+            — oath / I swear by / ಆಣೆ (ಪ್ರಮಾಣ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tvam</strong>
+            <span class="text-muted"> (ತ್ವಂ)</span>
+            — You / ನೀನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Antaḥ-sākṣī</strong>
+            <span class="text-muted"> (ಅಂತಃಸಾಕ್ಷೀ)</span>
+            — the inner witness / ಅಂತರಂಗದ ಸಾಕ್ಷಿಯಾಗಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>San</strong>
+            <span class="text-muted"> (ಸನ್)</span>
+            — being / ಇದ್ದುಕೊಂಡು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Akhilam</strong>
+            <span class="text-muted"> (ಅಖಿಲಂ)</span>
+            — everything / all / ಎಲ್ಲವನ್ನೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Api</strong>
+            <span class="text-muted"> (ಅಪಿ)</span>
+            — indeed / ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Jānāsi</strong>
+            <span class="text-muted"> (ಜಾನಾಸಿ)</span>
+            — You know / ನೀನು ಬಲ್ಲೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Bhagavan</strong>
+            <span class="text-muted"> (ಭಗವನ್)</span>
+            — O Supreme Lord! / ಎಲೈ ಭಗವಂತನೇ!
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"O Lord of the Raghus (Sri Rama)! You are my father, my mother, my guru, my relative, my friend, and my master. You are my everything. I do not know anyone or anything other than You, and I swear an oath upon Your lotus feet to this effect. O Supreme Lord, being the inner witness residing within, You already know all of this."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            pramāṇa · प्रमाण
+             · ಪ್ರಮಾಣ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">A means or source of valid knowledge. In Dvaita discussions, claims about reality are examined through reliable cognition, including perception, inference, and scriptural testimony.</p>
+            <p class="mb-2" lang="kn">ಯಥಾರ್ಥಜ್ಞಾನವನ್ನು ಪಡೆಯುವ ಸಾಧನ ಅಥವಾ ಪ್ರಮಾಣ. ದ್ವೈತ ಚರ್ಚೆಯಲ್ಲಿ ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಮತ್ತು ಶಾಸ್ತ್ರವಾಕ್ಯಗಳಂತಹ ಜ್ಞಾನಮಾರ್ಗಗಳಿಂದ ವಾಸ್ತವದ ಕುರಿತು ನಿರ್ಣಯಿಸಲಾಗುತ್ತದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The Tattvasankhyana commentary discusses how perception and scriptural statements bear on claims about reality.</p>
+              <p class="small text-muted mb-2">This is a summary of the discussion, not a quotation.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Do not confuse pramāṇa (the means/source of knowledge) with pramā or pramiti (valid cognition) or prameya (the object known).</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> प्रमाण (pramāṇa) is a neuter noun; in philosophical usage it names a means or standard of valid cognition.
+                <span class="text-muted">Its precise definition varies by philosophical context; use the definition supported by the passage being read.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 1, Tippani 11; GranthaDB Tippani id 11
+                    <span class="text-muted">(Primary context concerning valid knowledge and scriptural teaching.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+                    
+                     — Section “Dvaita Vedanta”; discussion of perception, inference, and scriptural knowledge
+                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            antaḥsākṣī (inner witness) · अन्तःसाक्षी
+             · ಅಂತಃಸಾಕ್ಷೀ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">The Lord seen as the witness who dwells inside every being and knows everything within it. In Sri Ramastavataravali Shloka 2 the devotee, after calling Rāma father, mother, teacher, kinsman, friend and master, says he knows no one other than Him, and that Rāma, being the inner witness (antaḥsākṣī), knows everything. The word is a compound: antar (within) + sākṣī (one who sees directly), here a nominative with the participle &#39;san&#39; (being).</p>
+            <p class="mb-2" lang="kn">ಪ್ರತಿಯೊಬ್ಬರ ಒಳಗಿದ್ದು ಎಲ್ಲವನ್ನೂ ನೇರವಾಗಿ ತಿಳಿಯುವ ಭಗವಂತ. ಶ್ಲೋಕ ೨ರಲ್ಲಿ &#39;ತ್ವಮಂತಃಸಾಕ್ಷೀ ಸನ್ ಅಖಿಲಮಪಿ ಜಾನಾಸಿ&#39; (ನೀನು ಅಂತಃಸಾಕ್ಷಿಯಾಗಿ ಎಲ್ಲವನ್ನೂ ಅರಿತಿರುವೆ).</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source line: &#39;tvam antaḥsākṣī sann akhilam api jānāsi bhagavan&#39; (Shloka 2).</p>
+              <p class="small text-muted mb-2">The devotee&#39;s thoughts need no telling because the Lord already sees them from within.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Dictionary and passage sense only. A Dvaita-source explanation of the Lord as sākṣī was not traced for this entry.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Ramastavataravali, Shloka 2
+                    
+                     — GranthaDB Shloka id 2
+                    <span class="text-muted">(Primary passage read.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

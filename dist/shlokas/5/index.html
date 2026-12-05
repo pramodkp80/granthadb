@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #4</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/1/shlokas/">Sri Ramastavataravali</a></li>
+    <li class="breadcrumb-item active">Shloka #4</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #4</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">ಕುತಸ್ತ್ವಂ ಕೀದೃಕ್ ತ್ವಂ ಕತಮ ಇತಿ ವಾ ನಾಧ್ಯವಸಿತಂ
+ಕುತಃ ಕೀದೃಕ್ ಕೋಽಹಂ ತದಪಿ ನ ಮಯಾ ಸಾಧು ವಿದಿತಮ್ |
+ತಥಾಽಪಿ ತ್ವಾಂ ಚೇತಃ ಕಲಯಿತುಮಲಂ ನಾಥ ಯತತೇ
+ವಿಚಿತ್ರಾ ತೇ ಶಕ್ತಿಃ ಸ್ವಯಮವಿಷಯಃ ಕರ್ಷಸಿ ಮನಃ || ೪ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Kutastvaṃ kīdṛk tvaṃ katama iti vā nādhyavasitaṃ
+Kutaḥ kīdṛk ko&#39;haṃ tadapi na mayā sādhu viditam |
+Tathā&#39;pi tvāṃ cetaḥ kalayitumalaṃ nātha yatate
+Vicitrā te śaktiḥ svayamaviṣayaḥ karṣasi manaḥ || 4 ||</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ನೀನು ಎಲ್ಲಿಂದ ಬಂದೆ (ನಿನ್ನ ಮೂಲವೇನು), ನಿನ್ನ ಸ್ವರೂಪವೇನು, ಅಥವಾ ನೀನು ಯಾರು ಎಂಬುದು ನನಗೆ ತಿಳಿದಿಲ್ಲ (ನನ್ನಿಂದ ನಿರ್ಧಾರವಾಗಿಲ್ಲ). ಹಾಗೆಯೇ, ನಾನು ಎಲ್ಲಿಂದ ಬಂದೆ, ನನ್ನ ಸ್ವರೂಪವೇನು, ನಾನು ಯಾರು ಎಂಬುದೂ ಸಹ ನನಗೆ ಸರಿಯಾಗಿ ತಿಳಿದಿಲ್ಲ. ಹೀಗಿದ್ದರೂ, ಎಲೈ ನಾಥನೇ, ನನ್ನ ಮನಸ್ಸು ನಿನ್ನನ್ನು ಅರಿಯಲು ತೀವ್ರವಾಗಿ ಪ್ರಯತ್ನಿಸುತ್ತಿದೆ. ನಿನ್ನ ಶಕ್ತಿಯು ಅತ್ಯಂತ ವಿಚಿತ್ರವಾದದ್ದು ಹಾಗೂ ಅದ್ಭುತವಾದದ್ದು; ಏಕೆಂದರೆ ನೀನು ಸ್ವತಃ ಇಂದ್ರಿಯಗಳಿಗೆ ನಿಲುಕದವನಾಗಿದ್ದರೂ, ನನ್ನ ಮನಸ್ಸನ್ನು ನಿನ್ನತ್ತ ಸೆಳೆಯುತ್ತಿದ್ದೀಯೆ.&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Kutastvaṃ</strong>
+            <span class="text-muted"> (ಕುತಸ್ತ್ವಂ = ಕುತಃ + ತ್ವಂ)</span>
+            — Kutah = from where (what is Your origin), tvam = You / ನೀನು ಎಲ್ಲಿಂದ ಬಂದಿರುವೆ (ನಿನ್ನ ಮೂಲವೇನು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kīdṛk</strong>
+            <span class="text-muted"> (ಕೀದೃಕ್)</span>
+            — of what nature / ನಿನ್ನ ಸ್ವರೂಪವೇನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tvaṃ</strong>
+            <span class="text-muted"> (ತ್ವಂ)</span>
+            — You / ನೀನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Katama</strong>
+            <span class="text-muted"> (ಕತಮ = ಕತಮಃ)</span>
+            — who / ಯಾರು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Iti</strong>
+            <span class="text-muted"> (ಇತಿ)</span>
+            — thus / ಹೀಗೆಂದು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Vā</strong>
+            <span class="text-muted"> (ವಾ)</span>
+            — or / ಅಥವಾ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Nādhyavasitaṃ</strong>
+            <span class="text-muted"> (ನಾಧ್ಯವಸಿತಂ = ನ + ಅಧ್ಯವಸಿತಂ)</span>
+            — not determined / comprehended / ನಿರ್ಧಾರವಾಗಿಲ್ಲ (ತಿಳಿದಿಲ್ಲ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kutaḥ</strong>
+            <span class="text-muted"> (ಕುತಃ)</span>
+            — from where / ಎಲ್ಲಿಂದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kīdṛk</strong>
+            <span class="text-muted"> (ಕೀದೃಕ್)</span>
+            — of what nature / ಎಂತಹವನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Ko&#39;haṃ</strong>
+            <span class="text-muted"> (ಕೋಽಹಂ = ಕಃ + ಅಹಂ)</span>
+            — who am I / ನಾನು ಯಾರು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tadapi</strong>
+            <span class="text-muted"> (ತದಪಿ = ತತ್ + ಅಪಿ)</span>
+            — even that / ಅದೂ ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Na</strong>
+            <span class="text-muted"> (ನ)</span>
+            — not / ಇಲ್ಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Mayā</strong>
+            <span class="text-muted"> (ಮಯಾ)</span>
+            — by me / ನನ್ನಿಂದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sādhu</strong>
+            <span class="text-muted"> (ಸಾಧು)</span>
+            — properly / clearly / ಸರಿಯಾಗಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Viditam</strong>
+            <span class="text-muted"> (ವಿದಿತಮ್)</span>
+            — known / ತಿಳಿಯಲ್ಪಟ್ಟಿದೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tathā&#39;pi</strong>
+            <span class="text-muted"> (ತಥಾಽಪಿ = ತಥಾ + ಅಪಿ)</span>
+            — even then / still / ಹಾಗಿದ್ದರೂ ಸಹ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tvāṃ</strong>
+            <span class="text-muted"> (ತ್ವಾಂ)</span>
+            — You / ನಿನ್ನನ್ನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Cetaḥ</strong>
+            <span class="text-muted"> (ಚೇತಃ)</span>
+            — the mind / ಮನಸ್ಸು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kalayitumalaṃ</strong>
+            <span class="text-muted"> (ಕಲಯಿತುಮಲಂ = ಕಲಯಿತುಂ + ಅಲಂ)</span>
+            — completely to grasp / comprehend / ಸಂಪೂರ್ಣವಾಗಿ ಗ್ರಹಿಸಲು (ತಿಳಿಯಲು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Nātha</strong>
+            <span class="text-muted"> (ನಾಥ)</span>
+            — O Lord! / ಎಲೈ ನಾಥನೇ!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Yatate</strong>
+            <span class="text-muted"> (ಯತತೇ)</span>
+            — strives / attempts / ಪ್ರಯತ್ನಿಸುತ್ತದೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Vicitrā</strong>
+            <span class="text-muted"> (ವಿಚಿತ್ರಾ)</span>
+            — wonderful / mysterious / ವಿಚಿತ್ರವಾದದ್ದು (ಅದ್ಭುತವಾದದ್ದು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Te</strong>
+            <span class="text-muted"> (ತೇ)</span>
+            — Your / ನಿನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Śaktiḥ</strong>
+            <span class="text-muted"> (ಶಕ್ತಿಃ)</span>
+            — power / ಶಕ್ತಿಯು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Svayam-aviṣayaḥ</strong>
+            <span class="text-muted"> (ಸ್ವಯಮವಿಷಯಃ = ಸ್ವಯಂ + ಅವಿಷಯಃ)</span>
+            — Yourself being beyond the scope of the senses (imperceptible) / ನೀನು ಸ್ವತಃ ಇಂದ್ರಿಯಗಳಿಗೆ ನಿಲುಕದವನಾಗಿದ್ದರೂ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Karṣasi</strong>
+            <span class="text-muted"> (ಕರ್ಷಸಿ)</span>
+            — You attract / draw / ಸೆಳೆಯುತ್ತಿದ್ದೀಯೆ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Manaḥ</strong>
+            <span class="text-muted"> (ಮನಃ)</span>
+            — the mind / ಮನಸ್ಸನ್ನು
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"I have not been able to comprehend where You are from, what Your true nature is, or who You really are. Similarly, I do not even properly know my own origin, my nature, or who I am. Even then, O Lord, my mind strives intensely to grasp You. Your power is truly wondrous; even though You are entirely beyond the reach of the senses, You effortlessly attract my mind towards Yourself."</p>
+    
+  </div>
+</div>
+
+  
+  <aside class="border rounded bg-light p-3 mb-3" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            aviṣaya (beyond the reach of speech, mind and reasoning) · अविषय
+             · ಅವಿಷಯ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">Not an object (viṣaya) of some means of knowing. In Shloka 4 the Lord&#39;s power is &#39;svayam aviṣayaḥ&#39;, not itself an object (of reasoning), yet it draws the mind. In Shloka 5 the Lord&#39;s quality (guṇa) is &#39;durūhaḥ tarkair dṛḍham aviṣayaḥ vāṅmanasayoḥ&#39;, hard to reach by reasoning and firmly beyond speech and mind, and still it captures every heart. The a- in aviṣaya negates &#39;being an object&#39;, so the line says the Lord cannot be fully grasped by ordinary knowledge, not that He does not exist.</p>
+            <p class="mb-2" lang="kn">ಯಾವುದೋ ಪ್ರಮಾಣಕ್ಕೆ ವಿಷಯವಲ್ಲದ್ದು. ಶ್ಲೋಕ ೫ರಲ್ಲಿ ಭಗವಂತನ ಗುಣ ತರ್ಕಕ್ಕೆ ದುರೂಹ, ವಾಕ್ಕು-ಮನಸ್ಸುಗಳಿಗೆ ಅವಿಷಯ; ಆದರೂ ಎಲ್ಲರ ಹೃದಯ ಸೆಳೆಯುತ್ತದೆ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> Source line: &#39;durūho yas tarkair dṛḍham aviṣayo vāṅmanasayoḥ&#39; (Shloka 5).</p>
+              <p class="small text-muted mb-2">The line says reasoning, speech and mind cannot encompass the Lord&#39;s quality; the tippani literature on &#39;Brahman beyond words&#39; should be read separately.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Read from the verse text only. The last pāda of Shloka 5 has an unclear reading in the stored text and was left out.</p>
+            
+            
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Sri Ramastavataravali, Shlokas 4 and 5
+                    
+                     — GranthaDB Shloka ids 5 and 6
+                    <span class="text-muted">(Primary passages read.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>

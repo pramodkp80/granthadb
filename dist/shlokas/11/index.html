@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB – Shloka #10</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+  </style>
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="/granthas/">Granthas</a></li>
+    <li class="breadcrumb-item"><a href="/granthas/1/shlokas/">Sri Ramastavataravali</a></li>
+    <li class="breadcrumb-item active">Shloka #10</li>
+  </ol>
+</nav>
+
+<!-- Header -->
+<div class="d-flex justify-content-between align-items-start mb-4">
+  <div>
+    <h2 class="fw-bold mb-1" style="color:#4a2c0a">Shloka #10</h2>
+    <span class="text-muted small">
+      <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
+       &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+    </span>
+  </div>
+  <div class="d-flex gap-2">
+    
+    
+  </div>
+</div>
+
+<!-- Shloka content card -->
+<div class="card mb-4">
+  <div class="card-body">
+    
+      <p class="section-label mb-1">Original Text</p>
+      <div class="shloka-text mb-3">ಭವಾನೇವ ಸ್ವಾಮಿನ್ನನಘ ವೃಣುತೇ ಯಂ ಕರುಣಯಾ
+ಪರಂ ತೇನೈವ ತ್ವಂ ಗುಣನಿಲಯ ಲಭ್ಯಃ ಸುಕೃತಿನಾ |
+ಸ ಏವ ದ್ರಷ್ಟಾ ತೇ ತನುಮತನುಚಿತ್ಸತ್ಸುಖಮಯೀಂ
+ತತಃ ಕಃ ಸಂಸಾರಃ ಕ್ವ ಚ ಪರಿಭವಾನಾಮವಸರಃ || ೧೦ ||</div>
+    
+
+    
+      <p class="section-label mb-1">Transliteration</p>
+      <div class="shloka-text mb-3">Bhavāneva svāminnanagha vṛṇute yaṃ karuṇayā
+Paraṃ tenaiva tvaṃ guṇanilaya labhyaḥ sukṛtinā |
+Sa eva draṣṭā te tanumatanucitsatsukhamayīṃ
+Tataḥ kaḥ saṃsāraḥ kva ca paribhavānāmavasaraḥ || 10 ||</div>
+    
+
+    
+
+    
+
+    
+      <p class="section-label mb-1">Kannada Anuvada</p>
+      <p class="mb-3">&#34;ಎಲೈ ದೋಷರಹಿತನಾದ ಸ್ವಾಮಿಯೇ! ಸಕಲ ಸದ್ಗುಣಗಳಿಗೆ ಆಶ್ರಯನಾದವನೇ! ನೀನು ನಿನ್ನ ಅಪಾರ ಕರುಣೆಯಿಂದ ಯಾರನ್ನು ಆರಿಸಿಕೊಳ್ಳುತ್ತೀಯೋ (ಅನುಗ್ರಹಿಸುತ್ತೀಯೋ), ಕೇವಲ ಆ ಪುಣ್ಯವಂತನಿಂದ ಮಾತ್ರವೇ ನೀನು ಹೊಂದಲ್ಪಡುವೆ (ಪಡೆಯಲು ಸಾಧ್ಯ). ಅವನೇ ನಿನ್ನ ಅಪಾರವಾದ ಹಾಗೂ ಸಚ್ಚಿದಾನಂದಮಯವಾದ (ಸತ್, ಚಿತ್, ಮತ್ತು ಸುಖಮಯವಾದ) ದಿವ್ಯರೂಪವನ್ನು ದರ್ಶನ ಮಾಡುವ ಭಾಗ್ಯವನ್ನು ಪಡೆಯುತ್ತಾನೆ. ಆ ನಿನ್ನ ದರ್ಶನವಾದ ತರುವಾಯ, ಈ ಸಂಸಾರದ (ಜನನ-ಮರಣಗಳ) ಬಂಧನವಾದರೂ ಎಲ್ಲುಳಿಯುತ್ತದೆ? ಮತ್ತು ದುಃಖ ಅಥವಾ ಅಪಮಾನಗಳಿಗೆ ಎಲ್ಲಿ ತಾನೇ ಅವಕಾಶವಿರುತ್ತದೆ? (ಅಂದರೆ, ಅವೆಲ್ಲವೂ ನಾಶವಾಗುತ್ತವೆ).&#34;</p>
+    
+
+    
+      <p class="section-label mb-2">Word-by-Word Meanings</p>
+      <div class="mb-3">
+        
+          <span class="word-pill">
+            <strong>Bhavāneva</strong>
+            <span class="text-muted"> (ಭವಾನೇವ = ಭವಾನ್ + ಏವ)</span>
+            — You Yourself / ನೀನೇ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Svāmin</strong>
+            <span class="text-muted"> (ಸ್ವಾಮಿನ್)</span>
+            — O Lord! / ಎಲೈ ಸ್ವಾಮಿಯೇ!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Anagha</strong>
+            <span class="text-muted"> (ಅನಘ)</span>
+            — O faultless/sinless one! / ಎಲೈ ದೋಷರಹಿತನೇ! (ಪಾಪವಿಲ್ಲದವನೇ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Vṛṇute</strong>
+            <span class="text-muted"> (ವೃಣುತೇ)</span>
+            — chooses (graces) / ಆರಿಸಿಕೊಳ್ಳುತ್ತೀಯೋ (ಅನುಗ್ರಹಿಸುತ್ತೀಯೋ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Yaṃ</strong>
+            <span class="text-muted"> (ಯಂ)</span>
+            — whom / ಯಾರನ್ನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Karuṇayā</strong>
+            <span class="text-muted"> (ಕರುಣಯಾ)</span>
+            — with compassion / mercy / ಕರುಣೆಯಿಂದ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Paraṃ</strong>
+            <span class="text-muted"> (ಪರಂ)</span>
+            — only / ultimately / ಕೇವಲ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tenaiva</strong>
+            <span class="text-muted"> (ತೇನೈವ = ತೇನ + ಏವ)</span>
+            — by him alone / ಅವನಿಂದ ಮಾತ್ರವೇ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tvaṃ</strong>
+            <span class="text-muted"> (ತ್ವಂ)</span>
+            — You / ನೀನು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Guṇa-nilaya</strong>
+            <span class="text-muted"> (ಗುಣನಿಲಯ)</span>
+            — O abode of auspicious qualities! / ಎಲೈ ಸದ್ಗುಣಗಳಿಗೆ ಆಶ್ರಯನಾದವನೇ!
+          </span>
+        
+          <span class="word-pill">
+            <strong>Labhyaḥ</strong>
+            <span class="text-muted"> (ಲಭ್ಯಃ)</span>
+            — attainable / to be attained / ಹೊಂದಲ್ಪಡುವೆ (ದೊರಕುವೆ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sukṛtinā</strong>
+            <span class="text-muted"> (ಸುಕೃತಿನಾ)</span>
+            — by the fortunate / meritorious soul / ಪುಣ್ಯವಂತನಿಂದ (ಸುಕೃತಿಯಿಂದ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Sa eva</strong>
+            <span class="text-muted"> (ಸ ಏವ)</span>
+            — He alone / ಅವನೇ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Draṣṭā</strong>
+            <span class="text-muted"> (ದ್ರಷ್ಟಾ)</span>
+            — the seer / the one who beholds / ನೋಡುವವನು (ದರ್ಶನ ಮಾಡುವವನು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Te</strong>
+            <span class="text-muted"> (ತೇ)</span>
+            — Your / ನಿನ್ನ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tanum</strong>
+            <span class="text-muted"> (ತನುಂ)</span>
+            — body / form / ಶರೀರವನ್ನು (ರೂಪವನ್ನು)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Atanu</strong>
+            <span class="text-muted"> (ಅತನು)</span>
+            — infinite / boundless / ಅಪಾರವಾದ (ಅನಂತವಾದ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Cit-sat-sukhamayīṃ</strong>
+            <span class="text-muted"> (ಚಿತ್ಸತ್ಸುಖಮಯೀಂ = ಚಿತ್ + ಸತ್ + ಸುಖಮಯೀಂ)</span>
+            — full of knowledge (cit), existence/truth (sat), and absolute bliss (sukha) / ಸಚ್ಚಿದಾನಂದಮಯವಾದ (ಸತ್, ಚಿತ್ ಮತ್ತು ಸುಖದಿಂದ ತುಂಬಿದ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Tataḥ</strong>
+            <span class="text-muted"> (ತತಃ)</span>
+            — then / thereafter / ತರುವಾಯ (ಆ ನಿನ್ನ ದರ್ಶನದ ನಂತರ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kaḥ</strong>
+            <span class="text-muted"> (ಕಃ)</span>
+            — what / ಯಾವುದು
+          </span>
+        
+          <span class="word-pill">
+            <strong>Saṃsāraḥ</strong>
+            <span class="text-muted"> (ಸಂಸಾರಃ)</span>
+            — the worldly existence (cycle of birth and death) / ಸಂಸಾರವು (ಜನನ-ಮರಣಗಳ ಚಕ್ರ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Kva ca</strong>
+            <span class="text-muted"> (ಕ್ವ ಚ)</span>
+            — and where / ಮತ್ತು ಎಲ್ಲಿ
+          </span>
+        
+          <span class="word-pill">
+            <strong>Paribhavānām</strong>
+            <span class="text-muted"> (ಪರಿಭವಾನಾಮ್)</span>
+            — of defeats / humiliations / suffering / ಅಪಮಾನಗಳಿಗೆ (ದುಃಖಗಳಿಗೆ)
+          </span>
+        
+          <span class="word-pill">
+            <strong>Avasaraḥ</strong>
+            <span class="text-muted"> (ಅವಸರಃ)</span>
+            — opportunity / occasion / ಅವಕಾಶವು
+          </span>
+        
+      </div>
+    
+
+    
+      <p class="section-label mb-1">Overall Summary</p>
+      <p class="fst-italic text-muted mb-0">"O Lord! O faultless one! O abode of all auspicious qualities! You are attainable only by that fortunate soul whom You Yourself choose with profound compassion. He alone is granted the vision to behold Your infinite, divine form, which is the very embodiment of absolute truth, knowledge, and bliss (Sat-Chit-Ananda). Once Your divine vision is attained, what is left of this worldly cycle of birth and death? And where then is any occasion for suffering, defeat, or humiliation?"</p>
+    
+  </div>
+</div>
+
+  
+
+
+<!-- Teekas accordion -->
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h5 class="fw-bold mb-0" style="color:#4a2c0a">
+    <i class="bi bi-journals me-2"></i>Teekas
+    <span class="badge bg-secondary ms-1">0</span>
+  </h5>
+  <div class="d-flex gap-2 align-items-center">
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', true)">
+      <i class="bi bi-arrows-expand me-1"></i>Expand All
+    </button>
+    <button class="btn btn-sm btn-outline-secondary" onclick="toggleAccordion('teekaAccordion', false)">
+      <i class="bi bi-arrows-collapse me-1"></i>Collapse All
+    </button>
+    
+  </div>
+</div>
+
+
+  <div class="text-center py-4 text-muted border rounded mb-4">
+    <i class="bi bi-journals fs-2 d-block mb-2"></i>
+    No teekas yet. .
+  </div>
+
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+
+<script>
+function toggleAccordion(accordionId, expand) {
+  const acc = document.getElementById(accordionId);
+  if (!acc) return;
+  acc.querySelectorAll('.accordion-collapse').forEach(function(el) {
+    if (expand) {
+      el.classList.add('show');
+    } else {
+      el.classList.remove('show');
+    }
+  });
+  // Sync the button chevron state
+  acc.querySelectorAll('.accordion-button').forEach(function(btn) {
+    if (expand) {
+      btn.classList.remove('collapsed');
+    } else {
+      btn.classList.add('collapsed');
+    }
+  });
+}
+</script>
+
+</body>
+</html>
