@@ -78,17 +78,7 @@
       Object.assign(document.createElement('span'), {className:'fw-normal', textContent:grantha.grantha_name})
     );
     output.append(header, controls, results);
-    output.querySelectorAll('.glossary-term').forEach(button => {
-      new bootstrap.Popover(button, {
-        trigger:'focus', placement:'auto', container:'body', html:true,
-        customClass:'glossary-popover',
-        content() {
-          const templates = button.closest('.reader-card').querySelectorAll('template[data-glossary-content]');
-          const template = Array.from(templates).find(t => t.dataset.glossaryContent === button.dataset.glossaryTerm);
-          return template ? template.innerHTML : '';
-        }
-      });
-    });
+    window.initGlossaryPopovers(output);
   }
   function submit() {
     const params = new URLSearchParams(new FormData(form));

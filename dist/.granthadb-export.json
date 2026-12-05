@@ -76,5 +76,7 @@
   "static/export-knowledge.js",
   "static/export-reader.js",
   "static/export-search.js",
-  "static/reader-export.js"
+  "static/glossary-popovers.js",
+  "static/reader-export.js",
+  "static/responsive.css"
 ]
