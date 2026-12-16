@@ -17,6 +17,9 @@
     <span class="text-muted small">
       <i class="bi bi-collection me-1"></i>{{ shloka.grantha.grantha_name }}
       {% if shloka.grantha.author %} &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>{{ shloka.grantha.author }}{% endif %}
+      {% if shloka.grantha.register %}
+        <span class="badge register-badge ms-2">{{ REGISTER_LABELS.get(shloka.grantha.register, shloka.grantha.register) }}</span>
+      {% endif %}
     </span>
   </div>
   <div class="d-flex flex-wrap gap-2">
@@ -39,7 +42,7 @@
   <div class="card-body" data-study-card="shloka:{{ shloka.id }}">
     {% if shloka.original_text %}
       <p class="section-label mb-1">Original Text</p>
-      <div class="shloka-text mb-3">{{ shloka.original_text }}</div>
+      <div class="shloka-text mb-3{% if shloka.grantha.register in ('veda', 'upanishad') %} vedic-accent{% endif %}">{% with text=shloka.original_text, terms=related_terms.shloka %}{% include "_script_text.html" %}{% endwith %}</div>
     {% endif %}
 
     {% if shloka.transliteration %}
@@ -117,6 +120,9 @@
               Teeka #{{ teeka.teeka_number }}
               {% if teeka.teeka_author %}
                 <span class="text-muted fw-normal ms-2 small">— {{ teeka.teeka_author }}</span>
+              {% endif %}
+              {% if teeka.discourse_role %}
+                <span class="badge discourse-role-badge role-{{ teeka.discourse_role }} ms-2">{{ DISCOURSE_ROLE_LABELS.get(teeka.discourse_role, teeka.discourse_role) }}</span>
               {% endif %}
               <span class="badge bg-light text-muted border ms-2">
                 {{ teeka.tippani_list|length }} Tippani(s)
@@ -209,6 +215,9 @@
                         Tippani #{{ tp.tippani_number }}
                         {% if tp.tippani_author %}
                           <span class="text-muted fw-normal ms-2 small">— {{ tp.tippani_author }}</span>
+                        {% endif %}
+                        {% if tp.discourse_role %}
+                          <span class="badge discourse-role-badge role-{{ tp.discourse_role }} ms-2">{{ DISCOURSE_ROLE_LABELS.get(tp.discourse_role, tp.discourse_role) }}</span>
                         {% endif %}
                       </button>
                     </h2>

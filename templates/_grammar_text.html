@@ -1,0 +1,3 @@
+{%- for script, value in text|annotation_scripts|items -%}
+<span class="grammar-script" data-sanskrit-script="{{ script }}" {% if script != 'devanagari' %}hidden{% endif %}>{{ value|highlight_glossary_terms(terms) }}</span>
+{%- endfor -%}

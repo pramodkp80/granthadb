@@ -12,14 +12,28 @@
 </div>
 
 {% if granthas %}
+  <div class="row mb-3">
+    <div class="col-sm-6 col-md-4">
+      <label class="form-label fw-semibold" for="grantha-register-filter">Filter by register</label>
+      <select class="form-select" id="grantha-register-filter">
+        <option value="">All registers</option>
+        {% for value, label in REGISTER_CHOICES if value %}
+          <option value="{{ value }}">{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+  </div>
   <div class="row g-3">
     {% for g in granthas %}
-      <div class="col-md-6 col-lg-4">
+      <div class="col-md-6 col-lg-4 grantha-result" data-register="{{ g.register or '' }}">
         <div class="card h-100">
           <div class="card-header">
             <h6 class="mb-0 fw-bold">{{ g.grantha_name }}</h6>
           </div>
           <div class="card-body">
+            {% if g.register %}
+              <span class="badge register-badge mb-2">{{ REGISTER_LABELS.get(g.register, g.register) }}</span>
+            {% endif %}
             {% if g.author %}
               <p class="text-muted small mb-1">
                 <i class="bi bi-person me-1"></i>{{ g.author }}

@@ -1,0 +1,7 @@
+{% for pattern in pattern_ids|pattern_rules %}
+<button type="button" class="grammar-pattern" data-grammar-pattern="{{ pattern.id }}" aria-label="Grammar rule: {{ pattern.name_en }}">
+  <span data-sanskrit-script="devanagari">{{ pattern.name_sa }}</span>
+  <span data-sanskrit-script="kannada" hidden>{{ pattern.name_kn }}</span>
+  <span data-sanskrit-script="iast" hidden>{{ pattern.name_en }}</span>
+</button>
+{% endfor %}

@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}— Practice Workbench{% endblock %}
+{% block content %}
+<h1 class="h3">Practice Workbench / अभ्यासः / ಅಭ್ಯಾಸ</h1>
+<p class="text-muted mb-3">Private, browser-only review. Progress stays in this browser.</p>
+<div class="practice-filters row g-2 mb-3">
+  <div class="col-md-4"><label class="form-label" for="practice-grantha">Grantha</label>
+    <select class="form-select" id="practice-grantha"><option value="">All Granthas</option>
+      {% for grantha in grantha_options %}<option value="{{ grantha.id }}">{{ grantha.name }}</option>{% endfor %}
+    </select></div>
+  <div class="col-md-4"><label class="form-label" for="practice-mode">Drill mode</label>
+    <select class="form-select" id="practice-mode">
+      <option value="pada">Pada → Meaning &amp; Grammar</option>
+      <option value="sandhi">Sandhi Split Drill</option>
+      <option value="anvaya">Verse → Anvaya Recall</option>
+    </select></div>
+  <div class="col-md-4"><span class="form-label d-block">Script</span>
+    <div class="practice-script-controls" role="group" aria-label="Practice display script">
+      {% for script, label in [('devanagari', 'देवनागरी'), ('kannada', 'ಕನ್ನಡ'), ('iast', 'IAST')] %}
+      <button class="btn btn-sm btn-outline-primary" type="button" data-practice-script="{{ script }}" aria-pressed="{{ 'true' if script == 'devanagari' else 'false' }}">{{ label }}</button>
+      {% endfor %}
+    </div></div>
+</div>
+<div class="practice-stats d-flex flex-wrap gap-2 align-items-center mb-3" role="status">
+  <span>Due today: <strong id="practice-due">0</strong></span>
+  <span>Mastered: <strong id="practice-mastered">0</strong></span>
+  <button type="button" class="btn btn-sm btn-outline-secondary ms-auto" id="practice-reset">Reset progress</button>
+</div>
+<p id="practice-empty" class="alert alert-info" hidden>No cards for this filter yet. Enrich word grammar, linked sandhi, or Padaccheda/Anvaya to add practice cards.</p>
+<section class="practice-card card" id="practice-card" aria-live="polite">
+  <div class="card-header d-flex justify-content-between gap-2">
+    <span id="practice-source"></span><a id="practice-source-link" href="#">Open record</a>
+  </div>
+  <div class="card-body">
+    <div id="practice-front" class="practice-face practice-front"></div>
+    <div id="practice-back" class="practice-face practice-back" hidden></div>
+    <div class="practice-actions d-flex flex-wrap gap-2 mt-3">
+      <button class="btn btn-primary" type="button" id="practice-flip">Show answer <span class="practice-shortcut">Space</span></button>
+      <button class="btn btn-outline-secondary" type="button" data-rating="again" disabled>Again <span class="practice-shortcut">1</span></button>
+      <button class="btn btn-outline-primary" type="button" data-rating="good" disabled>Good <span class="practice-shortcut">2</span></button>
+      <button class="btn btn-outline-success" type="button" data-rating="easy" disabled>Easy <span class="practice-shortcut">3</span></button>
+      <button class="btn btn-link ms-auto" type="button" id="practice-next">Next card</button>
+    </div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='practice.js') }}"></script>
+{% endblock %}

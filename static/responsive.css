@@ -22,22 +22,132 @@
 .sanskrit-script, .sanskrit-grammar {
   font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif;
   font-size: 1rem;
-  line-height: 1.9;
-  white-space: pre-wrap;
+  line-height: 1.6;
   overflow-wrap: anywhere;
 }
+.vedic-accent, .vedic-compare-grid .sanskrit-script {
+  font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif;
+  line-height: 2;
+  font-feature-settings: "mark" 1;
+  padding-block: .15em;
+}
+.vedic-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+.vedic-compare-grid section { min-width: 0; }
+.register-badge { background: #eee8dc; color: #5f4b31; border: 1px solid #d8cbb6; font-size: .72rem; font-weight: 500; }
+.discourse-role-badge { border: 1px solid transparent; font-size: .7rem; font-weight: 600; white-space: normal; }
+.role-mangala { background: #f6e8c8; color: #76520c; border-color: #ead6a8; }
+.role-purvapaksha { background: #f8e1df; color: #8a3430; border-color: #ebc4c0; }
+.role-siddhanta { background: #dfeee3; color: #28613c; border-color: #c3dfca; }
+.role-vyakhya { background: #e5e9f4; color: #394c79; border-color: #cbd4eb; }
+.role-pramana { background: #e8e2f2; color: #5b4678; border-color: #d6c9e8; }
+.sanskrit-script { white-space: pre-wrap; }
+.sanskrit-grammar, .sanskrit-grammar ul, .sanskrit-grammar li,
+.sanskrit-grammar div, .grammar-script { white-space: normal; }
 [hidden], .sanskrit-script[hidden] { display: none !important; }
 .script-switcher .btn { min-height: 44px; }
-.grammar-table { width: 100%; table-layout: fixed; }
+.grammar-table { width: 100%; table-layout: fixed; margin-bottom: 0; font-size: .9rem; }
 .grammar-table td, .grammar-table th { overflow-wrap: anywhere; min-width: 0; }
-.grammar-sandhi, .grammar-roles { padding-left: 1.25rem; }
+.grammar-table > :not(caption) > * > * { padding: 6px 10px; border-bottom: 1px solid #e5dfd5; }
+.grammar-table thead th { position: sticky; top: 0; background: #fffaf1; z-index: 1; }
+.grammar-table th:first-child { width: 18%; }
+.grammar-table th:nth-child(2) { width: 20%; }
+.grammar-table th:nth-child(3) { width: 37%; }
+.grammar-table .sanskrit-script { font-size: .95rem; line-height: 1.5; white-space: normal; }
+.grammar-table-scroll { min-width: 0; }
+.grammar-table-long { max-height: 560px; overflow-y: auto; }
+.grammar-sandhi {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 12px; list-style: none; padding: 0; margin: 0;
+}
+.grammar-sandhi > li { padding: 8px 12px; border-bottom: 1px solid #e5dfd5; margin: 0; line-height: 1.55; }
+.grammar-rule-source { display: inline; font: .75rem/1.3 system-ui, sans-serif; color: #746044; background: #f5eee2; border-radius: 3px; padding: 1px 4px; white-space: nowrap; }
+.grammar-pattern {
+  display: inline-block; max-width: 100%; margin: 2px 3px 2px 0;
+  padding: 3px 7px; border: 1px solid #d5c4a4; border-radius: 16px;
+  background: #fff7e6; color: #654721; font-size: .78rem;
+  line-height: 1.4; white-space: normal; overflow-wrap: anywhere;
+}
+.grammar-pattern:hover, .grammar-pattern:focus-visible { background: #ffe8ad; outline: 2px solid #c8860a; }
+.grammar-pattern-content { overflow-wrap: anywhere; }
+.grammar-reference { min-width: 0; overflow-wrap: anywhere; }
+.grammar-root-link { color: #654721; text-decoration-style: dotted; text-underline-offset: 3px; }
+.pattern-occurrences summary { min-height: 44px; cursor: pointer; color: #654721; }
+.root-heading { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.root-occurrence { padding: .5rem 0; border-top: 1px solid #e8e0d4; overflow-wrap: anywhere; }
+.root-occurrence[hidden] { display: none !important; }
+.practice-script-controls { display: flex; gap: .3rem; flex-wrap: wrap; }
+.practice-script-controls .btn[aria-pressed="true"] { color: #fff; background: #6b3d14; border-color: #6b3d14; }
+.practice-stats { padding: .6rem .8rem; background: #fffaf1; border: 1px solid #e8dfd1; border-radius: .6rem; }
+.practice-card { max-width: 860px; margin-inline: auto; }
+.practice-face { min-height: 190px; padding: clamp(1rem, 4vw, 2rem); background: #fffdf7; border-radius: .5rem; overflow-wrap: anywhere; }
+.practice-front { display: grid; align-content: center; justify-items: center; gap: .6rem; text-align: center; }
+.practice-main-prompt { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; font-size: clamp(1.5rem, 5vw, 2.4rem); line-height: 1.65; }
+.practice-context { max-width: 100%; color: #756b5e; font-size: .95rem; line-height: 1.7; white-space: pre-wrap; }
+.practice-back > div { margin: .35rem 0; }
+.practice-back strong { color: #654721; }
+.practice-shortcut { margin-left: .35rem; padding: .05rem .3rem; border: 1px solid currentColor; border-radius: .25rem; font-size: .7rem; opacity: .8; }
+.grammar-roles { padding-left: 1.1rem; margin: .4rem 0 0; columns: 2; column-gap: 1.25rem; }
+.grammar-roles > li { margin: 0 0 .25rem; break-inside: avoid; line-height: 1.5; }
+.sanskrit-grammar h6 { font: 600 .85rem/1.4 system-ui, sans-serif; margin: .25rem 0 .5rem; }
+.study-tab-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; border-bottom: 1px solid #dccfb9; margin: .5rem 0; }
+.study-tabs { display: flex; flex-wrap: wrap; gap: .2rem; }
+.study-tab { border: 0; border-bottom: 2px solid transparent; background: transparent; padding: 8px 10px; color: #654721; font-size: .85rem; min-height: 44px; }
+.study-tab[aria-selected="true"] { border-color: #9c691e; background: #fff6e5; font-weight: 600; }
+.study-tab:disabled { color: #867d70; }
+.study-expand-all { margin-left: auto; min-height: 36px; }
+.study-panel-sections { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1rem; }
+.study-section { min-width: 0; }
+.study-section > .section-label { margin-top: .25rem !important; margin-bottom: .2rem !important; }
+.study-section > .shloka-text { margin-bottom: .25rem !important; padding: 6px 10px; }
+.study-section > p, .study-section > div { margin-bottom: .35rem !important; }
+.study-section[data-study-section="grammar"] { grid-column: 1 / -1; }
+.study-section[data-study-section="grammar"] > .section-label { display: none; }
+.study-section-empty { display: none !important; }
+.study-panel:not(.study-expanded)[data-study-tab="sandhi"] .study-section[data-study-section="meaning"],
+.study-panel:not(.study-expanded)[data-study-tab="words"] .study-section[data-study-section="meaning"] { display: none; }
+.study-panel:not(.study-expanded):not([data-study-tab="words"]) .study-section[data-study-section="words"] { display: none; }
+.study-panel:not(.study-expanded)[data-study-tab="meaning"] [data-grammar-part]:not([data-grammar-part="meaning"]),
+.study-panel:not(.study-expanded)[data-study-tab="sandhi"] [data-grammar-part]:not([data-grammar-part="sandhi"]),
+.study-panel:not(.study-expanded)[data-study-tab="words"] [data-grammar-part]:not([data-grammar-part="words"]) { display: none; }
+.study-has-original:not(.study-show-all):not(.study-recall) .study-raw-section:not([data-raw-label="Original Text"]) { display: none; }
+.study-raw-section .shloka-text { margin-bottom: .5rem !important; }
+.study-card-scripts { margin-bottom: .35rem !important; }
+.study-recall .study-tab-bar { display: none; }
+.study-recall .study-panel .study-section:not(.study-section-empty),
+.study-recall .study-panel [data-grammar-part] { display: block !important; }
+.study-recall .study-panel-sections { display: block; }
+.study-recall .study-section { margin-bottom: .5rem; }
+.study-expanded [data-grammar-part] + [data-grammar-part] { margin-top: .75rem; }
+.study-expanded .grammar-table-long { max-height: none; overflow: visible; }
+@media (min-width: 768px) {
+  .study-panel[data-study-tab="meaning"]:not(.study-expanded) .grammar-roles { columns: 3; }
+}
 @media (max-width: 575.98px) {
+  .vedic-compare-grid { grid-template-columns: minmax(0, 1fr); }
+  .study-panel-sections { grid-template-columns: minmax(0, 1fr); gap: .3rem; }
+  .grammar-sandhi { grid-template-columns: minmax(0, 1fr); }
+  .grammar-roles { columns: 1; }
+  .grammar-table-long { max-height: none; overflow: visible; }
   .grammar-table, .grammar-table tbody, .grammar-table tr,
   .grammar-table th, .grammar-table td { display: block; width: 100%; }
   .grammar-table thead { display: none; }
-  .grammar-table tr { border: 1px solid #e5d9c8; margin-bottom: .75rem; }
+  .grammar-table tr { border-bottom: 1px solid #e5d9c8; margin-bottom: .35rem; }
+  .grammar-table th:first-child, .grammar-table th:nth-child(2), .grammar-table th:nth-child(3) { width: 100%; }
+  .grammar-table > :not(caption) > * > * { padding: 4px 8px; border-bottom: 0; }
   .grammar-table td::before { content: attr(data-label) ': '; font-weight: 600; }
   .grammar-table caption { display: block; }
+}
+@media print {
+  .study-tab-bar, .study-card-scripts, .study-controls { display: none !important; }
+  .study-panel .study-section:not(.study-section-empty),
+  .study-panel [data-grammar-part] { display: block !important; }
+  .study-panel-sections { display: block; }
+  .grammar-table-long { max-height: none; overflow: visible; }
+  .grammar-table thead th { position: static; }
 }
 
 /* Popovers always fit the viewport and scroll internally when long. */
@@ -52,6 +162,9 @@
   .container { padding-left: 12px; padding-right: 12px; }
   h2 { font-size: 1.5rem; }
   .shloka-text { padding: 8px 10px; font-size: .9rem; }
+  .practice-face { min-height: 165px; }
+  .practice-actions > .btn { flex: 1 1 calc(50% - .5rem); }
+  .practice-actions > #practice-next { flex-basis: 100%; }
   .card-body { padding: .85rem; }
   .accordion-body { padding: .75rem; }
 
@@ -72,6 +185,7 @@
 
 /* Touch devices: 44px minimum tap targets for controls. */
 @media (pointer: coarse) {
+  .grammar-pattern { min-height: 44px; }
   .btn, .btn-sm, .form-select, .form-control, .nav-link, .navbar-toggler,
   .breadcrumb-item a, .accordion-button, .related-terms summary {
     min-height: 44px;
@@ -105,3 +219,4 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+[data-study-card] .shloka-text:has(> [data-sanskrit-script]) { white-space: normal; }

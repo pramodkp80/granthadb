@@ -1,5 +1,5 @@
-{% for script, value in text|script_variants|items %}
+{%- for script, value in text|script_variants|items -%}
   <span class="sanskrit-script" data-sanskrit-script="{{ script }}"
         lang="{{ {'devanagari':'sa', 'kannada':'kn', 'iast':'sa-Latn'}[script] }}"
         {% if script != 'devanagari' %}hidden{% endif %}>{{ value|highlight_glossary_terms(terms) }}</span>
-{% endfor %}
+{%- endfor -%}

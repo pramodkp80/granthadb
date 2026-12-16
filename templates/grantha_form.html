@@ -39,6 +39,14 @@
             <textarea name="description" class="form-control" rows="3"
                       placeholder="Brief description of this grantha…">{{ grantha.description if grantha else '' }}</textarea>
           </div>
+          <div class="mb-4">
+            <label class="form-label fw-semibold" for="grantha-register">Register</label>
+            <select class="form-select" id="grantha-register" name="register">
+              {% for value, label in REGISTER_CHOICES %}
+                <option value="{{ value }}" {% if grantha and grantha.register == value %}selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
           <div class="d-flex gap-2">
             <button type="submit" class="btn btn-primary">
               <i class="bi bi-check-lg me-1"></i>Save

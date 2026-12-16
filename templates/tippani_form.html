@@ -63,6 +63,14 @@
               </datalist>
             </div>
           </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold" for="tippani-discourse-role">Discourse role</label>
+            <select class="form-select" id="tippani-discourse-role" name="discourse_role">
+              {% for value, label in DISCOURSE_ROLE_CHOICES %}
+                <option value="{{ value }}" {% if tippani and tippani.discourse_role == value %}selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
 
           <div class="mb-3">
             <label class="form-label fw-semibold">Original Text (Devanagari / Source Script)</label>

@@ -7,6 +7,7 @@ Usage:
 
 The file may hold one record (object) or a list of records applied in order.
 JSON keys: type (shloka|teeka|tippani), parent, number, author (teeka/tippani),
+  register (on a Shloka's Grantha), discourse_role (on Teeka/Tippani),
   original_text, transliteration, kannada_transliteration, english_translation,
   padaccheda, anvaya, kannada_anuvada, overall_summary,
   word_meanings [{word, script_word, meaning}]
@@ -25,6 +26,7 @@ sys.path.insert(0, str(ROOT))
 from config import get_db_url, SQLITE_PATH, DB_TYPE  # noqa: E402
 from models import init_db, get_session, Grantha, Shloka, Teeka, Tippani  # noqa: E402
 from sanskrit_workbench import script_variants, validate_words  # noqa: E402
+from workbench_metadata import DISCOURSE_ROLE_VALUES, REGISTER_VALUES  # noqa: E402
 
 CONTENT = ["original_text", "transliteration", "kannada_transliteration",
            "padaccheda", "anvaya",
@@ -48,8 +50,23 @@ def validate(d):
         errs.append("type must be shloka|teeka|tippani")
     if not str(d.get("number", "")).strip():
         errs.append("number is required")
-    if not any(d.get(k) for k in CONTENT):
+    parent = d.get("parent", {})
+    if not isinstance(parent, dict):
+        errs.append("parent must be an object")
+        parent = {}
+    if not any(d.get(k) for k in (*CONTENT, "word_meanings")):
         errs.append("no content fields provided")
+    register = d.get("register", parent.get("register", ""))
+    if not isinstance(register, str) or register not in REGISTER_VALUES | {""}:
+        errs.append("register must be a supported Grantha register")
+    discourse_role = d.get("discourse_role", "")
+    if (not isinstance(discourse_role, str)
+            or discourse_role not in DISCOURSE_ROLE_VALUES | {""}):
+        errs.append("discourse_role must be a supported commentary role")
+    if d.get("type") == "shloka" and d.get("discourse_role"):
+        errs.append("discourse_role is only supported for teeka and tippani records")
+    if d.get("type") != "shloka" and register:
+        errs.append("register is only supported on a Grantha/shloka parent")
     try:
         validate_words(d.get("word_meanings", []))
         for field in ("padaccheda", "anvaya"):
@@ -89,9 +106,12 @@ def upsert(s, d, insert_only):
             if not p.get("grantha"):
                 raise ValueError("parent.grantha required")
             g = Grantha(grantha_name=p["grantha"], author=p.get("author", ""),
-                        description=p.get("description", ""))
+                        description=p.get("description", ""),
+                        register=d.get("register", p.get("register", "")))
             s.add(g); s.flush()
             print(f"+ new Grantha '{g.grantha_name}'")
+        elif d.get("register") or p.get("register"):
+            g.register = d.get("register", p.get("register", ""))
         model, key = Shloka, dict(grantha_id=g.id, shloka_number=num)
     else:
         parent = resolve_parent(s, typ, p)
@@ -114,6 +134,8 @@ def upsert(s, d, insert_only):
         obj.word_meanings = d["word_meanings"]
     if typ != "shloka" and "author" in d:
         setattr(obj, "teeka_author" if typ == "teeka" else "tippani_author", d["author"])
+    if typ != "shloka" and "discourse_role" in d:
+        obj.discourse_role = d["discourse_role"]
     s.flush()
     print(f"{action} {typ} #{num} id={obj.id} words={len(d.get('word_meanings', []))}")
     return obj

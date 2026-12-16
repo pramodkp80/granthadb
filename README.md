@@ -94,8 +94,101 @@ preserve metadata for words with unchanged IAST/script identities. JSON record
 updates remain explicit replacements when `word_meanings` is supplied. PDF/DOCX
 exports use only the selected display script and revealed sections.
 
+### Compact study panels
+
+Each record keeps its source-text header and script controls above three tabs:
+**Meaning & Anvaya**, **Sandhi (count)**, and **Word Grammar (count)**.
+Meaning sections use two columns on desktop; sandhi notes use a two-column grid.
+The four-column grammar table has a bounded desktop scroll area for more than
+12 rows. All layouts stack at phone widths. **Expand All** displays every selected
+section and removes the table's scroll limit. Tabs support arrow keys, Home, and
+End, and do not change Reader filters or export selection.
+
+Active Recall temporarily removes the tab bar and progressively reveals the
+selected layers without blank placeholders. Reading Mode restores the tabbed
+view. Browser printing exposes every selected/revealed panel, regardless of the
+active tab; unrevealed answers remain hidden. Reader PDF/DOCX export likewise
+includes all selected/revealed sections, not only the active tab.
+
 Run regression tests:
 
 ```sh
 .venv/bin/python -m unittest discover -s tests -p 'test_*.py'
 ```
+
+### Phase 2 grammar rulebook
+
+`knowledge_base/sanskrit_patterns.json` contains 26 bilingual reading patterns
+with primary Aṣṭādhyāyī references and explicitly labeled examples. `/grammar`
+supports client-side search and category filtering, including shareable `?q=`
+and `?category=` URLs. The same page and `data/sanskrit_patterns.json` are exported
+to `dist/`; no backend is needed for filtering or popovers.
+
+Word entries may include `pattern_ids: ["namah_caturthi"]`. For a legacy `sandhi`
+string, use `sandhi_pattern_ids: ["visarga_satva"]`. Alternatively, add individual
+`sandhi_notes: [{"text": "...", "pattern_ids": ["yan_sandhi"], "source": "https://..."}]`.
+Do not duplicate a legacy note in the new list. The visarga-repha pattern covers
+the applicable ru-to-r alternation (8.2.66) and its visarga realization before
+khar sounds or pause (8.3.15); it is not an unrestricted conversion of every
+visarga. Unknown IDs, duplicates, malformed lists, and unsafe source URLs are rejected by the editor and insertion workflow.
+Rule badges in the Sandhi and Word Grammar tabs share the existing lazy popover
+controller, with English/Kannada explanations and sources. Empty ID lists mean
+that none of these 26 patterns has been linked, not that a word lacks grammar.
+
+The causal-ablative entry distinguishes the instrumental of cause in 2.3.23
+from the qualified optional ablative in 2.3.25. It does not treat every `-tvāt`
+as an automatically valid argument.
+
+### Phase 3 roots and practice
+
+The shared read-only `workbench_index.py` scans the current SQLAlchemy corpus
+without changing the schema. `/grammar` shows per-pattern occurrence counts and
+record links; `/roots` lists only explicitly annotated roots and provides
+client-side text/Grantha filters plus script switching. Root cells in the Word
+Grammar table link to the corresponding filtered occurrence list. Static export
+includes the same data in `data/dhatu_index.json`.
+
+`/practice` loads `data/practice_deck.json` (served from the current corpus in
+Flask and generated as a static JSON file for Pages). Filtering, flips, review
+ratings, scheduling, and session stats run in vanilla client-side JavaScript.
+Progress is private to the browser under `granthadb_practice_v1`; Again schedules
+a short retry, and Good/Easy use increasing review intervals. Space flips and
+1/2/3 rate when focus is not in an interactive control. The deck is assembled
+from current word annotations, linked sandhi notes, and nonempty
+Padaccheda/Anvaya fields; missing enrichment is skipped rather than guessed.
+
+`phase2-tattvasankhyana-preview.json` is a **review-only draft**, not insertion
+input: its `records` array must be reviewed and separately approved before any
+apply. It preserves existing base word entries, flags uncertain compound scope
+and ellipsis, and does not invent causal `-tvāt` where the source has `-tvena`.
+
+The prepared Grantha 1 backfill, `tmp/phase2-ramastava-pattern-backfill.json`,
+contains only word metadata for the existing 23 + 30 approved entries. Its
+dry-run leaves SQLite unchanged. Apply separately using the normal backup-first
+workflow, then rebuild and restart Flask:
+
+```sh
+.venv/bin/python scripts/insert_record.py tmp/phase2-ramastava-pattern-backfill.json
+.venv/bin/python scripts/insert_record.py tmp/phase2-ramastava-pattern-backfill.json --apply
+.venv/bin/python export_static.py
+```
+
+Until that apply, the live pilots retain their existing annotations without rule
+badges; the rulebook and support for linked annotations are already available.
+This backfill does not authorize applying the Tattvasaṅkhyāna draft.
+# Phase 4 metadata and Vedic text presentation
+
+Optional `Grantha.register` and `Teeka`/`Tippani.discourse_role` fields are
+added with the backup-first migration:
+
+```sh
+.venv/bin/python migrate_phase4.py
+.venv/bin/python migrate_phase4.py --apply
+```
+
+The optional `--classify-existing` switch assigns the requested starter
+registers to Grantha IDs 1–3 only when their register is blank. Forms, ingest
+CLI flags (`--register` and `--discourse-role`), and JSON record imports accept
+the supported metadata values. The register filter, commentary role badges,
+and Veda Saṁhitāpāṭha/Padapāṭha comparison are shared between Flask and the
+static export.

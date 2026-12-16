@@ -25,9 +25,27 @@
           <select name="grantha_id" id="reader_grantha" class="form-select" required>
             <option value="">— choose —</option>
             {% for g in granthas %}
-              <option value="{{ g.id }}" {% if selected_gid == g.id|string %}selected{% endif %}>
+              <option value="{{ g.id }}" data-register="{{ g.register or '' }}" {% if selected_gid == g.id|string %}selected{% endif %}>
                 {{ g.grantha_name }}{% if g.author %} ({{ g.author }}){% endif %}
               </option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label fw-semibold" for="reader_register">Register</label>
+          <select class="form-select" id="reader_register">
+            <option value="">All registers</option>
+            {% for value, label in REGISTER_CHOICES if value %}
+              <option value="{{ value }}">{{ label }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label fw-semibold" for="reader_discourse_role">Discourse role</label>
+          <select class="form-select" id="reader_discourse_role">
+            <option value="">All roles</option>
+            {% for value, label in DISCOURSE_ROLE_CHOICES if value %}
+              <option value="{{ value }}">{{ label }}</option>
             {% endfor %}
           </select>
         </div>
@@ -148,6 +166,9 @@
           <span class="badge fs-6" style="background:#6b3d14">Shloka #{{ row.shloka_number }}</span>
           {% if selected_grantha %}
             <span class="text-muted small">{{ selected_grantha.grantha_name }}</span>
+            {% if selected_grantha.register %}
+            <span class="badge register-badge">{{ REGISTER_LABELS.get(selected_grantha.register, selected_grantha.register) }}</span>
+            {% endif %}
           {% endif %}
           <span class="ms-auto d-flex gap-1">
             <button type="button" class="btn btn-sm btn-link py-0" data-reader-group-toggle="expand" title="Expand this Shloka group"><i class="bi bi-arrows-expand"></i></button>
@@ -157,7 +178,7 @@
       {% endif %}
 
       {% set card_color = {'Shloka':'#fff','Teeka':'#fffbe6','Tippani':'#f0f7ff'}[row.kind] %}
-      <div class="reader-card card mb-2" data-kind="{{ row.kind|lower }}" data-author="{{ row.author or '' }}" data-study-card="{{ row.kind|lower }}:{{ row.id }}" style="background:{{ card_color }};">
+      <div class="reader-card card mb-2" data-kind="{{ row.kind|lower }}" data-author="{{ row.author or '' }}" data-discourse-role="{{ row.discourse_role or '' }}" data-study-card="{{ row.kind|lower }}:{{ row.id }}" style="background:{{ card_color }};">
         <div class="card-header d-flex justify-content-between align-items-center py-2"
              style="background:transparent;border-bottom:1px solid #e5d9c8;cursor:pointer;"
              onclick="if (!event.target.closest('.reader-select')) toggleCard(this)">
@@ -171,10 +192,12 @@
               <i class="bi bi-journals me-1" style="color:#856404"></i>
               Teeka #{{ row.sub_number }}
               {% if row.author %}<span class="text-muted fw-normal ms-1">— {{ row.author }}</span>{% endif %}
+              {% if row.discourse_role %}<span class="badge discourse-role-badge role-{{ row.discourse_role }} ms-1">{{ DISCOURSE_ROLE_LABELS.get(row.discourse_role, row.discourse_role) }}</span>{% endif %}
             {% else %}
               <i class="bi bi-chat-square-dots me-1" style="color:#0c5460"></i>
               Tippani #{{ row.sub_number }}
               {% if row.author %}<span class="text-muted fw-normal ms-1">— {{ row.author }}</span>{% endif %}
+              {% if row.discourse_role %}<span class="badge discourse-role-badge role-{{ row.discourse_role }} ms-1">{{ DISCOURSE_ROLE_LABELS.get(row.discourse_role, row.discourse_role) }}</span>{% endif %}
             {% endif %}
           </span>
           </span>
@@ -184,7 +207,7 @@
           {% for field, value in row.raw.items() %}
             {% if value %}
               <p class="section-label mb-1 mt-2" hidden data-study-raw>{{ SECTION_LABELS[field] }}</p>
-              <div class="shloka-text small mb-2" hidden>{{ value|highlight_glossary_terms(row.related_terms) }}</div>
+              <div class="shloka-text small mb-2{% if selected_register in ('veda', 'upanishad') %} vedic-accent{% endif %}" hidden>{% if field == 'original_text' %}{% with text=value, terms=row.related_terms %}{% include "_script_text.html" %}{% endwith %}{% else %}{{ value|highlight_glossary_terms(row.related_terms) }}{% endif %}</div>
             {% endif %}
           {% endfor %}
           {% for term in row.related_terms %}{% if ns.terms.setdefault(term.id, term) %}{% endif %}{% endfor %}
@@ -203,9 +226,19 @@
                     </span>
                   {% endfor %}
                 </div>
+              {% elif sec_id == 'padaccheda' and selected_register == 'veda' and row.kind == 'Shloka' %}
+                <p class="section-label mb-1 mt-2">Padapāṭha (पदपाठः)</p>
+                <div class="shloka-text small mb-2 vedic-accent">{% with text=row.data[sec_id], terms=row.related_terms %}{% include "_script_text.html" %}{% endwith %}</div>
+                {% if row.original_text %}
+                  {% with samhita_text=row.original_text, padapatha_text=row.data[sec_id], terms=row.related_terms %}
+                    {% include "_vedic_compare.html" %}
+                  {% endwith %}
+                {% endif %}
               {% elif sec_id in ('padaccheda','anvaya') %}
                 <div class="shloka-text small mb-2">{% with text=row.data[sec_id], terms=row.related_terms %}{% include "_script_text.html" %}{% endwith %}</div>
-              {% elif sec_id in ('original_text','transliteration','kannada_transliteration') %}
+              {% elif sec_id == 'original_text' %}
+                <div class="shloka-text small mb-2">{% with text=row.data[sec_id], terms=row.related_terms %}{% include "_script_text.html" %}{% endwith %}</div>
+              {% elif sec_id in ('transliteration','kannada_transliteration') %}
                 <div class="shloka-text small mb-2">{{ row.data[sec_id]|highlight_glossary_terms(row.related_terms) }}</div>
               {% elif sec_id == 'overall_summary' %}
                 <p class="fst-italic text-muted mb-2">"{{ row.data[sec_id]|highlight_glossary_terms(row.related_terms) }}"</p>

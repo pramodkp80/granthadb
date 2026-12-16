@@ -7,7 +7,8 @@
       group.querySelectorAll('.reader-card').forEach(card => {
         if (card.hidden || !card.querySelector('.reader-select')?.checked) return;
         const sections = [];
-        card.querySelectorAll('.reader-body > .section-label').forEach(label => {
+        card.querySelectorAll('.reader-body .section-label').forEach(label => {
+          if (label.closest('[data-study-card]') !== card) return;
           const value = label.nextElementSibling;
           if (label.hidden || label.classList.contains('study-concealed') ||
               !value || value.hidden || value.classList.contains('study-concealed')) return;

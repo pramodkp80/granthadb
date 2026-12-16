@@ -1,7 +1,14 @@
+{% set record_is_shloka = record.shloka is not defined and record.teeka is not defined %}
+{% set record_grantha = record.grantha if record_is_shloka else (record.shloka.grantha if record.shloka is defined else record.teeka.shloka.grantha) %}
 {% for field, label in [('padaccheda', 'Padaccheda (Sandhi Split)'), ('anvaya', 'Anvaya (Prose Order)')] %}
   {% if record[field] %}
-    <p class="section-label mb-1">{{ label }}</p>
-    <div class="shloka-text mb-3">{% with text=record[field] %}{% include "_script_text.html" %}{% endwith %}</div>
+    <p class="section-label mb-1">{% if record_is_shloka and field == 'padaccheda' and record_grantha.register == 'veda' %}Padapāṭha (पदपाठः){% else %}{{ label }}{% endif %}</p>
+    <div class="shloka-text mb-3{% if record_grantha.register in ('veda', 'upanishad') %} vedic-accent{% endif %}">{% with text=record[field] %}{% include "_script_text.html" %}{% endwith %}</div>
+    {% if record_is_shloka and field == 'padaccheda' and record_grantha.register == 'veda' and record.original_text %}
+      {% with samhita_text=record.original_text, padapatha_text=record[field] %}
+        {% include "_vedic_compare.html" %}
+      {% endwith %}
+    {% endif %}
   {% endif %}
 {% endfor %}
 {% if record.word_meanings|grammar_words %}

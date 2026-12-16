@@ -75,7 +75,11 @@
         const body = card.querySelector('.reader-body') || card;
         const layers = [];
         const raw = [];
-        [...body.children].forEach(label => {
+        [...body.querySelectorAll('.section-label')].filter(label =>
+          label.closest('[data-study-card]') === card &&
+          (label.parentElement === body || label.parentElement.classList.contains('study-section') ||
+           label.parentElement.classList.contains('study-raw-section'))
+        ).forEach(label => {
           const step = order.get(label.textContent.trim());
           const value = label.nextElementSibling;
           if (label.classList.contains('section-label') && step && value &&
@@ -107,6 +111,7 @@
     const studied = selected.filter(card => state.studied[card.dataset.studyCard] === true);
     document.querySelector('[data-study-progress]').textContent = `Studied: ${studied.length} / ${selected.length}`;
     window.initGlossaryPopovers?.();
+    window.initStudyPanels?.();
   }
   toggle.addEventListener('change', () => {
     state.mode = toggle.checked;

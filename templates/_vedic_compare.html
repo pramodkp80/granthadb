@@ -1,0 +1,15 @@
+<div class="vedic-compare-control mb-2">
+  <button type="button" class="btn btn-sm btn-outline-secondary" data-vedic-toggle aria-expanded="false">
+    Compare Saṁhitāpāṭha ↔ Padapāṭha
+  </button>
+  <div class="vedic-compare-grid mt-2" data-vedic-comparison hidden>
+    <section>
+      <p class="section-label mb-1">Saṁhitāpāṭha (संहितापाठः)</p>
+      <div class="shloka-text sanskrit-script">{% with text=samhita_text, terms=terms|default([]) %}{% include "_script_text.html" %}{% endwith %}</div>
+    </section>
+    <section>
+      <p class="section-label mb-1">Padapāṭha (पदपाठः)</p>
+      <div class="shloka-text sanskrit-script">{% with text=padapatha_text, terms=terms|default([]) %}{% include "_script_text.html" %}{% endwith %}</div>
+    </section>
+  </div>
+</div>

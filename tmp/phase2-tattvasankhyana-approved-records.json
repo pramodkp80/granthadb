@@ -1,0 +1,412 @@
+[
+  {
+    "type": "shloka",
+    "parent": {
+      "grantha": "Tattvasankhyana"
+    },
+    "number": "1",
+    "padaccheda": "Devanagari:\nस्वतन्त्रम् अस्वतन्त्रम् च द्विविधम् तत्वम् इष्यते ।\nस्वतन्त्रः भगवान् विष्णुः भावाभावौ द्विधा इतरत् ।\nKannada:\nಸ್ವತನ್ತ್ರಮ್ ಅಸ್ವತನ್ತ್ರಮ್ ಚ ದ್ವಿವಿಧಮ್ ತತ್ವಮ್ ಇಷ್ಯತೇ ।\nಸ್ವತನ್ತ್ರಃ ಭಗವಾನ್ ವಿಷ್ಣುಃ ಭಾವಾಭಾವೌ ದ್ವಿಧಾ ಇತರತ್ ।\nIAST:\nsvatantram asvatantram ca dvividham tatvam iṣyate |\nsvatantraḥ bhagavān viṣṇuḥ bhāvābhāvau dvidhā itarat |",
+    "anvaya": "Devanagari:\nतत्वम् स्वतन्त्रम् अस्वतन्त्रम् च द्विविधम् इष्यते । भगवान् विष्णुः स्वतन्त्रः । इतरत् [अस्वतन्त्रं तत्वम्] भावाभावौ [इति] द्विधा [इष्यते] ।\nKannada:\nತತ್ವಮ್ ಸ್ವತನ್ತ್ರಮ್ ಅಸ್ವತಂತ್ರಮ್ ಚ ದ್ವಿವಿಧಮ್ ಇಷ್ಯತೇ । ಭಗವಾನ್ ವಿಷ್ಣುಃ ಸ್ವತಂತ್ರಃ । ಇತರತ್ [ಅಸ್ವತಂತ್ರಂ ತತ್ವಮ್] ಭಾವಾಭಾವೌ [ಇತಿ] ದ್ವಿಧಾ [ಇಷ್ಯತೇ] ।\nIAST:\ntatvam svatantram asvatantram ca dvividham iṣyate | bhagavān viṣṇuḥ svatantraḥ | itarat [asvatantraṃ tatvam] bhāvābhāvau [iti] dvidhā [iṣyate] |",
+    "word_meanings": [
+      {
+        "word": "Svatantram",
+        "script_word": "स्वतन्त्रम् / ಸ್ವತನ್ತ್ರಮ್",
+        "meaning": "Independent (Reality) / ಸ್ವತಂತ್ರವಾದದ್ದು",
+        "devanagari": "स्वतन्त्रम्",
+        "kannada": "ಸ್ವತನ್ತ್ರಮ್",
+        "grammar": "प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter",
+        "root": "स्वतन्त्र",
+        "pattern_ids": []
+      },
+      {
+        "word": "Asvatantraṃ",
+        "script_word": "अस्वतन्त्रं / ಅಸ್ವತನ್ತ್ರಂ",
+        "meaning": "Dependent (Reality) / ಅಸ್ವತಂತ್ರವಾದದ್ದು",
+        "devanagari": "अस्वतन्त्रम्",
+        "kannada": "ಅಸ್ವತನ್ತ್ರಮ್",
+        "grammar": "प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter",
+        "samasa": "Negative compound, provisionally analysed as nañ-tatpuruṣa.",
+        "pattern_ids": [
+          "nan_tatpurusha"
+        ],
+        "root": "अस्वतन्त्र",
+        "vigraha": "न स्वतन्त्रम्"
+      },
+      {
+        "word": "Ca",
+        "script_word": "च / ಚ",
+        "meaning": "and / ಮತ್ತು",
+        "devanagari": "च",
+        "kannada": "ಚ",
+        "root": "च",
+        "grammar": "अव्ययम् · Coordinating particle / ಸಮುಚ್ಚಯಾರ್ಥಕ ಅವ್ಯಯ",
+        "pattern_ids": []
+      },
+      {
+        "word": "Dvividhaṃ",
+        "script_word": "द्विविधं / ದ್ವಿವಿಧಂ",
+        "meaning": "two-fold / ಎರಡು ವಿಧವಾಗಿ",
+        "devanagari": "द्विविधम्",
+        "kannada": "ದ್ವಿವಿಧಮ್",
+        "grammar": "प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter",
+        "root": "द्विविध",
+        "pattern_ids": []
+      },
+      {
+        "word": "Tatvam",
+        "script_word": "तत्वम् / ತತ್ವಮ್",
+        "meaning": "reality / fundamental principle / ತತ್ತ್ವವು (ಸತ್ಯವು)",
+        "devanagari": "तत्वम्",
+        "kannada": "ತತ್ವಮ್",
+        "grammar": "प्रथमा एकवचनम् नपुंसकलिङ्गम् · Subject of the passive verb",
+        "role": "Subject of इष्यते.",
+        "root": "तत्व (source spelling)",
+        "pattern_ids": []
+      },
+      {
+        "word": "Iṣyate",
+        "script_word": "इष्यते / ಇಷ್ಯತೇ",
+        "meaning": "is accepted (by the wise/scriptures) / ಒಪ್ಪಲ್ಪಟ್ಟಿದೆ",
+        "devanagari": "इष्यते",
+        "kannada": "ಇಷ್ಯತೇ",
+        "grammar": "लट् प्रथमपुरुष एकवचनम् कर्मणि · Present passive 3rd Sg.",
+        "pattern_ids": [
+          "lat_present"
+        ],
+        "root": "√इष्"
+      },
+      {
+        "word": "Svatantro",
+        "script_word": "स्वतन्त्रो = स्वतन्त्रः / ಸ್ವತನ್ತ್ರೋ",
+        "meaning": "The Independent One / ಸ್ವತಂತ್ರ ತತ್ತ್ವವು",
+        "devanagari": "स्वतन्त्रः",
+        "kannada": "ಸ್ವತನ್ತ್ರಃ",
+        "grammar": "प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. masculine",
+        "role": "Predicate of भगवान् विष्णुः.",
+        "root": "स्वतन्त्र",
+        "pattern_ids": [
+          "visarga_utva"
+        ],
+        "sandhi": "स्वतन्त्रः + भगवान् → स्वतन्त्रो भगवान् · 6.1.113–114",
+        "sandhi_pattern_ids": [
+          "visarga_utva"
+        ]
+      },
+      {
+        "word": "Bhagavān",
+        "script_word": "भगवान् / ಭಗವಾನ್",
+        "meaning": "The Supreme Lord (possessing all six infinite opulences) / ಷಡ್ಗುಣೈಶ್ವರ್ಯ ಸಂಪನ್ನನಾದ ಭಗವಂತನು",
+        "devanagari": "भगवान्",
+        "kannada": "ಭಗವಾನ್",
+        "root": "भगवत्",
+        "grammar": "प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. masculine",
+        "pattern_ids": []
+      },
+      {
+        "word": "Viṣṇur",
+        "script_word": "विष्णुर् = विष्णुः / ವಿಷ್ಣುರ್",
+        "meaning": "Lord Vishnu / ವಿಷ್ಣುವು",
+        "devanagari": "विष्णुः",
+        "kannada": "ವಿಷ್ಣುಃ",
+        "grammar": "प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. masculine",
+        "root": "विष्णु",
+        "pattern_ids": []
+      },
+      {
+        "word": "Bhāvābhāvau",
+        "script_word": "भावाभावौ = भावः च अभावः च / ಭಾವಾಭಾವೌ",
+        "meaning": "Positive reality (Bhāva) and Negative reality/Non-existence (Abhāva) / ಭಾವ ಮತ್ತು ಅಭಾವ ಎಂದು",
+        "devanagari": "भावाभावौ",
+        "kannada": "ಭಾವಾಭಾವೌ",
+        "grammar": "प्रथमा द्विवचनम् पुल्लिङ्गम् · Nominative dual",
+        "samasa": "Dvandva.",
+        "vigraha": "भावः च अभावः च",
+        "sandhi": "भाव + अभाव → भावाभाव · अ + अ → आ · 6.1.101",
+        "pattern_ids": [
+          "dvandva",
+          "savarna_dirgha"
+        ],
+        "root": "भाव + अभाव",
+        "sandhi_pattern_ids": [
+          "savarna_dirgha"
+        ]
+      },
+      {
+        "word": "Dvidhā",
+        "script_word": "द्विधा / ದ್ವಿಧಾ",
+        "meaning": "two-fold / ಎರಡು ವಿಧವಾಗಿದೆ",
+        "devanagari": "द्विधा",
+        "kannada": "ದ್ವಿಧಾ",
+        "sandhi": "द्विधा + इतरत् → द्विधेतरत्: ā + i → e.",
+        "pattern_ids": [
+          "guna_sandhi"
+        ],
+        "root": "द्वि",
+        "grammar": "अव्ययम् · Twofold / ಎರಡು ವಿಧವಾಗಿ; not an inflected dual",
+        "sandhi_pattern_ids": [
+          "guna_sandhi"
+        ]
+      },
+      {
+        "word": "Itarat",
+        "script_word": "इतरत् / ಇತರತ್",
+        "meaning": "the other (i.e., the dependent reality) / ಇತರವಾದದ್ದು (ಅಸ್ವತಂತ್ರ ತತ್ತ್ವವು)",
+        "devanagari": "इतरत्",
+        "kannada": "ಇತರತ್",
+        "grammar": "प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter; elliptical classification needs review",
+        "root": "इतर",
+        "pattern_ids": []
+      }
+    ],
+    "overall_summary": "According to the scriptures, Reality (Tattva) is accepted to be fundamentally of two kinds: Independent (Svatantra) and Dependent (Asvatantra). The Supreme Lord Vishnu alone is the Absolute Independent Reality. The 'other' (i.e., the dependent reality) is further classified into two categories: Positive Entities (Bhāva) and Negative Entities or Non-existence (Abhāva). The final form द्विधेतरत् is the sandhi of द्विधा + इतरत्."
+  },
+  {
+    "type": "shloka",
+    "parent": {
+      "grantha": "Tattvasankhyana"
+    },
+    "number": "2",
+    "padaccheda": "Devanagari:\nप्राक्-प्रध्वंस-सदात्वेन त्रिविधः अभावः इष्यते ।\nचेतनाचेतनत्वेन भावः अपि द्विविधः मतः ।\nKannada:\nಪ್ರಾಕ್-ಪ್ರಧ್ವಂಸ-ಸದಾತ್ವೇನ ತ್ರಿವಿಧಃ ಅಭಾವಃ ಇಷ್ಯತೇ ।\nಚೇತನಾಚೇತನತ್ವೇನ ಭಾವಃ ಅಪಿ ದ್ವಿವಿಧಃ ಮತಃ ।\nIAST:\nprāk-pradhvaṃsa-sadātvena trividhaḥ abhāvaḥ iṣyate |\ncetanācetanatvena bhāvaḥ api dvividhaḥ mataḥ |",
+    "anvaya": "Devanagari:\nअभावः प्राक्प्रध्वंससदात्वेन त्रिविधः इष्यते । भावः अपि चेतनाचेतनत्वेन द्विविधः मतः ।\nKannada:\nಅಭಾವಃ ಪ್ರಾಕ್ಪ್ರಧ್ವಂಸಸದಾತ್ವೇನ ತ್ರಿವಿಧಃ ಇಷ್ಯತೇ । ಭಾವಃ ಅಪಿ ಚೇತನಾಚೇತನತ್ವೇನ ದ್ವಿವಿಧಃ ಮತಃ ।\nIAST:\nabhāvaḥ prākpradhvaṃsasadātvena trividhaḥ iṣyate | bhāvaḥ api cetanācetanatvena dvividhaḥ mataḥ |",
+    "word_meanings": [
+      {
+        "word": "Prāk",
+        "script_word": "प्राक् / ಪ್ರಾಕ್",
+        "meaning": "Prior non-existence (Prāgabhāva - non-existence before creation) / ಪ್ರಾಕ್-ಅಭಾವ (ಹುಟ್ಟುವ ಮುನ್ನ ಇಲ್ಲದಿರುವುದು)",
+        "devanagari": "प्राक्",
+        "kannada": "ಪ್ರಾಕ್",
+        "root": "प्राक्",
+        "grammar": "अव्ययम्; समासावयवः · Stored compound fragment, not a separate case-inflected word",
+        "pattern_ids": []
+      },
+      {
+        "word": "Pradhvaṃsa",
+        "script_word": "प्रध्वंस / ಪ್ರಧ್ವಂಸ",
+        "meaning": "Posterior non-existence / Destruction (Pradhvaṃsābhāva - non-existence after destruction) / ಪ್ರಧ್ವಂಸ-ಅಭಾವ (ನಾಶವಾದ ಮೇಲೆ ಇಲ್ಲದಿರುವುದು)",
+        "devanagari": "प्रध्वंस",
+        "kannada": "ಪ್ರಧ್ವಂಸ",
+        "root": "प्रध्वंस",
+        "grammar": "समासावयवः · Nominal compound member, no independent case ending here",
+        "pattern_ids": []
+      },
+      {
+        "word": "Sadātvena",
+        "script_word": "सदात्वेन = सदा + त्वेन / ಸದಾತ್ವೇನ",
+        "meaning": "By prior non-existence, post-destruction non-existence, and constant/absolute non-existence, with -tva applying to each category in the traditional reading / ಪ್ರಾಗಭಾವ, ಪ್ರಧ್ವಂಸಾಭಾವ ಮತ್ತು ಸದಾ/ಅತ್ಯಂತಾಭಾವ ಎಂಬ ಮೂರರಿಂದ; ಪರಂಪರಾಗತ ವಾಚನದಲ್ಲಿ -ತ್ವವು ಪ್ರತಿಯೊಂದು ವರ್ಗಕ್ಕೂ ಅನ್ವಯಿಸುತ್ತದೆ",
+        "devanagari": "सदात्वेन",
+        "kannada": "ಸದಾತ್ವೇನ",
+        "grammar": "तृतीया एकवचनम् · Instrumental singular expressing classification; -त्व applies to each of the three traditional abhāva categories.",
+        "pattern_ids": [
+          "tva_ta_abstract"
+        ],
+        "root": "प्राक्-प्रध्वंस-सदात्व (त्रिविधाभावविभागः)"
+      },
+      {
+        "word": "Trividho'bhāva",
+        "script_word": "त्रिविधोऽभाव = त्रिविधः + अभावः / ತ್ರಿವಿಧೋಽಭಾವ",
+        "meaning": "Non-existence (abhāva) is of three kinds (trividhaḥ) / ಅಭಾವವು ಮೂರು ವಿಧವೆಂದು",
+        "devanagari": "त्रिविधः अभावः",
+        "kannada": "ತ್ರಿವಿಧಃ ಅಭಾವಃ",
+        "grammar": "प्रथमा एकवचनम् पुल्लिङ्गम् · Both nominative Sg. masculine",
+        "sandhi": "त्रिविधः + अभावः → त्रिविधोऽभावः.",
+        "pattern_ids": [
+          "visarga_utva"
+        ],
+        "root": "त्रिविध + अभाव",
+        "sandhi_pattern_ids": [
+          "visarga_utva"
+        ]
+      },
+      {
+        "word": "Iṣyate",
+        "script_word": "इष्यते / ಇಷ್ಯತೇ",
+        "meaning": "is accepted (by the wise) / ಒಪ್ಪಲ್ಪಟ್ಟಿದೆ",
+        "devanagari": "इष्यते",
+        "kannada": "ಇಷ್ಯತೇ",
+        "root": "√इष्",
+        "grammar": "लट् प्रथमपुरुष एकवचनम् कर्मणि · Present passive 3rd Sg.",
+        "pattern_ids": [
+          "lat_present"
+        ]
+      },
+      {
+        "word": "Cetanācetanatvena",
+        "script_word": "चेतनाचेतनत्वेन = चेतन + अचेतन + त्वेन / ಚೇತನಾಚೇತನತ್ವೇನ",
+        "meaning": "As Sentient (cetana) and Insentient (acetana) / ಚೇತನ ಮತ್ತು ಅಚೇತನ ಎಂಬುದಾಗಿ",
+        "devanagari": "चेतनाचेतनत्वेन",
+        "kannada": "ಚೇತನಾಚೇತನತ್ವೇನ",
+        "grammar": "तृतीया एकवचनम् · Instrumental Sg.; internal compound scope needs review",
+        "sandhi": "At the internal boundary चेतन + अचेतन has a + a → ā.",
+        "pattern_ids": [
+          "tva_ta_abstract",
+          "savarna_dirgha",
+          "nan_tatpurusha"
+        ],
+        "root": "चेतन + अचेतन + त्व",
+        "sandhi_pattern_ids": [
+          "savarna_dirgha"
+        ],
+        "vigraha": "चेतनं च अचेतनं च (inner coordination); न चेतनम् (अचेतन); full -त्व scope needs review"
+      },
+      {
+        "word": "Bhāvo'pi",
+        "script_word": "भावोऽपि = भावः + अपि / ಭಾವೋಽಪಿ",
+        "meaning": "The positive reality (bhāva) also (api) / ಭಾವ ತತ್ತ್ವವೂ (ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ವಸ್ತುಗಳೂ) ಸಹ",
+        "devanagari": "भावः अपि",
+        "kannada": "ಭಾವಃ ಅಪಿ",
+        "grammar": "भावः प्रथमा एकवचनम् पुल्लिङ्गम्; अपि अव्ययम् · Nominative Sg. + particle",
+        "sandhi": "भावः + अपि → भावोऽपि.",
+        "pattern_ids": [
+          "visarga_utva"
+        ],
+        "root": "भाव + अपि",
+        "sandhi_pattern_ids": [
+          "visarga_utva"
+        ]
+      },
+      {
+        "word": "Dvividho",
+        "script_word": "द्विविधो = द्विविधः / ದ್ವಿವಿಧೋ",
+        "meaning": "of two kinds / ಎರಡು ವಿಧವೆಂದು",
+        "devanagari": "द्विविधः",
+        "kannada": "ದ್ವಿವಿಧಃ",
+        "grammar": "प्रथमा एकवचनम् पुल्लिङ्गम् · Agrees with भावः",
+        "root": "द्विविध",
+        "pattern_ids": [
+          "visarga_utva"
+        ],
+        "sandhi": "द्विविधः + मतः → द्विविधो मतः · 6.1.113–114",
+        "sandhi_pattern_ids": [
+          "visarga_utva"
+        ]
+      },
+      {
+        "word": "Mataḥ",
+        "script_word": "मतः / ಮತಃ",
+        "meaning": "is considered / is accepted as doctrine / ತಿಳಿಯಲ್ಪಟ್ಟಿದೆ (ಸಮ್ಮತವಾಗಿದೆ)",
+        "devanagari": "मतः",
+        "kannada": "ಮತಃ",
+        "grammar": "प्रथमा एकवचनम् पुल्लिङ्गम् · Past passive participle, nominative Sg.",
+        "pattern_ids": [
+          "kta_participle"
+        ],
+        "root": "√मन् + क्त"
+      }
+    ]
+  },
+  {
+    "type": "teeka",
+    "parent": {
+      "shloka_id": 33
+    },
+    "number": "1",
+    "padaccheda": "Devanagari:\nलक्ष्मीपतेः पदाम्भोजयुगम् नत्वा गुरोः अपि ।\nकरिष्ये तत्वसङ्ख्यानव्याख्यानम् न अतिविस्तरम् ॥ १ ॥\nKannada:\nಲಕ್ಷ್ಮೀಪತೇಃ ಪದಾಮ್ಭೋಜಯುಗಮ್ ನತ್ವಾ ಗುರೋಃ ಅಪಿ ।\nಕರಿಷ್ಯೇ ತತ್ವಸಙ್ಖ್ಯಾನವ್ಯಾಖ್ಯಾನಮ್ ನ ಅತಿವಿಸ್ತರಮ್ ॥ ೧ ॥\nIAST:\nlakṣmīpateḥ padāmbhojayugam natvā guroḥ api |\nkariṣye tatvasaṅkhyānavyākhyānam na ativistaram || 1 ||",
+    "anvaya": "Devanagari:\nलक्ष्मीपतेः गुरोः अपि पदाम्भोजयुगम् नत्वा तत्वसङ्ख्यानव्याख्यानम् न अतिविस्तरम् करिष्ये ।\nKannada:\nಲಕ್ಷ್ಮೀಪತೇಃ ಗುರೋಃ ಅಪಿ ಪದಾಮ್ಭೋಜಯುಗಮ್ ನತ್ವಾ ತತ್ವಸಙ್ಖ್ಯಾನವ್ಯಾಖ್ಯಾನಮ್ ನ ಅತಿವಿಸ್ತರಮ್ ಕರಿಷ್ಯೇ ।\nIAST:\nlakṣmīpateḥ guroḥ api padāmbhojayugam natvā tatvasaṅkhyānavyākhyānam na ativistaram kariṣye |",
+    "word_meanings": [
+      {
+        "word": "Lakṣmīpateḥ",
+        "script_word": "लक्ष्मीपतेः / ಲಕ್ಷ್ಮೀಪತೇಃ",
+        "meaning": "Of the Lord of Lakshmi (Sri Hari / Vishnu) / ಲಕ್ಷ್ಮೀಪತಿಯಾದ ಶ್ರೀಹರಿಯ",
+        "devanagari": "लक्ष्मीपतेः",
+        "kannada": "ಲಕ್ಷ್ಮೀಪತೇಃ",
+        "grammar": "षष्ठी एकवचनम् पुल्लिङ्गम् · Genitive Sg. masculine",
+        "samasa": "Genitive tatpuruṣa.",
+        "vigraha": "लक्ष्म्याः पतिः",
+        "pattern_ids": [
+          "shashthi_sambandha",
+          "shashthi_tatpurusha"
+        ],
+        "root": "लक्ष्मी + पति"
+      },
+      {
+        "word": "Pada-ambhoja-yugaṃ",
+        "script_word": "पदाम्भोजयुगं = पद + अम्भोज + युगं / ಪದಾಂಭೋಜಯುಗಂ",
+        "meaning": "The pair (yugaṃ) of lotus-like (ambhoja) feet (pada) / ಪಾದಕಮಲಗಳೆರಡಕ್ಕೂ (ಜೋಡಿ ಪಾದಗಳಿಗೆ)",
+        "devanagari": "पदाम्भोजयुगम्",
+        "kannada": "ಪದಾಮ್ಭೋಜಯುಗಮ್",
+        "grammar": "द्वितीया एकवचनम् नपुंसकलिङ्गम् · Accusative Sg.; object of नत्वा",
+        "sandhi": "पद + अम्भोज → पदाम्भोज, a + a → ā.",
+        "pattern_ids": [
+          "savarna_dirgha"
+        ],
+        "root": "पद + अम्भोज + युग",
+        "sandhi_pattern_ids": [
+          "savarna_dirgha"
+        ]
+      },
+      {
+        "word": "Natvā",
+        "script_word": "नत्वा / ನತ್ವಾ",
+        "meaning": "Having bowed down / offering obeisance / ನಮಸ್ಕರಿಸಿ (ಮಣಿದು)",
+        "devanagari": "नत्वा",
+        "kannada": "ನತ್ವಾ",
+        "root": "√नम् + क्त्वा",
+        "grammar": "अव्ययम्; पूर्वकालिकक्रिया · Absolutive, same agent as करिष्ये",
+        "pattern_ids": [
+          "ktva_lyap"
+        ],
+        "role": "पूर्वकालिकक्रिया · Prior action, same implicit author as करिष्ये."
+      },
+      {
+        "word": "Gurorapi",
+        "script_word": "गुरोरपि = गुरोः + अपि / ಗುರೋರಪಿ",
+        "meaning": "of the Guru / ಗುರುವಿನ",
+        "devanagari": "गुरोः अपि",
+        "kannada": "ಗುರೋಃ ಅಪಿ",
+        "grammar": "षष्ठी एकवचनम्; अपि अव्ययम् · Genitive singular + particle; the Guru is unnamed.",
+        "sandhi": "गुरोः + अपि → गुरोरपि · रुत्वम्",
+        "pattern_ids": [
+          "shashthi_sambandha",
+          "visarga_repha"
+        ],
+        "root": "गुरु + अपि",
+        "sandhi_pattern_ids": [
+          "visarga_repha"
+        ]
+      },
+      {
+        "word": "Kariṣye",
+        "script_word": "करिष्ये / ಕರಿಷ್ಯೇ",
+        "meaning": "I shall do / I shall compose / ನಾನು ರಚಿಸುತ್ತೇನೆ",
+        "devanagari": "करिष्ये",
+        "kannada": "ಕರಿಷ್ಯೇ",
+        "root": "√कृ",
+        "grammar": "लृट् उत्तमपुरुष एकवचनम् आत्मनेपदम् · Future 1st Sg.",
+        "pattern_ids": [],
+        "role": "क्रियापदम्; कर्ता [अहम्] · Main verb; first-person subject implicit."
+      },
+      {
+        "word": "Tatvasaṅkhyāna-vyākhyānaṃ",
+        "script_word": "तत्वसङ्ख्यानव्याख्यानं / ತತ್ವಸಂಖ್ಯಾನವ್ಯಾಖ್ಯಾನಂ",
+        "meaning": "A commentary (vyākhyānaṃ) on the Tattva Saṅkhyānam / 'ತತ್ತ್ವಸಂಖ್ಯಾನ' ಗ್ರಂಥದ ವ್ಯಾಖ್ಯಾನವನ್ನು",
+        "devanagari": "तत्वसङ्ख्यानव्याख्यानम्",
+        "kannada": "ತತ್ವಸಙ್ಖ್ಯಾನವ್ಯಾಖ್ಯಾನಮ್",
+        "grammar": "द्वितीया एकवचनम् नपुंसकलिङ्गम् · Accusative Sg.; object of करिष्ये",
+        "role": "कर्म · To be composed; करिष्ये is the main verb.",
+        "root": "तत्वसङ्ख्यान + व्याख्यान",
+        "pattern_ids": [
+          "shashthi_tatpurusha"
+        ],
+        "samasa": "षष्ठीतत्पुरुषः (outer relation)",
+        "vigraha": "तत्वसङ्ख्यानस्य व्याख्यानम्"
+      },
+      {
+        "word": "Nātivistaram",
+        "script_word": "नातिविस्तरम् = न + अति + विस्तरम् / ನಾತಿವಿಸ್ತರಮ್",
+        "meaning": "not overly elaborate / ಅತಿ ವಿಸ್ತಾರವಲ್ಲದ",
+        "devanagari": "न अतिविस्तरम्",
+        "kannada": "ನ ಅತಿವಿಸ್ತರಮ್",
+        "sandhi": "न + अतिविस्तरम् → नातिविस्तरम्; a + a → ā.",
+        "grammar": "नातिविस्तरम् नपुंसकलिङ्ग द्वितीया एकवचनम्; तत्वसङ्ख्यानव्याख्यानम् इत्यस्य विशेषणम् · Neuter accusative singular adjective qualifying the commentary.",
+        "pattern_ids": [
+          "savarna_dirgha"
+        ],
+        "root": "न + अति + विस्तर",
+        "sandhi_pattern_ids": [
+          "savarna_dirgha"
+        ],
+        "role": "तत्वसङ्ख्यानव्याख्यानम् इत्यस्य विशेषणम् · Adjective qualifying the commentary."
+      }
+    ]
+  }
+]

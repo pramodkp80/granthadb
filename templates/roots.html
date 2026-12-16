@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}— Roots &amp; Dhātus{% endblock %}
+{% block content %}
+<h1 class="h3">Roots &amp; Dhātus / धातवः / ಧಾತುಗಳು</h1>
+<p class="text-muted">A cross-corpus index of explicitly annotated roots and prātipadikas. It does not infer a root where none was supplied.</p>
+{% include "_script_switcher.html" %}
+<div class="row g-2 align-items-end mb-3">
+  <div class="col-md-7">
+    <label class="form-label" for="root-query">Search roots and occurrences</label>
+    <input class="form-control" id="root-query" type="search" value="{{ request.args.get('q', '') }}" placeholder="Root, word form, grammar, grantha">
+  </div>
+  <div class="col-md-5">
+    <label class="form-label" for="root-grantha">Grantha</label>
+    <select class="form-select" id="root-grantha">
+      <option value="">All Granthas</option>
+      {% for grantha in grantha_options %}
+      <option value="{{ grantha.id }}" {% if request.args.get('grantha_id') == grantha.id|string %}selected{% endif %}>{{ grantha.name }}</option>
+      {% endfor %}
+    </select>
+  </div>
+</div>
+<p id="root-count" role="status" aria-live="polite">{{ roots|length }} roots</p>
+<div id="root-list" class="row g-3">
+{% for root in roots %}
+  <article class="col-lg-6 root-card" id="root-{{ root.slug }}" data-grantha-ids="{{ root.occurrences|map(attribute='grantha_id')|unique|join(',') }}">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        {% for script, value in root.scripts.items() %}
+        <span class="sanskrit-script" data-sanskrit-script="{{ script }}" {% if script != 'devanagari' %}hidden{% endif %}>{{ value }}</span>
+        {% endfor %}
+        <span class="badge text-bg-secondary">{{ root.occurrence_count }}</span>
+      </h2>
+      <div class="root-occurrences">
+      {% for occurrence in root.occurrences %}
+        <div class="root-occurrence" data-grantha-id="{{ occurrence.grantha_id }}">
+          <a href="{{ occurrence.url }}">{{ occurrence.record_label }}</a>
+          <span class="text-muted">—</span>
+          {% for script, value in occurrence.scripts.items() %}
+          <span data-sanskrit-script="{{ script }}" {% if script != 'devanagari' %}hidden{% endif %}>{{ value }}</span>
+          {% endfor %}
+          {% if occurrence.grammar %}<div class="small text-muted">{{ occurrence.grammar }}</div>{% endif %}
+        </div>
+      {% endfor %}
+      </div>
+    </div></div>
+  </article>
+{% endfor %}
+</div>
+<p id="root-empty" hidden>No matching annotated roots.</p>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='roots-index.js') }}"></script>
+{% endblock %}

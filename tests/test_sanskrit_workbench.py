@@ -4,7 +4,7 @@ from html import unescape
 from werkzeug.datastructures import MultiDict
 
 from sanskrit_workbench import (
-    GRAMMAR_LABEL, edited_words, grammar_words, script_variants, validate_words, word_scripts,
+    GRAMMAR_LABEL, annotation_scripts, edited_words, grammar_words, script_variants, validate_words, word_scripts,
 )
 import test_phase1_workbench as fixtures
 
@@ -41,6 +41,21 @@ class ScriptTests(unittest.TestCase):
         for invalid in ({}, [None], [{**word, "grammar": []}], [{**word, "source": "javascript:alert(1)"}]):
             with self.assertRaises(ValueError):
                 validate_words(invalid)
+
+    def test_annotation_switch_preserves_english_and_deduplicates_roots(self):
+        result = annotation_scripts("अस्मद् (ಅಸ್ಮದ್) · Locative Sg.")
+        self.assertEqual(result["devanagari"], "अस्मद् · Locative Sg.")
+        self.assertEqual(result["kannada"], "ಅಸ್ಮದ್ · Locative Sg.")
+        self.assertEqual(result["iast"], "asmad · Locative Sg.")
+        self.assertEqual(annotation_scripts(""), {})
+
+    def test_annotation_switch_never_transliterates_english_notes(self):
+        result = annotation_scripts("मयि · upon me")
+        for text in result.values():
+            self.assertIn("upon me", text)
+        self.assertNotRegex(result["devanagari"], r"[\u0c80-\u0cff]")
+        self.assertNotRegex(result["kannada"], r"[\u0900-\u097f]")
+        self.assertNotRegex(result["iast"], r"[\u0900-\u097f\u0c80-\u0cff]")
 
 
 class GrammarIntegrationTests(unittest.TestCase):
@@ -106,6 +121,17 @@ class GrammarIntegrationTests(unittest.TestCase):
             record = db.get(Shloka, 1)
             self.assertEqual(related_dvaita_terms(record, terms), terms)
             self.assertEqual(fields(record)["grammar"], [self.word])
+
+    def test_compact_grammar_structure_is_shared_by_reader_and_shloka(self):
+        for route in ("/shlokas/1", "/reader?grantha_id=1"):
+            html = self.client.get(route).get_data(as_text=True)
+            for part in ("sandhi", "words", "meaning"):
+                self.assertIn(f'data-grammar-part="{part}"', html)
+            self.assertIn('class="grammar-rule-source"', html)
+            self.assertIn("table table-sm", html)
+            self.assertIn("Grammar &amp; Samāsa", html)
+            self.assertIn("study-panels.js", html)
+            self.assertNotIn("grammar-parallel", html)
 
 
 if __name__ == "__main__":

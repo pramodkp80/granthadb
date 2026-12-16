@@ -8,13 +8,15 @@
     current = null;
   }
   function contentFor(button) {
-    const id = button.dataset.glossaryTerm;
-    const template = Array.from(document.querySelectorAll('template[data-glossary-content]'))
-      .find(t => t.dataset.glossaryContent === id);
+    const grammar = button.hasAttribute('data-grammar-pattern');
+    const id = grammar ? button.dataset.grammarPattern : button.dataset.glossaryTerm;
+    const attribute = grammar ? 'data-grammar-content' : 'data-glossary-content';
+    const template = Array.from(document.querySelectorAll(`template[${attribute}]`))
+      .find(t => t.getAttribute(attribute) === id);
     return template ? template.innerHTML : '';
   }
   document.addEventListener('click', event => {
-    const button = event.target.closest('.glossary-term');
+    const button = event.target.closest('.glossary-term, .grammar-pattern');
     if (!button) {
       if (!event.target.closest('.glossary-popover')) hide();
       return;
@@ -43,6 +45,7 @@
   });
   // Kept for callers that re-render Reader results; disposes popovers of removed buttons.
   window.initGlossaryPopovers = () => {
-    if (current && (!document.body.contains(current) || current.closest('.study-concealed, [hidden]'))) hide();
+    if (current && (!document.body.contains(current) || current.closest('.study-concealed, [hidden]') ||
+        !current.getClientRects().length)) hide();
   };
 })();

@@ -32,16 +32,22 @@ from config   import get_db_url
 from models   import init_db, get_session, Grantha, Shloka, Teeka, Tippani
 from parser   import parse_shloka_block
 from sanskrit_workbench import merge_word_metadata
+from workbench_metadata import DISCOURSE_ROLE_VALUES, REGISTER_VALUES
 
 
-def get_or_create_grantha(session, name: str, author: str = "") -> Grantha:
+def get_or_create_grantha(session, name: str, author: str = "",
+                          register: str = "") -> Grantha:
+    if register and register not in REGISTER_VALUES:
+        raise ValueError(f"Unsupported Grantha register: {register}")
     g = session.query(Grantha).filter_by(grantha_name=name).first()
     if not g:
-        g = Grantha(grantha_name=name, author=author)
+        g = Grantha(grantha_name=name, author=author, register=register)
         session.add(g)
         session.flush()
         print(f"  ✦ New grantha created: '{name}' (id={g.id})")
     else:
+        if register:
+            g.register = register
         if author and not g.author:
             g.author = author
             session.flush()
@@ -100,7 +106,11 @@ def upsert_shloka(session, grantha: Grantha, parsed: dict,
 # ── Teeka ──────────────────────────────────────────────────────────────
 
 def upsert_teeka(session, shloka_id: int, parsed: dict,
-                number_override: str | None, teeka_author: str) -> Teeka:
+                number_override: str | None, teeka_author: str,
+                discourse_role: str = "") -> Teeka:
+
+    if discourse_role and discourse_role not in DISCOURSE_ROLE_VALUES:
+        raise ValueError(f"Unsupported discourse role: {discourse_role}")
 
     shloka = session.get(Shloka, shloka_id)
     if not shloka:
@@ -117,10 +127,12 @@ def upsert_teeka(session, shloka_id: int, parsed: dict,
         _fill_content(existing, parsed)
         if teeka_author:
             existing.teeka_author = teeka_author
+        if discourse_role:
+            existing.discourse_role = discourse_role
         action, obj = "updated", existing
     else:
         obj = Teeka(shloka_id=shloka_id, teeka_number=teeka_number,
-                    teeka_author=teeka_author)
+                    teeka_author=teeka_author, discourse_role=discourse_role)
         _fill_content(obj, parsed)
         session.add(obj)
         action = "inserted"
@@ -133,7 +145,11 @@ def upsert_teeka(session, shloka_id: int, parsed: dict,
 # ── Tippani ───────────────────────────────────────────────────────
 
 def upsert_tippani(session, teeka_id: int, parsed: dict,
-                  number_override: str | None, tippani_author: str) -> Tippani:
+                  number_override: str | None, tippani_author: str,
+                  discourse_role: str = "") -> Tippani:
+
+    if discourse_role and discourse_role not in DISCOURSE_ROLE_VALUES:
+        raise ValueError(f"Unsupported discourse role: {discourse_role}")
 
     teeka = session.get(Teeka, teeka_id)
     if not teeka:
@@ -150,10 +166,12 @@ def upsert_tippani(session, teeka_id: int, parsed: dict,
         _fill_content(existing, parsed)
         if tippani_author:
             existing.tippani_author = tippani_author
+        if discourse_role:
+            existing.discourse_role = discourse_role
         action, obj = "updated", existing
     else:
         obj = Tippani(teeka_id=teeka_id, tippani_number=tippani_number,
-                      tippani_author=tippani_author)
+                      tippani_author=tippani_author, discourse_role=discourse_role)
         _fill_content(obj, parsed)
         session.add(obj)
         action = "inserted"
@@ -201,11 +219,15 @@ def main():
     # shloka-specific
     ap.add_argument("--grantha",        "-g", help="Grantha name (for shloka)")
     ap.add_argument("--author",         "-a", help="Grantha author (for shloka)")
+    ap.add_argument("--register", choices=sorted(REGISTER_VALUES),
+                    help="Optional Grantha register for shloka ingestion")
     # teeka / tippani
     ap.add_argument("--ref",            "-r", type=int,
                     help="Parent DB id: shloka id (for teeka) or teeka id (for tippani)")
     ap.add_argument("--teeka-author",         help="Author of the teeka")
     ap.add_argument("--tippani-author",       help="Author of the tippani")
+    ap.add_argument("--discourse-role", choices=sorted(DISCOURSE_ROLE_VALUES),
+                    help="Optional Teeka/Tippani discourse role")
     args = ap.parse_args()
 
     # ── Read input ──────────────────────────────────────────────────
@@ -232,7 +254,8 @@ def main():
 
     if args.type == "shloka":
         grantha = get_or_create_grantha(
-            session, args.grantha or parsed["grantha_name"], args.author or "")
+            session, args.grantha or parsed["grantha_name"], args.author or "",
+            args.register or "")
         obj = upsert_shloka(session, grantha, parsed, args.grantha, args.no)
         author_str = f"  ({obj.grantha.author})" if obj.grantha.author else ""
         _print_summary("Shloka", obj.shloka_number, len(obj.word_meanings),
@@ -244,7 +267,7 @@ def main():
             print("Error: --ref <shloka_id> is required for --type teeka")
             sys.exit(1)
         obj = upsert_teeka(session, args.ref, parsed, args.no,
-                           args.teeka_author or "")
+                           args.teeka_author or "", args.discourse_role or "")
         _print_summary("Teeka", obj.teeka_number, len(obj.word_meanings),
                        obj.overall_summary,
                        f"Teeka author   : {obj.teeka_author or '—'}  "
@@ -255,7 +278,7 @@ def main():
             print("Error: --ref <teeka_id> is required for --type tippani")
             sys.exit(1)
         obj = upsert_tippani(session, args.ref, parsed, args.no,
-                             args.tippani_author or "")
+                             args.tippani_author or "", args.discourse_role or "")
         _print_summary("Tippani", obj.tippani_number, len(obj.word_meanings),
                        obj.overall_summary,
                        f"Tippani author : {obj.tippani_author or '—'}  "

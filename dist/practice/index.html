@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB — Practice Workbench</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+    .register-badge { background:#eee8dc; color:#5f4b31; border:1px solid #d8cbb6; font-size:.72rem; font-weight:500; }
+    .discourse-role-badge { border:1px solid transparent; font-size:.7rem; font-weight:600; white-space:normal; }
+    .role-mangala { background:#f6e8c8; color:#76520c; border-color:#ead6a8; }
+    .role-purvapaksha { background:#f8e1df; color:#8a3430; border-color:#ebc4c0; }
+    .role-siddhanta { background:#dfeee3; color:#28613c; border-color:#c3dfca; }
+    .role-vyakhya { background:#e5e9f4; color:#394c79; border-color:#cbd4eb; }
+    .role-pramana { background:#e8e2f2; color:#5b4678; border-color:#d6c9e8; }
+    .vedic-compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+    .vedic-compare-grid section { min-width:0; }
+    .vedic-compare-grid .shloka-text { line-height:2; font-feature-settings:"mark" 1; }
+    .vedic-accent { font-family:'Noto Serif Devanagari','Noto Serif Kannada','Kohinoor Devanagari','Kannada MN',serif; line-height:2; }
+  </style>
+  <link href="/static/responsive.css" rel="stylesheet">
+  <link rel="icon" href="data:,">
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <a class="nav-link d-lg-none ms-auto me-2 px-2" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+            aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="/grammar/">Sanskrit Grammar</a></li>
+        <li class="nav-item"><a class="nav-link" href="/roots/">Roots &amp; Dhātus</a></li>
+        <li class="nav-item"><a class="nav-link" href="/practice/">Practice</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<h1 class="h3">Practice Workbench / अभ्यासः / ಅಭ್ಯಾಸ</h1>
+<p class="text-muted mb-3">Private, browser-only review. Progress stays in this browser.</p>
+<div class="practice-filters row g-2 mb-3">
+  <div class="col-md-4"><label class="form-label" for="practice-grantha">Grantha</label>
+    <select class="form-select" id="practice-grantha"><option value="">All Granthas</option>
+      <option value="1">Sri Ramastavataravali</option><option value="2">Tattvasankhyana</option><option value="3">Upadi Kandana</option>
+    </select></div>
+  <div class="col-md-4"><label class="form-label" for="practice-mode">Drill mode</label>
+    <select class="form-select" id="practice-mode">
+      <option value="pada">Pada → Meaning &amp; Grammar</option>
+      <option value="sandhi">Sandhi Split Drill</option>
+      <option value="anvaya">Verse → Anvaya Recall</option>
+    </select></div>
+  <div class="col-md-4"><span class="form-label d-block">Script</span>
+    <div class="practice-script-controls" role="group" aria-label="Practice display script">
+      
+      <button class="btn btn-sm btn-outline-primary" type="button" data-practice-script="devanagari" aria-pressed="true">देवनागरी</button>
+      
+      <button class="btn btn-sm btn-outline-primary" type="button" data-practice-script="kannada" aria-pressed="false">ಕನ್ನಡ</button>
+      
+      <button class="btn btn-sm btn-outline-primary" type="button" data-practice-script="iast" aria-pressed="false">IAST</button>
+      
+    </div></div>
+</div>
+<div class="practice-stats d-flex flex-wrap gap-2 align-items-center mb-3" role="status">
+  <span>Due today: <strong id="practice-due">0</strong></span>
+  <span>Mastered: <strong id="practice-mastered">0</strong></span>
+  <button type="button" class="btn btn-sm btn-outline-secondary ms-auto" id="practice-reset">Reset progress</button>
+</div>
+<p id="practice-empty" class="alert alert-info" hidden>No cards for this filter yet. Enrich word grammar, linked sandhi, or Padaccheda/Anvaya to add practice cards.</p>
+<section class="practice-card card" id="practice-card" aria-live="polite">
+  <div class="card-header d-flex justify-content-between gap-2">
+    <span id="practice-source"></span><a id="practice-source-link" href="">Open record</a>
+  </div>
+  <div class="card-body">
+    <div id="practice-front" class="practice-face practice-front"></div>
+    <div id="practice-back" class="practice-face practice-back" hidden></div>
+    <div class="practice-actions d-flex flex-wrap gap-2 mt-3">
+      <button class="btn btn-primary" type="button" id="practice-flip">Show answer <span class="practice-shortcut">Space</span></button>
+      <button class="btn btn-outline-secondary" type="button" data-rating="again" disabled>Again <span class="practice-shortcut">1</span></button>
+      <button class="btn btn-outline-primary" type="button" data-rating="good" disabled>Good <span class="practice-shortcut">2</span></button>
+      <button class="btn btn-outline-success" type="button" data-rating="easy" disabled>Easy <span class="practice-shortcut">3</span></button>
+      <button class="btn btn-link ms-auto" type="button" id="practice-next">Next card</button>
+    </div>
+  </div>
+</section>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+<script src="/static/sanskrit-scripts.js"></script>
+<script src="/static/study-mode.js"></script>
+<script src="/static/study-panels.js"></script>
+<script src="/static/phase4-metadata.js" defer></script>
+
+<script src="/static/practice.js"></script>
+
+</body>
+</html>

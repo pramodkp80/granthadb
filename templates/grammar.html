@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}— Sanskrit Grammar{% endblock %}
+{% block content %}
+<h1 class="h3">Sanskrit Grammar / व्याकरणम् / ವ್ಯಾಕರಣ</h1>
+<p class="text-muted">Bilingual reading patterns, not a complete derivation manual. Examples labeled as illustrations are not scripture quotations.</p>
+<form id="grammar-filters" class="row g-2 mb-3" role="search">
+  <div class="col-md-8"><label for="grammar-query" class="form-label">Search / ಹುಡುಕಿ</label>
+    <input id="grammar-query" name="q" type="search" class="form-control" placeholder="Word, rule, sūtra, or example"></div>
+  <div class="col-md-4"><label for="grammar-category" class="form-label">Category</label>
+    <select id="grammar-category" name="category" class="form-select">
+      <option value="">All categories</option><option value="sandhi">Sandhi</option>
+      <option value="vibhakti">Vibhakti</option><option value="pratyaya">Pratyaya</option>
+      <option value="samasa">Samāsa</option>
+    </select></div>
+</form>
+<p id="grammar-count" role="status" aria-live="polite">{{ sanskrit_patterns|length }} patterns</p>
+<div id="grammar-results" class="row g-3">
+{% for pattern in sanskrit_patterns %}
+  <article class="col-lg-6 grammar-reference" id="{{ pattern.id }}" data-category="{{ pattern.category }}">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5">{{ pattern.name_en }}</h2>
+      {% include "_pattern_content.html" %}
+      <details class="pattern-occurrences mt-3">
+        <summary>Seen in <span class="badge text-bg-secondary">{{ pattern.occurrence_count }}</span></summary>
+        {% if pattern.occurrences %}
+        <ul class="list-unstyled small mt-2 mb-0">
+          {% for occurrence in pattern.occurrences %}
+          <li><a href="{{ occurrence.url }}">{{ occurrence.record_label }}</a></li>
+          {% endfor %}
+        </ul>
+        {% else %}<p class="small text-muted mt-2 mb-0">No linked occurrences yet.</p>{% endif %}
+      </details>
+    </div></div>
+  </article>
+{% endfor %}
+</div>
+<p id="grammar-empty" hidden>No matching patterns / ಹೊಂದುವ ನಿಯಮಗಳಿಲ್ಲ.</p>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='grammar-reference.js') }}"></script>
+{% endblock %}

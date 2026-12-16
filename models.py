@@ -31,6 +31,7 @@ class Grantha(Base):
     grantha_name = Column(String(200), unique=True, nullable=False)
     author       = Column(String(200), default="")
     description  = Column(Text, default="")
+    register     = Column(String(40), default="")
     created_at   = Column(DateTime, default=datetime.utcnow)
 
     shlokas      = relationship("Shloka", back_populates="grantha",
@@ -97,6 +98,7 @@ class Teeka(Base):
     shloka_id           = Column(Integer, ForeignKey("shlokas.id"), nullable=False, index=True)
     teeka_number        = Column(String(20), nullable=False)        # e.g. "1", "1.1"
     teeka_author        = Column(String(200), default="")           # author of this commentary
+    discourse_role      = Column(String(40), default="")
 
     original_text           = Column(Text, default="")
     transliteration         = Column(Text, default="")
@@ -134,6 +136,7 @@ class Tippani(Base):
     teeka_id            = Column(Integer, ForeignKey("teekas.id"), nullable=False, index=True)
     tippani_number      = Column(String(20), nullable=False)        # e.g. "1", "1.1"
     tippani_author      = Column(String(200), default="")           # author of this annotation
+    discourse_role      = Column(String(40), default="")
 
     original_text           = Column(Text, default="")
     transliteration         = Column(Text, default="")

@@ -6,6 +6,7 @@
   <title>GranthaDB {% block title %}{% endblock %}</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
     .navbar { background: #4a2c0a !important; }
@@ -43,6 +44,17 @@
       background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
     }
     .glossary-popover { --bs-popover-max-width: 360px; }
+    .register-badge { background:#eee8dc; color:#5f4b31; border:1px solid #d8cbb6; font-size:.72rem; font-weight:500; }
+    .discourse-role-badge { border:1px solid transparent; font-size:.7rem; font-weight:600; white-space:normal; }
+    .role-mangala { background:#f6e8c8; color:#76520c; border-color:#ead6a8; }
+    .role-purvapaksha { background:#f8e1df; color:#8a3430; border-color:#ebc4c0; }
+    .role-siddhanta { background:#dfeee3; color:#28613c; border-color:#c3dfca; }
+    .role-vyakhya { background:#e5e9f4; color:#394c79; border-color:#cbd4eb; }
+    .role-pramana { background:#e8e2f2; color:#5b4678; border-color:#d6c9e8; }
+    .vedic-compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+    .vedic-compare-grid section { min-width:0; }
+    .vedic-compare-grid .shloka-text { line-height:2; font-feature-settings:"mark" 1; }
+    .vedic-accent { font-family:'Noto Serif Devanagari','Noto Serif Kannada','Kohinoor Devanagari','Kannada MN',serif; line-height:2; }
   </style>
   <link href="{{ url_for('static', filename='responsive.css') }}" rel="stylesheet">
   <link rel="icon" href="data:,">
@@ -72,6 +84,9 @@
         <li class="nav-item">
           <a class="nav-link" href="{{ url_for('knowledge_base') }}"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
         </li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('grammar') }}">Sanskrit Grammar</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('roots') }}">Roots &amp; Dhātus</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('practice') }}">Practice</a></li>
       </ul>
     </div>
   </div>
@@ -89,6 +104,11 @@
   {% block content %}{% endblock %}
 </div>
 
+{% if request.endpoint in ('shloka_view', 'reader', 'grammar') %}
+{% for pattern in sanskrit_patterns %}
+<template data-grammar-content="{{ pattern.id }}">{% include "_pattern_content.html" %}</template>
+{% endfor %}
+{% endif %}
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
 // Generic delete confirmation modal
@@ -102,6 +122,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 <script src="{{ url_for('static', filename='sanskrit-scripts.js') }}"></script>
 <script src="{{ url_for('static', filename='study-mode.js') }}"></script>
+<script src="{{ url_for('static', filename='study-panels.js') }}"></script>
+<script src="{{ url_for('static', filename='phase4-metadata.js') }}" defer></script>
 {% block scripts %}{% endblock %}
 </body>
 </html>

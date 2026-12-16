@@ -1,0 +1,210 @@
+[
+  {
+    "id": "yan_sandhi", "name_sa": "यण् सन्धिः", "name_kn": "ಯಣ್ ಸಂಧಿ", "name_en": "Semivowel substitution",
+    "sutra": "6.1.77 इको यणचि", "category": "sandhi",
+    "explanation_en": "Before a vowel, i/u/ṛ/ḷ can become y/v/r/l respectively. Check the actual junction and competing rules; a written y alone does not prove this sandhi.",
+    "explanation_kn": "ಸ್ವರದ ಮುಂದೆ ಇ, ಉ, ಋ, ಌಗಳಿಗೆ ಕ್ರಮವಾಗಿ ಯ್, ವ್, ರ್, ಲ್ ಆದೇಶವಾಗುತ್ತದೆ. ಪದಗಳ ಸಂಧಿಸ್ಥಾನ ಮತ್ತು ಇತರ ನಿಯಮಗಳನ್ನೂ ಪರಿಶೀಲಿಸಬೇಕು.",
+    "examples": [{"text": "मयि + अविदुषि → मय्यविदुषि", "note_en": "Source example, Rāmastavatārāvalī 1: i + a becomes ya.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಉದಾಹರಣೆ: ಇ + ಅ → ಯ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/6/1/77", "title": "Aṣṭādhyāyī 6.1.77"}]
+  },
+  {
+    "id": "savarna_dirgha", "name_sa": "सवर्णदीर्घसन्धिः", "name_kn": "ಸವರ್ಣದೀರ್ಘ ಸಂಧಿ", "name_en": "Lengthening of like vowels",
+    "sutra": "6.1.101 अकः सवर्णे दीर्घः", "category": "sandhi",
+    "explanation_en": "A simple vowel and a following homogeneous vowel combine as the corresponding long vowel. Restore both words before interpreting a compound.",
+    "explanation_kn": "ಸವರ್ಣ ಸ್ವರಗಳು ಸೇರಿದಾಗ ಅವುಗಳ ದೀರ್ಘಸ್ವರವು ಏಕಾದೇಶವಾಗುತ್ತದೆ. ಸಮಾಸದ ಅರ್ಥ ತಿಳಿಯುವ ಮೊದಲು ಮೂಲಪದಗಳನ್ನು ಬಿಡಿಸಬೇಕು.",
+    "examples": [{"text": "विद्या + आलयः → विद्यालयः", "note_en": "Learner illustration of ā + ā → ā, not a quotation.", "note_kn": "ಆ + ಆ → ಆ ಎಂಬುದಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ; ಗ್ರಂಥದ ಉಲ್ಲೇಖವಲ್ಲ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/6/1/101", "title": "Aṣṭādhyāyī 6.1.101"}]
+  },
+  {
+    "id": "guna_sandhi", "name_sa": "गुणसन्धिः", "name_kn": "ಗುಣ ಸಂಧಿ", "name_en": "Guṇa vowel combination",
+    "sutra": "6.1.87 आद्गुणः", "category": "sandhi",
+    "explanation_en": "At a suitable junction a/ā with i/ī gives e, with u/ū gives o, and with ṛ gives ar. This is a sound operation, not a philosophical use of guṇa.",
+    "explanation_kn": "ಸಂಧಿಸ್ಥಾನದಲ್ಲಿ ಅ/ಆಗೆ ಇ/ಈ ಸೇರಿದರೆ ಏ, ಉ/ಊ ಸೇರಿದರೆ ಓ, ಋ ಸೇರಿದರೆ ಅರ್ ಆಗುತ್ತದೆ. ಇಲ್ಲಿನ ಗುಣ ಎಂಬುದು ಧ್ವನಿಯ ನಿಯಮ; ತಾತ್ತ್ವಿಕ ಗುಣವಲ್ಲ.",
+    "examples": [{"text": "देव + इन्द्रः → देवेन्द्रः", "note_en": "Learner illustration: a + i → e.", "note_kn": "ಅ + ಇ → ಏ ಎಂಬುದಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/6/1/87", "title": "Aṣṭādhyāyī 6.1.87"}]
+  },
+  {
+    "id": "visarga_satva", "name_sa": "विसर्गस्य सत्वम्", "name_kn": "ವಿಸರ್ಗದ ಸತ್ವ", "name_en": "Visarga becoming s",
+    "sutra": "8.3.34 विसर्जनीयस्य सः", "category": "sandhi",
+    "explanation_en": "In the environments governed by this rule and its context, visarga is replaced by s. Do not apply it before every consonant: later rules and exceptions matter.",
+    "explanation_kn": "ಈ ಸೂತ್ರದ ಅನುವೃತ್ತಿ ಮತ್ತು ಸಂದರ್ಭಕ್ಕೆ ಅನುಸಾರವಾಗಿ ವಿಸರ್ಗಕ್ಕೆ ಸ್ ಆದೇಶವಾಗುತ್ತದೆ. ಎಲ್ಲ ವ್ಯಂಜನಗಳ ಮುಂದೆಯೂ ಇದನ್ನು ಅನ್ವಯಿಸಬಾರದು; ಅಪವಾದಗಳಿವೆ.",
+    "examples": [{"text": "नमः + तुभ्यम् → नमस्तुभ्यम्", "note_en": "Source example, Rāmastavatārāvalī 1.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಉದಾಹರಣೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/8/3/34", "title": "Aṣṭādhyāyī 8.3.34"}]
+  },
+  {
+    "id": "visarga_utva", "name_sa": "विसर्गसन्धौ उत्वम्", "name_kn": "ವಿಸರ್ಗಸಂಧಿಯಲ್ಲಿ ಉತ್ವ", "name_en": "aḥ becoming o",
+    "sutra": "6.1.113 अतो रोरप्लुतादप्लुते; 6.1.114 हशि च", "category": "sandhi",
+    "explanation_en": "The ru-based derivation yields o from aḥ before the relevant voiced sounds; before short a, the following a is also elided by a further rule. This is not a universal rule for all visargas.",
+    "explanation_kn": "ಸಂಬಂಧಪಟ್ಟ ಘೋಷಧ್ವನಿಗಳ ಮುಂದೆ ಅಃಗೆ ಓ ಆಗುವ ಪ್ರಕ್ರಿಯೆ ರು-ಆದೇಶದ ಮೂಲಕ ಸಿದ್ಧಿಸುತ್ತದೆ. ಹ್ರಸ್ವ ಅ ಮುಂದಿದ್ದರೆ ಮುಂದಿನ ಅ ಲೋಪಕ್ಕೆ ಇನ್ನೊಂದು ನಿಯಮವಿದೆ. ಎಲ್ಲ ವಿಸರ್ಗಗಳಿಗೂ ಇದು ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+    "examples": [{"text": "सन्त्याज्यः + राज्ये → सन्त्याज्यो राज्ये", "note_en": "Source example, Rāmastavatārāvalī 1; voiced r follows.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರಲ್ಲಿ ಘೋಷ ರ್ ಮುಂದಿದೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/6/1/113", "title": "Aṣṭādhyāyī 6.1.113"}, {"url": "https://ashtadhyayi.com/sutraani/6/1/114", "title": "Aṣṭādhyāyī 6.1.114"}]
+  },
+  {
+    "id": "visarga_repha", "name_sa": "विसर्गस्य रेफप्रत्यावृत्तिः", "name_kn": "ವಿಸರ್ಗದ ರೇಫಪ್ರತ್ಯಾವೃತ್ತಿ", "name_en": "Visarga-to-r reappearance",
+    "sutra": "8.2.66 ससजुषो रुः; 8.3.15 खरवसानयोर्विसर्जनीयः", "category": "sandhi",
+    "explanation_en": "In the applicable final-s derivation, ru (r) is established by 8.2.66 and is heard as r before a following vowel or voiced sound. Before khar sounds or at pause, the later visarga rule yields ḥ instead. This describes the derivational alternation, not an unrestricted change of every written visarga to r.",
+    "explanation_kn": "ಅನ್ವಯಿಸುವ ಪದಾಂತ್ಯದ ಸ್ ರೂಪದಲ್ಲಿ ೮.೨.೬೬ರಿಂದ ರು (ರ್) ಸಿದ್ಧಿಸುತ್ತದೆ; ಮುಂದಿನ ಸ್ವರ ಅಥವಾ ಘೋಷವರ್ಣದ ಮುಂದೆ ರ್ ಕೇಳಿಸುತ್ತದೆ. ಖರ್ ವರ್ಣದ ಮುಂದೆ ಅಥವಾ ವಿರಾಮದಲ್ಲಿ ನಂತರದ ವಿಸರ್ಗನಿಯಮದಿಂದ ಃ ಆಗುತ್ತದೆ. ಬರೆದಿರುವ ಪ್ರತಿಯೊಂದು ವಿಸರ್ಗವನ್ನೂ ಎಲ್ಲೆಡೆ ರ್ ಮಾಡಬೇಕೆಂಬ ಸಾಮಾನ್ಯ ನಿಯಮವಲ್ಲ.",
+    "examples": [{"text": "गुरोः + अपि → गुरोरपि", "note_en": "Source example, Jayatīrtha's Tattvasaṅkhyāna invocation (Teeka 1): the final r is audible before a.", "note_kn": "ತತ್ತ್ವಸಂಖ್ಯಾನದ ಜಯತೀರ್ಥರ ಟೀಕಾ ೧ರ ಉದಾಹರಣೆ: ಮುಂದಿನ ಅಕಾರದ ಮೊದಲು ಅಂತ್ಯದ ರ್ ಕೇಳಿಸುತ್ತದೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/8/2/66", "title": "Aṣṭādhyāyī 8.2.66"}, {"url": "https://ashtadhyayi.com/sutraani/8/3/15", "title": "Aṣṭādhyāyī 8.3.15"}]
+  },
+  {
+    "id": "jashtva", "name_sa": "जश्त्वसन्धिः", "name_kn": "ಜಶ್ತ್ವ ಸಂಧಿ", "name_en": "Final stop voicing",
+    "sutra": "8.2.39 झलां जशोऽन्ते", "category": "sandhi",
+    "explanation_en": "At a word end a jhal consonant receives the corresponding jaś substitute. Following-sound rules can modify the result; split tvad-anyam as tvat + anyam.",
+    "explanation_kn": "ಪದಾಂತ್ಯದ ಝಲ್ ವರ್ಣಕ್ಕೆ ಅನುಗುಣ ಜಶ್ ಆದೇಶವಾಗುತ್ತದೆ. ಮುಂದಿನ ವರ್ಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ನಿಯಮಗಳನ್ನೂ ಗಮನಿಸಬೇಕು; ತ್ವದನ್ಯಮ್ ಅನ್ನು ತ್ವತ್ + ಅನ್ಯಮ್ ಎಂದು ಬಿಡಿಸಬೇಕು.",
+    "examples": [{"text": "त्वत् + अन्यम् → त्वदन्यम्", "note_en": "Source example, Rāmastavatārāvalī 2.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರ ಉದಾಹರಣೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/8/2/39", "title": "Aṣṭādhyāyī 8.2.39"}]
+  },
+  {
+    "id": "ngamudagama", "name_sa": "ङमुडागमः", "name_kn": "ಙಮುಡಾಗಮ", "name_en": "Nasal augmentation before a vowel",
+    "sutra": "8.3.32 ङमो ह्रस्वादचि ङमुण्नित्यम्", "category": "sandhi",
+    "explanation_en": "A word-final nasal in the ṅam class preceded by a short vowel receives the prescribed nasal augment before a vowel. Thus final n may be written nn; the extra n is not a separate word.",
+    "explanation_kn": "ಹ್ರಸ್ವಸ್ವರದ ನಂತರದ ಪದಾಂತ್ಯದ ಙಮ್ ವರ್ಗದ ನಾಸಿಕಕ್ಕೆ ಸ್ವರವು ಮುಂದಿದ್ದಾಗ ನಿಯಮಿತ ನಾಸಿಕಾಗಮವಾಗುತ್ತದೆ. ಹೀಗಾಗಿ ನ್ ದ್ವಿತ್ವವಾಗಿ ಕಾಣಬಹುದು; ಹೆಚ್ಚಿದ ನ್ ಪ್ರತ್ಯೇಕ ಪದವಲ್ಲ.",
+    "examples": [{"text": "अपराध्यन् + अपि → अपराध्यन्नपि", "note_en": "Source example, Rāmastavatārāvalī 1; the a immediately before final n is short.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರಲ್ಲಿ ಕೊನೆಯ ನ್ ಮುಂಚಿನ ಅ ಹ್ರಸ್ವವಾಗಿದೆ."}, {"text": "सन् + अखिलम् → सन्नखिलम्", "note_en": "Source example, Rāmastavatārāvalī 2.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರ ಉದಾಹರಣೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/8/3/32", "title": "Aṣṭādhyāyī 8.3.32"}]
+  },
+  {
+    "id": "namah_caturthi", "name_sa": "नमःयोगे चतुर्थी", "name_kn": "ನಮಃಯೋಗದಲ್ಲಿ ಚತುರ್ಥೀ", "name_en": "Dative with namaḥ",
+    "sutra": "2.3.16 नमःस्वस्तिस्वाहास्वधालम्वषड्योगाच्च", "category": "vibhakti",
+    "explanation_en": "The recipient of homage with namaḥ is expressed in the dative. Tubhyam is dative singular of yuṣmad, not a verb or a nominative.",
+    "explanation_kn": "ನಮಃ ಎಂಬುದರ ಯೋಗದಲ್ಲಿ ನಮಸ್ಕಾರದ ಸ್ವೀಕರ್ತೃ ಚತುರ್ಥೀವಿಭಕ್ತಿಯಲ್ಲಿರುತ್ತಾನೆ. ತುಭ್ಯಮ್ ಎಂಬುದು ಯುಷ್ಮದ್ ಶಬ್ದದ ಚತುರ್ಥೀ ಏಕವಚನ; ಕ್ರಿಯಾಪದವಲ್ಲ.",
+    "examples": [{"text": "तुभ्यं नमः", "note_en": "Prose order of the opening homage in Rāmastavatārāvalī 1.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಆರಂಭದ ನಮಸ್ಕಾರದ ಅನ್ವಯ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/3/16", "title": "Aṣṭādhyāyī 2.3.16"}]
+  },
+  {
+    "id": "panchami_hetau", "name_sa": "हेत्वर्थे पञ्चमी", "name_kn": "ಹೇತ್ವರ್ಥದಲ್ಲಿ ಪಂಚಮೀ", "name_en": "Causal ablative",
+    "sutra": "2.3.23 हेतौ; 2.3.25 विभाषा गुणेऽस्त्रियाम्", "category": "vibhakti",
+    "explanation_en": "In arguments, an ablative such as -tvāt often states a reason, 'because of being ...'. 2.3.23 primarily supplies the instrumental for cause; the optional ablative in the qualifying guṇa environment is treated by 2.3.25. Do not label every ablative as causal.",
+    "explanation_kn": "ವಾದದಲ್ಲಿ -ತ್ವಾತ್ ಮುಂತಾದ ಪಂಚಮೀ ರೂಪವು ಅನೇಕ ಬಾರಿ ಕಾರಣವನ್ನು ಸೂಚಿಸುತ್ತದೆ: 'ಆಗಿರುವುದರಿಂದ'. ೨.೩.೨೩ರಲ್ಲಿ ಕಾರಣಕ್ಕೆ ತೃತೀಯಾವಿಧಾನವಿದೆ; ಅರ್ಹ ಗುಣಸಂದರ್ಭದಲ್ಲಿ ಐಚ್ಛಿಕ ಪಂಚಮೀಗೆ ೨.೩.೨೫ ಸಂಬಂಧಿಸಿದೆ. ಎಲ್ಲ ಪಂಚಮೀರೂಪಗಳೂ ಕಾರಣವಾಚಕವಲ್ಲ.",
+    "examples": [{"text": "अनित्यत्वात्", "note_en": "Learner illustration: 'because of impermanence'; a reason still needs support in an argument.", "note_kn": "ಕಲಿಕಾ ಉದಾಹರಣೆ: 'ಅನಿತ್ಯವಾಗಿರುವುದರಿಂದ'; ವಾದದಲ್ಲಿ ಆ ಕಾರಣವೂ ಸಾಧಿತವಾಗಬೇಕು."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/3/23", "title": "Aṣṭādhyāyī 2.3.23"}, {"url": "https://ashtadhyayi.com/sutraani/2/3/25", "title": "Aṣṭādhyāyī 2.3.25"}]
+  },
+  {
+    "id": "saptami_adhikarane", "name_sa": "अधिकरणे सप्तमी", "name_kn": "ಅಧಿಕರಣದಲ್ಲಿ ಸಪ್ತಮೀ", "name_en": "Locative of locus or domain",
+    "sutra": "1.4.45 आधारोऽधिकरणम्; 2.3.36 सप्तम्यधिकरणे च", "category": "vibhakti",
+    "explanation_en": "The locative can express a locus or domain. In a doctrinal statement first identify what is located or predicated there; a grammatical locus does not by itself establish an ontological theory.",
+    "explanation_kn": "ಸಪ್ತಮೀ ಆಧಾರ ಅಥವಾ ವಿಷಯಕ್ಷೇತ್ರವನ್ನು ಸೂಚಿಸಬಹುದು. ಯಾವುದರ ಆಧಾರವೆಂದು ಮೊದಲು ತಿಳಿಯಬೇಕು; ವ್ಯಾಕರಣದ ಅಧಿಕರಣದಿಂದಲೇ ತಾತ್ತ್ವಿಕ ನಿರ್ಣಯ ಸಿದ್ಧಿಸುವುದಿಲ್ಲ.",
+    "examples": [{"text": "स्वीये मयि अविदुषि", "note_en": "Source-based split from Rāmastavatārāvalī 1: agreeing locative singular forms.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಪದವಿಭಾಗ: ಒಂದೇ ವಿಭಕ್ತಿ-ವಚನದ ರೂಪಗಳು."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/3/36", "title": "Aṣṭādhyāyī 2.3.36"}]
+  },
+  {
+    "id": "shashthi_sambandha", "name_sa": "सम्बन्धे षष्ठी", "name_kn": "ಸಂಬಂಧದಲ್ಲಿ ಷಷ್ಠೀ", "name_en": "Genitive relationship",
+    "sutra": "2.3.50 षष्ठी शेषे", "category": "vibhakti",
+    "explanation_en": "The genitive expresses a residual relation not specified by a more particular case rule. 'Of' may mean possession, association, or another contextual relation; do not assume material identity.",
+    "explanation_kn": "ವಿಶೇಷ ವಿಭಕ್ತಿನಿಯಮಕ್ಕೆ ಒಳಪಡದ ಸಂಬಂಧಕ್ಕೆ ಶೇಷಷಷ್ಠೀ ಬರುತ್ತದೆ. ಸಂಬಂಧವು ಸ್ವಾಮ್ಯ ಮುಂತಾದ ಹಲವು ಬಗೆಯದಾಗಬಹುದು; ಅಭೇದವೆಂದು ಊಹಿಸಬಾರದು.",
+    "examples": [{"text": "तव चरणपाथोजशपथः", "note_en": "Source phrase, Rāmastavatārāvalī 2: tava is genitive singular; the oath compound's full analysis remains qualified.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರಲ್ಲಿ ತವ ಷಷ್ಠೀ ಏಕವಚನ; ಪೂರ್ಣ ಸಮಾಸವಿಗ್ರಹವು ಪರಿಶೀಲನಾರ್ಹ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/3/50", "title": "Aṣṭādhyāyī 2.3.50"}]
+  },
+  {
+    "id": "sambodhana", "name_sa": "सम्बोधनम्", "name_kn": "ಸಂಬೋಧನೆ", "name_en": "Direct address",
+    "sutra": "2.3.47 सम्बोधने च", "category": "vibhakti",
+    "explanation_en": "A vocative addresses someone directly. In a prayer, distinguish the addressee from the subject or object of the requested action.",
+    "explanation_kn": "ಸಂಬೋಧನೆಯು ನೇರವಾಗಿ ಕರೆಯುವುದನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಸ್ತೋತ್ರದಲ್ಲಿ ಕರೆಯಲ್ಪಡುವವನನ್ನು ಕ್ರಿಯೆಯ ಕರ್ತೃ ಅಥವಾ ಕರ್ಮದಿಂದ ಪ್ರತ್ಯೇಕವಾಗಿ ಗುರುತಿಸಬೇಕು.",
+    "examples": [{"text": "देव, स्वामिन्, रघुपते", "note_en": "Source vocatives, Rāmastavatārāvalī 1.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಸಂಬೋಧನರೂಪಗಳು."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/3/47", "title": "Aṣṭādhyāyī 2.3.47"}]
+  },
+  {
+    "id": "anya_panchami", "name_sa": "अन्ययोगे पञ्चमी", "name_kn": "ಅನ್ಯಯೋಗದಲ್ಲಿ ಪಂಚಮೀ", "name_en": "Ablative with anya",
+    "sutra": "2.3.29 अन्यारादितरर्तेदिक्छब्दाञ्चूत्तरपदाजाहियुक्ते", "category": "vibhakti",
+    "explanation_en": "With anya, the standard from which something is 'other' is put in the ablative. It is not necessarily a cause or a source of motion.",
+    "explanation_kn": "ಅನ್ಯ ಎಂಬುದರ ಯೋಗದಲ್ಲಿ ಯಾರಿಗಿಂತ ಅಥವಾ ಯಾವುದಕ್ಕಿಂತ ಬೇರೆ ಎಂಬ ಆಧಾರಕ್ಕೆ ಪಂಚಮೀ ಬರುತ್ತದೆ. ಅದು ಕಾರಣವನ್ನೋ ಚಲನೆಯ ಮೂಲವನ್ನೋ ಸೂಚಿಸಬೇಕೆಂದಿಲ್ಲ.",
+    "examples": [{"text": "त्वत् अन्यम्", "note_en": "Split from Rāmastavatārāvalī 2: tvat is ablative, anyam is the object of jāne.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರಲ್ಲಿ ತ್ವತ್ ಪಂಚಮೀ; ಅನ್ಯಮ್ ಜಾನೇ ಕ್ರಿಯೆಯ ಕರ್ಮ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/3/29", "title": "Aṣṭādhyāyī 2.3.29"}]
+  },
+  {
+    "id": "tva_ta_abstract", "name_sa": "भावे त्वतलौ", "name_kn": "ಭಾವಾರ್ಥದ ತ್ವ-ತಾ ಪ್ರತ್ಯಯಗಳು", "name_en": "Abstract -tva and -tā",
+    "sutra": "5.1.119 तस्य भावस्त्वतलौ", "category": "pratyaya",
+    "explanation_en": "The taddhita suffixes -tva and -tal (surface -tā) express the state or property of the base. Separate this derivation from its case ending: -tvāt contains -tva plus ablative singular.",
+    "explanation_kn": "ತ್ವ ಮತ್ತು ತಲ್ (ರೂಪದಲ್ಲಿ ತಾ) ತದ್ಧಿತಪ್ರತ್ಯಯಗಳು ಮೂಲಶಬ್ದದ ಭಾವವನ್ನು ಸೂಚಿಸುತ್ತವೆ. ಪ್ರತ್ಯಯವನ್ನೂ ವಿಭಕ್ತಿಯನ್ನೂ ಬೇರ್ಪಡಿಸಬೇಕು: -ತ್ವಾತ್‌ನಲ್ಲಿ ತ್ವದ ನಂತರ ಪಂಚಮೀ ಏಕವಚನವಿದೆ.",
+    "examples": [{"text": "स्वतन्त्र → स्वतन्त्रत्वम्", "note_en": "Learner derivation illustrating 'independence'; not an assertion that this exact form occurs in the selected pilot.", "note_kn": "'ಸ್ವತಂತ್ರತೆ' ಎಂಬ ಭಾವಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ; ಆಯ್ದ ಪಾಠದಲ್ಲೇ ಈ ರೂಪವಿದೆ ಎಂಬ ಹೇಳಿಕೆಯಲ್ಲ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/5/1/119", "title": "Aṣṭādhyāyī 5.1.119"}]
+  },
+  {
+    "id": "shatru_participle", "name_sa": "शतृप्रत्ययः", "name_kn": "ಶತೃ ಪ್ರತ್ಯಯ", "name_en": "Present active participle",
+    "sutra": "3.2.124 लटः शतृशानचावप्रथमासमानाधिकरणे", "category": "pratyaya",
+    "explanation_en": "Śatṛ forms present active participles. Read agreement and syntactic context, and distinguish the affix's technical name śatṛ from the surface ending -an/-ant.",
+    "explanation_kn": "ಶತೃಪ್ರತ್ಯಯದಿಂದ ವರ್ತಮಾನ ಕರ್ತರಿ ಕೃದಂತಗಳು ಬರುತ್ತವೆ. ಲಿಂಗ-ವಿಭಕ್ತಿ-ವಚನದ ಹೊಂದಾಣಿಕೆ ಗಮನಿಸಬೇಕು. ಪ್ರತ್ಯಯದ ಹೆಸರು ಶತೃ; ಕಾಣುವ ಅನ್/ಅನ್ತ್ ರೂಪವೇ ಪ್ರತ್ಯಯದ ಹೆಸರಲ್ಲ.",
+    "examples": [{"text": "सन् — √अस् + शतृ", "note_en": "Source form, Rāmastavatārāvalī 2: masculine nominative singular, 'being'.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರ ರೂಪ: ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ, 'ಇದ್ದು'."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/3/2/124", "title": "Aṣṭādhyāyī 3.2.124"}]
+  },
+  {
+    "id": "nyat_krtya", "name_sa": "ण्यत् कृत्यप्रत्ययः", "name_kn": "ಣ್ಯತ್ ಕೃತ್ಯಪ್ರತ್ಯಯ", "name_en": "Gerundive in ṇyat",
+    "sutra": "3.1.124 ऋहलोर्ण्यत्", "category": "pratyaya",
+    "explanation_en": "Ṇyat is a kṛtya suffix in its specified environments, often giving 'to be done' or 'fit to be done'. Its meaning must be combined with negation and context.",
+    "explanation_kn": "ನಿಯಮಿತ ಪರಿಸರದಲ್ಲಿ ಣ್ಯತ್ ಕೃತ್ಯಪ್ರತ್ಯಯವು ಮಾಡಬೇಕಾದ ಅಥವಾ ಮಾಡಲು ಯೋಗ್ಯ ಎಂಬ ಅರ್ಥವನ್ನು ನೀಡುತ್ತದೆ. ನಿಷೇಧ ಮತ್ತು ಸಂದರ್ಭದೊಂದಿಗೆ ಅರ್ಥೈಸಬೇಕು.",
+    "examples": [{"text": "न सन्त्याज्यः — सम् + √त्यज् + ण्यत्", "note_en": "Source phrase, Rāmastavatārāvalī 1: 'not to be abandoned'; na supplies the negation.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧: 'ತ್ಯಜಿಸಬಾರದು'; ನಿಷೇಧ ನ ಎಂಬ ಪದದಿಂದ ಬಂದಿದೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/3/1/124", "title": "Aṣṭādhyāyī 3.1.124"}]
+  },
+  {
+    "id": "kta_participle", "name_sa": "क्तप्रत्ययः", "name_kn": "ಕ್ತ ಪ್ರತ್ಯಯ", "name_en": "Past/result participle",
+    "sutra": "1.1.26 क्तक्तवतू निष्ठा; 3.2.102 निष्ठा", "category": "pratyaya",
+    "explanation_en": "Kta is a niṣṭhā suffix, commonly expressing a completed state or past action. It is often passive, but the root and construction determine its voice; do not translate every kta form mechanically as passive.",
+    "explanation_kn": "ಕ್ತ ನಿಷ್ಠಾಪ್ರತ್ಯಯವು ಸಾಮಾನ್ಯವಾಗಿ ಪೂರ್ಣಗೊಂಡ ಕ್ರಿಯೆ ಅಥವಾ ಸ್ಥಿತಿಯನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಅನೇಕ ಕಡೆ ಕರ್ಮಣಿಯ ಅರ್ಥವಿದ್ದರೂ ಧಾತು ಮತ್ತು ಪ್ರಯೋಗ ನೋಡಿ ನಿರ್ಧರಿಸಬೇಕು.",
+    "examples": [{"text": "ज्ञातम् — √ज्ञा + क्त", "note_en": "Learner illustration: 'known'; agreement depends on the noun qualified.", "note_kn": "ಕಲಿಕಾ ಉದಾಹರಣೆ: 'ತಿಳಿಯಲ್ಪಟ್ಟ'; ವಿಶೇಷ್ಯಕ್ಕೆ ತಕ್ಕ ಹೊಂದಾಣಿಕೆ ಬೇಕು."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/3/2/102", "title": "Aṣṭādhyāyī 3.2.102"}]
+  },
+  {
+    "id": "ktva_lyap", "name_sa": "क्त्वा-ल्यपौ", "name_kn": "ಕ್ತ್ವಾ-ಲ್ಯಪ್ ಪ್ರತ್ಯಯಗಳು", "name_en": "Prior-action absolutives",
+    "sutra": "3.4.21 समानकर्तृकयोः पूर्वकाले; 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप्", "category": "pratyaya",
+    "explanation_en": "Ktva expresses a prior action with the same agent as the main action. In the specified non-nañ compound environment lyap replaces ktva, often surfacing as -ya.",
+    "explanation_kn": "ಒಂದೇ ಕರ್ತೃವಿರುವ ಎರಡು ಕ್ರಿಯೆಗಳಲ್ಲಿ ಮೊದಲಿನ ಕ್ರಿಯೆಗೆ ಕ್ತ್ವಾ ಬರುತ್ತದೆ. ನಿಯಮಿತ ಅನಞ್ ಸಮಾಸಪರಿಸರದಲ್ಲಿ ಕ್ತ್ವಾಗೆ ಲ್ಯಪ್ ಆದೇಶವಾಗಿ ಸಾಮಾನ್ಯವಾಗಿ ಯ ರೂಪ ಕಾಣುತ್ತದೆ.",
+    "examples": [{"text": "ज्ञात्वा; विज्ञाय", "note_en": "Learner illustrations: 'having known'; identify the shared agent before construing the argument.", "note_kn": "'ತಿಳಿದು' ಎಂಬುದಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆಗಳು; ಎರಡೂ ಕ್ರಿಯೆಗಳ ಕರ್ತೃವನ್ನು ಗುರುತಿಸಬೇಕು."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/3/4/21", "title": "Aṣṭādhyāyī 3.4.21"}, {"url": "https://ashtadhyayi.com/sutraani/7/1/37", "title": "Aṣṭādhyāyī 7.1.37"}]
+  },
+  {
+    "id": "lot_imperative", "name_sa": "लोट् लकारः", "name_kn": "ಲೋಟ್ ಲಕಾರ", "name_en": "Imperative/request",
+    "sutra": "3.3.162 लोट् च", "category": "pratyaya",
+    "explanation_en": "Loṭ expresses injunction, request, permission and related senses. In devotional address an imperative can be a humble prayer rather than a command.",
+    "explanation_kn": "ಲೋಟ್ ವಿಧಿ, ಪ್ರಾರ್ಥನೆ, ಅನುಮತಿ ಮುಂತಾದ ಅರ್ಥಗಳಲ್ಲಿ ಬರುತ್ತದೆ. ಭಕ್ತಿಯ ಸಂಬೋಧನೆಯಲ್ಲಿ ಆಜ್ಞಾರ್ಥಕ ರೂಪವೂ ವಿನಯಪೂರ್ವಕ ಪ್ರಾರ್ಥನೆಯಾಗಬಹುದು.",
+    "examples": [{"text": "विधेहि; क्षमस्व", "note_en": "Source forms, Rāmastavatārāvalī 1: second-person singular; parasmaipada and ātmanepada respectively.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಮಧ್ಯಮಪುರುಷ ಏಕವಚನ ರೂಪಗಳು; ಕ್ರಮವಾಗಿ ಪರಸ್ಮೈಪದ ಮತ್ತು ಆತ್ಮನೇಪದ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/3/3/162", "title": "Aṣṭādhyāyī 3.3.162"}]
+  },
+  {
+    "id": "lat_present", "name_sa": "लट् लकारः", "name_kn": "ಲಟ್ ಲಕಾರ", "name_en": "Present tense",
+    "sutra": "3.2.123 वर्तमाने लट्", "category": "pratyaya",
+    "explanation_en": "Laṭ normally marks present time. Identify person, number and pada: Sanskrit uttama-puruṣa corresponds to English first person, madhyama to second person.",
+    "explanation_kn": "ಲಟ್ ಸಾಮಾನ್ಯವಾಗಿ ವರ್ತಮಾನಕಾಲವನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಪುರುಷ, ವಚನ, ಪದವನ್ನು ಗುರುತಿಸಬೇಕು: ಉತ್ತಮಪುರುಷ ಎಂದರೆ ನಾನು/ನಾವು; ಮಧ್ಯಮಪುರುಷ ಎಂದರೆ ನೀನು/ನೀವು.",
+    "examples": [{"text": "जाने; जानासि", "note_en": "Source forms, Rāmastavatārāvalī 2: 'I know' (ātmanepada), 'you know' (parasmaipada).", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೨: 'ನಾನು ತಿಳಿಯುತ್ತೇನೆ' (ಆತ್ಮನೇಪದ), 'ನೀನು ತಿಳಿಯುತ್ತೀಯೆ' (ಪರಸ್ಮೈಪದ)."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/3/2/123", "title": "Aṣṭādhyāyī 3.2.123"}]
+  },
+  {
+    "id": "shashthi_tatpurusha", "name_sa": "षष्ठीतत्पुरुषः", "name_kn": "ಷಷ್ಠೀ ತತ್ಪುರುಷ ಸಮಾಸ", "name_en": "Genitive tatpuruṣa compound",
+    "sutra": "2.2.8 षष्ठी", "category": "samasa",
+    "explanation_en": "The first member stands in a genitive relation to the second in the expansion. The final member generally supplies the head; restore the relation without inventing a doctrinal identity.",
+    "explanation_kn": "ವಿಗ್ರಹದಲ್ಲಿ ಮೊದಲ ಪದವು ಎರಡನೆಯ ಪದದೊಂದಿಗೆ ಷಷ್ಠೀಸಂಬಂಧ ಹೊಂದಿರುತ್ತದೆ. ಸಾಮಾನ್ಯವಾಗಿ ಉತ್ತರಪದವೇ ಪ್ರಧಾನ; ಸಂಬಂಧವನ್ನು ಬಿಡಿಸಬೇಕು, ತಾತ್ತ್ವಿಕ ಅಭೇದವನ್ನು ಕಲ್ಪಿಸಬಾರದು.",
+    "examples": [{"text": "दयालेशः = दयायाः लेशः", "note_en": "Source-based expansion from Rāmastavatārāvalī 1.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಆಧಾರದ ವಿಗ್ರಹ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/2/8", "title": "Aṣṭādhyāyī 2.2.8"}]
+  },
+  {
+    "id": "karmadharaya", "name_sa": "कर्मधारयः", "name_kn": "ಕರ್ಮಧಾರಯ ಸಮಾಸ", "name_en": "Appositional tatpuruṣa",
+    "sutra": "1.2.42 तत्पुरुषः समानाधिकरणः कर्मधारयः", "category": "samasa",
+    "explanation_en": "This names a tatpuruṣa whose members refer to the same locus/entity, often adjective and noun. The naming rule is not alone the full rule licensing every compound.",
+    "explanation_kn": "ಒಂದೇ ವಸ್ತುವನ್ನು ಸೂಚಿಸುವ ಸಮಾನಾಧಿಕರಣ ಪದಗಳ ತತ್ಪುರುಷಕ್ಕೆ ಈ ಹೆಸರು; ಸಾಮಾನ್ಯವಾಗಿ ವಿಶೇಷಣ-ವಿಶೇಷ್ಯಗಳಿರುತ್ತವೆ. ಈ ಸಂಜ್ಞಾಸೂತ್ರವೇ ಎಲ್ಲಾ ಸಮಾಸಗಳ ವಿಧಾಯಕಸೂತ್ರವಲ್ಲ.",
+    "examples": [{"text": "प्रणतजनाः = प्रणताः च ते जनाः", "note_en": "Source-based expansion from Rāmastavatārāvalī 1.", "note_kn": "ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಆಧಾರದ ವಿಗ್ರಹ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/1/2/42", "title": "Aṣṭādhyāyī 1.2.42"}]
+  },
+  {
+    "id": "bahuvrihi", "name_sa": "बहुव्रीहिः", "name_kn": "ಬಹುವ್ರೀಹಿ ಸಮಾಸ", "name_en": "Externally referring compound",
+    "sutra": "2.2.24 अनेकमन्यपदार्थे", "category": "samasa",
+    "explanation_en": "The compound denotes an entity outside the expressed members, often 'one whose ...'. Determine the external referent and agreement; not every multiword compound is bahuvrīhi.",
+    "explanation_kn": "ಸಮಾಸವು ತನ್ನ ಪದಗಳಿಂದ ನೇರವಾಗಿ ಹೇಳದ ಅನ್ಯಪದಾರ್ಥವನ್ನು ಸೂಚಿಸುತ್ತದೆ; 'ಯಾರದ್ದು ... ಆಗಿದೆಯೋ ಅವನು' ಎಂಬ ವಿಗ್ರಹ ಸಾಮಾನ್ಯ. ಹೊರಗಿನ ವಿಶೇಷ್ಯ ಮತ್ತು ಹೊಂದಾಣಿಕೆ ಗುರುತಿಸಬೇಕು.",
+    "examples": [{"text": "पीताम्बरः = पीतम् अम्बरं यस्य सः", "note_en": "Learner illustration of the external referent: one whose garment is yellow.", "note_kn": "ಹಳದಿ ವಸ್ತ್ರವುಳ್ಳವನು ಎಂಬ ಅನ್ಯಪದಾರ್ಥಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/2/24", "title": "Aṣṭādhyāyī 2.2.24"}]
+  },
+  {
+    "id": "dvandva", "name_sa": "द्वन्द्वः", "name_kn": "ದ್ವಂದ್ವ ಸಮಾಸ", "name_en": "Coordinative compound",
+    "sutra": "2.2.29 चार्थे द्वन्द्वः", "category": "samasa",
+    "explanation_en": "The members are coordinated in the sense of 'and'. Read the number and context to distinguish enumeration from a collective expression.",
+    "explanation_kn": "ಚ ಎಂಬ ಸಮುಚ್ಚಯಾರ್ಥದಲ್ಲಿ ಪದಗಳು ಸೇರುತ್ತವೆ. ವಚನ ಮತ್ತು ಸಂದರ್ಭದ ಆಧಾರದಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಗಣನೆಯೋ ಸಮೂಹವೋ ಎಂದು ತಿಳಿಯಬೇಕು.",
+    "examples": [{"text": "सुखदुःखे = सुखं च दुःखं च", "note_en": "Learner illustration: pleasure and pain, not a claim that they are identical.", "note_kn": "ಸುಖ ಮತ್ತು ದುಃಖ ಎಂಬ ಕಲಿಕಾ ಉದಾಹರಣೆ; ಎರಡೂ ಒಂದೇ ಎಂಬ ಹೇಳಿಕೆಯಲ್ಲ."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/2/29", "title": "Aṣṭādhyāyī 2.2.29"}]
+  },
+  {
+    "id": "nan_tatpurusha", "name_sa": "नञ्तत्पुरुषः", "name_kn": "ನಞ್ ತತ್ಪುರುಷ ಸಮಾಸ", "name_en": "Negative nañ compound",
+    "sutra": "2.2.6 नञ्", "category": "samasa",
+    "explanation_en": "Nañ compounds negate or qualify the base according to context, commonly appearing as a-/an-. Distinguish the compound's negation from a separate na and do not infer a school-specific ontology from the prefix alone.",
+    "explanation_kn": "ನಞ್ ಸಮಾಸದಲ್ಲಿ ಸಂದರ್ಭಕ್ಕೆ ಅನುಸಾರವಾಗಿ ಮೂಲಪದದ ನಿರಾಕರಣೆ ಅಥವಾ ಅರ್ಹತೆ ಸೂಚಿಸುತ್ತದೆ; ಅ-/ಅನ್- ರೂಪ ಸಾಮಾನ್ಯ. ಸಮಾಸದ ನಿಷೇಧವನ್ನೂ ಪ್ರತ್ಯೇಕ ನ ಪದವನ್ನೂ ಬೇರ್ಪಡಿಸಬೇಕು; ಉಪಸರ್ಗದಿಂದಲೇ ತಾತ್ತ್ವಿಕ ನಿರ್ಣಯ ಬೇಡ.",
+    "examples": [{"text": "अस्वतन्त्रम् = न स्वतन्त्रम्", "note_en": "Source-based expression, Tattvasaṅkhyāna opening: dependent, not independent; its doctrinal sense needs the commentary.", "note_kn": "ತತ್ತ್ವಸಂಖ್ಯಾನದ ಆರಂಭದ ಆಧಾರದ ಉದಾಹರಣೆ: ಸ್ವತಂತ್ರವಲ್ಲದ್ದು; ತಾತ್ತ್ವಿಕ ಅರ್ಥಕ್ಕೆ ವ್ಯಾಖ್ಯಾನವನ್ನು ನೋಡಬೇಕು."}],
+    "sources": [{"url": "https://ashtadhyayi.com/sutraani/2/2/6", "title": "Aṣṭādhyāyī 2.2.6"}]
+  }
+]

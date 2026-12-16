@@ -6,6 +6,7 @@
   <title>GranthaDB – Shloka #26</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
     .navbar { background: #4a2c0a !important; }
@@ -43,6 +44,17 @@
       background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
     }
     .glossary-popover { --bs-popover-max-width: 360px; }
+    .register-badge { background:#eee8dc; color:#5f4b31; border:1px solid #d8cbb6; font-size:.72rem; font-weight:500; }
+    .discourse-role-badge { border:1px solid transparent; font-size:.7rem; font-weight:600; white-space:normal; }
+    .role-mangala { background:#f6e8c8; color:#76520c; border-color:#ead6a8; }
+    .role-purvapaksha { background:#f8e1df; color:#8a3430; border-color:#ebc4c0; }
+    .role-siddhanta { background:#dfeee3; color:#28613c; border-color:#c3dfca; }
+    .role-vyakhya { background:#e5e9f4; color:#394c79; border-color:#cbd4eb; }
+    .role-pramana { background:#e8e2f2; color:#5b4678; border-color:#d6c9e8; }
+    .vedic-compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+    .vedic-compare-grid section { min-width:0; }
+    .vedic-compare-grid .shloka-text { line-height:2; font-feature-settings:"mark" 1; }
+    .vedic-accent { font-family:'Noto Serif Devanagari','Noto Serif Kannada','Kohinoor Devanagari','Kannada MN',serif; line-height:2; }
   </style>
   <link href="/static/responsive.css" rel="stylesheet">
   <link rel="icon" href="data:,">
@@ -72,6 +84,9 @@
         <li class="nav-item">
           <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
         </li>
+        <li class="nav-item"><a class="nav-link" href="/grammar/">Sanskrit Grammar</a></li>
+        <li class="nav-item"><a class="nav-link" href="/roots/">Roots &amp; Dhātus</a></li>
+        <li class="nav-item"><a class="nav-link" href="/practice/">Practice</a></li>
       </ul>
     </div>
   </div>
@@ -97,6 +112,7 @@
     <span class="text-muted small">
       <i class="bi bi-collection me-1"></i>Sri Ramastavataravali
        &nbsp;·&nbsp; <i class="bi bi-person me-1"></i>Sri Kashi Timmannacharya
+      
     </span>
   </div>
   <div class="d-flex flex-wrap gap-2">
@@ -119,7 +135,7 @@
   <span class="small fw-semibold">Script</span>
   
     <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
-            aria-pressed="true">Devanagari</button>
+            aria-pressed="true">देवनागरी</button>
   
     <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
             aria-pressed="false">ಕನ್ನಡ</button>
@@ -134,10 +150,22 @@
   <div class="card-body" data-study-card="shloka:27">
     
       <p class="section-label mb-1">Original Text</p>
-      <div class="shloka-text mb-3">ಸೋಽಹಂ ನೂನಂ ಯದಪಿ ವಿಮುಖಸ್ತ್ವತ್ಪದಾಬ್ಜಾನುಷಂಗಾತ್
+      <div class="shloka-text mb-3"><span class="sanskrit-script" data-sanskrit-script="devanagari"
+        lang="sa"
+        >सोऽहं नूनं यदपि विमुखस्त्वत्पदाब्जानुषंगात्
+कामं कामैरहह निभृतोऽप्यंहसां संहतिश्च |
+त्वं तु स्वामिन् सहजसरलो वत्सलश्चित्सुखात्मा
+लक्ष्मीनाथस्त्रिजगदविता मय्युपेक्षा कुतस्ते || २६ ||</span><span class="sanskrit-script" data-sanskrit-script="kannada"
+        lang="kn"
+        hidden>ಸೋಽಹಂ ನೂನಂ ಯದಪಿ ವಿಮುಖಸ್ತ್ವತ್ಪದಾಬ್ಜಾನುಷಂಗಾತ್
 ಕಾಮಂ ಕಾಮೈರಹಹ ನಿಭೃತೋಽಪ್ಯಂಹಸಾಂ ಸಂಹತಿಶ್ಚ |
 ತ್ವಂ ತು ಸ್ವಾಮಿನ್ ಸಹಜಸರಲೋ ವತ್ಸಲಶ್ಚಿತ್ಸುಖಾತ್ಮಾ
-ಲಕ್ಷ್ಮೀನಾಥಸ್ತ್ರಿಜಗದವಿತಾ ಮಯ್ಯುಪೇಕ್ಷಾ ಕುತಸ್ತೇ || ೨೬ ||</div>
+ಲಕ್ಷ್ಮೀನಾಥಸ್ತ್ರಿಜಗದವಿತಾ ಮಯ್ಯುಪೇಕ್ಷಾ ಕುತಸ್ತೇ || ೨೬ ||</span><span class="sanskrit-script" data-sanskrit-script="iast"
+        lang="sa-Latn"
+        hidden>so&#39;haṃ nūnaṃ yadapi vimukhastvatpadābjānuṣaṃgāt
+kāmaṃ kāmairahaha nibhṛto&#39;pyaṃhasāṃ saṃhatiśca |
+tvaṃ tu svāmin sahajasaralo vatsalaścitsukhātmā
+lakṣmīnāthastrijagadavitā mayyupekṣā kutaste || 26 ||</span></div>
     
 
     
@@ -148,6 +176,8 @@ Tvaṃ tu svāmin sahajasaralo vatsalaścitsukhātmā
 Lakṣmīnāthastrijagadavitā mayyupekṣā kutaste || 26 ||</div>
     
     
+
+
   
 
   
@@ -430,6 +460,456 @@ Lakṣmīnāthastrijagadavitā mayyupekṣā kutaste || 26 ||</div>
 
 </div>
 
+
+
+<template data-grammar-content="yan_sandhi"><div class="grammar-pattern-content">
+  <strong>यण् सन्धिः · ಯಣ್ ಸಂಧಿ</strong>
+  <div class="small text-muted">Semivowel substitution</div>
+  <p class="mt-2 mb-2"><strong>6.1.77 इको यणचि</strong></p>
+  <p lang="en" class="mb-2">Before a vowel, i/u/ṛ/ḷ can become y/v/r/l respectively. Check the actual junction and competing rules; a written y alone does not prove this sandhi.</p>
+  <p lang="kn" class="mb-2">ಸ್ವರದ ಮುಂದೆ ಇ, ಉ, ಋ, ಌಗಳಿಗೆ ಕ್ರಮವಾಗಿ ಯ್, ವ್, ರ್, ಲ್ ಆದೇಶವಾಗುತ್ತದೆ. ಪದಗಳ ಸಂಧಿಸ್ಥಾನ ಮತ್ತು ಇತರ ನಿಯಮಗಳನ್ನೂ ಪರಿಶೀಲಿಸಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>मयि + अविदुषि → मय्यविदुषि</strong>
+      <div class="small" lang="en">Source example, Rāmastavatārāvalī 1: i + a becomes ya.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಉದಾಹರಣೆ: ಇ + ಅ → ಯ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/6/1/77" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 6.1.77</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="savarna_dirgha"><div class="grammar-pattern-content">
+  <strong>सवर्णदीर्घसन्धिः · ಸವರ್ಣದೀರ್ಘ ಸಂಧಿ</strong>
+  <div class="small text-muted">Lengthening of like vowels</div>
+  <p class="mt-2 mb-2"><strong>6.1.101 अकः सवर्णे दीर्घः</strong></p>
+  <p lang="en" class="mb-2">A simple vowel and a following homogeneous vowel combine as the corresponding long vowel. Restore both words before interpreting a compound.</p>
+  <p lang="kn" class="mb-2">ಸವರ್ಣ ಸ್ವರಗಳು ಸೇರಿದಾಗ ಅವುಗಳ ದೀರ್ಘಸ್ವರವು ಏಕಾದೇಶವಾಗುತ್ತದೆ. ಸಮಾಸದ ಅರ್ಥ ತಿಳಿಯುವ ಮೊದಲು ಮೂಲಪದಗಳನ್ನು ಬಿಡಿಸಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>विद्या + आलयः → विद्यालयः</strong>
+      <div class="small" lang="en">Learner illustration of ā + ā → ā, not a quotation.</div>
+      <div class="small" lang="kn">ಆ + ಆ → ಆ ಎಂಬುದಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ; ಗ್ರಂಥದ ಉಲ್ಲೇಖವಲ್ಲ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/6/1/101" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 6.1.101</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="guna_sandhi"><div class="grammar-pattern-content">
+  <strong>गुणसन्धिः · ಗುಣ ಸಂಧಿ</strong>
+  <div class="small text-muted">Guṇa vowel combination</div>
+  <p class="mt-2 mb-2"><strong>6.1.87 आद्गुणः</strong></p>
+  <p lang="en" class="mb-2">At a suitable junction a/ā with i/ī gives e, with u/ū gives o, and with ṛ gives ar. This is a sound operation, not a philosophical use of guṇa.</p>
+  <p lang="kn" class="mb-2">ಸಂಧಿಸ್ಥಾನದಲ್ಲಿ ಅ/ಆಗೆ ಇ/ಈ ಸೇರಿದರೆ ಏ, ಉ/ಊ ಸೇರಿದರೆ ಓ, ಋ ಸೇರಿದರೆ ಅರ್ ಆಗುತ್ತದೆ. ಇಲ್ಲಿನ ಗುಣ ಎಂಬುದು ಧ್ವನಿಯ ನಿಯಮ; ತಾತ್ತ್ವಿಕ ಗುಣವಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>देव + इन्द्रः → देवेन्द्रः</strong>
+      <div class="small" lang="en">Learner illustration: a + i → e.</div>
+      <div class="small" lang="kn">ಅ + ಇ → ಏ ಎಂಬುದಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/6/1/87" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 6.1.87</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="visarga_satva"><div class="grammar-pattern-content">
+  <strong>विसर्गस्य सत्वम् · ವಿಸರ್ಗದ ಸತ್ವ</strong>
+  <div class="small text-muted">Visarga becoming s</div>
+  <p class="mt-2 mb-2"><strong>8.3.34 विसर्जनीयस्य सः</strong></p>
+  <p lang="en" class="mb-2">In the environments governed by this rule and its context, visarga is replaced by s. Do not apply it before every consonant: later rules and exceptions matter.</p>
+  <p lang="kn" class="mb-2">ಈ ಸೂತ್ರದ ಅನುವೃತ್ತಿ ಮತ್ತು ಸಂದರ್ಭಕ್ಕೆ ಅನುಸಾರವಾಗಿ ವಿಸರ್ಗಕ್ಕೆ ಸ್ ಆದೇಶವಾಗುತ್ತದೆ. ಎಲ್ಲ ವ್ಯಂಜನಗಳ ಮುಂದೆಯೂ ಇದನ್ನು ಅನ್ವಯಿಸಬಾರದು; ಅಪವಾದಗಳಿವೆ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>नमः + तुभ्यम् → नमस्तुभ्यम्</strong>
+      <div class="small" lang="en">Source example, Rāmastavatārāvalī 1.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಉದಾಹರಣೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/8/3/34" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 8.3.34</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="visarga_utva"><div class="grammar-pattern-content">
+  <strong>विसर्गसन्धौ उत्वम् · ವಿಸರ್ಗಸಂಧಿಯಲ್ಲಿ ಉತ್ವ</strong>
+  <div class="small text-muted">aḥ becoming o</div>
+  <p class="mt-2 mb-2"><strong>6.1.113 अतो रोरप्लुतादप्लुते; 6.1.114 हशि च</strong></p>
+  <p lang="en" class="mb-2">The ru-based derivation yields o from aḥ before the relevant voiced sounds; before short a, the following a is also elided by a further rule. This is not a universal rule for all visargas.</p>
+  <p lang="kn" class="mb-2">ಸಂಬಂಧಪಟ್ಟ ಘೋಷಧ್ವನಿಗಳ ಮುಂದೆ ಅಃಗೆ ಓ ಆಗುವ ಪ್ರಕ್ರಿಯೆ ರು-ಆದೇಶದ ಮೂಲಕ ಸಿದ್ಧಿಸುತ್ತದೆ. ಹ್ರಸ್ವ ಅ ಮುಂದಿದ್ದರೆ ಮುಂದಿನ ಅ ಲೋಪಕ್ಕೆ ಇನ್ನೊಂದು ನಿಯಮವಿದೆ. ಎಲ್ಲ ವಿಸರ್ಗಗಳಿಗೂ ಇದು ಅನ್ವಯಿಸುವುದಿಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>सन्त्याज्यः + राज्ये → सन्त्याज्यो राज्ये</strong>
+      <div class="small" lang="en">Source example, Rāmastavatārāvalī 1; voiced r follows.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರಲ್ಲಿ ಘೋಷ ರ್ ಮುಂದಿದೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/6/1/113" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 6.1.113</a> · <a href="https://ashtadhyayi.com/sutraani/6/1/114" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 6.1.114</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="visarga_repha"><div class="grammar-pattern-content">
+  <strong>विसर्गस्य रेफप्रत्यावृत्तिः · ವಿಸರ್ಗದ ರೇಫಪ್ರತ್ಯಾವೃತ್ತಿ</strong>
+  <div class="small text-muted">Visarga-to-r reappearance</div>
+  <p class="mt-2 mb-2"><strong>8.2.66 ससजुषो रुः; 8.3.15 खरवसानयोर्विसर्जनीयः</strong></p>
+  <p lang="en" class="mb-2">In the applicable final-s derivation, ru (r) is established by 8.2.66 and is heard as r before a following vowel or voiced sound. Before khar sounds or at pause, the later visarga rule yields ḥ instead. This describes the derivational alternation, not an unrestricted change of every written visarga to r.</p>
+  <p lang="kn" class="mb-2">ಅನ್ವಯಿಸುವ ಪದಾಂತ್ಯದ ಸ್ ರೂಪದಲ್ಲಿ ೮.೨.೬೬ರಿಂದ ರು (ರ್) ಸಿದ್ಧಿಸುತ್ತದೆ; ಮುಂದಿನ ಸ್ವರ ಅಥವಾ ಘೋಷವರ್ಣದ ಮುಂದೆ ರ್ ಕೇಳಿಸುತ್ತದೆ. ಖರ್ ವರ್ಣದ ಮುಂದೆ ಅಥವಾ ವಿರಾಮದಲ್ಲಿ ನಂತರದ ವಿಸರ್ಗನಿಯಮದಿಂದ ಃ ಆಗುತ್ತದೆ. ಬರೆದಿರುವ ಪ್ರತಿಯೊಂದು ವಿಸರ್ಗವನ್ನೂ ಎಲ್ಲೆಡೆ ರ್ ಮಾಡಬೇಕೆಂಬ ಸಾಮಾನ್ಯ ನಿಯಮವಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>गुरोः + अपि → गुरोरपि</strong>
+      <div class="small" lang="en">Source example, Jayatīrtha&#39;s Tattvasaṅkhyāna invocation (Teeka 1): the final r is audible before a.</div>
+      <div class="small" lang="kn">ತತ್ತ್ವಸಂಖ್ಯಾನದ ಜಯತೀರ್ಥರ ಟೀಕಾ ೧ರ ಉದಾಹರಣೆ: ಮುಂದಿನ ಅಕಾರದ ಮೊದಲು ಅಂತ್ಯದ ರ್ ಕೇಳಿಸುತ್ತದೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/8/2/66" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 8.2.66</a> · <a href="https://ashtadhyayi.com/sutraani/8/3/15" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 8.3.15</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="jashtva"><div class="grammar-pattern-content">
+  <strong>जश्त्वसन्धिः · ಜಶ್ತ್ವ ಸಂಧಿ</strong>
+  <div class="small text-muted">Final stop voicing</div>
+  <p class="mt-2 mb-2"><strong>8.2.39 झलां जशोऽन्ते</strong></p>
+  <p lang="en" class="mb-2">At a word end a jhal consonant receives the corresponding jaś substitute. Following-sound rules can modify the result; split tvad-anyam as tvat + anyam.</p>
+  <p lang="kn" class="mb-2">ಪದಾಂತ್ಯದ ಝಲ್ ವರ್ಣಕ್ಕೆ ಅನುಗುಣ ಜಶ್ ಆದೇಶವಾಗುತ್ತದೆ. ಮುಂದಿನ ವರ್ಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ನಿಯಮಗಳನ್ನೂ ಗಮನಿಸಬೇಕು; ತ್ವದನ್ಯಮ್ ಅನ್ನು ತ್ವತ್ + ಅನ್ಯಮ್ ಎಂದು ಬಿಡಿಸಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>त्वत् + अन्यम् → त्वदन्यम्</strong>
+      <div class="small" lang="en">Source example, Rāmastavatārāvalī 2.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರ ಉದಾಹರಣೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/8/2/39" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 8.2.39</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="ngamudagama"><div class="grammar-pattern-content">
+  <strong>ङमुडागमः · ಙಮುಡಾಗಮ</strong>
+  <div class="small text-muted">Nasal augmentation before a vowel</div>
+  <p class="mt-2 mb-2"><strong>8.3.32 ङमो ह्रस्वादचि ङमुण्नित्यम्</strong></p>
+  <p lang="en" class="mb-2">A word-final nasal in the ṅam class preceded by a short vowel receives the prescribed nasal augment before a vowel. Thus final n may be written nn; the extra n is not a separate word.</p>
+  <p lang="kn" class="mb-2">ಹ್ರಸ್ವಸ್ವರದ ನಂತರದ ಪದಾಂತ್ಯದ ಙಮ್ ವರ್ಗದ ನಾಸಿಕಕ್ಕೆ ಸ್ವರವು ಮುಂದಿದ್ದಾಗ ನಿಯಮಿತ ನಾಸಿಕಾಗಮವಾಗುತ್ತದೆ. ಹೀಗಾಗಿ ನ್ ದ್ವಿತ್ವವಾಗಿ ಕಾಣಬಹುದು; ಹೆಚ್ಚಿದ ನ್ ಪ್ರತ್ಯೇಕ ಪದವಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>अपराध्यन् + अपि → अपराध्यन्नपि</strong>
+      <div class="small" lang="en">Source example, Rāmastavatārāvalī 1; the a immediately before final n is short.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರಲ್ಲಿ ಕೊನೆಯ ನ್ ಮುಂಚಿನ ಅ ಹ್ರಸ್ವವಾಗಿದೆ.</div>
+    </div>
+  
+    <div class="border-top pt-2 mt-2"><strong>सन् + अखिलम् → सन्नखिलम्</strong>
+      <div class="small" lang="en">Source example, Rāmastavatārāvalī 2.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರ ಉದಾಹರಣೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/8/3/32" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 8.3.32</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="namah_caturthi"><div class="grammar-pattern-content">
+  <strong>नमःयोगे चतुर्थी · ನಮಃಯೋಗದಲ್ಲಿ ಚತುರ್ಥೀ</strong>
+  <div class="small text-muted">Dative with namaḥ</div>
+  <p class="mt-2 mb-2"><strong>2.3.16 नमःस्वस्तिस्वाहास्वधालम्वषड्योगाच्च</strong></p>
+  <p lang="en" class="mb-2">The recipient of homage with namaḥ is expressed in the dative. Tubhyam is dative singular of yuṣmad, not a verb or a nominative.</p>
+  <p lang="kn" class="mb-2">ನಮಃ ಎಂಬುದರ ಯೋಗದಲ್ಲಿ ನಮಸ್ಕಾರದ ಸ್ವೀಕರ್ತೃ ಚತುರ್ಥೀವಿಭಕ್ತಿಯಲ್ಲಿರುತ್ತಾನೆ. ತುಭ್ಯಮ್ ಎಂಬುದು ಯುಷ್ಮದ್ ಶಬ್ದದ ಚತುರ್ಥೀ ಏಕವಚನ; ಕ್ರಿಯಾಪದವಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>तुभ्यं नमः</strong>
+      <div class="small" lang="en">Prose order of the opening homage in Rāmastavatārāvalī 1.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಆರಂಭದ ನಮಸ್ಕಾರದ ಅನ್ವಯ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/3/16" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.3.16</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="panchami_hetau"><div class="grammar-pattern-content">
+  <strong>हेत्वर्थे पञ्चमी · ಹೇತ್ವರ್ಥದಲ್ಲಿ ಪಂಚಮೀ</strong>
+  <div class="small text-muted">Causal ablative</div>
+  <p class="mt-2 mb-2"><strong>2.3.23 हेतौ; 2.3.25 विभाषा गुणेऽस्त्रियाम्</strong></p>
+  <p lang="en" class="mb-2">In arguments, an ablative such as -tvāt often states a reason, &#39;because of being ...&#39;. 2.3.23 primarily supplies the instrumental for cause; the optional ablative in the qualifying guṇa environment is treated by 2.3.25. Do not label every ablative as causal.</p>
+  <p lang="kn" class="mb-2">ವಾದದಲ್ಲಿ -ತ್ವಾತ್ ಮುಂತಾದ ಪಂಚಮೀ ರೂಪವು ಅನೇಕ ಬಾರಿ ಕಾರಣವನ್ನು ಸೂಚಿಸುತ್ತದೆ: &#39;ಆಗಿರುವುದರಿಂದ&#39;. ೨.೩.೨೩ರಲ್ಲಿ ಕಾರಣಕ್ಕೆ ತೃತೀಯಾವಿಧಾನವಿದೆ; ಅರ್ಹ ಗುಣಸಂದರ್ಭದಲ್ಲಿ ಐಚ್ಛಿಕ ಪಂಚಮೀಗೆ ೨.೩.೨೫ ಸಂಬಂಧಿಸಿದೆ. ಎಲ್ಲ ಪಂಚಮೀರೂಪಗಳೂ ಕಾರಣವಾಚಕವಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>अनित्यत्वात्</strong>
+      <div class="small" lang="en">Learner illustration: &#39;because of impermanence&#39;; a reason still needs support in an argument.</div>
+      <div class="small" lang="kn">ಕಲಿಕಾ ಉದಾಹರಣೆ: &#39;ಅನಿತ್ಯವಾಗಿರುವುದರಿಂದ&#39;; ವಾದದಲ್ಲಿ ಆ ಕಾರಣವೂ ಸಾಧಿತವಾಗಬೇಕು.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/3/23" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.3.23</a> · <a href="https://ashtadhyayi.com/sutraani/2/3/25" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.3.25</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="saptami_adhikarane"><div class="grammar-pattern-content">
+  <strong>अधिकरणे सप्तमी · ಅಧಿಕರಣದಲ್ಲಿ ಸಪ್ತಮೀ</strong>
+  <div class="small text-muted">Locative of locus or domain</div>
+  <p class="mt-2 mb-2"><strong>1.4.45 आधारोऽधिकरणम्; 2.3.36 सप्तम्यधिकरणे च</strong></p>
+  <p lang="en" class="mb-2">The locative can express a locus or domain. In a doctrinal statement first identify what is located or predicated there; a grammatical locus does not by itself establish an ontological theory.</p>
+  <p lang="kn" class="mb-2">ಸಪ್ತಮೀ ಆಧಾರ ಅಥವಾ ವಿಷಯಕ್ಷೇತ್ರವನ್ನು ಸೂಚಿಸಬಹುದು. ಯಾವುದರ ಆಧಾರವೆಂದು ಮೊದಲು ತಿಳಿಯಬೇಕು; ವ್ಯಾಕರಣದ ಅಧಿಕರಣದಿಂದಲೇ ತಾತ್ತ್ವಿಕ ನಿರ್ಣಯ ಸಿದ್ಧಿಸುವುದಿಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>स्वीये मयि अविदुषि</strong>
+      <div class="small" lang="en">Source-based split from Rāmastavatārāvalī 1: agreeing locative singular forms.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಪದವಿಭಾಗ: ಒಂದೇ ವಿಭಕ್ತಿ-ವಚನದ ರೂಪಗಳು.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/3/36" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.3.36</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="shashthi_sambandha"><div class="grammar-pattern-content">
+  <strong>सम्बन्धे षष्ठी · ಸಂಬಂಧದಲ್ಲಿ ಷಷ್ಠೀ</strong>
+  <div class="small text-muted">Genitive relationship</div>
+  <p class="mt-2 mb-2"><strong>2.3.50 षष्ठी शेषे</strong></p>
+  <p lang="en" class="mb-2">The genitive expresses a residual relation not specified by a more particular case rule. &#39;Of&#39; may mean possession, association, or another contextual relation; do not assume material identity.</p>
+  <p lang="kn" class="mb-2">ವಿಶೇಷ ವಿಭಕ್ತಿನಿಯಮಕ್ಕೆ ಒಳಪಡದ ಸಂಬಂಧಕ್ಕೆ ಶೇಷಷಷ್ಠೀ ಬರುತ್ತದೆ. ಸಂಬಂಧವು ಸ್ವಾಮ್ಯ ಮುಂತಾದ ಹಲವು ಬಗೆಯದಾಗಬಹುದು; ಅಭೇದವೆಂದು ಊಹಿಸಬಾರದು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>तव चरणपाथोजशपथः</strong>
+      <div class="small" lang="en">Source phrase, Rāmastavatārāvalī 2: tava is genitive singular; the oath compound&#39;s full analysis remains qualified.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರಲ್ಲಿ ತವ ಷಷ್ಠೀ ಏಕವಚನ; ಪೂರ್ಣ ಸಮಾಸವಿಗ್ರಹವು ಪರಿಶೀಲನಾರ್ಹ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/3/50" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.3.50</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="sambodhana"><div class="grammar-pattern-content">
+  <strong>सम्बोधनम् · ಸಂಬೋಧನೆ</strong>
+  <div class="small text-muted">Direct address</div>
+  <p class="mt-2 mb-2"><strong>2.3.47 सम्बोधने च</strong></p>
+  <p lang="en" class="mb-2">A vocative addresses someone directly. In a prayer, distinguish the addressee from the subject or object of the requested action.</p>
+  <p lang="kn" class="mb-2">ಸಂಬೋಧನೆಯು ನೇರವಾಗಿ ಕರೆಯುವುದನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಸ್ತೋತ್ರದಲ್ಲಿ ಕರೆಯಲ್ಪಡುವವನನ್ನು ಕ್ರಿಯೆಯ ಕರ್ತೃ ಅಥವಾ ಕರ್ಮದಿಂದ ಪ್ರತ್ಯೇಕವಾಗಿ ಗುರುತಿಸಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>देव, स्वामिन्, रघुपते</strong>
+      <div class="small" lang="en">Source vocatives, Rāmastavatārāvalī 1.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಸಂಬೋಧನರೂಪಗಳು.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/3/47" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.3.47</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="anya_panchami"><div class="grammar-pattern-content">
+  <strong>अन्ययोगे पञ्चमी · ಅನ್ಯಯೋಗದಲ್ಲಿ ಪಂಚಮೀ</strong>
+  <div class="small text-muted">Ablative with anya</div>
+  <p class="mt-2 mb-2"><strong>2.3.29 अन्यारादितरर्तेदिक्छब्दाञ्चूत्तरपदाजाहियुक्ते</strong></p>
+  <p lang="en" class="mb-2">With anya, the standard from which something is &#39;other&#39; is put in the ablative. It is not necessarily a cause or a source of motion.</p>
+  <p lang="kn" class="mb-2">ಅನ್ಯ ಎಂಬುದರ ಯೋಗದಲ್ಲಿ ಯಾರಿಗಿಂತ ಅಥವಾ ಯಾವುದಕ್ಕಿಂತ ಬೇರೆ ಎಂಬ ಆಧಾರಕ್ಕೆ ಪಂಚಮೀ ಬರುತ್ತದೆ. ಅದು ಕಾರಣವನ್ನೋ ಚಲನೆಯ ಮೂಲವನ್ನೋ ಸೂಚಿಸಬೇಕೆಂದಿಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>त्वत् अन्यम्</strong>
+      <div class="small" lang="en">Split from Rāmastavatārāvalī 2: tvat is ablative, anyam is the object of jāne.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರಲ್ಲಿ ತ್ವತ್ ಪಂಚಮೀ; ಅನ್ಯಮ್ ಜಾನೇ ಕ್ರಿಯೆಯ ಕರ್ಮ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/3/29" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.3.29</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="tva_ta_abstract"><div class="grammar-pattern-content">
+  <strong>भावे त्वतलौ · ಭಾವಾರ್ಥದ ತ್ವ-ತಾ ಪ್ರತ್ಯಯಗಳು</strong>
+  <div class="small text-muted">Abstract -tva and -tā</div>
+  <p class="mt-2 mb-2"><strong>5.1.119 तस्य भावस्त्वतलौ</strong></p>
+  <p lang="en" class="mb-2">The taddhita suffixes -tva and -tal (surface -tā) express the state or property of the base. Separate this derivation from its case ending: -tvāt contains -tva plus ablative singular.</p>
+  <p lang="kn" class="mb-2">ತ್ವ ಮತ್ತು ತಲ್ (ರೂಪದಲ್ಲಿ ತಾ) ತದ್ಧಿತಪ್ರತ್ಯಯಗಳು ಮೂಲಶಬ್ದದ ಭಾವವನ್ನು ಸೂಚಿಸುತ್ತವೆ. ಪ್ರತ್ಯಯವನ್ನೂ ವಿಭಕ್ತಿಯನ್ನೂ ಬೇರ್ಪಡಿಸಬೇಕು: -ತ್ವಾತ್‌ನಲ್ಲಿ ತ್ವದ ನಂತರ ಪಂಚಮೀ ಏಕವಚನವಿದೆ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>स्वतन्त्र → स्वतन्त्रत्वम्</strong>
+      <div class="small" lang="en">Learner derivation illustrating &#39;independence&#39;; not an assertion that this exact form occurs in the selected pilot.</div>
+      <div class="small" lang="kn">&#39;ಸ್ವತಂತ್ರತೆ&#39; ಎಂಬ ಭಾವಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ; ಆಯ್ದ ಪಾಠದಲ್ಲೇ ಈ ರೂಪವಿದೆ ಎಂಬ ಹೇಳಿಕೆಯಲ್ಲ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/5/1/119" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 5.1.119</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="shatru_participle"><div class="grammar-pattern-content">
+  <strong>शतृप्रत्ययः · ಶತೃ ಪ್ರತ್ಯಯ</strong>
+  <div class="small text-muted">Present active participle</div>
+  <p class="mt-2 mb-2"><strong>3.2.124 लटः शतृशानचावप्रथमासमानाधिकरणे</strong></p>
+  <p lang="en" class="mb-2">Śatṛ forms present active participles. Read agreement and syntactic context, and distinguish the affix&#39;s technical name śatṛ from the surface ending -an/-ant.</p>
+  <p lang="kn" class="mb-2">ಶತೃಪ್ರತ್ಯಯದಿಂದ ವರ್ತಮಾನ ಕರ್ತರಿ ಕೃದಂತಗಳು ಬರುತ್ತವೆ. ಲಿಂಗ-ವಿಭಕ್ತಿ-ವಚನದ ಹೊಂದಾಣಿಕೆ ಗಮನಿಸಬೇಕು. ಪ್ರತ್ಯಯದ ಹೆಸರು ಶತೃ; ಕಾಣುವ ಅನ್/ಅನ್ತ್ ರೂಪವೇ ಪ್ರತ್ಯಯದ ಹೆಸರಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>सन् — √अस् + शतृ</strong>
+      <div class="small" lang="en">Source form, Rāmastavatārāvalī 2: masculine nominative singular, &#39;being&#39;.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೨ರ ರೂಪ: ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ, &#39;ಇದ್ದು&#39;.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/3/2/124" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 3.2.124</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="nyat_krtya"><div class="grammar-pattern-content">
+  <strong>ण्यत् कृत्यप्रत्ययः · ಣ್ಯತ್ ಕೃತ್ಯಪ್ರತ್ಯಯ</strong>
+  <div class="small text-muted">Gerundive in ṇyat</div>
+  <p class="mt-2 mb-2"><strong>3.1.124 ऋहलोर्ण्यत्</strong></p>
+  <p lang="en" class="mb-2">Ṇyat is a kṛtya suffix in its specified environments, often giving &#39;to be done&#39; or &#39;fit to be done&#39;. Its meaning must be combined with negation and context.</p>
+  <p lang="kn" class="mb-2">ನಿಯಮಿತ ಪರಿಸರದಲ್ಲಿ ಣ್ಯತ್ ಕೃತ್ಯಪ್ರತ್ಯಯವು ಮಾಡಬೇಕಾದ ಅಥವಾ ಮಾಡಲು ಯೋಗ್ಯ ಎಂಬ ಅರ್ಥವನ್ನು ನೀಡುತ್ತದೆ. ನಿಷೇಧ ಮತ್ತು ಸಂದರ್ಭದೊಂದಿಗೆ ಅರ್ಥೈಸಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>न सन्त्याज्यः — सम् + √त्यज् + ण्यत्</strong>
+      <div class="small" lang="en">Source phrase, Rāmastavatārāvalī 1: &#39;not to be abandoned&#39;; na supplies the negation.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧: &#39;ತ್ಯಜಿಸಬಾರದು&#39;; ನಿಷೇಧ ನ ಎಂಬ ಪದದಿಂದ ಬಂದಿದೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/3/1/124" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 3.1.124</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="kta_participle"><div class="grammar-pattern-content">
+  <strong>क्तप्रत्ययः · ಕ್ತ ಪ್ರತ್ಯಯ</strong>
+  <div class="small text-muted">Past/result participle</div>
+  <p class="mt-2 mb-2"><strong>1.1.26 क्तक्तवतू निष्ठा; 3.2.102 निष्ठा</strong></p>
+  <p lang="en" class="mb-2">Kta is a niṣṭhā suffix, commonly expressing a completed state or past action. It is often passive, but the root and construction determine its voice; do not translate every kta form mechanically as passive.</p>
+  <p lang="kn" class="mb-2">ಕ್ತ ನಿಷ್ಠಾಪ್ರತ್ಯಯವು ಸಾಮಾನ್ಯವಾಗಿ ಪೂರ್ಣಗೊಂಡ ಕ್ರಿಯೆ ಅಥವಾ ಸ್ಥಿತಿಯನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಅನೇಕ ಕಡೆ ಕರ್ಮಣಿಯ ಅರ್ಥವಿದ್ದರೂ ಧಾತು ಮತ್ತು ಪ್ರಯೋಗ ನೋಡಿ ನಿರ್ಧರಿಸಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>ज्ञातम् — √ज्ञा + क्त</strong>
+      <div class="small" lang="en">Learner illustration: &#39;known&#39;; agreement depends on the noun qualified.</div>
+      <div class="small" lang="kn">ಕಲಿಕಾ ಉದಾಹರಣೆ: &#39;ತಿಳಿಯಲ್ಪಟ್ಟ&#39;; ವಿಶೇಷ್ಯಕ್ಕೆ ತಕ್ಕ ಹೊಂದಾಣಿಕೆ ಬೇಕು.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/3/2/102" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 3.2.102</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="ktva_lyap"><div class="grammar-pattern-content">
+  <strong>क्त्वा-ल्यपौ · ಕ್ತ್ವಾ-ಲ್ಯಪ್ ಪ್ರತ್ಯಯಗಳು</strong>
+  <div class="small text-muted">Prior-action absolutives</div>
+  <p class="mt-2 mb-2"><strong>3.4.21 समानकर्तृकयोः पूर्वकाले; 7.1.37 समासेऽनञ्पूर्वे क्त्वो ल्यप्</strong></p>
+  <p lang="en" class="mb-2">Ktva expresses a prior action with the same agent as the main action. In the specified non-nañ compound environment lyap replaces ktva, often surfacing as -ya.</p>
+  <p lang="kn" class="mb-2">ಒಂದೇ ಕರ್ತೃವಿರುವ ಎರಡು ಕ್ರಿಯೆಗಳಲ್ಲಿ ಮೊದಲಿನ ಕ್ರಿಯೆಗೆ ಕ್ತ್ವಾ ಬರುತ್ತದೆ. ನಿಯಮಿತ ಅನಞ್ ಸಮಾಸಪರಿಸರದಲ್ಲಿ ಕ್ತ್ವಾಗೆ ಲ್ಯಪ್ ಆದೇಶವಾಗಿ ಸಾಮಾನ್ಯವಾಗಿ ಯ ರೂಪ ಕಾಣುತ್ತದೆ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>ज्ञात्वा; विज्ञाय</strong>
+      <div class="small" lang="en">Learner illustrations: &#39;having known&#39;; identify the shared agent before construing the argument.</div>
+      <div class="small" lang="kn">&#39;ತಿಳಿದು&#39; ಎಂಬುದಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆಗಳು; ಎರಡೂ ಕ್ರಿಯೆಗಳ ಕರ್ತೃವನ್ನು ಗುರುತಿಸಬೇಕು.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/3/4/21" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 3.4.21</a> · <a href="https://ashtadhyayi.com/sutraani/7/1/37" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 7.1.37</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="lot_imperative"><div class="grammar-pattern-content">
+  <strong>लोट् लकारः · ಲೋಟ್ ಲಕಾರ</strong>
+  <div class="small text-muted">Imperative/request</div>
+  <p class="mt-2 mb-2"><strong>3.3.162 लोट् च</strong></p>
+  <p lang="en" class="mb-2">Loṭ expresses injunction, request, permission and related senses. In devotional address an imperative can be a humble prayer rather than a command.</p>
+  <p lang="kn" class="mb-2">ಲೋಟ್ ವಿಧಿ, ಪ್ರಾರ್ಥನೆ, ಅನುಮತಿ ಮುಂತಾದ ಅರ್ಥಗಳಲ್ಲಿ ಬರುತ್ತದೆ. ಭಕ್ತಿಯ ಸಂಬೋಧನೆಯಲ್ಲಿ ಆಜ್ಞಾರ್ಥಕ ರೂಪವೂ ವಿನಯಪೂರ್ವಕ ಪ್ರಾರ್ಥನೆಯಾಗಬಹುದು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>विधेहि; क्षमस्व</strong>
+      <div class="small" lang="en">Source forms, Rāmastavatārāvalī 1: second-person singular; parasmaipada and ātmanepada respectively.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಮಧ್ಯಮಪುರುಷ ಏಕವಚನ ರೂಪಗಳು; ಕ್ರಮವಾಗಿ ಪರಸ್ಮೈಪದ ಮತ್ತು ಆತ್ಮನೇಪದ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/3/3/162" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 3.3.162</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="lat_present"><div class="grammar-pattern-content">
+  <strong>लट् लकारः · ಲಟ್ ಲಕಾರ</strong>
+  <div class="small text-muted">Present tense</div>
+  <p class="mt-2 mb-2"><strong>3.2.123 वर्तमाने लट्</strong></p>
+  <p lang="en" class="mb-2">Laṭ normally marks present time. Identify person, number and pada: Sanskrit uttama-puruṣa corresponds to English first person, madhyama to second person.</p>
+  <p lang="kn" class="mb-2">ಲಟ್ ಸಾಮಾನ್ಯವಾಗಿ ವರ್ತಮಾನಕಾಲವನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಪುರುಷ, ವಚನ, ಪದವನ್ನು ಗುರುತಿಸಬೇಕು: ಉತ್ತಮಪುರುಷ ಎಂದರೆ ನಾನು/ನಾವು; ಮಧ್ಯಮಪುರುಷ ಎಂದರೆ ನೀನು/ನೀವು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>जाने; जानासि</strong>
+      <div class="small" lang="en">Source forms, Rāmastavatārāvalī 2: &#39;I know&#39; (ātmanepada), &#39;you know&#39; (parasmaipada).</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೨: &#39;ನಾನು ತಿಳಿಯುತ್ತೇನೆ&#39; (ಆತ್ಮನೇಪದ), &#39;ನೀನು ತಿಳಿಯುತ್ತೀಯೆ&#39; (ಪರಸ್ಮೈಪದ).</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/3/2/123" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 3.2.123</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="shashthi_tatpurusha"><div class="grammar-pattern-content">
+  <strong>षष्ठीतत्पुरुषः · ಷಷ್ಠೀ ತತ್ಪುರುಷ ಸಮಾಸ</strong>
+  <div class="small text-muted">Genitive tatpuruṣa compound</div>
+  <p class="mt-2 mb-2"><strong>2.2.8 षष्ठी</strong></p>
+  <p lang="en" class="mb-2">The first member stands in a genitive relation to the second in the expansion. The final member generally supplies the head; restore the relation without inventing a doctrinal identity.</p>
+  <p lang="kn" class="mb-2">ವಿಗ್ರಹದಲ್ಲಿ ಮೊದಲ ಪದವು ಎರಡನೆಯ ಪದದೊಂದಿಗೆ ಷಷ್ಠೀಸಂಬಂಧ ಹೊಂದಿರುತ್ತದೆ. ಸಾಮಾನ್ಯವಾಗಿ ಉತ್ತರಪದವೇ ಪ್ರಧಾನ; ಸಂಬಂಧವನ್ನು ಬಿಡಿಸಬೇಕು, ತಾತ್ತ್ವಿಕ ಅಭೇದವನ್ನು ಕಲ್ಪಿಸಬಾರದು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>दयालेशः = दयायाः लेशः</strong>
+      <div class="small" lang="en">Source-based expansion from Rāmastavatārāvalī 1.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಆಧಾರದ ವಿಗ್ರಹ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/2/8" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.2.8</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="karmadharaya"><div class="grammar-pattern-content">
+  <strong>कर्मधारयः · ಕರ್ಮಧಾರಯ ಸಮಾಸ</strong>
+  <div class="small text-muted">Appositional tatpuruṣa</div>
+  <p class="mt-2 mb-2"><strong>1.2.42 तत्पुरुषः समानाधिकरणः कर्मधारयः</strong></p>
+  <p lang="en" class="mb-2">This names a tatpuruṣa whose members refer to the same locus/entity, often adjective and noun. The naming rule is not alone the full rule licensing every compound.</p>
+  <p lang="kn" class="mb-2">ಒಂದೇ ವಸ್ತುವನ್ನು ಸೂಚಿಸುವ ಸಮಾನಾಧಿಕರಣ ಪದಗಳ ತತ್ಪುರುಷಕ್ಕೆ ಈ ಹೆಸರು; ಸಾಮಾನ್ಯವಾಗಿ ವಿಶೇಷಣ-ವಿಶೇಷ್ಯಗಳಿರುತ್ತವೆ. ಈ ಸಂಜ್ಞಾಸೂತ್ರವೇ ಎಲ್ಲಾ ಸಮಾಸಗಳ ವಿಧಾಯಕಸೂತ್ರವಲ್ಲ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>प्रणतजनाः = प्रणताः च ते जनाः</strong>
+      <div class="small" lang="en">Source-based expansion from Rāmastavatārāvalī 1.</div>
+      <div class="small" lang="kn">ರಾಮಸ್ತವತಾರಾವಲೀ ೧ರ ಆಧಾರದ ವಿಗ್ರಹ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/1/2/42" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 1.2.42</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="bahuvrihi"><div class="grammar-pattern-content">
+  <strong>बहुव्रीहिः · ಬಹುವ್ರೀಹಿ ಸಮಾಸ</strong>
+  <div class="small text-muted">Externally referring compound</div>
+  <p class="mt-2 mb-2"><strong>2.2.24 अनेकमन्यपदार्थे</strong></p>
+  <p lang="en" class="mb-2">The compound denotes an entity outside the expressed members, often &#39;one whose ...&#39;. Determine the external referent and agreement; not every multiword compound is bahuvrīhi.</p>
+  <p lang="kn" class="mb-2">ಸಮಾಸವು ತನ್ನ ಪದಗಳಿಂದ ನೇರವಾಗಿ ಹೇಳದ ಅನ್ಯಪದಾರ್ಥವನ್ನು ಸೂಚಿಸುತ್ತದೆ; &#39;ಯಾರದ್ದು ... ಆಗಿದೆಯೋ ಅವನು&#39; ಎಂಬ ವಿಗ್ರಹ ಸಾಮಾನ್ಯ. ಹೊರಗಿನ ವಿಶೇಷ್ಯ ಮತ್ತು ಹೊಂದಾಣಿಕೆ ಗುರುತಿಸಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>पीताम्बरः = पीतम् अम्बरं यस्य सः</strong>
+      <div class="small" lang="en">Learner illustration of the external referent: one whose garment is yellow.</div>
+      <div class="small" lang="kn">ಹಳದಿ ವಸ್ತ್ರವುಳ್ಳವನು ಎಂಬ ಅನ್ಯಪದಾರ್ಥಕ್ಕೆ ಕಲಿಕಾ ಉದಾಹರಣೆ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/2/24" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.2.24</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="dvandva"><div class="grammar-pattern-content">
+  <strong>द्वन्द्वः · ದ್ವಂದ್ವ ಸಮಾಸ</strong>
+  <div class="small text-muted">Coordinative compound</div>
+  <p class="mt-2 mb-2"><strong>2.2.29 चार्थे द्वन्द्वः</strong></p>
+  <p lang="en" class="mb-2">The members are coordinated in the sense of &#39;and&#39;. Read the number and context to distinguish enumeration from a collective expression.</p>
+  <p lang="kn" class="mb-2">ಚ ಎಂಬ ಸಮುಚ್ಚಯಾರ್ಥದಲ್ಲಿ ಪದಗಳು ಸೇರುತ್ತವೆ. ವಚನ ಮತ್ತು ಸಂದರ್ಭದ ಆಧಾರದಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಗಣನೆಯೋ ಸಮೂಹವೋ ಎಂದು ತಿಳಿಯಬೇಕು.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>सुखदुःखे = सुखं च दुःखं च</strong>
+      <div class="small" lang="en">Learner illustration: pleasure and pain, not a claim that they are identical.</div>
+      <div class="small" lang="kn">ಸುಖ ಮತ್ತು ದುಃಖ ಎಂಬ ಕಲಿಕಾ ಉದಾಹರಣೆ; ಎರಡೂ ಒಂದೇ ಎಂಬ ಹೇಳಿಕೆಯಲ್ಲ.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/2/29" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.2.29</a>
+  </div>
+</div></template>
+
+<template data-grammar-content="nan_tatpurusha"><div class="grammar-pattern-content">
+  <strong>नञ्तत्पुरुषः · ನಞ್ ತತ್ಪುರುಷ ಸಮಾಸ</strong>
+  <div class="small text-muted">Negative nañ compound</div>
+  <p class="mt-2 mb-2"><strong>2.2.6 नञ्</strong></p>
+  <p lang="en" class="mb-2">Nañ compounds negate or qualify the base according to context, commonly appearing as a-/an-. Distinguish the compound&#39;s negation from a separate na and do not infer a school-specific ontology from the prefix alone.</p>
+  <p lang="kn" class="mb-2">ನಞ್ ಸಮಾಸದಲ್ಲಿ ಸಂದರ್ಭಕ್ಕೆ ಅನುಸಾರವಾಗಿ ಮೂಲಪದದ ನಿರಾಕರಣೆ ಅಥವಾ ಅರ್ಹತೆ ಸೂಚಿಸುತ್ತದೆ; ಅ-/ಅನ್- ರೂಪ ಸಾಮಾನ್ಯ. ಸಮಾಸದ ನಿಷೇಧವನ್ನೂ ಪ್ರತ್ಯೇಕ ನ ಪದವನ್ನೂ ಬೇರ್ಪಡಿಸಬೇಕು; ಉಪಸರ್ಗದಿಂದಲೇ ತಾತ್ತ್ವಿಕ ನಿರ್ಣಯ ಬೇಡ.</p>
+  
+    <div class="border-top pt-2 mt-2"><strong>अस्वतन्त्रम् = न स्वतन्त्रम्</strong>
+      <div class="small" lang="en">Source-based expression, Tattvasaṅkhyāna opening: dependent, not independent; its doctrinal sense needs the commentary.</div>
+      <div class="small" lang="kn">ತತ್ತ್ವಸಂಖ್ಯಾನದ ಆರಂಭದ ಆಧಾರದ ಉದಾಹರಣೆ: ಸ್ವತಂತ್ರವಲ್ಲದ್ದು; ತಾತ್ತ್ವಿಕ ಅರ್ಥಕ್ಕೆ ವ್ಯಾಖ್ಯಾನವನ್ನು ನೋಡಬೇಕು.</div>
+    </div>
+  
+  <div class="mt-2 small">
+    <a href="https://ashtadhyayi.com/sutraani/2/2/6" target="_blank" rel="noopener noreferrer">Aṣṭādhyāyī 2.2.6</a>
+  </div>
+</div></template>
+
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
 // Generic delete confirmation modal
@@ -443,6 +923,8 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 <script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
+<script src="/static/study-panels.js"></script>
+<script src="/static/phase4-metadata.js" defer></script>
 
 <script src="/static/glossary-popovers.js"></script>
 <script>

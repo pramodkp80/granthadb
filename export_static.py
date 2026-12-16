@@ -22,6 +22,7 @@ from sqlalchemy.orm import subqueryload
 from config import get_db_url
 from models import Grantha, Shloka, Teeka
 from sanskrit_workbench import grammar_words
+from workbench_index import build_workbench_indexes
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
@@ -51,7 +52,7 @@ def clean_url(value):
     parts = urlsplit(value)
     path = parts.path
     if not parts.scheme and not parts.netloc and path.startswith("/"):
-        if re.fullmatch(r"/(?:granthas|reader|knowledge-base|shlokas/\d+|granthas/\d+/shlokas)", path):
+        if re.fullmatch(r"/(?:granthas|reader|knowledge-base|grammar|roots|practice|shlokas/\d+|granthas/\d+/shlokas)", path):
             path += "/"
     return urlunsplit((parts.scheme, parts.netloc, path, parts.query, parts.fragment))
 
@@ -176,15 +177,20 @@ def export(stage, web):
             ("/granthas", "granthas/index.html", None),
             ("/reader", "reader/index.html", "export-reader.js"),
             ("/knowledge-base", "knowledge-base/index.html", "export-knowledge.js"),
+            ("/grammar", "grammar/index.html", None),
+            ("/roots", "roots/index.html", None),
+            ("/practice", "practice/index.html", None),
         ):
             write_text(stage, output, static_html(render(route), script))
 
         search_granthas = []
         search_shlokas = []
         reader_granthas = []
+        indexes = build_workbench_indexes(granthas, web.load_sanskrit_patterns())
         for grantha in granthas:
             g = {"id": grantha.id, "grantha_name": grantha.grantha_name,
-                 "author": grantha.author, "description": grantha.description}
+                 "author": grantha.author, "description": grantha.description,
+                 "register": grantha.register or ""}
             search_granthas.append(g)
             write_text(stage, f"granthas/{grantha.id}/shlokas/index.html",
                        static_html(render(f"/granthas/{grantha.id}/shlokas")))
@@ -200,11 +206,13 @@ def export(stage, web):
                 for teeka in shloka.teekas:
                     t = {"id": teeka.id, "shloka_id": shloka.id,
                          "teeka_number": teeka.teeka_number, "teeka_author": teeka.teeka_author,
+                         "discourse_role": teeka.discourse_role or "",
                          **fields(teeka),
                          "related_terms": [x["id"] for x in web.related_dvaita_terms(teeka, terms)]}
                     t["tippanis"] = [
                         {"id": tp.id, "teeka_id": teeka.id,
                          "tippani_number": tp.tippani_number, "tippani_author": tp.tippani_author,
+                         "discourse_role": tp.discourse_role or "",
                          **fields(tp),
                          "related_terms": [x["id"] for x in web.related_dvaita_terms(tp, terms)]}
                         for tp in teeka.tippani_list
@@ -224,6 +232,11 @@ def export(stage, web):
         write_json(stage, "data/search_index.json", {"granthas": search_granthas, "shlokas": search_shlokas})
         write_json(stage, "data/reader_data.json", {"granthas": reader_granthas, "terms": terms})
         write_json(stage, "data/glossary.json", terms)
+        write_json(stage, "data/sanskrit_patterns.json", web.load_sanskrit_patterns())
+        write_json(stage, "data/dhatu_index.json", {
+            "roots": indexes["roots"], "patterns": indexes["patterns"],
+        })
+        write_json(stage, "data/practice_deck.json", indexes["practice_deck"])
         if (ROOT / "static").is_dir():
             shutil.copytree(ROOT / "static", stage / "static", dirs_exist_ok=True)
         for name, source in (
@@ -337,6 +350,7 @@ READER_JS = r"""
     'Original Text':'original_text', 'Transliteration (IAST)':'transliteration',
     'Kannada Transliteration':'kannada_transliteration',
     'Padaccheda (Sandhi Split)':'padaccheda', 'Anvaya (Prose Order)':'anvaya',
+    'Padapāṭha (पदपाठः)':'padaccheda',
     'English Translation':'english_translation', 'Kannada Anuvada':'kannada_anuvada',
     'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary',
     'Sanskrit Grammar & Pada Breakdown (व्याकरणम् / ವ್ಯಾಕರಣ)':'grammar'
@@ -428,6 +442,7 @@ READER_JS = r"""
       Object.assign(document.createElement('span'), {className:'fw-normal', textContent:grantha.grantha_name})
     );
     output.append(header, controls, results);
+    window.applyPhase4RoleFilter?.();
     window.initGlossaryPopovers(output);
     window.initSanskritScripts?.();
     window.initStudyMode?.();

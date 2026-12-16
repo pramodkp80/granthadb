@@ -1,0 +1,16 @@
+<div class="grammar-pattern-content">
+  <strong>{{ pattern.name_sa }} · {{ pattern.name_kn }}</strong>
+  <div class="small text-muted">{{ pattern.name_en }}</div>
+  <p class="mt-2 mb-2"><strong>{{ pattern.sutra }}</strong></p>
+  <p lang="en" class="mb-2">{{ pattern.explanation_en }}</p>
+  <p lang="kn" class="mb-2">{{ pattern.explanation_kn }}</p>
+  {% for example in pattern.examples %}
+    <div class="border-top pt-2 mt-2"><strong>{{ example.text }}</strong>
+      <div class="small" lang="en">{{ example.note_en }}</div>
+      <div class="small" lang="kn">{{ example.note_kn }}</div>
+    </div>
+  {% endfor %}
+  <div class="mt-2 small">
+    {% for source in pattern.sources %}<a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+  </div>
+</div>

@@ -1,0 +1,2369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GranthaDB — Roots &amp; Dhātus</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { background: #f8f5f0; font-family: 'Segoe UI', sans-serif; }
+    .navbar { background: #4a2c0a !important; }
+    .navbar-brand, .nav-link { color: #f5deb3 !important; }
+    .nav-link:hover { color: #fff !important; }
+    .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
+    .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
+    .badge-grantha { background: #6b3d14; }
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
+                   border-left: 4px solid #c8860a; padding: 10px 16px;
+                   border-radius: 4px; white-space: pre-wrap; }
+    .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
+                     text-transform: uppercase; letter-spacing: .05em; }
+    .word-pill { display: inline-block; background: #fef3e2; border: 1px solid #e8c97a;
+                 border-radius: 20px; padding: 2px 10px; margin: 2px;
+                 font-size: .85rem; }
+    .accordion-button:not(.collapsed) { background: #fef3e2; color: #4a2c0a; }
+    .accordion-button { color: #4a2c0a; font-weight: 600; }
+    .btn-primary { background: #6b3d14; border-color: #6b3d14; }
+    .btn-primary:hover { background: #4a2c0a; border-color: #4a2c0a; }
+    .btn-outline-primary { color: #6b3d14; border-color: #6b3d14; }
+    .btn-outline-primary:hover { background: #6b3d14; }
+    .search-bar input { border-radius: 30px 0 0 30px; border: 2px solid #c8860a; }
+    .search-bar button { border-radius: 0 30px 30px 0; background: #c8860a;
+                         border-color: #c8860a; color: #fff; }
+    .result-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.15); transform: translateY(-1px);
+                         transition: all .2s; }
+    textarea.form-control { font-family: 'Courier New', monospace; font-size: .9rem; }
+    .tippani-card { border-left: 4px solid #c8860a; background: #fffdf7; }
+    .teeka-card  { border-left: 4px solid #6b3d14; background: #fef9f0; }
+    .glossary-term { color: #6b3d14; background: #fff3cd; border: 0;
+                     border-bottom: 1px dotted #856404; border-radius: 2px;
+                     padding: 0 1px; font: inherit; cursor: pointer; }
+    .glossary-term:hover, .glossary-term:focus-visible {
+      background: #ffe69c; outline: 2px solid #c8860a; outline-offset: 1px;
+    }
+    .glossary-popover { --bs-popover-max-width: 360px; }
+    .register-badge { background:#eee8dc; color:#5f4b31; border:1px solid #d8cbb6; font-size:.72rem; font-weight:500; }
+    .discourse-role-badge { border:1px solid transparent; font-size:.7rem; font-weight:600; white-space:normal; }
+    .role-mangala { background:#f6e8c8; color:#76520c; border-color:#ead6a8; }
+    .role-purvapaksha { background:#f8e1df; color:#8a3430; border-color:#ebc4c0; }
+    .role-siddhanta { background:#dfeee3; color:#28613c; border-color:#c3dfca; }
+    .role-vyakhya { background:#e5e9f4; color:#394c79; border-color:#cbd4eb; }
+    .role-pramana { background:#e8e2f2; color:#5b4678; border-color:#d6c9e8; }
+    .vedic-compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+    .vedic-compare-grid section { min-width:0; }
+    .vedic-compare-grid .shloka-text { line-height:2; font-feature-settings:"mark" 1; }
+    .vedic-accent { font-family:'Noto Serif Devanagari','Noto Serif Kannada','Kohinoor Devanagari','Kannada MN',serif; line-height:2; }
+  </style>
+  <link href="/static/responsive.css" rel="stylesheet">
+  <link rel="icon" href="data:,">
+<link rel="icon" href="data:,"><style>[hidden]{display:none!important}</style></head>
+<body>
+<nav class="navbar navbar-expand-lg mb-4" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">
+      <i class="bi bi-book-half me-2"></i>GranthaDB
+    </a>
+    <a class="nav-link d-lg-none ms-auto me-2 px-2" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+            aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Search</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/granthas/"><i class="bi bi-collection me-1"></i>Granthas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/reader/"><i class="bi bi-journal-text me-1"></i>Reader</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/knowledge-base/"><i class="bi bi-lightbulb me-1"></i>Dvaita Knowledge Base</a>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="/grammar/">Sanskrit Grammar</a></li>
+        <li class="nav-item"><a class="nav-link" href="/roots/">Roots &amp; Dhātus</a></li>
+        <li class="nav-item"><a class="nav-link" href="/practice/">Practice</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  
+    
+  
+  
+<h1 class="h3">Roots &amp; Dhātus / धातवः / ಧಾತುಗಳು</h1>
+<p class="text-muted">A cross-corpus index of explicitly annotated roots and prātipadikas. It does not infer a root where none was supplied.</p>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">देवनागरी</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
+</div>
+<div class="row g-2 align-items-end mb-3">
+  <div class="col-md-7">
+    <label class="form-label" for="root-query">Search roots and occurrences</label>
+    <input class="form-control" id="root-query" type="search" value="" placeholder="Root, word form, grammar, grantha">
+  </div>
+  <div class="col-md-5">
+    <label class="form-label" for="root-grantha">Grantha</label>
+    <select class="form-select" id="root-grantha">
+      <option value="">All Granthas</option>
+      
+      <option value="1" >Sri Ramastavataravali</option>
+      
+      <option value="2" >Tattvasankhyana</option>
+      
+      <option value="3" >Upadi Kandana</option>
+      
+    </select>
+  </div>
+</div>
+<p id="root-count" role="status" aria-live="polite">64 roots</p>
+<div id="root-list" class="row g-3">
+
+  <article class="col-lg-6 root-card" id="root-9" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अ + विद्वस् (√विद्) (अ + विद्वस् (√विद्))</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅ + ವಿದ್ವಸ್ (√ವಿದ್) (ಅ + ವಿದ್ವಸ್ (√ವಿದ್))</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>a + vidvas (√vid) (a + vidvas (√vid))</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अविदुषि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅವಿದುಷಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Aviduṣi</span>
+          
+          <div class="small text-muted">सप्तमी एकवचनम्; मयि इत्यनेन समानविभक्तिः · Locative Sg. · ಸಪ್ತಮೀ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-37" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अखिल</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅಖಿಲ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>akhila</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अखिलम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅಖಿಲಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Akhilam</span>
+          
+          <div class="small text-muted">द्वितीया एकवचनम् नपुंसकलिङ्गम् · Accusative Sg. · ದ್ವಿತೀಯಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-11" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अनिशम्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅನಿಶಮ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>aniśam</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अनिशम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅನಿಶಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Aniśam</span>
+          
+          <div class="small text-muted">अव्ययम् — क्रियाविशेषणम् · Adverb, constantly · ಅವ್ಯಯ, ನಿರಂತರವಾಗಿ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-35" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अन्तः + साक्षिन्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅನ್ತಃ + ಸಾಕ್ಷಿನ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>antaḥ + sākṣin</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अन्तःसाक्षी</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅನ್ತಃಸಾಕ್ಷೀ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Antaḥ-sākṣī</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-21" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अप + √राध् + शतृ; अपि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅಪ + √ರಾಧ್ + ಶತೃ; ಅಪಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>apa + √rādh + śatṛ; api</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अपराध्यन् + अपि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅಪರಾಧ್ಯನ್ + ಅಪಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Aparādhyannapi</span>
+          
+          <div class="small text-muted">शतृ वर्तमानकृदन्तम् प्रथमा एकवचनम् पुल्लिङ्गम्; अपि अव्ययम् · Present participle Nom. Sg. + even · ವರ್ತಮಾನ ಕೃದಂತ · शतृ (not शत्); 3.2.124</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-15" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अपराध</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅಪರಾಧ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>aparādha</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अपराधम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅಪರಾಧಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Aparādhaṃ</span>
+          
+          <div class="small text-muted">द्वितीया एकवचनम् पुल्लिङ्गम् · Accusative Sg. · ದ್ವಿತೀಯಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-38" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अपि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅಪಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>api</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अपि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅಪಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Api</span>
+          
+          <div class="small text-muted">अव्ययम् — समावेशार्थः · Particle, also/indeed · ಅವ್ಯಯ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-8" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अस्मद्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅಸ್ಮದ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>asmad</span>
+        
+        <span class="badge text-bg-secondary">9</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मयि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮಯಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Mayi</span>
+          
+          <div class="small text-muted">सप्तमी एकवचनम् · Locative Sg. · ಸಪ್ತಮೀ — ನನ್ನ ಮೇಲೆ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम्; अनुदात्तम् संक्षिप्तरूपम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम्, अनुदात्तम् संक्षिप्तरूपम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Me</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् · Genitive Sg. enclitic · ಷಷ್ಠೀ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-41" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >अस्वतन्त्र</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಅಸ್ವತನ್ತ್ರ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>asvatantra</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >अस्वतन्त्रम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಅಸ್ವತನ್ತ್ರಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Asvatantraṃ</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-50" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >इतर</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಇತರ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>itara</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >इतरत्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಇತರತ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Itarat</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter; elliptical classification needs review</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-4" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >कारुण्य</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಕಾರುಣ್ಯ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>kāruṇya</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >कारुण्य</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಕಾರುಣ್ಯ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Kāruṇya</span>
+          
+          <div class="small text-muted">समासान्तर्गत नपुंसकलिङ्गप्रातिपदिकम् · compound member · ಸಮಾಸದ ಭಾಗ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-54" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >गुरु + अपि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಗುರು + ಅಪಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>guru + api</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Teeka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >गुरोः अपि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಗುರೋಃ ಅಪಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Gurorapi</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम्; अपि अव्ययम् · Genitive singular + particle; the Guru is unnamed.</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-24" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >गुरु; अपि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಗುರು; ಅಪಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>guru; api</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >गुरुः + अपि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಗುರುಃ + ಅಪಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Gururapi</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम्; अपि अव्ययम् · Nom. Sg. + also · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-42" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >च</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಚ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>ca</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >च</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಚ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Ca</span>
+          
+          <div class="small text-muted">अव्ययम् · Coordinating particle / ಸಮುಚ್ಚಯಾರ್ಥಕ ಅವ್ಯಯ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-25" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >च</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಚ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>ca</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >च</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಚ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Ca</span>
+          
+          <div class="small text-muted">समुच्चयार्थकम् अव्ययम् · Conjunction, and · ಸಮುಚ್ಚಯಾರ್ಥಕ ಅವ್ಯಯ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-33" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >चरण + पाथोज</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಚರಣ + ಪಾಥೋಜ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>caraṇa + pāthoja</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >चरण-पाथोज</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಚರಣ-ಪಾಥೋಜ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Caraṇa-pāthoja</span>
+          
+          <div class="small text-muted">चरणपाथोजशपथः इत्येकसमासस्य अंशः · compound member · ಸಮಾಸದ ಭಾಗ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-62" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >चेतन + अचेतन + त्व</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಚೇತನ + ಅಚೇತನ + ತ್ವ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>cetana + acetana + tva</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >चेतनाचेतनत्वेन</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಚೇತನಾಚೇತನತ್ವೇನ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Cetanācetanatvena</span>
+          
+          <div class="small text-muted">तृतीया एकवचनम् · Instrumental Sg.; internal compound scope needs review</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-5" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >जलधि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಜಲಧಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>jaladhi</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >जलधे</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಜಲಧೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Jaladhe</span>
+          
+          <div class="small text-muted">सम्बोधन एकवचनम् · Vocative Sg. · ಸಂಬೋಧನೆ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-44" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >तत्व (source spelling)</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ತತ್ವ (source spelling)</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>tatva (source spelling)</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >तत्वम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ತತ್ವಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Tatvam</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् नपुंसकलिङ्गम् · Subject of the passive verb</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-56" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >तत्वसङ्ख्यान + व्याख्यान</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ತತ್ವಸಙ್ಖ್ಯಾನ + ವ್ಯಾಖ್ಯಾನ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>tatvasaṅkhyāna + vyākhyāna</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Teeka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >तत्वसङ्ख्यानव्याख्यानम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ತತ್ವಸಙ್ಖ್ಯಾನವ್ಯಾಖ್ಯಾನಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Tatvasaṅkhyāna-vyākhyānaṃ</span>
+          
+          <div class="small text-muted">द्वितीया एकवचनम् नपुंसकलिङ्गम् · Accusative Sg.; object of करिष्ये</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-61" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >त्रिविध + अभाव</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ತ್ರಿವಿಧ + ಅಭಾವ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>trividha + abhāva</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >त्रिविधः अभावः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ತ್ರಿವಿಧಃ ಅಭಾವಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Trividho&#39;bhāva</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Both nominative Sg. masculine</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-10" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >दया + लेश</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ದಯಾ + ಲೇಶ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>dayā + leśa</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >दया-लेशम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ದಯಾ-ಲೇಶಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Dayā-leśam</span>
+          
+          <div class="small text-muted">द्वितीया एकवचनम् पुल्लिङ्गम् · Accusative Sg. · ದ್ವಿತೀಯಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-2" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >देव</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ದೇವ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>deva</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >देव</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ದೇವ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Deva</span>
+          
+          <div class="small text-muted">सम्बोधन एकवचनम् · Vocative Sg. · ಸಂಬೋಧನೆ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-49" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >द्वि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ದ್ವಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>dvi</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >द्विधा</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ದ್ವಿಧಾ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Dvidhā</span>
+          
+          <div class="small text-muted">अव्ययम् · Twofold / ಎರಡು ವಿಧವಾಗಿ; not an inflected dual</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-43" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >द्विविध</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ದ್ವಿವಿಧ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>dvividha</span>
+        
+        <span class="badge text-bg-secondary">2</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >द्विविधम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ದ್ವಿವಿಧಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Dvividhaṃ</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >द्विविधः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ದ್ವಿವಿಧಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Dvividho</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Agrees with भावः</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-17" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >न</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ನ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>na</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >न</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ನ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Na</span>
+          
+          <div class="small text-muted">निषेधार्थकम् अव्ययम् · Negative particle · ನಿಷೇಧಾರ್ಥಕ ಅವ್ಯಯ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-57" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >न + अति + विस्तर</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ನ + ಅತಿ + ವಿಸ್ತರ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>na + ati + vistara</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Teeka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >न अतिविस्तरम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ನ ಅತಿವಿಸ್ತರಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Nātivistaram</span>
+          
+          <div class="small text-muted">नातिविस्तरम् नपुंसकलिङ्ग द्वितीया एकवचनम्; तत्वसङ्ख्यानव्याख्यानम् इत्यस्य विशेषणम् · Neuter accusative singular adjective qualifying the commentary.</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-1" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >नमस् + युष्मद्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ನಮಸ್ + ಯುಷ್ಮದ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>namas + yuṣmad</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >नमस्तुभ्यम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ನಮಸ್ತುಭ್ಯಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Namastubhyaṃ</span>
+          
+          <div class="small text-muted">नमः अव्ययम्; तुभ्यम् चतुर्थी एकवचनम् · Dative Sg. · ಚತುರ್ಥೀ ಏಕವಚನ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-31" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >नो</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ನೋ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>no</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >नो</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ನೋ</span>
+          
+          <span data-sanskrit-script="iast" hidden>No</span>
+          
+          <div class="small text-muted">निषेधार्थकम् अव्ययम् (स्वीकृतपाठः) · Negative particle · ನಿಷೇಧಾರ್ಥಕ ಅವ್ಯಯ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-52" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >पद + अम्भोज + युग</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಪದ + ಅಮ್ಭೋಜ + ಯುಗ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>pada + ambhoja + yuga</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Teeka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >पदाम्भोजयुगम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಪದಾಮ್ಭೋಜಯುಗಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Pada-ambhoja-yugaṃ</span>
+          
+          <div class="small text-muted">द्वितीया एकवचनम् नपुंसकलिङ्गम् · Accusative Sg.; object of नत्वा</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-20" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >पितृ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಪಿತೃ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>pitṛ</span>
+        
+        <span class="badge text-bg-secondary">2</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >पितृभिः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಪಿತೃಭಿಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Pitṛbhir</span>
+          
+          <div class="small text-muted">तृतीया बहुवचनम् · Instrumental Pl. · ತೃತೀಯಾ ಬಹುವಚನ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >पिता</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಪಿತಾ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Pitā</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-3" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >प्रणत + जन</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಪ್ರಣತ + ಜನ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>praṇata + jana</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >प्रणत-जन</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಪ್ರಣತ-ಜನ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Praṇata-jana</span>
+          
+          <div class="small text-muted">समासस्य पूर्वपदम्; स्वतन्त्रविभक्तिः न · compound member · ಸಮಾಸದ ಪೂರ್ವಪದ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-59" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >प्रध्वंस</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಪ್ರಧ್ವಂಸ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>pradhvaṃsa</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >प्रध्वंस</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಪ್ರಧ್ವಂಸ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Pradhvaṃsa</span>
+          
+          <div class="small text-muted">समासावयवः · Nominal compound member, no independent case ending here</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-58" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >प्राक्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಪ್ರಾಕ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>prāk</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >प्राक्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಪ್ರಾಕ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Prāk</span>
+          
+          <div class="small text-muted">अव्ययम्; समासावयवः · Stored compound fragment, not a separate case-inflected word</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-60" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >प्राक्-प्रध्वंस-सदात्व (त्रिविधाभावविभागः)</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಪ್ರಾಕ್-ಪ್ರಧ್ವಂಸ-ಸದಾತ್ವ (ತ್ರಿವಿಧಾಭಾವವಿಭಾಗಃ)</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>prāk-pradhvaṃsa-sadātva (trividhābhāvavibhāgaḥ)</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >सदात्वेन</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸದಾತ್ವೇನ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Sadātvena</span>
+          
+          <div class="small text-muted">तृतीया एकवचनम् · Instrumental singular expressing classification; -त्व applies to each of the three traditional abhāva categories.</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-26" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >बन्धु; अपि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಬನ್ಧು; ಅಪಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>bandhu; api</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >बन्धुः + अपि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಬನ್ಧುಃ + ಅಪಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Bandhurapi</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम्; अपि अव्ययम् · Nom. Sg. + also · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-46" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >भगवत्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಭಗವತ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>bhagavat</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >भगवान्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಭಗವಾನ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Bhagavān</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. masculine</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-39" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >भगवत्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಭಗವತ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>bhagavat</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >भगवन्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಭಗವನ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Bhagavan</span>
+          
+          <div class="small text-muted">सम्बोधन एकवचनम् · Vocative Sg. · ಸಂಬೋಧನೆ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-63" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >भाव + अपि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಭಾವ + ಅಪಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>bhāva + api</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >भावः अपि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಭಾವಃ ಅಪಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Bhāvo&#39;pi</span>
+          
+          <div class="small text-muted">भावः प्रथमा एकवचनम् पुल्लिङ्गम्; अपि अव्ययम् · Nominative Sg. + particle</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-48" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >भाव + अभाव</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಭಾವ + ಅಭಾವ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>bhāva + abhāva</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >भावाभावौ</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಭಾವಾಭಾವೌ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Bhāvābhāvau</span>
+          
+          <div class="small text-muted">प्रथमा द्विवचनम् पुल्लिङ्गम् · Nominative dual</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-23" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >मातृ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಮಾತೃ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>mātṛ</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >माता</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮಾತಾ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Mātā</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् स्त्रीलिङ्गम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-29" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >युष्मद्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಯುಷ್ಮದ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>yuṣmad</span>
+        
+        <span class="badge text-bg-secondary">3</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >तव</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ತವ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Tava</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् · Genitive Sg. · ಷಷ್ಠೀ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >त्वम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ತ್ವಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Tvam</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >त्वम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ತ್ವಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Tvaṃ</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-30" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >युष्मद् + अन्य</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಯುಷ್ಮದ್ + ಅನ್ಯ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>yuṣmad + anya</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >त्वदन्यम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ತ್ವದನ್ಯಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Tvadanyaṃ</span>
+          
+          <div class="small text-muted">त्वत् पञ्चमी एकवचनम्; अन्यम् द्वितीया एकवचनम् · Ablative comparison + Acc. Sg. · ಪಂಚಮೀ + ದ್ವಿತೀಯಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-16" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >रघु + पति</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ರಘು + ಪತಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>raghu + pati</span>
+        
+        <span class="badge text-bg-secondary">2</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >रघुपते</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ರಘುಪತೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Raghupate</span>
+          
+          <div class="small text-muted">सम्बोधन एकवचनम् · Vocative Sg. · ಸಂಬೋಧನೆ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >रघुपते</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ರಘುಪತೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Raghupate</span>
+          
+          <div class="small text-muted">सम्बोधन एकवचनम् · Vocative Sg. · ಸಂಬೋಧನೆ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-19" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >राज्य</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ರಾಜ್ಯ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>rājya</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >राज्ये</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ರಾಜ್ಯೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Rājye</span>
+          
+          <div class="small text-muted">सप्तमी एकवचनम् नपुंसकलिङ्गम् · Locative domain Sg. · ಈ ಲೋಕದಲ್ಲಿ (ಸ್ವೀಕೃತ ಅರ್ಥ)</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-51" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >लक्ष्मी + पति</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಲಕ್ಷ್ಮೀ + ಪತಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>lakṣmī + pati</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Teeka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >लक्ष्मीपतेः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಲಕ್ಷ್ಮೀಪತೇಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Lakṣmīpateḥ</span>
+          
+          <div class="small text-muted">षष्ठी एकवचनम् पुल्लिङ्गम् · Genitive Sg. masculine</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-6" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >वि + √धा</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ವಿ + √ಧಾ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>vi + √dhā</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >विधेहि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ವಿಧೇಹಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Vidhehi</span>
+          
+          <div class="small text-muted">लोट् मध्यमपुरुष एकवचनम् परस्मैपदम् · Imperative 2nd Sg. · ಆಜ್ಞಾರ್ಥಕ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-47" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >विष्णु</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ವಿಷ್ಣು</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>viṣṇu</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >विष्णुः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ವಿಷ್ಣುಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Viṣṇur</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. masculine</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-34" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >शपथ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಶಪಥ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>śapatha</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >शपथः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಶಪಥಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Śapathaḥ</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम्; समासस्य अन्तिमपदम् · Nom. Sg., compound head · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-22" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >शिशु</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಶಿಶು</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>śiśu</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >शिशुः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಶಿಶುಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Śiśuḥ</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-14" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >सकल</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಸಕಲ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>sakala</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >सकलम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸಕಲಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Sakalam</span>
+          
+          <div class="small text-muted">द्वितीया एकवचनम्; अपराधम् इत्यस्य विशेषणम् · Accusative Sg. · ದ್ವಿತೀಯಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-28" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >सकल; अपि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಸಕಲ; ಅಪಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>sakala; api</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >सकलम् + अपि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸಕಲಮ್ + ಅಪಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Sakalamapi</span>
+          
+          <div class="small text-muted">नपुंसकलिङ्गम् एकवचनम्; विधेयप्रयोगः; अपि अव्ययम् · Predicative &#39;everything&#39; + indeed · ಸರ್ವಸ್ವವೂ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-27" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >सखि</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಸಖಿ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>sakhi</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >सखा</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸಖಾ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Sakhā</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-18" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >सम् + √त्यज् + ण्यत्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಸಮ್ + √ತ್ಯಜ್ + ಣ್ಯತ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>sam + √tyaj + ṇyat</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >सन्त्याज्यः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸನ್ತ್ಯಾಜ್ಯಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Santyājyo</span>
+          
+          <div class="small text-muted">कृत्यप्रत्ययः ण्यत्; प्रथमा एकवचनम् पुल्लिङ्गम् · Gerundive, Nom. Sg. · ಕೃತ್ಯಪ್ರತ್ಯಯ · 3.1.124 ऋहलोर्ण्यत्</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-40" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >स्वतन्त्र</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಸ್ವತನ್ತ್ರ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>svatantra</span>
+        
+        <span class="badge text-bg-secondary">2</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >स्वतन्त्रम्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸ್ವತನ್ತ್ರಮ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Svatantram</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् नपुंसकलिङ्गम् · Nominative Sg. neuter</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >स्वतन्त्रः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸ್ವತನ್ತ್ರಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Svatantro</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. masculine</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-13" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >स्वामिन्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಸ್ವಾಮಿನ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>svāmin</span>
+        
+        <span class="badge text-bg-secondary">2</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >स्वामिन्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸ್ವಾಮಿನ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>Svāmin</span>
+          
+          <div class="small text-muted">सम्बोधन एकवचनम् · Vocative Sg. · ಸಂಬೋಧನೆ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >स्वामी</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸ್ವಾಮೀ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Svāmī</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Nominative Sg. · ಪ್ರಥಮಾ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-7" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >स्वीय</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>ಸ್ವೀಯ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>svīya</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >स्वीये</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸ್ವೀಯೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Svīye</span>
+          
+          <div class="small text-muted">सप्तमी एकवचनम्; मयि इत्यस्य विशेषणम् · Locative Sg. · ಸಪ್ತಮೀ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-36" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >√अस् + शतृ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>√ಅಸ್ + ಶತೃ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>√as + śatṛ</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >सन्</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಸನ್</span>
+          
+          <span data-sanskrit-script="iast" hidden>San</span>
+          
+          <div class="small text-muted">शतृ वर्तमानकृदन्तम् प्रथमा एकवचनम् पुल्लिङ्गम् · Present participle, being · ವರ್ತಮಾನ ಕೃದಂತ · शतृ (not शत्); 3.2.124</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-45" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >√इष्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>√ಇಷ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>√iṣ</span>
+        
+        <span class="badge text-bg-secondary">2</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >इष्यते</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಇಷ್ಯತೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Iṣyate</span>
+          
+          <div class="small text-muted">लट् प्रथमपुरुष एकवचनम् कर्मणि · Present passive 3rd Sg.</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >इष्यते</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಇಷ್ಯತೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Iṣyate</span>
+          
+          <div class="small text-muted">लट् प्रथमपुरुष एकवचनम् कर्मणि · Present passive 3rd Sg.</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-55" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >√कृ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>√ಕೃ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>√kṛ</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Teeka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >करिष्ये</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಕರಿಷ್ಯೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Kariṣye</span>
+          
+          <div class="small text-muted">लृट् उत्तमपुरुष एकवचनम् आत्मनेपदम् · Future 1st Sg.</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-12" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >√क्षम्</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>√ಕ್ಷಮ್</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>√kṣam</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/1/">Sri Ramastavataravali Shloka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >क्षमस्व</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಕ್ಷಮಸ್ವ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Kṣamasva</span>
+          
+          <div class="small text-muted">लोट् मध्यमपुरुष एकवचनम् आत्मनेपदम् · Imperative 2nd Sg. · ಆಜ್ಞಾರ್ಥಕ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-32" data-grantha-ids="1">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >√ज्ञा</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>√ಜ್ಞಾ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>√jñā</span>
+        
+        <span class="badge text-bg-secondary">2</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >जाने</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಜಾನೇ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Jāne</span>
+          
+          <div class="small text-muted">लट् उत्तमपुरुष एकवचनम् आत्मनेपदम् · Present 1st Sg. · ವರ್ತಮಾನ</div>
+        </div>
+      
+        <div class="root-occurrence" data-grantha-id="1">
+          <a href="/shlokas/2/">Sri Ramastavataravali Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >जानासि</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಜಾನಾಸಿ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Jānāsi</span>
+          
+          <div class="small text-muted">लट् मध्यमपुरुष एकवचनम् परस्मैपदम् · Present 2nd Sg. · ವರ್ತಮಾನ</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-53" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >√नम् + क्त्वा</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>√ನಮ್ + ಕ್ತ್ವಾ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>√nam + ktvā</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/33/">Tattvasankhyana Teeka #1</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >नत्वा</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ನತ್ವಾ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Natvā</span>
+          
+          <div class="small text-muted">अव्ययम्; पूर्वकालिकक्रिया · Absolutive, same agent as करिष्ये</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+  <article class="col-lg-6 root-card" id="root-64" data-grantha-ids="2">
+    <div class="card h-100"><div class="card-body">
+      <h2 class="h5 root-heading">
+        
+        <span class="sanskrit-script" data-sanskrit-script="devanagari" >√मन् + क्त</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="kannada" hidden>√ಮನ್ + ಕ್ತ</span>
+        
+        <span class="sanskrit-script" data-sanskrit-script="iast" hidden>√man + kta</span>
+        
+        <span class="badge text-bg-secondary">1</span>
+      </h2>
+      <div class="root-occurrences">
+      
+        <div class="root-occurrence" data-grantha-id="2">
+          <a href="/shlokas/34/">Tattvasankhyana Shloka #2</a>
+          <span class="text-muted">—</span>
+          
+          <span data-sanskrit-script="devanagari" >मतः</span>
+          
+          <span data-sanskrit-script="kannada" hidden>ಮತಃ</span>
+          
+          <span data-sanskrit-script="iast" hidden>Mataḥ</span>
+          
+          <div class="small text-muted">प्रथमा एकवचनम् पुल्लिङ्गम् · Past passive participle, nominative Sg.</div>
+        </div>
+      
+      </div>
+    </div></div>
+  </article>
+
+</div>
+<p id="root-empty" hidden>No matching annotated roots.</p>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Generic delete confirmation modal
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-confirm]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      if (!confirm(btn.dataset.confirm)) e.preventDefault();
+    });
+  });
+});
+</script>
+<script src="/static/sanskrit-scripts.js"></script>
+<script src="/static/study-mode.js"></script>
+<script src="/static/study-panels.js"></script>
+<script src="/static/phase4-metadata.js" defer></script>
+
+<script src="/static/roots-index.js"></script>
+
+</body>
+</html>

@@ -14,6 +14,7 @@
     'Original Text':'original_text', 'Transliteration (IAST)':'transliteration',
     'Kannada Transliteration':'kannada_transliteration',
     'Padaccheda (Sandhi Split)':'padaccheda', 'Anvaya (Prose Order)':'anvaya',
+    'Padapāṭha (पदपाठः)':'padaccheda',
     'English Translation':'english_translation', 'Kannada Anuvada':'kannada_anuvada',
     'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary',
     'Sanskrit Grammar & Pada Breakdown (व्याकरणम् / ವ್ಯಾಕರಣ)':'grammar'
@@ -105,6 +106,7 @@
       Object.assign(document.createElement('span'), {className:'fw-normal', textContent:grantha.grantha_name})
     );
     output.append(header, controls, results);
+    window.applyPhase4RoleFilter?.();
     window.initGlossaryPopovers(output);
     window.initSanskritScripts?.();
     window.initStudyMode?.();

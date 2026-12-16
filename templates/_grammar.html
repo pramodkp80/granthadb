@@ -1,23 +1,28 @@
 {% set analysed = words|grammar_words %}
 {% if analysed %}
 <section class="sanskrit-grammar">
-  {% set sandhis = analysed|selectattr('sandhi')|list %}
+  {% set sandhis = analysed|sandhi_notes %}
   {% if sandhis %}
+  <div data-grammar-part="sandhi">
     <h6>Sandhi Breakdowns (सन्धिविच्छेदः / ಸಂಧಿ ವಿಭಾಗ)</h6>
     <ul class="grammar-sandhi">
-      {% for w in sandhis %}
-        <li>{{ w.sandhi|highlight_glossary_terms(terms) }}
-          {% if w.source %}<a href="{{ w.source }}" target="_blank" rel="noopener noreferrer">Rule source</a>{% endif %}
+      {% for note in sandhis %}
+        <li>{% with text=note.text %}{% include "_grammar_text.html" %}{% endwith %}
+          {% if note.source %}<a class="grammar-rule-source" href="{{ note.source }}" target="_blank" rel="noopener noreferrer">Rule source</a>{% endif %}
+          {% with pattern_ids=note.pattern_ids or [] %}{% include "_pattern_badges.html" %}{% endwith %}
         </li>
       {% endfor %}
     </ul>
+  </div>
   {% endif %}
+  <div data-grammar-part="words">
   <h6>Word-by-Word Grammar Table (पदपरिचयः / ಪದಪರಿಚಯ)</h6>
-  <table class="table table-bordered align-middle grammar-table">
+  <div class="grammar-table-scroll{% if analysed|length > 12 %} grammar-table-long{% endif %}" tabindex="0" role="region" aria-label="Word grammar table">
+  <table class="table table-sm align-middle grammar-table">
     <caption class="small">Only reviewed grammatical annotations are shown; blank cells mean not supplied.</caption>
     <thead><tr>
       <th scope="col">Word / पदम् / ಪದ</th><th scope="col">Root / Dhātu</th>
-      <th scope="col">Vibhakti / Lakāra / Pratyaya</th><th scope="col">Samāsa &amp; Vigraha</th>
+      <th scope="col">Grammar &amp; Samāsa</th>
       <th scope="col">Meaning / ಅರ್ಥ</th>
     </tr></thead>
     <tbody>
@@ -27,27 +32,37 @@
           {% for script, value in w|word_scripts|items %}
             <span class="sanskrit-script d-block" data-sanskrit-script="{{ script }}" {% if script != 'devanagari' %}hidden{% endif %}>{{ value|highlight_glossary_terms(terms) }}</span>
           {% endfor %}
-          <span class="grammar-parallel small">{{ w.devanagari or '' }}{% if w.devanagari and w.kannada %} · {% endif %}{{ w.kannada or '' }}</span>
         </th>
-        <td data-label="Root / Dhātu">{{ (w.root or '')|highlight_glossary_terms(terms) }}</td>
-        <td data-label="Grammar">{{ (w.grammar or '')|highlight_glossary_terms(terms) }}</td>
-        <td data-label="Samāsa & Vigraha">{{ (w.samasa or '')|highlight_glossary_terms(terms) }}{% if w.vigraha %}<div>{{ w.vigraha|highlight_glossary_terms(terms) }}</div>{% endif %}</td>
+        <td data-label="Root / Dhātu">
+          {% if w.root %}<a class="grammar-root-link" href="{{ url_for('roots', q=w.root) }}">{% with text=w.root %}{% include "_grammar_text.html" %}{% endwith %}</a>
+          {% else %}<span class="text-muted">—</span>{% endif %}
+        </td>
+        <td data-label="Grammar & Samāsa">
+          {% with text=w.grammar or '' %}{% include "_grammar_text.html" %}{% endwith %}
+          {% if w.samasa %}<div>{% with text=w.samasa %}{% include "_grammar_text.html" %}{% endwith %}</div>{% endif %}
+          {% if w.vigraha %}<div class="text-muted">{% with text=w.vigraha %}{% include "_grammar_text.html" %}{% endwith %}</div>{% endif %}
+          {% with pattern_ids=w.pattern_ids or [] %}{% include "_pattern_badges.html" %}{% endwith %}
+        </td>
         <td data-label="Meaning">{{ w.meaning|highlight_glossary_terms(terms) }}{% if w.meaning_kn %}<div lang="kn">{{ w.meaning_kn }}</div>{% endif %}{% if w.meaning_en %}<div lang="en">{{ w.meaning_en }}</div>{% endif %}</td>
       </tr>
     {% endfor %}
     </tbody>
   </table>
+  </div>
+  </div>
   {% set roles = analysed|selectattr('role')|list %}
   {% if anvaya or roles %}
+  <div data-grammar-part="meaning">
     <h6>Anvaya with Grammatical Roles (अन्वयः / ಅನ್ವಯ)</h6>
     {% if anvaya %}<div class="shloka-text mb-2">{% with text=anvaya %}{% include "_script_text.html" %}{% endwith %}</div>{% endif %}
     {% if roles %}
       <ul class="grammar-roles">
         {% for w in roles %}
-          <li><strong>{{ w.devanagari or w.word }}{% if w.kannada %} · {{ w.kannada }}{% endif %}</strong> — {{ w.role }}</li>
+          <li><strong>{% with text=w.devanagari or w.word %}{% include "_grammar_text.html" %}{% endwith %}</strong> — {% with text=w.role %}{% include "_grammar_text.html" %}{% endwith %}</li>
         {% endfor %}
       </ul>
     {% endif %}
+  </div>
   {% endif %}
 </section>
 {% endif %}

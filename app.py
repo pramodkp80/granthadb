@@ -9,7 +9,7 @@ import json
 import re
 from functools import lru_cache
 from pathlib import Path
-from flask import Flask, render_template, request, redirect, url_for, flash
+from flask import Flask, render_template, request, redirect, url_for, flash, jsonify
 from markupsafe import Markup, escape
 from sqlalchemy import or_, func, Text, cast, Integer
 from sqlalchemy.orm import subqueryload
@@ -19,15 +19,85 @@ from models import init_db, get_session, Grantha, Shloka, Teeka, Tippani
 from werkzeug.exceptions import BadRequest
 from sanskrit_workbench import (
     GRAMMAR_FIELDS, GRAMMAR_LABEL, edited_words, grammar_words,
-    script_variants, word_scripts,
+    script_variants, word_scripts, annotation_scripts,
+    load_sanskrit_patterns, pattern_rules, sandhi_notes,
+)
+from workbench_index import build_workbench_indexes
+from workbench_metadata import (
+    DISCOURSE_ROLE_CHOICES, DISCOURSE_ROLE_LABELS, DISCOURSE_ROLE_VALUES,
+    REGISTER_CHOICES, REGISTER_LABELS, REGISTER_VALUES,
 )
 
 app = Flask(__name__)
 app.secret_key = "granthadb-secret"
 app.jinja_env.filters["script_variants"] = script_variants
 app.jinja_env.filters["word_scripts"] = word_scripts
+app.jinja_env.filters["annotation_scripts"] = annotation_scripts
 app.jinja_env.filters["grammar_words"] = grammar_words
 app.jinja_env.globals["GRAMMAR_LABEL"] = GRAMMAR_LABEL
+app.jinja_env.globals["REGISTER_LABELS"] = REGISTER_LABELS
+app.jinja_env.globals["DISCOURSE_ROLE_LABELS"] = DISCOURSE_ROLE_LABELS
+app.jinja_env.globals["REGISTER_CHOICES"] = REGISTER_CHOICES
+app.jinja_env.globals["DISCOURSE_ROLE_CHOICES"] = DISCOURSE_ROLE_CHOICES
+app.jinja_env.filters["pattern_rules"] = pattern_rules
+app.jinja_env.filters["sandhi_notes"] = sandhi_notes
+
+
+@app.context_processor
+def grammar_reference():
+    return {"sanskrit_patterns": load_sanskrit_patterns()}
+
+
+def validated_metadata(field, allowed):
+    value = request.form.get(field, "").strip()
+    if value and value not in allowed:
+        raise BadRequest(f"Unsupported {field.replace('_', ' ')} value.")
+    return value
+
+
+@app.route("/grammar")
+def grammar():
+    db = get_db()
+    try:
+        indexes = load_workbench_indexes(db)
+        return render_template("grammar.html", sanskrit_patterns=indexes["patterns"])
+    finally:
+        db.close()
+
+
+@app.route("/roots")
+def roots():
+    db = get_db()
+    try:
+        indexes = load_workbench_indexes(db)
+        return render_template(
+            "roots.html", roots=indexes["roots"],
+            grantha_options=indexes["practice_deck"]["grantha_options"],
+        )
+    finally:
+        db.close()
+
+
+@app.route("/practice")
+def practice():
+    db = get_db()
+    try:
+        return render_template(
+            "practice.html",
+            grantha_options=[{"id": g.id, "name": g.grantha_name}
+                             for g in db.query(Grantha).order_by(Grantha.grantha_name)],
+        )
+    finally:
+        db.close()
+
+
+@app.route("/data/practice_deck.json")
+def practice_deck_data():
+    db = get_db()
+    try:
+        return jsonify(load_workbench_indexes(db)["practice_deck"])
+    finally:
+        db.close()
 
 engine = init_db(get_db_url())
 KNOWLEDGE_BASE_PATH = Path(__file__).resolve().parent / "knowledge_base" / "dvaita_terms.json"
@@ -36,6 +106,14 @@ GLOSSARY_WORD_CHARACTERS = r"\w\u0900-\u0963\u0966-\u097F\u0C80-\u0CFF"
 
 def get_db():
     return get_session(engine)
+
+
+def load_workbench_indexes(db):
+    granthas = db.query(Grantha).options(
+        subqueryload(Grantha.shlokas).subqueryload(Shloka.teekas)
+        .subqueryload(Teeka.tippani_list)
+    ).order_by(Grantha.grantha_name).all()
+    return build_workbench_indexes(granthas, load_sanskrit_patterns())
 
 
 def words_to_text(word_meanings: list) -> str:
@@ -132,6 +210,7 @@ def related_dvaita_terms(record, terms: list) -> list:
                       word.get("meaning", ""))
     )
     text_parts.extend(word.get(field, "") for word in word_meanings for field in GRAMMAR_FIELDS)
+    text_parts.extend(note["text"] for note in sandhi_notes(word_meanings))
     searchable = "\n".join(text_parts).casefold()
     related = []
     for term in terms:
@@ -273,6 +352,7 @@ def grantha_new():
             grantha_name=request.form["grantha_name"].strip(),
             author=request.form.get("author", "").strip(),
             description=request.form.get("description", "").strip(),
+            register=validated_metadata("register", REGISTER_VALUES),
         )
         db.add(g)
         db.commit()
@@ -296,6 +376,7 @@ def grantha_edit(gid):
         g.grantha_name = request.form["grantha_name"].strip()
         g.author = request.form.get("author", "").strip()
         g.description = request.form.get("description", "").strip()
+        g.register = validated_metadata("register", REGISTER_VALUES)
         db.commit()
         flash(f"Grantha '{g.grantha_name}' updated.", "success")
         db.close()
@@ -479,6 +560,7 @@ def teeka_new(sid):
             anvaya=form_sanskrit("anvaya"),
             teeka_number=request.form["teeka_number"].strip(),
             teeka_author=request.form.get("teeka_author", "").strip(),
+            discourse_role=validated_metadata("discourse_role", DISCOURSE_ROLE_VALUES),
             original_text=request.form.get("original_text", "").strip(),
             transliteration=request.form.get("transliteration", "").strip(),
             kannada_transliteration=request.form.get("kannada_transliteration", "").strip(),
@@ -516,6 +598,7 @@ def teeka_edit(tid):
         t.padaccheda = form_sanskrit("padaccheda", t.padaccheda)
         t.anvaya = form_sanskrit("anvaya", t.anvaya)
         t.teeka_author = request.form.get("teeka_author", "").strip()
+        t.discourse_role = validated_metadata("discourse_role", DISCOURSE_ROLE_VALUES)
         t.original_text = request.form.get("original_text", "").strip()
         t.transliteration = request.form.get("transliteration", "").strip()
         t.kannada_transliteration = request.form.get("kannada_transliteration", "").strip()
@@ -573,6 +656,7 @@ def tippani_new(tid):
             anvaya=form_sanskrit("anvaya"),
             tippani_number=request.form["tippani_number"].strip(),
             tippani_author=request.form.get("tippani_author", "").strip(),
+            discourse_role=validated_metadata("discourse_role", DISCOURSE_ROLE_VALUES),
             original_text=request.form.get("original_text", "").strip(),
             transliteration=request.form.get("transliteration", "").strip(),
             kannada_transliteration=request.form.get("kannada_transliteration", "").strip(),
@@ -611,6 +695,7 @@ def tippani_edit(tpid):
         tp.padaccheda = form_sanskrit("padaccheda", tp.padaccheda)
         tp.anvaya = form_sanskrit("anvaya", tp.anvaya)
         tp.tippani_author = request.form.get("tippani_author", "").strip()
+        tp.discourse_role = validated_metadata("discourse_role", DISCOURSE_ROLE_VALUES)
         tp.original_text = request.form.get("original_text", "").strip()
         tp.transliteration = request.form.get("transliteration", "").strip()
         tp.kannada_transliteration = request.form.get("kannada_transliteration", "").strip()
@@ -768,6 +853,8 @@ def reader():
                     if data:
                         rows.append({"kind": kind, "id": obj.id, "shloka_number": snum,
                                      "sub_number": sub_num, "author": author,
+                                     "discourse_role": getattr(obj, "discourse_role", ""),
+                                     "original_text": obj.original_text or "",
                                      "data": data,
                                      "anvaya": obj.anvaya or "",
                                      "raw": {
@@ -782,6 +869,8 @@ def reader():
     return render_template("reader.html",
                            granthas=granthas,
                            selected_grantha=selected_grantha,
+                           selected_register=(selected_grantha.register or "")
+                           if selected_grantha else "",
                            selected_gid=gid,
                            tippani_authors=tippani_authors,
                            tippani_authors_by_grantha=tippani_authors_by_grantha,
