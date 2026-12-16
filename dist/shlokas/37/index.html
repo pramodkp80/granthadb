@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:37">
@@ -135,6 +150,7 @@ Evaṃ vimuktiyogyāśca tamogāḥ sṛtisaṃsthitāḥ |</div>
   
 
   
+
 
 
     
@@ -503,6 +519,7 @@ Evaṃ vimuktiyogyāśca tamogāḥ sṛtisaṃsthitāḥ |</div>
   
 
 
+
             
               <p class="section-label mb-1">Transliteration</p>
               <div class="shloka-text small mb-3">**muktacetanavibhāgastallakṣaṇaṃ ca**
@@ -858,6 +875,7 @@ pāntīti pāścakravartinaḥ | narā manuṣyottamāḥ | tuśabdo&#39;vadhār
   
 
   
+
 
                         
                           <p class="section-label mb-1">Transliteration</p>
@@ -1224,6 +1242,7 @@ pāntīti pāścakravartinaḥ | narā manuṣyottamāḥ | tuśabdo&#39;vadhār
   
 
   
+
 
                         
                           <p class="section-label mb-1">Transliteration</p>
@@ -1659,6 +1678,7 @@ pāntīti pāścakravartinaḥ | narā manuṣyottamāḥ | tuśabdo&#39;vadhār
   
 
   
+
 
                         
                           <p class="section-label mb-1">Transliteration</p>
@@ -2278,6 +2298,7 @@ iti granthāntare gandharvādīnāmadhikānāmapi śravaṇāttadvirodha ityata 
 
   
 
+
                         
                           <p class="section-label mb-1">Transliteration</p>
                           <div class="shloka-text small mb-3">(pāṃ.ṭi.) pitṛpatvamiti kaḥ vibhājakopādhiḥ iti bhrāntiṃ nivārayati pāntīti || naraśabdasya sarvamanuṣyaparatvabhrāntivāraṇāya āha manuṣyottamā iti || yadyapi ‘devarṣi’ ityādivākye vibhāgaḥ eva pratīyate sfuṭaṃ na tāratamyam tathā&#39;pi saṃsāradaśāyāṃ tāratamyopete brahmādau prasiddha devarṣi ādi saṃjñayā eva uddeśāt, tāratamyamuktaprāyamiti bhāvaḥ || nanu pañcadhā iti ayuktam, gandharvāṇām, karmadevānām, urvaśyādyapsarasām, ājānadevānāṃ muktaprabhedatvasya
@@ -2881,6 +2902,7 @@ iti tāratamyameva uktam || idamapi atra api ṭīkāyāṃ tena ityādinā mok�
 
   
 
+
                         
                           <p class="section-label mb-1">Transliteration</p>
                           <div class="shloka-text small mb-3">(kā. ṭi.) tathāpi devarṣyādibhedena muktiyogyān vibhajya tadatideśa eva mukteṣu kiṃ na kṛta ityūta āha || idānīmiti || duḥkhasaṃsthavibhāgānantaramityarthaḥ || muktāmuktabhedena duḥkhaspṛṣṭavibhāge kṛte tadubhayavibhāgasyaivākāṅkṣitatvāditi bhāvaḥ | pitṛpatvameko vibhājakopādhiriti bhrāntinirāsāyāha || pāntīti || pātutvasya devādisādhāraṇyānna vibhājakatetyato vivakṣitārthamāha || cakravartina iti || devatvādijātivaccakravartitvajātereva vibhājakatvamiti bhāvaḥ | sarvamanuṣyāṇāṃ muktyayogādāha || manuṣyottamā iti || teneti || yadyapi pañcadhaivaityavadhāraṇena muktānāmekajātīyatvanirāsa eva labhyate tathāpi tāratamyopādakatvenaiva pañcavidhatvāvadhāraṇātsāmyanirāso&#39;pi sidhyati | tathā hi ‘brahmāntā uttarottaram | muktāḥ śataguṇādriktāḥ’ iti tattvavivekoktamuktatāratamyamanupapannam | yuvā syādityādimūlaśrutau manuṣyatvādijātiviśiṣṭānāmeva tāratamyokteḥ | muktau ca tadapāyāt’ iti mataṃ na śraddheyam | muktānāmapi manuṣyatvādijātiviśiṣṭatvena tāratamyopapatteriti |
@@ -3340,6 +3362,7 @@ kecittu yeṣāṃ tāratamyaṃ viśiṣya śrutyādiprasiddhaṃ teṣāmatrai
   
 
   
+
 
 
             
@@ -3841,6 +3864,7 @@ devarṣyādibhedena pañcadhā ityasyānukarṣaṇārthaścakāraḥ |
 
   
 
+
                         
                           <p class="section-label mb-1">Transliteration</p>
                           <div class="shloka-text small mb-3">(śrī.ṭi.) muktaprabhedamiti | muktānāṃ devarṣyādiprabhedaṃ prakāramityarthaḥ |
@@ -4030,6 +4054,7 @@ devarṣyādibhedena pañcadhā ityasyānukarṣaṇārthaścakāraḥ |
   
 
   
+
 
                         
                           <p class="section-label mb-1">Transliteration</p>
@@ -4335,6 +4360,7 @@ devarṣyādibhedena pañcadhā ityasyānukarṣaṇārthaścakāraḥ |
 
   
 
+
                         
                           <p class="section-label mb-1">Transliteration</p>
                           <div class="shloka-text small mb-3">(pā.bhā.) muktaprabhedam muktaprabhedaprakāram |
@@ -4512,6 +4538,7 @@ devarṣyādibhedena pañcadhā ityasyānukarṣaṇārthaścakāraḥ |
   
 
   
+
 
                         
                           <p class="section-label mb-1">Transliteration</p>
@@ -4815,1812 +4842,1024 @@ devarṣyādibhedena pañcadhā ityasyānukarṣaṇārthaścakāraḥ |
 
 
   <template data-glossary-content="nitya-anitya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">nitya / anitya / nityānitya · नित्य / अनित्य / नित्यानित्य · ನಿತ್ಯ / ಅನಿತ್ಯ / ನಿತ್ಯಾನಿತ್ಯ</div>
+  <p class="mb-1">Eternal (nitya), non-eternal (anitya), and both eternal/non-eternal in the classification named nityānitya. Tattvasankhyana 1 uses these categories to classify insentient reality; the referent and respect in which something is eternal must be checked in its commentary.</p>
+  <p class="mb-2" lang="kn">ನಿತ್ಯ, ಅನಿತ್ಯ ಮತ್ತು ನಿತ್ಯಾನಿತ್ಯ ಎಂಬುದು ಅಚೇತನ ತತ್ತ್ವಗಳ ಕಾಲಸಂಬಂಧಿ ವಿಭಾಗ. ಯಾವುದನ್ನು ಯಾವ ದೃಷ್ಟಿಯಿಂದ ನಿತ್ಯವೆಂದು ಹೇಳಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸಂಬಂಧಿತ ಟೀಕೆಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸಬೇಕು.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Verse 9 names the Vedas, time, and prakṛti among nitya entities and says nityānitya is threefold and anitya twofold.</p>
+    <p class="text-muted mb-2">This reports the verse&#39;s classification without enumerating all subcategories.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> These labels are used in a specific chapter taxonomy. Do not map them automatically to other schools&#39; classifications without checking the author and commentary.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> नित्यानित्य (nityānitya) is a compound of नित्य (nitya) and अनित्य (anitya).
+      <span class="text-muted">The compound signals a combined or qualified category here; the precise relation is context-dependent.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            nitya / anitya / nityānitya · नित्य / अनित्य / नित्यानित्य
-             · ನಿತ್ಯ / ಅನಿತ್ಯ / ನಿತ್ಯಾನಿತ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Eternal (nitya), non-eternal (anitya), and both eternal/non-eternal in the classification named nityānitya. Tattvasankhyana 1 uses these categories to classify insentient reality; the referent and respect in which something is eternal must be checked in its commentary.</p>
-            <p class="mb-2" lang="kn">ನಿತ್ಯ, ಅನಿತ್ಯ ಮತ್ತು ನಿತ್ಯಾನಿತ್ಯ ಎಂಬುದು ಅಚೇತನ ತತ್ತ್ವಗಳ ಕಾಲಸಂಬಂಧಿ ವಿಭಾಗ. ಯಾವುದನ್ನು ಯಾವ ದೃಷ್ಟಿಯಿಂದ ನಿತ್ಯವೆಂದು ಹೇಳಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸಂಬಂಧಿತ ಟೀಕೆಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸಬೇಕು.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Verse 9 names the Vedas, time, and prakṛti among nitya entities and says nityānitya is threefold and anitya twofold.</p>
-              <p class="small text-muted mb-2">This reports the verse&#39;s classification without enumerating all subcategories.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> These labels are used in a specific chapter taxonomy. Do not map them automatically to other schools&#39; classifications without checking the author and commentary.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> नित्यानित्य (nityānitya) is a compound of नित्य (nitya) and अनित्य (anitya).
-                <span class="text-muted">The compound signals a combined or qualified category here; the precise relation is context-dependent.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 8
-                    
-                     — Second pāda; GranthaDB Shloka id 40
-                    <span class="text-muted">(Begins the nitya/anitya classification of acetana.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 9
-                    
-                     — Both pādas; GranthaDB Shloka id 41
-                    <span class="text-muted">(Lists examples of nitya and names nityānitya and anitya divisions.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 8
+           — Second pāda; GranthaDB Shloka id 40
+        </div>
+      
+        <div>
+          Tattvasankhyana, Shloka 9
+           — Both pādas; GranthaDB Shloka id 41
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="moksha">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">mokṣa · मोक्ष · ಮೋಕ್ಷ</div>
+  <p class="mb-1">Liberation, the release from saṃsāra and attainment of the spiritual goal. In Dvaita, the liberated self remains distinct from and dependent on Viṣṇu.</p>
+  <p class="mb-2" lang="kn">ಸಂಸಾರದಿಂದ ಮುಕ್ತಿ ಹೊಂದಿ ಪರಮ ಗುರಿಯನ್ನು ಪಡೆಯುವುದು ಮೋಕ್ಷ. ದ್ವೈತದಲ್ಲಿ ಮುಕ್ತ ಜೀವವು ವಿಷ್ಣುವಿನಿಂದ ಭಿನ್ನವಾಗಿಯೇ ಮತ್ತು ಅವನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿಯೇ ಇರುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The opening teeka says a seeker of liberation must understand the Supreme Lord and the world&#39;s relation to Him.</p>
+    <p class="text-muted mb-2">Paraphrase of Tattvasankhyana 1, Teeka 2.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Do not interpret liberation as identity with Viṣṇu in a Dvaita passage; check how the author describes the liberated self&#39;s relation to the Lord.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> मोक्ष (mokṣa) is a masculine noun. मोक्षार्थिन् (mokṣārthin) means one seeking liberation.
+      <span class="text-muted">The compound form is built from mokṣa and arthin (&#39;seeking/desiring&#39;).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            mokṣa · मोक्ष
-             · ಮೋಕ್ಷ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Liberation, the release from saṃsāra and attainment of the spiritual goal. In Dvaita, the liberated self remains distinct from and dependent on Viṣṇu.</p>
-            <p class="mb-2" lang="kn">ಸಂಸಾರದಿಂದ ಮುಕ್ತಿ ಹೊಂದಿ ಪರಮ ಗುರಿಯನ್ನು ಪಡೆಯುವುದು ಮೋಕ್ಷ. ದ್ವೈತದಲ್ಲಿ ಮುಕ್ತ ಜೀವವು ವಿಷ್ಣುವಿನಿಂದ ಭಿನ್ನವಾಗಿಯೇ ಮತ್ತು ಅವನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿಯೇ ಇರುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The opening teeka says a seeker of liberation must understand the Supreme Lord and the world&#39;s relation to Him.</p>
-              <p class="small text-muted mb-2">Paraphrase of Tattvasankhyana 1, Teeka 2.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Do not interpret liberation as identity with Viṣṇu in a Dvaita passage; check how the author describes the liberated self&#39;s relation to the Lord.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> मोक्ष (mokṣa) is a masculine noun. मोक्षार्थिन् (mokṣārthin) means one seeking liberation.
-                <span class="text-muted">The compound form is built from mokṣa and arthin (&#39;seeking/desiring&#39;).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Teeka
-                    
-                     — Tattvasankhyana 1, Teeka 2; related Sri Kashi Timmanacharya, Teeka 1, Tippani 8 (GranthaDB Tippani id 8)
-                    <span class="text-muted">(Opening argument addresses the mumukṣu and knowledge for liberation.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
-                    
-                     — Section “Dvaita Vedanta”; liberation and the soul&#39;s dependence on Viṣṇu
-                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayateertharu, Teeka
+           — Tattvasankhyana 1, Teeka 2; related Sri Kashi Timmanacharya, Teeka 1, Tippani 8 (GranthaDB Tippani id 8)
+        </div>
+      
+        <div>
+          
+            <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+          
+           — Section “Dvaita Vedanta”; liberation and the soul&#39;s dependence on Viṣṇu
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="dha-pratyaya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">-dhā / -vidha (dvidhā, dvividha) · द्विधा · ದ್ವಿಧಾ</div>
+  <p class="mb-1">Suffixes meaning &#39;in n ways / n-fold&#39;: dvidhā or dvedhā = in two ways, pañcadhā = in five ways, dvividha = two-fold.</p>
+  <p class="mb-2" lang="kn">&#39;n ವಿಧದಲ್ಲಿ&#39; ಎಂಬರ್ಥದ ಪ್ರತ್ಯಯಗಳು: ದ್ವಿಧಾ/ದ್ವೇಧಾ = ಎರಡು ವಿಧ, ಪಞ್ಚಧಾ = ಐದು ವಿಧ.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Tippani 107 and 108 note that the -dhā word signals a further sub-division: otherwise the verse would simply say &#39;bhāva and abhāva, the two&#39;. dvedhā and dvidhā are forms of the same suffix.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> द्वेधा + एव → द्वेधैव (vṛddhi sandhi) in Shloka 3.
+      <span class="text-muted">Counting the types, not the individuals (Tippani 77).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            -dhā / -vidha (dvidhā, dvividha) · द्विधा
-             · ದ್ವಿಧಾ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Suffixes meaning &#39;in n ways / n-fold&#39;: dvidhā or dvedhā = in two ways, pañcadhā = in five ways, dvividha = two-fold.</p>
-            <p class="mb-2" lang="kn">&#39;n ವಿಧದಲ್ಲಿ&#39; ಎಂಬರ್ಥದ ಪ್ರತ್ಯಯಗಳು: ದ್ವಿಧಾ/ದ್ವೇಧಾ = ಎರಡು ವಿಧ, ಪಞ್ಚಧಾ = ಐದು ವಿಧ.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Tippani 107 and 108 note that the -dhā word signals a further sub-division: otherwise the verse would simply say &#39;bhāva and abhāva, the two&#39;. dvedhā and dvidhā are forms of the same suffix.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> द्वेधा + एव → द्वेधैव (vṛddhi sandhi) in Shloka 3.
-                <span class="text-muted">Counting the types, not the individuals (Tippani 77).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Bidarahalli Srinivasa Tirtha and Sri Satyadharma Teertharu, Tippani
-                    
-                     — Tattvasankhyana 2, Teeka 1, Tippani 2 and 3 (GranthaDB Tippani ids 107, 108)
-                    <span class="text-muted">(Role of the dhā suffix.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Bidarahalli Srinivasa Tirtha and Sri Satyadharma Teertharu, Tippani
+           — Tattvasankhyana 2, Teeka 1, Tippani 2 and 3 (GranthaDB Tippani ids 107, 108)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="mukta-five-classes-taratamya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">the five classes of the liberated (devas, ṛṣis, pitṛs, emperors and the best of humans) and their gradation · देवर्षि / पितृ / चक्रवर्ती / मनुष्योत्तम · ದೇವರ್ಷಿ / ಪಿತೃ / ಚಕ್ರವರ್ತಿ / ಮನುಷ್ಯೋತ್ತಮ</div>
+  <p class="mb-1">In Tattvasankhyana Shloka 5 the liberated (mukta) are divided into several classes, listed by name in the verse with &#39;devarṣi&#39; and so on. Tippani 4 (Teeka 1) explains the word &#39;naras&#39; in the list as &#39;the best among humans&#39; (manuṣyottamāḥ), to stop it being taken to mean all humans. The same Tippani says that although the list seems to show only a division and not an order of rank, the classes are named by their well-known titles while still in saṃsāra, and rank (tāratamya) among them is implied. Tippani 5 quotes a line (&#39;deva-viśeṣāḥ pitaro manuṣya-viśeṣāś cakravartinaḥ&#39;) and says the fivefold count was given to make the gradation clear.</p>
+  <p class="mb-2" lang="kn">ಶ್ಲೋಕ ೫ರಲ್ಲಿ ಮುಕ್ತರ ವರ್ಗಗಳು: ದೇವರ್ಷಿ ಮೊದಲಾದವು. &#39;ನರ&#39; ಎಂದರೆ ಮನುಷ್ಯೋತ್ತಮರು ಮಾತ್ರ (ಟಿಪ್ಪಣಿ ೪). ತಾರತಮ್ಯವನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಲು ಪಂಚವಿಧ ಎಣಿಕೆ (ಟಿಪ್ಪಣಿ ೫).</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example (Tippani 4, Teeka 1): &#39;manuṣyottamā iti&#39; is added to prevent the error of reading &#39;nara&#39; as every human being.</p>
+    <p class="text-muted mb-2">The names of the five classes in the verse were not re-read from the shloka; this entry follows the Tippani&#39;s own wording.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Partly read. Tippani 2 (Teeka 1) separately argues that gandharvas and the like are included among these classes. Open issue from earlier audit: the Shloka 5 translation also names other classes of souls (ayogya), which no Tippani read so far supports.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            the five classes of the liberated (devas, ṛṣis, pitṛs, emperors and the best of humans) and their gradation · देवर्षि / पितृ / चक्रवर्ती / मनुष्योत्तम
-             · ದೇವರ್ಷಿ / ಪಿತೃ / ಚಕ್ರವರ್ತಿ / ಮನುಷ್ಯೋತ್ತಮ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">In Tattvasankhyana Shloka 5 the liberated (mukta) are divided into several classes, listed by name in the verse with &#39;devarṣi&#39; and so on. Tippani 4 (Teeka 1) explains the word &#39;naras&#39; in the list as &#39;the best among humans&#39; (manuṣyottamāḥ), to stop it being taken to mean all humans. The same Tippani says that although the list seems to show only a division and not an order of rank, the classes are named by their well-known titles while still in saṃsāra, and rank (tāratamya) among them is implied. Tippani 5 quotes a line (&#39;deva-viśeṣāḥ pitaro manuṣya-viśeṣāś cakravartinaḥ&#39;) and says the fivefold count was given to make the gradation clear.</p>
-            <p class="mb-2" lang="kn">ಶ್ಲೋಕ ೫ರಲ್ಲಿ ಮುಕ್ತರ ವರ್ಗಗಳು: ದೇವರ್ಷಿ ಮೊದಲಾದವು. &#39;ನರ&#39; ಎಂದರೆ ಮನುಷ್ಯೋತ್ತಮರು ಮಾತ್ರ (ಟಿಪ್ಪಣಿ ೪). ತಾರತಮ್ಯವನ್ನು ಸ್ಪಷ್ಟಪಡಿಸಲು ಪಂಚವಿಧ ಎಣಿಕೆ (ಟಿಪ್ಪಣಿ ೫).</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 4, Teeka 1): &#39;manuṣyottamā iti&#39; is added to prevent the error of reading &#39;nara&#39; as every human being.</p>
-              <p class="small text-muted mb-2">The names of the five classes in the verse were not re-read from the shloka; this entry follows the Tippani&#39;s own wording.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Partly read. Tippani 2 (Teeka 1) separately argues that gandharvas and the like are included among these classes. Open issue from earlier audit: the Shloka 5 translation also names other classes of souls (ayogya), which no Tippani read so far supports.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Tattvasankhyana 5, Teeka 1, Tippani 4 (GranthaDB Tippani id 149)
-                    <span class="text-muted">(Passage read in part.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Tippani (author not recorded in extract)
-                    
-                     — Tattvasankhyana 5, Teeka 1, Tippani 5 (GranthaDB Tippani id 150)
-                    <span class="text-muted">(Quoted line confirmed; its source is not traced.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Tippani (author not recorded in extract)
-                    
-                     — Tattvasankhyana 5, Teeka 1, Tippani 2 (GranthaDB Tippani id 147)
-                    <span class="text-muted">(Inclusion of gandharvas confirmed.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Tattvasankhyana 5, Teeka 1, Tippani 4 (GranthaDB Tippani id 149)
+        </div>
+      
+        <div>
+          Tippani (author not recorded in extract)
+           — Tattvasankhyana 5, Teeka 1, Tippani 5 (GranthaDB Tippani id 150)
+        </div>
+      
+        <div>
+          Tippani (author not recorded in extract)
+           — Tattvasankhyana 5, Teeka 1, Tippani 2 (GranthaDB Tippani id 147)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="tamoga-tamoyogya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">tamoga and tamoyogya (those headed for darkness) · तमोग / तमोयोग्य · ತಮೋಗ / ತಮೋಯೋಗ್ಯ</div>
+  <p class="mb-1">In Tattvasankhyana Shloka 6 the commentators discuss the word &#39;tamoga&#39;. Tippani 2 (Teeka 1) says it means &#39;tamoyogya&#39;, those fit for darkness (tamas), as the later verse&#39;s wording says; and not &#39;those who have already reached darkness&#39; (prāpta-tamasaḥ), since the later division of tamoyogyas into the classes of daityas, rākṣasas and piśācas (dairya-rakṣaḥ-piśācakāḥ) would then contradict it. Tippani 3 reads the word as formed with the suffix &#39;ḍa&#39; by the &#39;bāhulaka&#39; rule in the sense of &#39;worthy of&#39;. Tippani 5 defines tamoyogyatā as being in the form of a firm hatred (dṛḍha-dveṣa) and the like that leads to darkness, the counterpart to the firm devotion that marks a soul fit for liberation.</p>
+  <p class="mb-2" lang="kn">&#39;ತಮೋಗ&#39; ಎಂದರೆ &#39;ತಮೋಯೋಗ್ಯ&#39;, ಅಂಧಂತಮಸ್ಸಿಗೆ ಯೋಗ್ಯರು; ಈಗಾಗಲೇ ತಮಸ್ಸು ಪಡೆದವರು ಎಂದಲ್ಲ. ದೃಢದ್ವೇಷಾದಿಗಳೇ ತಮೋಯೋಗ್ಯತೆ. ಬಾಹುಲಕದಿಂದ &#39;ಡ&#39; ಪ್ರತ್ಯಯ ಎಂದು ಟಿಪ್ಪಣಿ ೩.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example (Tippani 2, Teeka 1): the reading &#39;prāpta-tamasaḥ&#39; is rejected because of the later verse&#39;s division of the tamoyogyas into daityas, rākṣasas and piśācas.</p>
+    <p class="text-muted mb-2">Tippani 5 then asks why the saṃsāra-dwellers (sṛti-saṃsthitāḥ) are listed separately if they too are fit for darkness; the reply is that tamoyogyas are of lower rank and so not primary. The commentary also uses &#39;nitya-liṅga-āliṅgitatva&#39; for another point; that was not read in full.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Partly read. Related to an open issue in the audit notes: the Shloka 5 translation names tamoga and sṛtisaṃsthita as ayogya classes. Tippani 4 here (id 158) was only extracted, not re-read.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            tamoga and tamoyogya (those headed for darkness) · तमोग / तमोयोग्य
-             · ತಮೋಗ / ತಮೋಯೋಗ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">In Tattvasankhyana Shloka 6 the commentators discuss the word &#39;tamoga&#39;. Tippani 2 (Teeka 1) says it means &#39;tamoyogya&#39;, those fit for darkness (tamas), as the later verse&#39;s wording says; and not &#39;those who have already reached darkness&#39; (prāpta-tamasaḥ), since the later division of tamoyogyas into the classes of daityas, rākṣasas and piśācas (dairya-rakṣaḥ-piśācakāḥ) would then contradict it. Tippani 3 reads the word as formed with the suffix &#39;ḍa&#39; by the &#39;bāhulaka&#39; rule in the sense of &#39;worthy of&#39;. Tippani 5 defines tamoyogyatā as being in the form of a firm hatred (dṛḍha-dveṣa) and the like that leads to darkness, the counterpart to the firm devotion that marks a soul fit for liberation.</p>
-            <p class="mb-2" lang="kn">&#39;ತಮೋಗ&#39; ಎಂದರೆ &#39;ತಮೋಯೋಗ್ಯ&#39;, ಅಂಧಂತಮಸ್ಸಿಗೆ ಯೋಗ್ಯರು; ಈಗಾಗಲೇ ತಮಸ್ಸು ಪಡೆದವರು ಎಂದಲ್ಲ. ದೃಢದ್ವೇಷಾದಿಗಳೇ ತಮೋಯೋಗ್ಯತೆ. ಬಾಹುಲಕದಿಂದ &#39;ಡ&#39; ಪ್ರತ್ಯಯ ಎಂದು ಟಿಪ್ಪಣಿ ೩.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 2, Teeka 1): the reading &#39;prāpta-tamasaḥ&#39; is rejected because of the later verse&#39;s division of the tamoyogyas into daityas, rākṣasas and piśācas.</p>
-              <p class="small text-muted mb-2">Tippani 5 then asks why the saṃsāra-dwellers (sṛti-saṃsthitāḥ) are listed separately if they too are fit for darkness; the reply is that tamoyogyas are of lower rank and so not primary. The commentary also uses &#39;nitya-liṅga-āliṅgitatva&#39; for another point; that was not read in full.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Partly read. Related to an open issue in the audit notes: the Shloka 5 translation names tamoga and sṛtisaṃsthita as ayogya classes. Tippani 4 here (id 158) was only extracted, not re-read.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Bidarahalli Srinivasa Tirtha, Tippani
-                    
-                     — Tattvasankhyana 6, Teeka 1, Tippani 2 (GranthaDB Tippani id 156)
-                    <span class="text-muted">(Passage read in part.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertha, Tippani
-                    
-                     — Tattvasankhyana 6, Teeka 1, Tippani 3 (GranthaDB Tippani id 157)
-                    <span class="text-muted">(Opening read.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 6, Teeka 1, Tippani 5 (GranthaDB Tippani id 159)
-                    <span class="text-muted">(Opening read.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Bidarahalli Srinivasa Tirtha, Tippani
+           — Tattvasankhyana 6, Teeka 1, Tippani 2 (GranthaDB Tippani id 156)
+        </div>
+      
+        <div>
+          Sri Satyadharma Teertha, Tippani
+           — Tattvasankhyana 6, Teeka 1, Tippani 3 (GranthaDB Tippani id 157)
+        </div>
+      
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 6, Teeka 1, Tippani 5 (GranthaDB Tippani id 159)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="vibhaga">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">vibhāga · विभाग · ವಿಭಾಗ</div>
+  <p class="mb-1">Division or classification of a stated subject into its kinds. Kashi&#39;s Tippani identifies dvividham as the verse&#39;s division.</p>
+  <p class="mb-2" lang="kn">ಸೂಚಿಸಿದ ವಿಷಯವನ್ನು ಅದರ ಬಗೆಗಳಾಗಿ ವಿಂಗಡಿಸುವುದು ವಿಭಾಗ. ಶ್ಲೋಕದ ದ್ವಿವಿಧಮ್ ಎಂಬುದನ್ನು ಟಿಪ್ಪಣಿ ವಿಭಾಗವೆಂದು ಗುರುತಿಸುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The verse divides tattva into svatantra and asvatantra.</p>
+    <p class="text-muted mb-2">This is the classification stated in the verse.</p>
+  
+  
+  
+    <p class="mb-2"><strong>Grammar:</strong> द्विविधम् (dvividham) is composed from द्वि (dvi, &#39;two&#39;) and विध (vidha, &#39;kind/manner&#39;).
+      <span class="text-muted">In this context it expresses a twofold division.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            vibhāga · विभाग
-             · ವಿಭಾಗ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Division or classification of a stated subject into its kinds. Kashi&#39;s Tippani identifies dvividham as the verse&#39;s division.</p>
-            <p class="mb-2" lang="kn">ಸೂಚಿಸಿದ ವಿಷಯವನ್ನು ಅದರ ಬಗೆಗಳಾಗಿ ವಿಂಗಡಿಸುವುದು ವಿಭಾಗ. ಶ್ಲೋಕದ ದ್ವಿವಿಧಮ್ ಎಂಬುದನ್ನು ಟಿಪ್ಪಣಿ ವಿಭಾಗವೆಂದು ಗುರುತಿಸುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The verse divides tattva into svatantra and asvatantra.</p>
-              <p class="small text-muted mb-2">This is the classification stated in the verse.</p>
-            
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> द्विविधम् (dvividham) is composed from द्वि (dvi, &#39;two&#39;) and विध (vidha, &#39;kind/manner&#39;).
-                <span class="text-muted">In this context it expresses a twofold division.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 1
-                    
-                     — First pāda; GranthaDB Shloka id 33
-                    <span class="text-muted">(Primary classification.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 4, Tippani 7; GranthaDB Tippani id 37
-                    <span class="text-muted">(The text states द्विविधमिति विभागः.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 1
+           — First pāda; GranthaDB Shloka id 33
+        </div>
+      
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 4, Tippani 7; GranthaDB Tippani id 37
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="taratamya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">tāratamya · तारतम्य · ತಾರತಮ್ಯ</div>
+  <p class="mb-1">Gradation or hierarchy. In Dvaita it expresses that even liberated souls differ in degree of bliss; it is not a statement of equality.</p>
+  <p class="mb-2" lang="kn">ತಾರತಮ್ಯ ಎಂದರೆ ಶ್ರೇಣಿ ಅಥವಾ ಹೆಚ್ಚು-ಕಡಿಮೆ. ದ್ವೈತದಲ್ಲಿ ಮುಕ್ತರಲ್ಲಿಯೂ ಆನಂದದ ತಾರತಮ್ಯವಿದೆ ಎಂಬ ಅರ್ಥ; ಸಮಾನತೆಯಲ್ಲ.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Tippani 149 says the verse gives the division but only implies the gradation, which comes through the order of names. Tippani 147 reads the tu in Teeka 37.1 as excluding those who deny gradation. Cited verses inside the tippani have not been traced to their sources.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            tāratamya · तारतम्य
-             · ತಾರತಮ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Gradation or hierarchy. In Dvaita it expresses that even liberated souls differ in degree of bliss; it is not a statement of equality.</p>
-            <p class="mb-2" lang="kn">ತಾರತಮ್ಯ ಎಂದರೆ ಶ್ರೇಣಿ ಅಥವಾ ಹೆಚ್ಚು-ಕಡಿಮೆ. ದ್ವೈತದಲ್ಲಿ ಮುಕ್ತರಲ್ಲಿಯೂ ಆನಂದದ ತಾರತಮ್ಯವಿದೆ ಎಂಬ ಅರ್ಥ; ಸಮಾನತೆಯಲ್ಲ.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Tippani 149 says the verse gives the division but only implies the gradation, which comes through the order of names. Tippani 147 reads the tu in Teeka 37.1 as excluding those who deny gradation. Cited verses inside the tippani have not been traced to their sources.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Raghavendra Tirtha (Rayaru) and others, Tippani
-                    
-                     — Tattvasankhyana 5, Teeka 1; GranthaDB Tippani ids 147-149
-                    <span class="text-muted">(Audit report records the discussion; individual lines need full-text verification before wider citation.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Raghavendra Tirtha (Rayaru) and others, Tippani
+           — Tattvasankhyana 5, Teeka 1; GranthaDB Tippani ids 147-149
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="virodha">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">virodha (contradiction or incompatibility) · विरोध · ವಿರೋಧ</div>
+  <p class="mb-1">Contradiction, conflict, or incompatibility. Commentators invoke virodha to reject a thesis that conflicts with perception, inference, or scripture (pratyakṣādivirodha / pramāṇavirodha, Teeka 8) or to verify that a proposed definition does not clash with earlier statements (na tadvirodhaḥ, Tippanis 34–35).</p>
+  <p class="mb-2" lang="kn">ವಿರೋಧ ಅಥವಾ ಅಸಂಗತಿ. ಒಂದು ವಾದವು ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಅಥವಾ ಶಾಸ್ತ್ರಪ್ರಮಾಣಗಳಿಗೆ ವಿರುದ್ಧವಾಗಿದ್ದಾಗ (ಪ್ರತ್ಯಕ್ಷಾದಿವಿರೋಧ / ಪ್ರಮಾಣವಿರೋಧ — ತೀಕಾ ೮) ಅದನ್ನು ನಿರಾಕರಿಸಲು, ಅಥವಾ ಲಕ್ಷಣವು ಹಿಂದಿನ ಮಾತಿಗೆ ವಿರುದ್ಧವಲ್ಲ ಎಂದು ತೋರಿಸಲು (ನ ತದ್ವಿರೋಧಃ — ಟಿಪ್ಪಣಿ ೩೪-೩೫) ಈ ಪದವನ್ನು ಬಳಸುತ್ತಾರೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> यदि तत्वमेव नास्तीति ब्रूयात्तदा प्रatyakṣādivirodhaḥ — If one were to say that reality does not exist at all, there would be contradiction with perception and the other means of knowledge (Tattvasankhyana Teeka 8).</p>
+    <p class="text-muted mb-2">Direct perception of entities like a pot refutes a blanket denial of reality.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Related to badhaka (a sublating cognition) and vyaghata (self-defeating contradiction); virodha is the broader term for conflict with an established pramāṇa or prior assertion.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> विरोधः (virodhaḥ): masculine noun from वि-√रुध् (vi-√rudh, &#39;to oppose/obstruct&#39;).
+      <span class="text-muted">Often appears at the end of a tatpuruṣa compound naming the source contradicted (e.g., प्रत्यक्षादिविरोधः, प्रमाणविरोधः).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            virodha (contradiction or incompatibility) · विरोध
-             · ವಿರೋಧ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Contradiction, conflict, or incompatibility. Commentators invoke virodha to reject a thesis that conflicts with perception, inference, or scripture (pratyakṣādivirodha / pramāṇavirodha, Teeka 8) or to verify that a proposed definition does not clash with earlier statements (na tadvirodhaḥ, Tippanis 34–35).</p>
-            <p class="mb-2" lang="kn">ವಿರೋಧ ಅಥವಾ ಅಸಂಗತಿ. ಒಂದು ವಾದವು ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಅಥವಾ ಶಾಸ್ತ್ರಪ್ರಮಾಣಗಳಿಗೆ ವಿರುದ್ಧವಾಗಿದ್ದಾಗ (ಪ್ರತ್ಯಕ್ಷಾದಿವಿರೋಧ / ಪ್ರಮಾಣವಿರೋಧ — ತೀಕಾ ೮) ಅದನ್ನು ನಿರಾಕರಿಸಲು, ಅಥವಾ ಲಕ್ಷಣವು ಹಿಂದಿನ ಮಾತಿಗೆ ವಿರುದ್ಧವಲ್ಲ ಎಂದು ತೋರಿಸಲು (ನ ತದ್ವಿರೋಧಃ — ಟಿಪ್ಪಣಿ ೩೪-೩೫) ಈ ಪದವನ್ನು ಬಳಸುತ್ತಾರೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> यदि तत्वमेव नास्तीति ब्रूयात्तदा प्रatyakṣādivirodhaḥ — If one were to say that reality does not exist at all, there would be contradiction with perception and the other means of knowledge (Tattvasankhyana Teeka 8).</p>
-              <p class="small text-muted mb-2">Direct perception of entities like a pot refutes a blanket denial of reality.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Related to badhaka (a sublating cognition) and vyaghata (self-defeating contradiction); virodha is the broader term for conflict with an established pramāṇa or prior assertion.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> विरोधः (virodhaḥ): masculine noun from वि-√रुध् (vi-√rudh, &#39;to oppose/obstruct&#39;).
-                <span class="text-muted">Often appears at the end of a tatpuruṣa compound naming the source contradicted (e.g., प्रत्यक्षादिविरोधः, प्रमाणविरोधः).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teeka
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 8
-                    <span class="text-muted">(Raises pratyakṣādivirodhaḥ against denying all reality.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 4; Tippanis 34 and 35
-                    <span class="text-muted">(Uses na tadvirodhaḥ to confirm doctrinal consistency.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teeka
+           — Grantha 2; parent Shloka id 33; Teeka id 8
+        </div>
+      
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 4; Tippanis 34 and 35
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="prameya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">prameya · प्रमेय · ಪ್ರಮೇಯ</div>
+  <p class="mb-1">An object of cognition or something knowable. The Tippani uses prameyatva while testing whether an account of tattva would over-include the objects that appear in an illusion.</p>
+  <p class="mb-2" lang="kn">ಜ್ಞಾನಕ್ಕೆ ವಿಷಯವಾಗುವ ಅಥವಾ ತಿಳಿಯಬಹುದಾದದ್ದು ಪ್ರಮೇಯ. ಭ್ರಮೆಯಲ್ಲಿ ಕಾಣಿಸುವ ವಿಷಯಗಳನ್ನೂ ತತ್ತ್ವವೆಂದು ಪರಿಗಣಿಸಬೇಕೇ ಎಂಬ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಟಿಪ್ಪಣಿ ಪ್ರಮೇಯತ್ವವನ್ನು ಚರ್ಚಿಸುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> In &#39;this is silver&#39; (इदं रजतम्), the shell and the imagined silver are discussed separately as apparent objects.</p>
+    <p class="text-muted mb-2">This is the Tippani&#39;s debate example; it should not be read as claiming that the illusory silver is actually present in the shell.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Being an object of a cognition is not by itself enough to establish that it exists in the place and form in which it appears; that is the point tested in the illusion argument.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> प्रमेय (prameya) is a gerundive formation from प्र-√मा, commonly used substantively for &#39;that which is to be measured/known&#39;.
+      <span class="text-muted">In this philosophical context, it means an object of knowledge, not merely something measurable physically.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            prameya · प्रमेय
-             · ಪ್ರಮೇಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">An object of cognition or something knowable. The Tippani uses prameyatva while testing whether an account of tattva would over-include the objects that appear in an illusion.</p>
-            <p class="mb-2" lang="kn">ಜ್ಞಾನಕ್ಕೆ ವಿಷಯವಾಗುವ ಅಥವಾ ತಿಳಿಯಬಹುದಾದದ್ದು ಪ್ರಮೇಯ. ಭ್ರಮೆಯಲ್ಲಿ ಕಾಣಿಸುವ ವಿಷಯಗಳನ್ನೂ ತತ್ತ್ವವೆಂದು ಪರಿಗಣಿಸಬೇಕೇ ಎಂಬ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಟಿಪ್ಪಣಿ ಪ್ರಮೇಯತ್ವವನ್ನು ಚರ್ಚಿಸುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> In &#39;this is silver&#39; (इदं रजतम्), the shell and the imagined silver are discussed separately as apparent objects.</p>
-              <p class="small text-muted mb-2">This is the Tippani&#39;s debate example; it should not be read as claiming that the illusory silver is actually present in the shell.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Being an object of a cognition is not by itself enough to establish that it exists in the place and form in which it appears; that is the point tested in the illusion argument.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> प्रमेय (prameya) is a gerundive formation from प्र-√मा, commonly used substantively for &#39;that which is to be measured/known&#39;.
-                <span class="text-muted">In this philosophical context, it means an object of knowledge, not merely something measurable physically.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 5, Tippani 6; GranthaDB Tippani id 43
-                    <span class="text-muted">(Discusses प्रमेयत्व in the shell-silver illusion.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 5, Tippani 6; GranthaDB Tippani id 43
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="laghava">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">lāghava (economy of assumption) · लाघव · ಲಾಘವ</div>
+  <p class="mb-1">A preference for the simpler of two competing explanations, used as a deciding factor (niyāmaka). In Tippani 5 (Teeka 14) the objector asks why asvatantra tattva is not divided by &#39;nityatva&#39; and the like; the reply is that a division as bhāva/abhāva into eternal and so on is not workable. &#39;Because the rival division has no deciding factor in the form of lāghava&#39;, the division chosen by the author is preferred. Tippani 5 (Teeka 15) uses lāghava in favour of accepting a separate absence over the locus.</p>
+  <p class="mb-2" lang="kn">ಎರಡು ವಿವರಣೆಗಳಲ್ಲಿ ಸರಳವಾದುದಕ್ಕೆ ಆದ್ಯತೆ ಕೊಡುವ ನಿರ್ಣಾಯಕ ಕಾರಣ. ಅನ್ಯರ ವಿಭಾಗದಲ್ಲಿ ಲಾಘವರೂಪ ನಿಯಾಮಕ ಇಲ್ಲ ಎಂದು ಟಿಪ್ಪಣಿ ೫ (ತೀಕಾ ೧೪).</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example (Tippani 5, Teeka 14): the commentator explains the phrase &#39;viśeṣābhāvāt&#39; as &#39;in the rival division there is no deciding factor in the form of lāghava&#39;.</p>
+    <p class="text-muted mb-2">Used here as a decision between alternative divisions; the Teeka 15 use concerns the locus-and-absence debate and is only cited, not summarised.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Read with the vinigamaka entry: both are tools for choosing between two equally possible alternatives.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            lāghava (economy of assumption) · लाघव
-             · ಲಾಘವ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">A preference for the simpler of two competing explanations, used as a deciding factor (niyāmaka). In Tippani 5 (Teeka 14) the objector asks why asvatantra tattva is not divided by &#39;nityatva&#39; and the like; the reply is that a division as bhāva/abhāva into eternal and so on is not workable. &#39;Because the rival division has no deciding factor in the form of lāghava&#39;, the division chosen by the author is preferred. Tippani 5 (Teeka 15) uses lāghava in favour of accepting a separate absence over the locus.</p>
-            <p class="mb-2" lang="kn">ಎರಡು ವಿವರಣೆಗಳಲ್ಲಿ ಸರಳವಾದುದಕ್ಕೆ ಆದ್ಯತೆ ಕೊಡುವ ನಿರ್ಣಾಯಕ ಕಾರಣ. ಅನ್ಯರ ವಿಭಾಗದಲ್ಲಿ ಲಾಘವರೂಪ ನಿಯಾಮಕ ಇಲ್ಲ ಎಂದು ಟಿಪ್ಪಣಿ ೫ (ತೀಕಾ ೧೪).</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 5, Teeka 14): the commentator explains the phrase &#39;viśeṣābhāvāt&#39; as &#39;in the rival division there is no deciding factor in the form of lāghava&#39;.</p>
-              <p class="small text-muted mb-2">Used here as a decision between alternative divisions; the Teeka 15 use concerns the locus-and-absence debate and is only cited, not summarised.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Read with the vinigamaka entry: both are tools for choosing between two equally possible alternatives.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 14, Tippani 5 (GranthaDB Tippani id 88)
-                    <span class="text-muted">(Sentence read.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 15, Tippani 5 (GranthaDB Tippani id 93)
-                    <span class="text-muted">(Phrase confirmed; surrounding argument partly read.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 14, Tippani 5 (GranthaDB Tippani id 88)
+        </div>
+      
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 15, Tippani 5 (GranthaDB Tippani id 93)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="duhkhasamstha">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">duḥkhasaṃsthāḥ (souls currently situated in sorrow) · दुःखसंस्था · ದುಃಖಸಂಸ್ಥಾ</div>
+  <p class="mb-1">Souls currently situated in sorrow. Literally, Teeka 23 glosses duḥkhasaṃsthāḥ as vartamānaduḥkhāḥ, “those presently experiencing sorrow.” The broader description “unliberated souls still in saṃsāra” follows from that context, but it is an interpretive expansion rather than the exact gloss.</p>
+  <p class="mb-2" lang="kn">ಪ್ರಸ್ತುತ ದುಃಖದಲ್ಲಿರುವ ಜೀವರು. ತೀಕಾ ೨೩ “ವರ್ತಮಾನದುಃಖಾಃ” (ಪ್ರಸ್ತುತ ದುಃಖ ಅನುಭವಿಸುವವರು) ಎಂದು ನೇರ ಪದಾರ್ಥ ನೀಡುತ್ತದೆ. “ಸಂಸಾರದಲ್ಲಿರುವ ಮುಕ್ತರಾಗದ ಜೀವರು” ಎಂಬ ವಿಸ್ತೃತ ವಿವರಣೆ ಈ ಸಂದರ್ಭದಿಂದ ಬಂದಿರುವ ವ್ಯಾಖ್ಯೆಯಾಗಿದೆ; ಇದು ನೇರ ಪದಾರ್ಥವಲ್ಲ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> स्पृष्टदुःखा विमुक्ताश्च दुःखसंस्था इति द्विधा ॥ विमुक्ता दुःखात् । दुःखसंस्था वर्तमानदुःखाः — Those touched by sorrow are twofold: the liberated and those situated in sorrow; duḥkhasaṃsthāḥ means those presently in sorrow (Tattvasankhyana 4 and Teeka 23).</p>
+    <p class="text-muted mb-2">Distinguishes souls still bound in saṃsāra from liberated souls who previously experienced sorrow.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Source wording distinguishes duḥkhasaṃsthāḥ from vimuktāḥ and glosses the former as vartamānaduḥkhāḥ. Calling every duḥkhasaṃsthā a “saṃsārin” is the broader doctrinal interpretation; keep the exact source gloss distinct.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> दुःखसंस्थाः (duḥkhasaṃsthāḥ): masculine nominative plural of दुःखसंस्थ (दुःख + संस्थ, &#39;abiding in sorrow&#39;).
+      <span class="text-muted">In the verse sandhi before इति, final visarga drops: दुःखसंस्था इति (duḥkhasaṃsthā iti).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            duḥkhasaṃsthāḥ (souls currently situated in sorrow) · दुःखसंस्था
-             · ದುಃಖಸಂಸ್ಥಾ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Souls currently situated in sorrow. Literally, Teeka 23 glosses duḥkhasaṃsthāḥ as vartamānaduḥkhāḥ, “those presently experiencing sorrow.” The broader description “unliberated souls still in saṃsāra” follows from that context, but it is an interpretive expansion rather than the exact gloss.</p>
-            <p class="mb-2" lang="kn">ಪ್ರಸ್ತುತ ದುಃಖದಲ್ಲಿರುವ ಜೀವರು. ತೀಕಾ ೨೩ “ವರ್ತಮಾನದುಃಖಾಃ” (ಪ್ರಸ್ತುತ ದುಃಖ ಅನುಭವಿಸುವವರು) ಎಂದು ನೇರ ಪದಾರ್ಥ ನೀಡುತ್ತದೆ. “ಸಂಸಾರದಲ್ಲಿರುವ ಮುಕ್ತರಾಗದ ಜೀವರು” ಎಂಬ ವಿಸ್ತೃತ ವಿವರಣೆ ಈ ಸಂದರ್ಭದಿಂದ ಬಂದಿರುವ ವ್ಯಾಖ್ಯೆಯಾಗಿದೆ; ಇದು ನೇರ ಪದಾರ್ಥವಲ್ಲ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> स्पृष्टदुःखा विमुक्ताश्च दुःखसंस्था इति द्विधा ॥ विमुक्ता दुःखात् । दुःखसंस्था वर्तमानदुःखाः — Those touched by sorrow are twofold: the liberated and those situated in sorrow; duḥkhasaṃsthāḥ means those presently in sorrow (Tattvasankhyana 4 and Teeka 23).</p>
-              <p class="small text-muted mb-2">Distinguishes souls still bound in saṃsāra from liberated souls who previously experienced sorrow.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Source wording distinguishes duḥkhasaṃsthāḥ from vimuktāḥ and glosses the former as vartamānaduḥkhāḥ. Calling every duḥkhasaṃsthā a “saṃsārin” is the broader doctrinal interpretation; keep the exact source gloss distinct.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> दुःखसंस्थाः (duḥkhasaṃsthāḥ): masculine nominative plural of दुःखसंस्थ (दुःख + संस्थ, &#39;abiding in sorrow&#39;).
-                <span class="text-muted">In the verse sandhi before इति, final visarga drops: दुःखसंस्था इति (duḥkhasaṃsthā iti).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 4
-                    
-                     — Grantha 2; Shloka id 36; first and second pādas
-                    <span class="text-muted">(Primary verse introducing and subdividing duḥkhasaṃsthāḥ.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teekas 23 and 24
-                    
-                     — Grantha 2; parent Shloka id 36; Teeka ids 23 and 24
-                    <span class="text-muted">(Glosses duḥkhasaṃsthāḥ as vartamānaduḥkhāḥ and introduces their twofold division.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teeka 26
-                    
-                     — Grantha 2; parent Shloka id 37; Teeka id 26
-                    <span class="text-muted">(Recapitulates the division of duḥkhasaṃsthāḥ.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 4
+           — Grantha 2; Shloka id 36; first and second pādas
+        </div>
+      
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teekas 23 and 24
+           — Grantha 2; parent Shloka id 36; Teeka ids 23 and 24
+        </div>
+      
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teeka 26
+           — Grantha 2; parent Shloka id 37; Teeka id 26
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="tatparya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">tātparya (intended purport of a statement or work) · तात्पर्य · ತಾತ್ಪರ್ಯ</div>
+  <p class="mb-1">The intended purport or drift of a text, rule, or expression (from tat-para, &#39;aimed at that&#39;). In the commentaries, tātparya / tātparyāt indicates what a passage is meant to convey, and also appears in titles of Madhva&#39;s works such as Gītātātparya.</p>
+  <p class="mb-2" lang="kn">ಒಂದು ವಾಕ್ಯ, ಸೂತ್ರ ಅಥವಾ ಗ್ರಂಥದ ಮುಖ್ಯ ಉದ್ದೇಶ ಅಥವಾ ಭಾವಾರ್ಥ (ತತ್ಪರ). ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ &#39;ತಾತ್ಪರ್ಯ / ತಾತ್ಪರ್ಯಾತ್&#39; ಎಂಬುದು ವಾಕ್ಯದ ವಿವಕ್ಷಿತ ಅರ್ಥವನ್ನು ಸೂಚಿಸುತ್ತದೆ; &#39;ಗೀತಾತಾತ್ಪರ್ಯ&#39; ಮುಂತಾದ ಗ್ರಂಥನಾಮಗಳಲ್ಲೂ ಬರುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> दुःखसंसर्गात्यन्ताभावाधिकरणत्वञ्च दुःखास्पृष्टत्वम्&#39; इत्यत्र तात्पर्यात् — Tippani 129 (Teeka 21).</p>
+    <p class="text-muted mb-2">States the intended purport of the definition of duḥkhāspṛṣṭatva.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Distinguish exegetical tātparya (&#39;purport&#39;) from book titles such as Gītātātparya or Tātparyacandrikā when reading compound citations.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> तात्पर्यम् (tātparyam): neuter abstract noun from तत्पर (tat-para, &#39;intent on that&#39;) + -य (-ya).
+      <span class="text-muted">Ablative तात्पर्यात् (tātparyāt) often means &#39;in view of the purport of&#39;.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            tātparya (intended purport of a statement or work) · तात्पर्य
-             · ತಾತ್ಪರ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The intended purport or drift of a text, rule, or expression (from tat-para, &#39;aimed at that&#39;). In the commentaries, tātparya / tātparyāt indicates what a passage is meant to convey, and also appears in titles of Madhva&#39;s works such as Gītātātparya.</p>
-            <p class="mb-2" lang="kn">ಒಂದು ವಾಕ್ಯ, ಸೂತ್ರ ಅಥವಾ ಗ್ರಂಥದ ಮುಖ್ಯ ಉದ್ದೇಶ ಅಥವಾ ಭಾವಾರ್ಥ (ತತ್ಪರ). ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ &#39;ತಾತ್ಪರ್ಯ / ತಾತ್ಪರ್ಯಾತ್&#39; ಎಂಬುದು ವಾಕ್ಯದ ವಿವಕ್ಷಿತ ಅರ್ಥವನ್ನು ಸೂಚಿಸುತ್ತದೆ; &#39;ಗೀತಾತಾತ್ಪರ್ಯ&#39; ಮುಂತಾದ ಗ್ರಂಥನಾಮಗಳಲ್ಲೂ ಬರುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> दुःखसंसर्गात्यन्ताभावाधिकरणत्वञ्च दुःखास्पृष्टत्वम्&#39; इत्यत्र तात्पर्यात् — Tippani 129 (Teeka 21).</p>
-              <p class="small text-muted mb-2">States the intended purport of the definition of duḥkhāspṛṣṭatva.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Distinguish exegetical tātparya (&#39;purport&#39;) from book titles such as Gītātātparya or Tātparyacandrikā when reading compound citations.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> तात्पर्यम् (tātparyam): neuter abstract noun from तत्पर (tat-para, &#39;intent on that&#39;) + -य (-ya).
-                <span class="text-muted">Ablative तात्पर्यात् (tātparyāt) often means &#39;in view of the purport of&#39;.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertharu, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11
-                    <span class="text-muted">(Cites the thirteenth-chapter Gītātātparya.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Bidarahalli Srinivasa Tirtha, Tippani
-                    
-                     — Grantha 2; parent Shloka id 34; Teeka id 18; Tippani id 112
-                    <span class="text-muted">(Discusses tātparya regarding sadā.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 129
-                    <span class="text-muted">(States the purport of duḥkhāspṛṣṭatva.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Satyadharma Teertharu, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11
+        </div>
+      
+        <div>
+          Bidarahalli Srinivasa Tirtha, Tippani
+           — Grantha 2; parent Shloka id 34; Teeka id 18; Tippani id 112
+        </div>
+      
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 129
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="pramana">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">pramāṇa · प्रमाण · ಪ್ರಮಾಣ</div>
+  <p class="mb-1">A means or source of valid knowledge. In Dvaita discussions, claims about reality are examined through reliable cognition, including perception, inference, and scriptural testimony.</p>
+  <p class="mb-2" lang="kn">ಯಥಾರ್ಥಜ್ಞಾನವನ್ನು ಪಡೆಯುವ ಸಾಧನ ಅಥವಾ ಪ್ರಮಾಣ. ದ್ವೈತ ಚರ್ಚೆಯಲ್ಲಿ ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಮತ್ತು ಶಾಸ್ತ್ರವಾಕ್ಯಗಳಂತಹ ಜ್ಞಾನಮಾರ್ಗಗಳಿಂದ ವಾಸ್ತವದ ಕುರಿತು ನಿರ್ಣಯಿಸಲಾಗುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The Tattvasankhyana commentary discusses how perception and scriptural statements bear on claims about reality.</p>
+    <p class="text-muted mb-2">This is a summary of the discussion, not a quotation.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Do not confuse pramāṇa (the means/source of knowledge) with pramā or pramiti (valid cognition) or prameya (the object known).</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> प्रमाण (pramāṇa) is a neuter noun; in philosophical usage it names a means or standard of valid cognition.
+      <span class="text-muted">Its precise definition varies by philosophical context; use the definition supported by the passage being read.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            pramāṇa · प्रमाण
-             · ಪ್ರಮಾಣ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">A means or source of valid knowledge. In Dvaita discussions, claims about reality are examined through reliable cognition, including perception, inference, and scriptural testimony.</p>
-            <p class="mb-2" lang="kn">ಯಥಾರ್ಥಜ್ಞಾನವನ್ನು ಪಡೆಯುವ ಸಾಧನ ಅಥವಾ ಪ್ರಮಾಣ. ದ್ವೈತ ಚರ್ಚೆಯಲ್ಲಿ ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಮತ್ತು ಶಾಸ್ತ್ರವಾಕ್ಯಗಳಂತಹ ಜ್ಞಾನಮಾರ್ಗಗಳಿಂದ ವಾಸ್ತವದ ಕುರಿತು ನಿರ್ಣಯಿಸಲಾಗುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The Tattvasankhyana commentary discusses how perception and scriptural statements bear on claims about reality.</p>
-              <p class="small text-muted mb-2">This is a summary of the discussion, not a quotation.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Do not confuse pramāṇa (the means/source of knowledge) with pramā or pramiti (valid cognition) or prameya (the object known).</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> प्रमाण (pramāṇa) is a neuter noun; in philosophical usage it names a means or standard of valid cognition.
-                <span class="text-muted">Its precise definition varies by philosophical context; use the definition supported by the passage being read.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 1, Tippani 11; GranthaDB Tippani id 11
-                    <span class="text-muted">(Primary context concerning valid knowledge and scriptural teaching.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
-                    
-                     — Section “Dvaita Vedanta”; discussion of perception, inference, and scriptural knowledge
-                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 1, Tippani 11; GranthaDB Tippani id 11
+        </div>
+      
+        <div>
+          
+            <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+          
+           — Section “Dvaita Vedanta”; discussion of perception, inference, and scriptural knowledge
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="pa-raksane-pachadyach">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">the derivation &#39;pānti&#39; from root pā (पचाद्यच्, आतो लोपः) · पान्ति / पा रक्षणे / पचाद्यच् · ಪಾಂತಿ / ಪಾ ರಕ್ಷಣೇ / ಪಚಾದ್ಯಚ್</div>
+  <p class="mb-1">In Tippani 1 (Teeka 1) of Tattvasankhyana Shloka 5, a word in the verse is derived from the root pā (&#39;to protect&#39;): the suffix &#39;ac&#39; of the pacādi group is added, and the final &#39;ā&#39; of the root is dropped by the rule &#39;āto lopa iṭi ca&#39;. The commentary notes each of these steps and then glosses &#39;keṣāñcit&#39; (of some) as the gandharva-like classes.</p>
+  <p class="mb-2" lang="kn">ಶ್ಲೋಕ ೫ರ ಟಿಪ್ಪಣಿ ೧ರಲ್ಲಿ &#39;ಪಾ ರಕ್ಷಣೇ&#39; ಧಾತುವಿಗೆ ಪಚಾದಿಗಣದ &#39;ಅಚ್&#39; ಪ್ರತ್ಯಯ ಬಂದು ಆಕಾರಲೋಪವಾಗುವ ವ್ಯುತ್ಪತ್ತಿ.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Only the derivation sentence was read. It is the commentary&#39;s explanation of a word in the verse; the verse itself was not re-read for this entry.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> पा रक्षणे + अच् (पचादिगण) → आकारलोप
+      <span class="text-muted">The sūtra &#39;āto lopa iṭi ca&#39; is cited by its opening words only; its Pāṇini number was not looked up here.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            the derivation &#39;pānti&#39; from root pā (पचाद्यच्, आतो लोपः) · पान्ति / पा रक्षणे / पचाद्यच्
-             · ಪಾಂತಿ / ಪಾ ರಕ್ಷಣೇ / ಪಚಾದ್ಯಚ್
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">In Tippani 1 (Teeka 1) of Tattvasankhyana Shloka 5, a word in the verse is derived from the root pā (&#39;to protect&#39;): the suffix &#39;ac&#39; of the pacādi group is added, and the final &#39;ā&#39; of the root is dropped by the rule &#39;āto lopa iṭi ca&#39;. The commentary notes each of these steps and then glosses &#39;keṣāñcit&#39; (of some) as the gandharva-like classes.</p>
-            <p class="mb-2" lang="kn">ಶ್ಲೋಕ ೫ರ ಟಿಪ್ಪಣಿ ೧ರಲ್ಲಿ &#39;ಪಾ ರಕ್ಷಣೇ&#39; ಧಾತುವಿಗೆ ಪಚಾದಿಗಣದ &#39;ಅಚ್&#39; ಪ್ರತ್ಯಯ ಬಂದು ಆಕಾರಲೋಪವಾಗುವ ವ್ಯುತ್ಪತ್ತಿ.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Only the derivation sentence was read. It is the commentary&#39;s explanation of a word in the verse; the verse itself was not re-read for this entry.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> पा रक्षणे + अच् (पचादिगण) → आकारलोप
-                <span class="text-muted">The sūtra &#39;āto lopa iṭi ca&#39; is cited by its opening words only; its Pāṇini number was not looked up here.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Raghavendra Tirtha (Rayaru), Tippani
-                    
-                     — Tattvasankhyana 5, Teeka 1, Tippani 1 (GranthaDB Tippani id 146)
-                    <span class="text-muted">(Short passage read in full.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Raghavendra Tirtha (Rayaru), Tippani
+           — Tattvasankhyana 5, Teeka 1, Tippani 1 (GranthaDB Tippani id 146)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="pratyaya-affix-cognition">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">pratyaya (grammatical affix; also cognition) · प्रत्यय · ಪ್ರತ್ಯಯ</div>
+  <p class="mb-1">Primarily a grammatical affix or suffix added to a root or stem to form words or express grammatical categories (such as ap-pratyaya, ktvā-pratyaya, or dhā-pratyaya in the commentaries). In philosophical discussion, pratyaya can also mean cognition or apprehension.</p>
+  <p class="mb-2" lang="kn">ಪ್ರಧಾನವಾಗಿ ಧಾತು ಅಥವಾ ಪ್ರಕೃತಿಗೆ ಸೇರಿ ಪದ ಅಥವಾ ಅರ್ಥವನ್ನು ನಿಷ್ಪನ್ನಗೊಳಿಸುವ ವ್ಯಾಕರಣ ಪ್ರತ್ಯಯ (ಉದಾ: ಅಪ್, ಕ್ತ್ವಾ, ಧಾ ಪ್ರತ್ಯಯಗಳು). ತಾತ್ತ್ವಿಕ ಚರ್ಚೆಯಲ್ಲಿ &#39;ಪ್ರತ್ಯಯ&#39; ಎಂಬುದು ಜ್ಞಾನ ಅಥವಾ ಪ್ರತೀತಿ ಎಂಬ ಅರ್ಥದಲ್ಲೂ ಬರುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> &#39;ऋदोरप्&#39; इति अप्प्रत्यय एव भवतीत्युक्त्या … — Tippani 2 (Teeka 1).</p>
+    <p class="text-muted mb-2">Cites the grammatical suffix ap rather than ghañ in deriving a word from the root √stṛ.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> See the dedicated entry on -dhā / -vidha (dha-pratyaya) for the suffix forming division words such as dvidhā and pañcadhā.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> प्रत्ययः (pratyayaḥ): masculine noun from प्रति-√इ (prati-√i).
+      <span class="text-muted">Often compounded with the name of the specific suffix (e.g., अप्प्रत्यय, क्त्वाप्रत्ययेन, धाप्रत्ययेन).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            pratyaya (grammatical affix; also cognition) · प्रत्यय
-             · ಪ್ರತ್ಯಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Primarily a grammatical affix or suffix added to a root or stem to form words or express grammatical categories (such as ap-pratyaya, ktvā-pratyaya, or dhā-pratyaya in the commentaries). In philosophical discussion, pratyaya can also mean cognition or apprehension.</p>
-            <p class="mb-2" lang="kn">ಪ್ರಧಾನವಾಗಿ ಧಾತು ಅಥವಾ ಪ್ರಕೃತಿಗೆ ಸೇರಿ ಪದ ಅಥವಾ ಅರ್ಥವನ್ನು ನಿಷ್ಪನ್ನಗೊಳಿಸುವ ವ್ಯಾಕರಣ ಪ್ರತ್ಯಯ (ಉದಾ: ಅಪ್, ಕ್ತ್ವಾ, ಧಾ ಪ್ರತ್ಯಯಗಳು). ತಾತ್ತ್ವಿಕ ಚರ್ಚೆಯಲ್ಲಿ &#39;ಪ್ರತ್ಯಯ&#39; ಎಂಬುದು ಜ್ಞಾನ ಅಥವಾ ಪ್ರತೀತಿ ಎಂಬ ಅರ್ಥದಲ್ಲೂ ಬರುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> &#39;ऋदोरप्&#39; इति अप्प्रत्यय एव भवतीत्युक्त्या … — Tippani 2 (Teeka 1).</p>
-              <p class="small text-muted mb-2">Cites the grammatical suffix ap rather than ghañ in deriving a word from the root √stṛ.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> See the dedicated entry on -dhā / -vidha (dha-pratyaya) for the suffix forming division words such as dvidhā and pañcadhā.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> प्रत्ययः (pratyayaḥ): masculine noun from प्रति-√इ (prati-√i).
-                <span class="text-muted">Often compounded with the name of the specific suffix (e.g., अप्प्रत्यय, क्त्वाप्रत्ययेन, धाप्रत्ययेन).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Raghavendra Tirtha (Rayaru), Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 2
-                    <span class="text-muted">(Discusses the ap-pratyaya on √stṛ.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertharu, Tippani
-                    
-                     — Grantha 2; parent Shloka id 34; Teeka id 17; Tippani id 108
-                    <span class="text-muted">(Notes the force of the dhā-pratyaya.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teeka 22
-                    
-                     — Grantha 2; parent Shloka id 35; Teeka id 22
-                    <span class="text-muted">(Explains how the dhā-pratyaya applies.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Raghavendra Tirtha (Rayaru), Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 2
+        </div>
+      
+        <div>
+          Sri Satyadharma Teertharu, Tippani
+           — Grantha 2; parent Shloka id 34; Teeka id 17; Tippani id 108
+        </div>
+      
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teeka 22
+           — Grantha 2; parent Shloka id 35; Teeka id 22
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="panini-rules">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">Pāṇini (grammarian and rules of Sanskrit grammar) · पाणिनि · ಪಾಣಿನಿ</div>
+  <p class="mb-1">The ancient Sanskrit grammarian Pāṇini, author of the Aṣṭādhyāyī, and the grammatical rules of his system invoked in the commentaries and word-meaning notes to explain roots, affixes, compounds, and word ordering.</p>
+  <p class="mb-2" lang="kn">ಅಷ್ಟಾಧ್ಯಾಯಿಯ ಕರ್ತೃವಾದ ಪ್ರಾಚೀನ ಸಂಸ್ಕೃತ ವ್ಯಾಕರಣಕಾರ ಪಾಣಿನಿ ಮತ್ತು ಧಾತು, ಪ್ರತ್ಯಯ, ಸಮಾಸ, ಪದಕ್ರಮಗಳನ್ನು ವಿವರಿಸಲು ವ್ಯಾಖ್ಯಾನ ಹಾಗೂ ಪದಾರ್ಥಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿಸುವ ಪಾಣಿನಿ ವ್ಯಾಕರಣ ನಿಯಮಗಳು.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> स्तृणातेः &#34;प्रथनेवावशब्दे&#34; इति घञो निषेधात् — Tippani 11 (Teeka 1).</p>
+    <p class="text-muted mb-2">The ṭippaṇī cites the grammatical rule &#39;prathane vāv aśabde&#39; to explain why the ghañ suffix is barred for √stṛ in the sense of verbal expansion. The record quotes the rule but does not name Pāṇini; identifying it as a Pāṇinian sūtra is an editorial gloss.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> See also related grammar entries such as dha-pratyaya, samasa-vyasa, and upalakshana-itthambhuta.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> पाणिनिः (pāṇiniḥ): masculine proper noun; instrumental singular पाणिनिना (pāṇininā, &#39;by Pāṇini&#39;).
+      <span class="text-muted">In the corpus, references appear in both Sanskrit/transliterated notes and English word-meaning notes.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            Pāṇini (grammarian and rules of Sanskrit grammar) · पाणिनि
-             · ಪಾಣಿನಿ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The ancient Sanskrit grammarian Pāṇini, author of the Aṣṭādhyāyī, and the grammatical rules of his system invoked in the commentaries and word-meaning notes to explain roots, affixes, compounds, and word ordering.</p>
-            <p class="mb-2" lang="kn">ಅಷ್ಟಾಧ್ಯಾಯಿಯ ಕರ್ತೃವಾದ ಪ್ರಾಚೀನ ಸಂಸ್ಕೃತ ವ್ಯಾಕರಣಕಾರ ಪಾಣಿನಿ ಮತ್ತು ಧಾತು, ಪ್ರತ್ಯಯ, ಸಮಾಸ, ಪದಕ್ರಮಗಳನ್ನು ವಿವರಿಸಲು ವ್ಯಾಖ್ಯಾನ ಹಾಗೂ ಪದಾರ್ಥಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿಸುವ ಪಾಣಿನಿ ವ್ಯಾಕರಣ ನಿಯಮಗಳು.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> स्तृणातेः &#34;प्रथनेवावशब्दे&#34; इति घञो निषेधात् — Tippani 11 (Teeka 1).</p>
-              <p class="small text-muted mb-2">The ṭippaṇī cites the grammatical rule &#39;prathane vāv aśabde&#39; to explain why the ghañ suffix is barred for √stṛ in the sense of verbal expansion. The record quotes the rule but does not name Pāṇini; identifying it as a Pāṇinian sūtra is an editorial gloss.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> See also related grammar entries such as dha-pratyaya, samasa-vyasa, and upalakshana-itthambhuta.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> पाणिनिः (pāṇiniḥ): masculine proper noun; instrumental singular पाणिनिना (pāṇininā, &#39;by Pāṇini&#39;).
-                <span class="text-muted">In the corpus, references appear in both Sanskrit/transliterated notes and English word-meaning notes.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertharu, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11
-                    <span class="text-muted">(Quotes the rule &#34;प्रथनेवावशब्दे&#34; (ghañ prohibited) in deriving a word from √stṛ; the record&#39;s English summary calls this Paninian grammar.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Raghavendra Tirtha (Rayaru), Tippani
-                    
-                     — Grantha 2; parent Shloka id 35; Teeka id 22; Tippani id 131
-                    <span class="text-muted">(Pāṇini (5.3.42) is named only in the editorial word-meaning gloss on the dhā suffix for numerals, not in the original ṭippaṇī text.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Grantha 2; parent Shloka id 36; Teeka id 23; Tippani id 139
-                    <span class="text-muted">(Pāṇini is named only in the editorial word-meaning gloss on word ordering, not in the original ṭippaṇī text.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Satyadharma Teertharu, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11
+        </div>
+      
+        <div>
+          Sri Raghavendra Tirtha (Rayaru), Tippani
+           — Grantha 2; parent Shloka id 35; Teeka id 22; Tippani id 131
+        </div>
+      
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Grantha 2; parent Shloka id 36; Teeka id 23; Tippani id 139
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="shruti-smriti">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">śruti and smṛti (Vedic scripture and smṛti tradition) · श्रुति / स्मृति · ಶ್ರುತಿ / ಸ್ಮೃತಿ</div>
+  <p class="mb-1">Śruti denotes the Veda (explicitly equated with Veda in Tippani 186, &#39;śrutir vedaḥ&#39;, and cited in Upādhikhaṇḍana Shlokas 14 and 18, ids 59 and 63, as well as the tippanis). Smṛti refers to the smṛti tradition (such as Manu and other smṛti authors in Tippani 30 and smṛti-itihāsa-purāṇa in Tippani 100).</p>
+  <p class="mb-2" lang="kn">ಶ್ರುತಿ ಎಂದರೆ ವೇದ (ಟಿಪ್ಪಣಿ ೧೮೬ರಲ್ಲಿ &#39;ಶ್ರುತಿರ್ವೇದಃ&#39; ಎಂದು ಸ್ಪಷ್ಟಪಡಿಸಲಾಗಿದೆ; ಉಪಾಧಿಖಂಡನ ಶ್ಲೋಕ ೧೪ ಮತ್ತು ೧೮ [ಐಡಿ ೫೯, ೬೩] ಮತ್ತು ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾಗಿದೆ). ಸ್ಮೃತಿ ಎಂದರೆ ಸ್ಮೃತಿ ಪರಂಪರೆ (ಟಿಪ್ಪಣಿ ೩೦ರಲ್ಲಿ ಮನ್ವಾದಿ ಸ್ಮೃತಿಕರ್ತರು, ಟಿಪ್ಪಣಿ ೧೦೦ರಲ್ಲಿ ಸ್ಮೃತಿ-ಇತಿಹಾಸ-ಪುರಾಣ).</p>
+  
+    <p class="mb-1"><strong>Example:</strong> श्रुतिर्वेदः — Tippani 186 (Teeka 32); and मन्वादिस्मृतिकर्तुः — Tippani 30 (Teeka 3).</p>
+    <p class="text-muted mb-2">Shows śruti as Veda and smṛti in the textual sense of smṛti literature/authors.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Excludes non-genre uses such as hari-smṛti (&#39;remembrance of Hari&#39;) in Tippani 21. Compare agama and upanishad-names-in-ramastavavali-21.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> श्रुतिः (śrutiḥ) and स्मृतिः (smṛtiḥ): feminine nouns from √श्रु (to hear) and √स्मृ (to remember/transmit).
+      <span class="text-muted">Compounds such as मन्वादिस्मृतिकर्तुः refer to authors of smṛti texts.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            śruti and smṛti (Vedic scripture and smṛti tradition) · श्रुति / स्मृति
-             · ಶ್ರುತಿ / ಸ್ಮೃತಿ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Śruti denotes the Veda (explicitly equated with Veda in Tippani 186, &#39;śrutir vedaḥ&#39;, and cited in Upādhikhaṇḍana Shlokas 14 and 18, ids 59 and 63, as well as the tippanis). Smṛti refers to the smṛti tradition (such as Manu and other smṛti authors in Tippani 30 and smṛti-itihāsa-purāṇa in Tippani 100).</p>
-            <p class="mb-2" lang="kn">ಶ್ರುತಿ ಎಂದರೆ ವೇದ (ಟಿಪ್ಪಣಿ ೧೮೬ರಲ್ಲಿ &#39;ಶ್ರುತಿರ್ವೇದಃ&#39; ಎಂದು ಸ್ಪಷ್ಟಪಡಿಸಲಾಗಿದೆ; ಉಪಾಧಿಖಂಡನ ಶ್ಲೋಕ ೧೪ ಮತ್ತು ೧೮ [ಐಡಿ ೫೯, ೬೩] ಮತ್ತು ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾಗಿದೆ). ಸ್ಮೃತಿ ಎಂದರೆ ಸ್ಮೃತಿ ಪರಂಪರೆ (ಟಿಪ್ಪಣಿ ೩೦ರಲ್ಲಿ ಮನ್ವಾದಿ ಸ್ಮೃತಿಕರ್ತರು, ಟಿಪ್ಪಣಿ ೧೦೦ರಲ್ಲಿ ಸ್ಮೃತಿ-ಇತಿಹಾಸ-ಪುರಾಣ).</p>
-            
-              <p class="mb-1"><strong>Example:</strong> श्रुतिर्वेदः — Tippani 186 (Teeka 32); and मन्वादिस्मृतिकर्तुः — Tippani 30 (Teeka 3).</p>
-              <p class="small text-muted mb-2">Shows śruti as Veda and smṛti in the textual sense of smṛti literature/authors.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Excludes non-genre uses such as hari-smṛti (&#39;remembrance of Hari&#39;) in Tippani 21. Compare agama and upanishad-names-in-ramastavavali-21.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> श्रुतिः (śrutiḥ) and स्मृतिः (smṛtiḥ): feminine nouns from √श्रु (to hear) and √स्मृ (to remember/transmit).
-                <span class="text-muted">Compounds such as मन्वादिस्मृतिकर्तुः refer to authors of smṛti texts.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Upadi Kandana, Shloka 14
-                    
-                     — Grantha 3; Shloka id 59
-                    <span class="text-muted">(States सार्वज्ञादिगुणा विष्णोः श्रुतिषु प्रतिपादिताः (Viṣṇu&#39;s omniscience and other qualities are taught in the śrutis).)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Upadi Kandana, Shloka 18
-                    
-                     — Grantha 3; Shloka id 63
-                    <span class="text-muted">(Refers to पूर्वश्रुतिनिदर्शितः (shown by the earlier śruti).)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 186
-                    <span class="text-muted">(States śrutir vedaḥ.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 30
-                    <span class="text-muted">(Refers to manvādismṛtikartuḥ.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Upadi Kandana, Shloka 14
+           — Grantha 3; Shloka id 59
+        </div>
+      
+        <div>
+          Upadi Kandana, Shloka 18
+           — Grantha 3; Shloka id 63
+        </div>
+      
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 186
+        </div>
+      
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 30
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="evakara-avadharana">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">evakāra / avadhāraṇa · एवकार · ಏವಕಾರ</div>
+  <p class="mb-1">The particle eva (&#39;only, indeed&#39;) used to exclude alternatives (avadhāraṇa). In commentary it is read as ruling out rival views, not as mere emphasis.</p>
+  <p class="mb-2" lang="kn">&#39;ಏವ&#39; ಎಂಬ ಅವ್ಯಯ ಬೇರೆ ಪಕ್ಷಗಳನ್ನು ನಿರಾಕರಿಸುವ (ಅವಧಾರಣ) ಅರ್ಥದಲ್ಲಿ ಬರುತ್ತದೆ; ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ಇದು ಕೇವಲ ಒತ್ತಲ್ಲ, ಪ್ರತಿಪಕ್ಷ ನಿರಸನ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example: in Shloka 3 द्वेधैव (dvedhā + eva) — Teeka 1 reads the eva as excluding two rival views about sorrow (one contradicts perception, the other scripture).</p>
+    <p class="text-muted mb-2">From the Teeka&#39;s reading of the verse.</p>
+  
+  
+  
+    <p class="mb-2"><strong>Grammar:</strong> द्वेधा + एव → द्वेधैव by vṛddhi sandhi.
+      <span class="text-muted">Recognising the sandhi helps a reader see that eva is present.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            evakāra / avadhāraṇa · एवकार
-             · ಏವಕಾರ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The particle eva (&#39;only, indeed&#39;) used to exclude alternatives (avadhāraṇa). In commentary it is read as ruling out rival views, not as mere emphasis.</p>
-            <p class="mb-2" lang="kn">&#39;ಏವ&#39; ಎಂಬ ಅವ್ಯಯ ಬೇರೆ ಪಕ್ಷಗಳನ್ನು ನಿರಾಕರಿಸುವ (ಅವಧಾರಣ) ಅರ್ಥದಲ್ಲಿ ಬರುತ್ತದೆ; ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ಇದು ಕೇವಲ ಒತ್ತಲ್ಲ, ಪ್ರತಿಪಕ್ಷ ನಿರಸನ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example: in Shloka 3 द्वेधैव (dvedhā + eva) — Teeka 1 reads the eva as excluding two rival views about sorrow (one contradicts perception, the other scripture).</p>
-              <p class="small text-muted mb-2">From the Teeka&#39;s reading of the verse.</p>
-            
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> द्वेधा + एव → द्वेधैव by vṛddhi sandhi.
-                <span class="text-muted">Recognising the sandhi helps a reader see that eva is present.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 3
-                    
-                     — Word द्वेधैव; GranthaDB Shloka id 35
-                    <span class="text-muted">(Primary text in the app.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 3
+           — Word द्वेधैव; GranthaDB Shloka id 35
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="iti-adhyahara">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">supplied words (iti śeṣaḥ, itiśabdādhyāhāra) · इति शेषः · ಇತಿ ಶೇಷಃ</div>
+  <p class="mb-1">A commentator signals a word that must be supplied from context with &#39;iti śeṣaḥ&#39; or adhyāhāra. Supplying &#39;iti&#39; in Teeka 7 prevents reading &#39;each of svatantra and asvatantra is two-fold&#39;.</p>
+  <p class="mb-2" lang="kn">ವ್ಯಾಖ್ಯಾನಕಾರರು ಸಂದರ್ಭದಿಂದ ಸೇರಿಸಬೇಕಾದ ಪದವನ್ನು &#39;ಇತಿ ಶೇಷಃ&#39; ಅಥವಾ ಅಧ್ಯಾಹಾರ ಎಂದು ಸೂಚಿಸುತ್ತಾರೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example: Teeka 34.1 supplies the agents of इष्यते as &#39;by those who follow valid means of knowledge&#39;.</p>
+    <p class="text-muted mb-2">Audit record; verify the wording against the Teeka before wider citation.</p>
+  
+  
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            supplied words (iti śeṣaḥ, itiśabdādhyāhāra) · इति शेषः
-             · ಇತಿ ಶೇಷಃ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">A commentator signals a word that must be supplied from context with &#39;iti śeṣaḥ&#39; or adhyāhāra. Supplying &#39;iti&#39; in Teeka 7 prevents reading &#39;each of svatantra and asvatantra is two-fold&#39;.</p>
-            <p class="mb-2" lang="kn">ವ್ಯಾಖ್ಯಾನಕಾರರು ಸಂದರ್ಭದಿಂದ ಸೇರಿಸಬೇಕಾದ ಪದವನ್ನು &#39;ಇತಿ ಶೇಷಃ&#39; ಅಥವಾ ಅಧ್ಯಾಹಾರ ಎಂದು ಸೂಚಿಸುತ್ತಾರೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example: Teeka 34.1 supplies the agents of इष्यते as &#39;by those who follow valid means of knowledge&#39;.</p>
-              <p class="small text-muted mb-2">Audit record; verify the wording against the Teeka before wider citation.</p>
-            
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana 1 and 2, Teekas
-                    
-                     — Teeka 7 of Shloka 1; Teeka 1 of Shloka 2 (GranthaDB)
-                    <span class="text-muted">(Audit report; to be verified.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana 1 and 2, Teekas
+           — Teeka 7 of Shloka 1; Teeka 1 of Shloka 2 (GranthaDB)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="purana">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">Purāṇa (Purāṇic texts classed as authored works) · पुराण · ಪುರಾಣ</div>
+  <p class="mb-1">The Purāṇa texts. In Tattvasaṅkhyāna Shloka 9 (id 41, &#39;purāṇādyāḥ&#39;) and Teekas 33 and 35 (along with related tippanis), Purāṇas are classed among authored (pauruṣeya) texts that are non-eternal in their specific sequential arrangement yet eternal in their general/uninterrupted continuity as discussed in the commentary.</p>
+  <p class="mb-2" lang="kn">ಪುರಾಣ ಗ್ರಂಥಗಳು. ತತ್ತ್ವಸಂಖ್ಯಾನ ೯ನೆಯ ಶ್ಲೋಕ (ಐಡಿ ೪೧, &#39;ಪುರಾಣಾದ್ಯಾಃ&#39;) ಮತ್ತು ಟೀಕಾ ೩೩, ೩೫ (ಹಾಗೂ ಸಂಬಂಧಿತ ಟಿಪ್ಪಣಿಗಳು) ಪುರಾಣಗಳನ್ನು ಪೌರುಷೇಯ ಗ್ರಂಥಗಳ ವರ್ಗದಲ್ಲಿ ಇರಿಸಿ, ಅವುಗಳ ನಿತ್ಯತ್ವ-ಅನಿತ್ಯತ್ವ ವಿವೇಚನೆಯನ್ನು ಮಾಡುತ್ತವೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> पुराणाद्याः कालः प्रकृतिरेव च । नित्यानित्यं त्रिधा प्रोक्तं — Tattvasankhyana Teeka 33 (Shloka 9, id 41), quoting the root verse.</p>
+    <p class="text-muted mb-2">Places Purāṇas and the like at the head of the nityānitya (&#39;eternal-and-non-eternal&#39;) division.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Excludes non-textual occurrences such as purāṇagam (&#39;ancient-going&#39;) in Tippani 11. See also nitya-anitya and bhedabheda-amsha-amshi.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> पुराणम् (purāṇam): neuter noun, appearing in the verse compound पुराणाद्याः (purāṇādyāḥ, &#39;Purāṇas and so forth&#39;).
+      <span class="text-muted">Analyzed in the commentaries as authored compositions rather than unauthored Veda.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            Purāṇa (Purāṇic texts classed as authored works) · पुराण
-             · ಪುರಾಣ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The Purāṇa texts. In Tattvasaṅkhyāna Shloka 9 (id 41, &#39;purāṇādyāḥ&#39;) and Teekas 33 and 35 (along with related tippanis), Purāṇas are classed among authored (pauruṣeya) texts that are non-eternal in their specific sequential arrangement yet eternal in their general/uninterrupted continuity as discussed in the commentary.</p>
-            <p class="mb-2" lang="kn">ಪುರಾಣ ಗ್ರಂಥಗಳು. ತತ್ತ್ವಸಂಖ್ಯಾನ ೯ನೆಯ ಶ್ಲೋಕ (ಐಡಿ ೪೧, &#39;ಪುರಾಣಾದ್ಯಾಃ&#39;) ಮತ್ತು ಟೀಕಾ ೩೩, ೩೫ (ಹಾಗೂ ಸಂಬಂಧಿತ ಟಿಪ್ಪಣಿಗಳು) ಪುರಾಣಗಳನ್ನು ಪೌರುಷೇಯ ಗ್ರಂಥಗಳ ವರ್ಗದಲ್ಲಿ ಇರಿಸಿ, ಅವುಗಳ ನಿತ್ಯತ್ವ-ಅನಿತ್ಯತ್ವ ವಿವೇಚನೆಯನ್ನು ಮಾಡುತ್ತವೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> पुराणाद्याः कालः प्रकृतिरेव च । नित्यानित्यं त्रिधा प्रोक्तं — Tattvasankhyana Teeka 33 (Shloka 9, id 41), quoting the root verse.</p>
-              <p class="small text-muted mb-2">Places Purāṇas and the like at the head of the nityānitya (&#39;eternal-and-non-eternal&#39;) division.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Excludes non-textual occurrences such as purāṇagam (&#39;ancient-going&#39;) in Tippani 11. See also nitya-anitya and bhedabheda-amsha-amshi.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> पुराणम् (purāṇam): neuter noun, appearing in the verse compound पुराणाद्याः (purāṇādyāḥ, &#39;Purāṇas and so forth&#39;).
-                <span class="text-muted">Analyzed in the commentaries as authored compositions rather than unauthored Veda.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 9
-                    
-                     — Grantha 2; Shloka id 41
-                    <span class="text-muted">(Introduces purāṇādyāḥ in the nityānitya classification.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teekas 33 and 35
-                    
-                     — Grantha 2; parent Shloka id 41; Teeka ids 33 and 35
-                    <span class="text-muted">(Discuss Purāṇas under the nityānitya category.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 9
+           — Grantha 2; Shloka id 41
+        </div>
+      
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teekas 33 and 35
+           — Grantha 2; parent Shloka id 41; Teeka ids 33 and 35
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="bhagavata">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">Bhāgavata (Bhāgavata Purāṇa cited in the tippanis) · भागवत · ಭಾಗವತ</div>
+  <p class="mb-1">The Bhāgavata (Śrīmad Bhāgavata Purāṇa) as a cited scripture in the Tattvasaṅkhyāna tippanis, invoked in passages such as bhāgavatādau (Tippanis 148 and 213) and bhāgavatokteḥ (Tippani 217).</p>
+  <p class="mb-2" lang="kn">ತತ್ತ್ವಸಂಖ್ಯಾನ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾಗಿರುವ &#39;ಭಾಗವತ&#39; (ಶ್ರೀಮದ್ಭಾಗವತ ಪುರಾಣ) ಗ್ರಂಥ; ಟಿಪ್ಪಣಿ ೧೪೮ ಮತ್ತು ೨೧೩ರಲ್ಲಿ &#39;ಭಾಗವತಾದೌ&#39; ಎಂದೂ, ಟಿಪ್ಪಣಿ ೨೧೭ರಲ್ಲಿ &#39;ಭಾಗವತೋಕ್ತೇಃ&#39; ಎಂದೂ ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> भागवतादौ — Tippanis 148 and 213; and भागवतोक्तेः — Tippani 217.</p>
+    <p class="text-muted mb-2">Cites the Bhāgavata text in support of the commentary&#39;s exposition.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Distinct from occurrences of bhagavat- meaning &#39;the Supreme Lord&#39; (such as bhagavata eva in Tippani 13 or bhagavataḥ in Tippanis 222 and 224) and from vibhāgavat- forms.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> भागवतम् (bhāgavatam): taddhita derivative from भगवत् (bhagavat).
+      <span class="text-muted">In these citations, it designates the Bhāgavata scripture rather than the Lord directly.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            Bhāgavata (Bhāgavata Purāṇa cited in the tippanis) · भागवत
-             · ಭಾಗವತ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The Bhāgavata (Śrīmad Bhāgavata Purāṇa) as a cited scripture in the Tattvasaṅkhyāna tippanis, invoked in passages such as bhāgavatādau (Tippanis 148 and 213) and bhāgavatokteḥ (Tippani 217).</p>
-            <p class="mb-2" lang="kn">ತತ್ತ್ವಸಂಖ್ಯಾನ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾಗಿರುವ &#39;ಭಾಗವತ&#39; (ಶ್ರೀಮದ್ಭಾಗವತ ಪುರಾಣ) ಗ್ರಂಥ; ಟಿಪ್ಪಣಿ ೧೪೮ ಮತ್ತು ೨೧೩ರಲ್ಲಿ &#39;ಭಾಗವತಾದೌ&#39; ಎಂದೂ, ಟಿಪ್ಪಣಿ ೨೧೭ರಲ್ಲಿ &#39;ಭಾಗವತೋಕ್ತೇಃ&#39; ಎಂದೂ ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> भागवतादौ — Tippanis 148 and 213; and भागवतोक्तेः — Tippani 217.</p>
-              <p class="small text-muted mb-2">Cites the Bhāgavata text in support of the commentary&#39;s exposition.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Distinct from occurrences of bhagavat- meaning &#39;the Supreme Lord&#39; (such as bhagavata eva in Tippani 13 or bhagavataḥ in Tippanis 222 and 224) and from vibhāgavat- forms.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> भागवतम् (bhāgavatam): taddhita derivative from भगवत् (bhagavat).
-                <span class="text-muted">In these citations, it designates the Bhāgavata scripture rather than the Lord directly.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertharu, Tippani
-                    
-                     — Grantha 2; parent Shloka id 37; Teeka id 25; Tippani id 148
-                    <span class="text-muted">(Refers to bhāgavatādau.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Tippanis on Tattvasankhyana
-                    
-                     — Grantha 2; parent Shloka id 42; Tippani ids 213 and 217
-                    <span class="text-muted">(Cite the Bhāgavata (bhāgavatādau and bhāgavatokteḥ).)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Satyadharma Teertharu, Tippani
+           — Grantha 2; parent Shloka id 37; Teeka id 25; Tippani id 148
+        </div>
+      
+        <div>
+          Tippanis on Tattvasankhyana
+           — Grantha 2; parent Shloka id 42; Tippani ids 213 and 217
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="upadhi-bandha-moksha">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">upādhi-sambandha and the two ways of describing bondage and liberation · उपाधिसम्बन्ध / बन्धमोक्ष · ಉಪಾಧಿಸಂಬಂಧ / ಬಂಧಮೋಕ್ಷ</div>
+  <p class="mb-1">Upādhi is a limiting adjunct. Tippani 3 (Teeka 1) records an opponent&#39;s reply that bondage (being the enjoyer of results of karma) and liberation (final dissolution in Brahman) belong to the qualified Brahman and not to the pure one. The commentary rejects this: a dissolution in the form of oneness does not belong to the qualified Brahman, and a dissolution that is a counter-positive of destruction would be a transient property and so could not be liberation. It then speaks of bondage and liberation as defined by the connection with an upādhi and its destruction.</p>
+  <p class="mb-2" lang="kn">ಉಪಾಧಿ = ಸೀಮಿತಗೊಳಿಸುವ ಅಂಶ. ಬಂಧ-ಮೋಕ್ಷ ವಿಶಿಷ್ಟ ಬ್ರಹ್ಮಕ್ಕೆ, ಶುದ್ಧಕ್ಕಲ್ಲ ಎಂಬ ವಾದವನ್ನು ಟಿಪ್ಪಣಿ ೩ ನಿರಾಕರಿಸುತ್ತದೆ; ಉಪಾಧಿಸಂಬಂಧ ಮತ್ತು ಅದರ ಧ್ವಂಸವೇ ಬಂಧ-ಮೋಕ್ಷ ಎಂಬ ವಿವರಣೆಯ ಚರ್ಚೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example (Tippani 3, Teeka 1): bondage and liberation are said to occur only with the qualified, not the pure Brahman, and the commentary answers that oneness-as-dissolution cannot belong to the qualified one.</p>
+    <p class="text-muted mb-2">Only this first stage was read; the later steps of the argument were not.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Partly read. It reports an argument inside the commentary, in which the Advaita position is first stated and then rejected.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            upādhi-sambandha and the two ways of describing bondage and liberation · उपाधिसम्बन्ध / बन्धमोक्ष
-             · ಉಪಾಧಿಸಂಬಂಧ / ಬಂಧಮೋಕ್ಷ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Upādhi is a limiting adjunct. Tippani 3 (Teeka 1) records an opponent&#39;s reply that bondage (being the enjoyer of results of karma) and liberation (final dissolution in Brahman) belong to the qualified Brahman and not to the pure one. The commentary rejects this: a dissolution in the form of oneness does not belong to the qualified Brahman, and a dissolution that is a counter-positive of destruction would be a transient property and so could not be liberation. It then speaks of bondage and liberation as defined by the connection with an upādhi and its destruction.</p>
-            <p class="mb-2" lang="kn">ಉಪಾಧಿ = ಸೀಮಿತಗೊಳಿಸುವ ಅಂಶ. ಬಂಧ-ಮೋಕ್ಷ ವಿಶಿಷ್ಟ ಬ್ರಹ್ಮಕ್ಕೆ, ಶುದ್ಧಕ್ಕಲ್ಲ ಎಂಬ ವಾದವನ್ನು ಟಿಪ್ಪಣಿ ೩ ನಿರಾಕರಿಸುತ್ತದೆ; ಉಪಾಧಿಸಂಬಂಧ ಮತ್ತು ಅದರ ಧ್ವಂಸವೇ ಬಂಧ-ಮೋಕ್ಷ ಎಂಬ ವಿವರಣೆಯ ಚರ್ಚೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 3, Teeka 1): bondage and liberation are said to occur only with the qualified, not the pure Brahman, and the commentary answers that oneness-as-dissolution cannot belong to the qualified one.</p>
-              <p class="small text-muted mb-2">Only this first stage was read; the later steps of the argument were not.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Partly read. It reports an argument inside the commentary, in which the Advaita position is first stated and then rejected.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Upadi Khandana, Shloka 1, Teeka 1, Tippani 3 (GranthaDB Tippani id 96)
-                    <span class="text-muted">(Passage read in part.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Upadi Khandana, Shloka 1, Teeka 1, Tippani 3 (GranthaDB Tippani id 96)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="bhashya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">bhāṣya (authoritative commentary, especially of Madhva) · भाष्य · ಭಾಷ್ಯ</div>
+  <p class="mb-1">An authoritative explanatory commentary on foundational texts. In these tippanis, bhāṣya (and bhāṣyakṛt for the commentary&#39;s author) refers to Śrī Madhvācārya&#39;s foundational bhāṣyas, such as the Brahmasūtrabhāṣya, Gītābhāṣya, and Bṛhadāraṇyakabhāṣya (Bṛhadbhāṣya).</p>
+  <p class="mb-2" lang="kn">ಮೂಲಗ್ರಂಥಗಳ ವಿಸ್ತೃತ ವ್ಯಾಖ್ಯಾನ. ಈ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ &#39;ಭಾಷ್ಯ&#39; (ಮತ್ತು ಭಾಷ್ಯಕೃತ್) ಎಂಬುದು ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ ಬ್ರಹ್ಮಸೂತ್ರಭಾಷ್ಯ, ಗೀತಾಭಾಷ್ಯ, ಬೃಹದಾರಣ್ಯಕಭಾಷ್ಯ (ಬೃಹದ್ಭಾಷ್ಯ) ಮುಂತಾದ ಭಾಷ್ಯಗ್ರಂಥಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> यथोक्तं बृहद्भाष्ये । सुवरिति प्रतिष्ठा द्वे प्रतिष्ठे द्वे एते अक्षर इत्यत्र — Tippani 7 (Teeka 1).</p>
+    <p class="text-muted mb-2">Cites the Bṛhadbhāṣya in explaining a scriptural passage.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Check the qualifying word or context to see whether a specific bhāṣya (such as Bṛhadbhāṣya or Sūtrabhāṣya) is being cited.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> भाष्यम् (bhāṣyam): neuter noun from √भाष् (√bhāṣ, &#39;to speak/explain&#39;).
+      <span class="text-muted">Locative singular भाष्ये (bhāṣye) means &#39;in the Bhāṣya&#39;.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            bhāṣya (authoritative commentary, especially of Madhva) · भाष्य
-             · ಭಾಷ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">An authoritative explanatory commentary on foundational texts. In these tippanis, bhāṣya (and bhāṣyakṛt for the commentary&#39;s author) refers to Śrī Madhvācārya&#39;s foundational bhāṣyas, such as the Brahmasūtrabhāṣya, Gītābhāṣya, and Bṛhadāraṇyakabhāṣya (Bṛhadbhāṣya).</p>
-            <p class="mb-2" lang="kn">ಮೂಲಗ್ರಂಥಗಳ ವಿಸ್ತೃತ ವ್ಯಾಖ್ಯಾನ. ಈ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ &#39;ಭಾಷ್ಯ&#39; (ಮತ್ತು ಭಾಷ್ಯಕೃತ್) ಎಂಬುದು ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ ಬ್ರಹ್ಮಸೂತ್ರಭಾಷ್ಯ, ಗೀತಾಭಾಷ್ಯ, ಬೃಹದಾರಣ್ಯಕಭಾಷ್ಯ (ಬೃಹದ್ಭಾಷ್ಯ) ಮುಂತಾದ ಭಾಷ್ಯಗ್ರಂಥಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> यथोक्तं बृहद्भाष्ये । सुवरिति प्रतिष्ठा द्वे प्रतिष्ठे द्वे एते अक्षर इत्यत्र — Tippani 7 (Teeka 1).</p>
-              <p class="small text-muted mb-2">Cites the Bṛhadbhāṣya in explaining a scriptural passage.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Check the qualifying word or context to see whether a specific bhāṣya (such as Bṛhadbhāṣya or Sūtrabhāṣya) is being cited.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> भाष्यम् (bhāṣyam): neuter noun from √भाष् (√bhāṣ, &#39;to speak/explain&#39;).
-                <span class="text-muted">Locative singular भाष्ये (bhāṣye) means &#39;in the Bhāṣya&#39;.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Bidarahalli Srinivasa Tirtha, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 7
-                    <span class="text-muted">(Quotes the Bṛhadbhāṣya.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertharu, Tippani
-                    
-                     — Grantha 2; parent Shloka id 34; Teeka id 19; Tippani id 118
-                    <span class="text-muted">(Refers to sūtrabhāṣyādau.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertharu, Tippani
-                    
-                     — Grantha 2; parent Shloka id 35; Teeka id 22; Tippani id 133
-                    <span class="text-muted">(Refers to bhāṣyakṛt.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Bidarahalli Srinivasa Tirtha, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 7
+        </div>
+      
+        <div>
+          Sri Satyadharma Teertharu, Tippani
+           — Grantha 2; parent Shloka id 34; Teeka id 19; Tippani id 118
+        </div>
+      
+        <div>
+          Sri Satyadharma Teertharu, Tippani
+           — Grantha 2; parent Shloka id 35; Teeka id 22; Tippani id 133
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="uddeśa">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">uddeśa · उद्देश · ಉದ್ದೇಶ</div>
+  <p class="mb-1">Statement or naming of the topic to be treated. Kashi&#39;s Tippani reads tattva as the uddeśa in this discussion.</p>
+  <p class="mb-2" lang="kn">ವಿಚಾರಿಸಬೇಕಾದ ವಿಷಯವನ್ನು ಮೊದಲು ಸೂಚಿಸುವುದು ಅಥವಾ ಹೆಸರಿಸುವುದು ಉದ್ದೇಶ. ಈ ಚರ್ಚೆಯಲ್ಲಿ &#39;ತತ್ತ್ವ&#39;ವನ್ನು ಉದ್ದೇಶವೆಂದು ಟಿಪ್ಪಣಿ ಹೇಳುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> तत्त्वम् (tattvam) names the topic before its division is explained.</p>
+    <p class="text-muted mb-2">This is the interpretive sequence described in the Tippani.</p>
+  
+  
+  
+    <p class="mb-2"><strong>Grammar:</strong> उद्देश (uddeśa) is a masculine noun from उद्-√दिश्, &#39;to point out/designate&#39;.
+      <span class="text-muted">In the method of exposition it means an initial statement of the subject.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            uddeśa · उद्देश
-             · ಉದ್ದೇಶ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Statement or naming of the topic to be treated. Kashi&#39;s Tippani reads tattva as the uddeśa in this discussion.</p>
-            <p class="mb-2" lang="kn">ವಿಚಾರಿಸಬೇಕಾದ ವಿಷಯವನ್ನು ಮೊದಲು ಸೂಚಿಸುವುದು ಅಥವಾ ಹೆಸರಿಸುವುದು ಉದ್ದೇಶ. ಈ ಚರ್ಚೆಯಲ್ಲಿ &#39;ತತ್ತ್ವ&#39;ವನ್ನು ಉದ್ದೇಶವೆಂದು ಟಿಪ್ಪಣಿ ಹೇಳುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> तत्त्वम् (tattvam) names the topic before its division is explained.</p>
-              <p class="small text-muted mb-2">This is the interpretive sequence described in the Tippani.</p>
-            
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> उद्देश (uddeśa) is a masculine noun from उद्-√दिश्, &#39;to point out/designate&#39;.
-                <span class="text-muted">In the method of exposition it means an initial statement of the subject.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 4, Tippani 7; GranthaDB Tippani id 37
-                    <span class="text-muted">(The text states अत्र तत्त्वमित्युद्देशः.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 4, Tippani 7; GranthaDB Tippani id 37
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="uddesha-yathoddesham-lakshana">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">uddeśa (naming) and the rule &#39;yathoddeśaṃ lakṣaṇapraṇayanam&#39; · उद्देश / यथोद्देशं लक्षणप्रणयनम् · ಉದ್ದೇಶ / ಯಥೋದ್ದೇಶಂ ಲಕ್ಷಣಪ್ರಣಯನಮ್</div>
+  <p class="mb-1">Uddeśa is the first, bare naming of the things to be discussed. A rule cited in Tippani 4 (Teeka 11) says that definitions (lakṣaṇa) are then given in the order of that naming. The objectors say a definition of svatantra should follow its naming in the text; the commentators reply that the naming itself already yields the definition, and that it is supplied in the commentary on that passage.</p>
+  <p class="mb-2" lang="kn">ಉದ್ದೇಶ ಎಂದರೆ ಚರ್ಚಿಸಬೇಕಾದ ವಸ್ತುಗಳ ಮೊದಲ ನಾಮನಿರ್ದೇಶ. ಅದರ ಕ್ರಮದಲ್ಲಿ ಲಕ್ಷಣ ಹೇಳಬೇಕೆಂಬ ನ್ಯಾಯವಿದೆ. ಸ್ವತಂತ್ರದ ಲಕ್ಷಣ ಮೂಲದಲ್ಲಿಲ್ಲ ಎಂಬ ಆಕ್ಷೇಪಕ್ಕೆ ಉದ್ದೇಶದಿಂದಲೇ ಲಕ್ಷಣ ದೊರೆಯುತ್ತದೆ ಎಂದು ಉತ್ತರ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example: Tippani 1 (Teeka 11) says a definition cannot be left out after naming, and answers &#39;by the naming itself&#39;; the definition of svatantra is given as &#39;independence of anything else in its own existence and so on&#39; (svasattādau parānapekṣatvarūpam).</p>
+    <p class="text-muted mb-2">The same rule is cited by the objector in Tippani 4 (Teeka 11): without the definition, the text would seem deficient.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> The &#39;ādau uddeśaḥ&#39; objection and its reply form the pattern of Teekas 11 to 12: objection, then &#39;ata āha&#39; (hence he says) with the reply. Ties to the lakṣaṇa entry.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            uddeśa (naming) and the rule &#39;yathoddeśaṃ lakṣaṇapraṇayanam&#39; · उद्देश / यथोद्देशं लक्षणप्रणयनम्
-             · ಉದ್ದೇಶ / ಯಥೋದ್ದೇಶಂ ಲಕ್ಷಣಪ್ರಣಯನಮ್
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Uddeśa is the first, bare naming of the things to be discussed. A rule cited in Tippani 4 (Teeka 11) says that definitions (lakṣaṇa) are then given in the order of that naming. The objectors say a definition of svatantra should follow its naming in the text; the commentators reply that the naming itself already yields the definition, and that it is supplied in the commentary on that passage.</p>
-            <p class="mb-2" lang="kn">ಉದ್ದೇಶ ಎಂದರೆ ಚರ್ಚಿಸಬೇಕಾದ ವಸ್ತುಗಳ ಮೊದಲ ನಾಮನಿರ್ದೇಶ. ಅದರ ಕ್ರಮದಲ್ಲಿ ಲಕ್ಷಣ ಹೇಳಬೇಕೆಂಬ ನ್ಯಾಯವಿದೆ. ಸ್ವತಂತ್ರದ ಲಕ್ಷಣ ಮೂಲದಲ್ಲಿಲ್ಲ ಎಂಬ ಆಕ್ಷೇಪಕ್ಕೆ ಉದ್ದೇಶದಿಂದಲೇ ಲಕ್ಷಣ ದೊರೆಯುತ್ತದೆ ಎಂದು ಉತ್ತರ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example: Tippani 1 (Teeka 11) says a definition cannot be left out after naming, and answers &#39;by the naming itself&#39;; the definition of svatantra is given as &#39;independence of anything else in its own existence and so on&#39; (svasattādau parānapekṣatvarūpam).</p>
-              <p class="small text-muted mb-2">The same rule is cited by the objector in Tippani 4 (Teeka 11): without the definition, the text would seem deficient.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> The &#39;ādau uddeśaḥ&#39; objection and its reply form the pattern of Teekas 11 to 12: objection, then &#39;ata āha&#39; (hence he says) with the reply. Ties to the lakṣaṇa entry.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Raghavendra Tirtha (Rayaru), Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 11, Tippani 1 (GranthaDB Tippani id 69)
-                    <span class="text-muted">(Passage read. Definition of svatantra given there is the commentator&#39;s gloss.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 11, Tippani 4 (GranthaDB Tippani id 72)
-                    <span class="text-muted">(Quotes the rule &#39;yathoddeśaṃ lakṣaṇapraṇayanam&#39;; its own source is not traced here.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Raghavendra Tirtha (Rayaru), Tippani
+           — Tattvasankhyana 1, Teeka 11, Tippani 1 (GranthaDB Tippani id 69)
+        </div>
+      
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Tattvasankhyana 1, Teeka 11, Tippani 4 (GranthaDB Tippani id 72)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="vivaksita">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">vivakṣita (intended or meant in context) · विवक्षित · ವಿವಕ್ಷಿತ</div>
+  <p class="mb-1">What is specifically intended or meant by an author or speaker (from vivakṣā, “desire to express”). Literally, the cited Sanskrit uses vivakṣita/vivakṣitatvāt to identify a specific intended referent or reason; the broader practice of using it to delimit definitions, hetus, or terms and exclude unintended consequences is a commentary-reading inference.</p>
+  <p class="mb-2" lang="kn">ಗ್ರಂಥಕಾರರು ಅಥವಾ ವಕ್ತಾರರು ನಿರ್ದಿಷ್ಟವಾಗಿ ಉದ್ದೇಶಿಸಿದ ಅರ್ಥ (ವಿವಕ್ಷೆ). ಉಲ್ಲೇಖಿತ ಮೂಲದಲ್ಲಿ vivakṣita/vivakṣitatvāt ಅನ್ನು ನಿರ್ದಿಷ್ಟ ಉದ್ದೇಶಿತ ಪದಾರ್ಥ ಅಥವಾ ಕಾರಣ ತಿಳಿಸಲು ಬಳಸಲಾಗಿದೆ; ಲಕ್ಷಣ, ಹೇತು ಅಥವಾ ಶಾಸ್ತ್ರಪದಗಳನ್ನು ಸೀಮಿತಗೊಳಿಸಿ ಅನಪೇಕ್ಷಿತ ಫಲಿತಾಂಶಗಳನ್ನು ತಡೆಗಟ್ಟುತ್ತದೆ ಎಂಬ ವಿಸ್ತೃತ ವ್ಯಾಖ್ಯಾನ—ಇದೊಂದು ವ್ಯಾಖ್ಯಾನಪಠನದ ನಿಗಮನವಾಗಿದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> साक्षान्मूलरूपस्य विवक्षितत्वात् — Because the direct root form is what is intended (Tattvasankhyana Teeka 37).</p>
+    <p class="text-muted mb-2">Jayatīrtha uses vivakṣitatvāt in the source; taking this as the specification that the “eternal” category intends the unmanifest root form rather than modified evolutes is the interpretive conclusion drawn from the passage.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Literal source: check that a commentator has in fact used X as vivakṣita. Broader interpretive reading: determine which rival reading, over-extension (ativyāpti), or counter-instance (vyabhicāra) the restriction is meant to exclude.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> विवक्षित (vivakṣita): past passive participle from the desiderative stem of √वच् (√vac, &#39;to speak&#39;).
+      <span class="text-muted">Frequently appears in the ablative abstract form विवक्षितत्वात् (vivakṣitatvāt, &#39;because of being intended&#39;) to state a justifying reason.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            vivakṣita (intended or meant in context) · विवक्षित
-             · ವಿವಕ್ಷಿತ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">What is specifically intended or meant by an author or speaker (from vivakṣā, “desire to express”). Literally, the cited Sanskrit uses vivakṣita/vivakṣitatvāt to identify a specific intended referent or reason; the broader practice of using it to delimit definitions, hetus, or terms and exclude unintended consequences is a commentary-reading inference.</p>
-            <p class="mb-2" lang="kn">ಗ್ರಂಥಕಾರರು ಅಥವಾ ವಕ್ತಾರರು ನಿರ್ದಿಷ್ಟವಾಗಿ ಉದ್ದೇಶಿಸಿದ ಅರ್ಥ (ವಿವಕ್ಷೆ). ಉಲ್ಲೇಖಿತ ಮೂಲದಲ್ಲಿ vivakṣita/vivakṣitatvāt ಅನ್ನು ನಿರ್ದಿಷ್ಟ ಉದ್ದೇಶಿತ ಪದಾರ್ಥ ಅಥವಾ ಕಾರಣ ತಿಳಿಸಲು ಬಳಸಲಾಗಿದೆ; ಲಕ್ಷಣ, ಹೇತು ಅಥವಾ ಶಾಸ್ತ್ರಪದಗಳನ್ನು ಸೀಮಿತಗೊಳಿಸಿ ಅನಪೇಕ್ಷಿತ ಫಲಿತಾಂಶಗಳನ್ನು ತಡೆಗಟ್ಟುತ್ತದೆ ಎಂಬ ವಿಸ್ತೃತ ವ್ಯಾಖ್ಯಾನ—ಇದೊಂದು ವ್ಯಾಖ್ಯಾನಪಠನದ ನಿಗಮನವಾಗಿದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> साक्षान्मूलरूपस्य विवक्षितत्वात् — Because the direct root form is what is intended (Tattvasankhyana Teeka 37).</p>
-              <p class="small text-muted mb-2">Jayatīrtha uses vivakṣitatvāt in the source; taking this as the specification that the “eternal” category intends the unmanifest root form rather than modified evolutes is the interpretive conclusion drawn from the passage.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Literal source: check that a commentator has in fact used X as vivakṣita. Broader interpretive reading: determine which rival reading, over-extension (ativyāpti), or counter-instance (vyabhicāra) the restriction is meant to exclude.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> विवक्षित (vivakṣita): past passive participle from the desiderative stem of √वच् (√vac, &#39;to speak&#39;).
-                <span class="text-muted">Frequently appears in the ablative abstract form विवक्षितत्वात् (vivakṣitatvāt, &#39;because of being intended&#39;) to state a justifying reason.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teeka
-                    
-                     — Grantha 2; parent Shloka id 42; Teeka id 37
-                    <span class="text-muted">(Uses sākṣānmūlarūpasya vivakṣitatvāt.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Satyadharma Teertharu, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 23
-                    <span class="text-muted">(Uses sādhyatayā vivakṣitam to delimit the inferential probandum.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 25
-                    <span class="text-muted">(Uses hetutvena vivakṣitatvāt to prevent vyabhicāra.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teeka
+           — Grantha 2; parent Shloka id 42; Teeka id 37
+        </div>
+      
+        <div>
+          Sri Satyadharma Teertharu, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 23
+        </div>
+      
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 25
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="prakara-prakari">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">prakāra and prakārī (the division-mark and what is divided) · प्रकार / प्रकारी · ಪ್ರಕಾರ / ಪ್ರಕಾರೀ</div>
+  <p class="mb-1">Prakāra is the category or kind through which something is divided; prakārī is the thing that has that kind. Tippani 4 (Teeka 11) says that stating two kinds (prakāra-dvaividhya) of tattva does not by itself state a sub-division within each; so &#39;dvividham&#39; does not imply that svatantra has several individuals. Tippani 2 (Teeka 12) argues the opposite: the term &#39;prakāra&#39; needs more than one individual in what it applies to, and a division by prakāra is used where division by number of individuals cannot be made.</p>
+  <p class="mb-2" lang="kn">ಪ್ರಕಾರ = ವಿಭಾಗದ ಬಗೆ; ಪ್ರಕಾರೀ = ಆ ಬಗೆಯುಳ್ಳ ವಸ್ತು. &#39;ದ್ವಿವಿಧಂ&#39; ಎನ್ನುವುದರಿಂದ ಸ್ವತಂತ್ರದಲ್ಲಿ ಅನೇಕ ವ್ಯಕ್ತಿಗಳಿವೆ ಎಂದಾಗುವುದಿಲ್ಲ ಎಂದು ಒಂದು ಟಿಪ್ಪಣಿ; ಇನ್ನೊಂದು ಆಕ್ಷೇಪ ಬೇರೆ ರೀತಿ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example (Tippani 4, Teeka 11): &#39;dvividham&#39; says two prakāras of tattva, not that svatantra has an internal division, so it does not contradict &#39;svatantro bhagavān viṣṇuḥ eka eva&#39;.</p>
+    <p class="text-muted mb-2">The two commentators read the same word differently; this is a reading difference between two Tippanis, and the entry does not settle it.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Two Tippanis disagree on whether &#39;dvividham&#39; implies plurality in svatantra. Read both passages before relying on one reading.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            prakāra and prakārī (the division-mark and what is divided) · प्रकार / प्रकारी
-             · ಪ್ರಕಾರ / ಪ್ರಕಾರೀ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Prakāra is the category or kind through which something is divided; prakārī is the thing that has that kind. Tippani 4 (Teeka 11) says that stating two kinds (prakāra-dvaividhya) of tattva does not by itself state a sub-division within each; so &#39;dvividham&#39; does not imply that svatantra has several individuals. Tippani 2 (Teeka 12) argues the opposite: the term &#39;prakāra&#39; needs more than one individual in what it applies to, and a division by prakāra is used where division by number of individuals cannot be made.</p>
-            <p class="mb-2" lang="kn">ಪ್ರಕಾರ = ವಿಭಾಗದ ಬಗೆ; ಪ್ರಕಾರೀ = ಆ ಬಗೆಯುಳ್ಳ ವಸ್ತು. &#39;ದ್ವಿವಿಧಂ&#39; ಎನ್ನುವುದರಿಂದ ಸ್ವತಂತ್ರದಲ್ಲಿ ಅನೇಕ ವ್ಯಕ್ತಿಗಳಿವೆ ಎಂದಾಗುವುದಿಲ್ಲ ಎಂದು ಒಂದು ಟಿಪ್ಪಣಿ; ಇನ್ನೊಂದು ಆಕ್ಷೇಪ ಬೇರೆ ರೀತಿ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 4, Teeka 11): &#39;dvividham&#39; says two prakāras of tattva, not that svatantra has an internal division, so it does not contradict &#39;svatantro bhagavān viṣṇuḥ eka eva&#39;.</p>
-              <p class="small text-muted mb-2">The two commentators read the same word differently; this is a reading difference between two Tippanis, and the entry does not settle it.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Two Tippanis disagree on whether &#39;dvividham&#39; implies plurality in svatantra. Read both passages before relying on one reading.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 11, Tippani 4 (GranthaDB Tippani id 72)
-                    <span class="text-muted">(Passage read.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Srinivasa Tirtha, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 12, Tippani 2 (GranthaDB Tippani id 75)
-                    <span class="text-muted">(Opening read.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Tattvasankhyana 1, Teeka 11, Tippani 4 (GranthaDB Tippani id 72)
+        </div>
+      
+        <div>
+          Sri Srinivasa Tirtha, Tippani
+           — Tattvasankhyana 1, Teeka 12, Tippani 2 (GranthaDB Tippani id 75)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="agama">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">āgama / śabda · आगम / शब्द · ಆಗಮ / ಶಬ್ದ</div>
+  <p class="mb-1">Authoritative verbal testimony, especially scripture in the context of Vedānta. Dvaita arguments use scriptural teaching alongside valid perception and inference; the sources should be read together rather than treated as rivals.</p>
+  <p class="mb-2" lang="kn">ವಿಶ್ವಾಸಾರ್ಹ ವಾಕ್ಯಪ್ರಮಾಣ, ವಿಶೇಷವಾಗಿ ವೇದಾಂತದಲ್ಲಿ ಶಾಸ್ತ್ರವಾಕ್ಯ. ದ್ವೈತ ವಾದದಲ್ಲಿ ಶಾಸ್ತ್ರದ ಜೊತೆಗೆ ಯಥಾರ್ಥ ಪ್ರತ್ಯಕ್ಷ ಮತ್ತು ಅನುಮಾನಗಳನ್ನೂ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The opening teeka says the subject is to be understood from the teaching of the śāstras.</p>
+    <p class="text-muted mb-2">This is a paraphrase of the source passage; a particular statement&#39;s authority and interpretation must be examined in context.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Do not equate every use of śabda (&#39;word/sound&#39;) with śabda-pramāṇa; confirm from syntax and argument whether the passage means verbal testimony or ordinary word/sound.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> आगम (āgama) is a masculine noun; शब्द (śabda) is masculine. Their inflected forms vary with case and number.
+      <span class="text-muted">A compound such as शास्त्रप्रमाण must be parsed before assigning the role of either member.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            āgama / śabda · आगम / शब्द
-             · ಆಗಮ / ಶಬ್ದ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Authoritative verbal testimony, especially scripture in the context of Vedānta. Dvaita arguments use scriptural teaching alongside valid perception and inference; the sources should be read together rather than treated as rivals.</p>
-            <p class="mb-2" lang="kn">ವಿಶ್ವಾಸಾರ್ಹ ವಾಕ್ಯಪ್ರಮಾಣ, ವಿಶೇಷವಾಗಿ ವೇದಾಂತದಲ್ಲಿ ಶಾಸ್ತ್ರವಾಕ್ಯ. ದ್ವೈತ ವಾದದಲ್ಲಿ ಶಾಸ್ತ್ರದ ಜೊತೆಗೆ ಯಥಾರ್ಥ ಪ್ರತ್ಯಕ್ಷ ಮತ್ತು ಅನುಮಾನಗಳನ್ನೂ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The opening teeka says the subject is to be understood from the teaching of the śāstras.</p>
-              <p class="small text-muted mb-2">This is a paraphrase of the source passage; a particular statement&#39;s authority and interpretation must be examined in context.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Do not equate every use of śabda (&#39;word/sound&#39;) with śabda-pramāṇa; confirm from syntax and argument whether the passage means verbal testimony or ordinary word/sound.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> आगम (āgama) is a masculine noun; शब्द (śabda) is masculine. Their inflected forms vary with case and number.
-                <span class="text-muted">A compound such as शास्त्रप्रमाण must be parsed before assigning the role of either member.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Teeka
-                    
-                     — Tattvasankhyana 1, Teeka 9; related Kashi Tippani 1, GranthaDB Tippani id 59
-                    <span class="text-muted">(Primary discussion includes āgama and scriptural teaching.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
-                    
-                     — Section “Dvaita Vedanta”; interpretation of the Vedas and relation to experience/inference
-                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayateertharu, Teeka
+           — Tattvasankhyana 1, Teeka 9; related Kashi Tippani 1, GranthaDB Tippani id 59
+        </div>
+      
+        <div>
+          
+            <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+          
+           — Section “Dvaita Vedanta”; interpretation of the Vedas and relation to experience/inference
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="yogyata-mukti-yogya-ayogya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">yogyatā (eligibility) and the division into mukti-yogya and ayogya · योग्यता / मुक्तियोग्य / अयोग्य · ಯೋಗ್ಯತೆ / ಮುಕ್ತಿಯೋಗ್ಯ / ಅಯೋಗ್ಯ</div>
+  <p class="mb-1">Among those still in sorrow (duḥkha-saṃsthāḥ), the text divides souls into those fit for liberation (mukti-yogya) and those unfit (ayogya). Tippani 1 (Teeka 2 of Shloka 4) says eligibility is by nature (svabhāva), so even the liberated are eligible for liberation, and this is why a statement distinguishing the eligible raises no contradiction. Tippani 2 explains why the eligible are named first: they are the primary group (prādhānya), and the later &#39;ayogya&#39; is supplied with &#39;ca&#39;.</p>
+  <p class="mb-2" lang="kn">ದುಃಖಸಂಸ್ಥರಲ್ಲಿ ಮುಕ್ತಿಯೋಗ್ಯರು ಮತ್ತು ಅಯೋಗ್ಯರು ಎಂಬ ವಿಭಾಗ. ಯೋಗ್ಯತೆ ಸ್ವಭಾವವಾದ್ದರಿಂದ ಮುಕ್ತರಿಗೂ ಮುಕ್ತಿಯೋಗ್ಯತೆ ಇದೆ ಎಂದು ಟಿಪ್ಪಣಿ ೧; ಯೋಗ್ಯರು ಪ್ರಧಾನರಾದ್ದರಿಂದ ಮೊದಲು ಹೇಳಲ್ಪಟ್ಟರು ಎಂದು ಟಿಪ್ಪಣಿ ೨.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source example (Tippani 2, Teeka 2): in the verse&#39;s list the word &#39;ayogya&#39; is understood with &#39;ca&#39; (and) to show a division &#39;between the eligible and the ineligible for liberation&#39;.</p>
+    <p class="text-muted mb-2">The question of which souls are ineligible is a larger topic and the passages above only show the structure of the division.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Partly read. The text treats yogyatā as a nature, not something a soul acquires. For the doctrine on the three classes of souls, read the later Teekas of Shloka 4.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            yogyatā (eligibility) and the division into mukti-yogya and ayogya · योग्यता / मुक्तियोग्य / अयोग्य
-             · ಯೋಗ್ಯತೆ / ಮುಕ್ತಿಯೋಗ್ಯ / ಅಯೋಗ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Among those still in sorrow (duḥkha-saṃsthāḥ), the text divides souls into those fit for liberation (mukti-yogya) and those unfit (ayogya). Tippani 1 (Teeka 2 of Shloka 4) says eligibility is by nature (svabhāva), so even the liberated are eligible for liberation, and this is why a statement distinguishing the eligible raises no contradiction. Tippani 2 explains why the eligible are named first: they are the primary group (prādhānya), and the later &#39;ayogya&#39; is supplied with &#39;ca&#39;.</p>
-            <p class="mb-2" lang="kn">ದುಃಖಸಂಸ್ಥರಲ್ಲಿ ಮುಕ್ತಿಯೋಗ್ಯರು ಮತ್ತು ಅಯೋಗ್ಯರು ಎಂಬ ವಿಭಾಗ. ಯೋಗ್ಯತೆ ಸ್ವಭಾವವಾದ್ದರಿಂದ ಮುಕ್ತರಿಗೂ ಮುಕ್ತಿಯೋಗ್ಯತೆ ಇದೆ ಎಂದು ಟಿಪ್ಪಣಿ ೧; ಯೋಗ್ಯರು ಪ್ರಧಾನರಾದ್ದರಿಂದ ಮೊದಲು ಹೇಳಲ್ಪಟ್ಟರು ಎಂದು ಟಿಪ್ಪಣಿ ೨.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source example (Tippani 2, Teeka 2): in the verse&#39;s list the word &#39;ayogya&#39; is understood with &#39;ca&#39; (and) to show a division &#39;between the eligible and the ineligible for liberation&#39;.</p>
-              <p class="small text-muted mb-2">The question of which souls are ineligible is a larger topic and the passages above only show the structure of the division.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Partly read. The text treats yogyatā as a nature, not something a soul acquires. For the doctrine on the three classes of souls, read the later Teekas of Shloka 4.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Raghavendra Tirtha (Rayaru), Tippani
-                    
-                     — Tattvasankhyana 4, Teeka 2, Tippani 1 (GranthaDB Tippani id 141)
-                    <span class="text-muted">(Passage read in full (short).)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Srinivasa Tirtha, Tippani
-                    
-                     — Tattvasankhyana 4, Teeka 2, Tippani 2 (GranthaDB Tippani id 142)
-                    <span class="text-muted">(Opening read.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Raghavendra Tirtha (Rayaru), Tippani
+           — Tattvasankhyana 4, Teeka 2, Tippani 1 (GranthaDB Tippani id 141)
+        </div>
+      
+        <div>
+          Sri Srinivasa Tirtha, Tippani
+           — Tattvasankhyana 4, Teeka 2, Tippani 2 (GranthaDB Tippani id 142)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="vaiyarthya-tattva-vibhaga-nyayya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">vaiyarthya (futility) as the reason for choosing the svatantra/asvatantra division · वैयर्थ्य · ವೈಯರ್ಥ್ಯ</div>
+  <p class="mb-1">Teeka 10 of Tattvasankhyana (titled &#39;testing the division of tattvas stated in the root text&#39;) grants that the world could also be divided in two as existent/non-existent (bhāva/abhāva), sentient/insentient, or eternal/non-eternal. Even so, because the other divisions would be vain (vaiyarthya), only the division into independent and dependent (svatantra/asvatantra) is proper (nyāyya). The reason: dependent things become known as dependent on the independent, and that knowledge brings final good (niḥśreyasa). Otherwise this counting of tattvas would be pointless (apārthaka), like counting the grains of sand of the Gaṅgā (gaṅgā-vālukā-parigaṇana). The commentary says this will be said again at the chapter&#39;s end.</p>
+  <p class="mb-2" lang="kn">ಭಾವಾಭಾವ, ಚೇತನಾಚೇತನ, ನಿತ್ಯಾನಿತ್ಯ ವಿಭಾಗಗಳೂ ಸಾಧ್ಯವಾದರೂ ವ್ಯರ್ಥವಾಗುವುದರಿಂದ ಸ್ವತಂತ್ರ-ಅಸ್ವತಂತ್ರ ವಿಭಾಗವೇ ನ್ಯಾಯ್ಯ; ಪರತಂತ್ರ ತತ್ತ್ವಗಳು ಸ್ವತಂತ್ರನ ಅಧೀನ ಎಂಬ ಅರಿವು ಮೋಕ್ಷಕ್ಕೆ ಸಾಧನ. ಇಲ್ಲದಿದ್ದರೆ ತತ್ತ್ವಸಂಖ್ಯಾನ ಗಂಗಾಮರಳೆಣಿಕೆಯಂತೆ ನಿರರ್ಥಕ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source simile: &#39;gaṅgā-vālukā-parigaṇanavat&#39; (Teeka 10).</p>
+    <p class="text-muted mb-2">Counting without purpose is as useless as counting the sand of the Ganges; a division is valid only if it serves the goal of liberation.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Whole teeka read (it is short). It says the point is repeated at the end of the prakaraṇa; that passage was not traced here.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            vaiyarthya (futility) as the reason for choosing the svatantra/asvatantra division · वैयर्थ्य
-             · ವೈಯರ್ಥ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Teeka 10 of Tattvasankhyana (titled &#39;testing the division of tattvas stated in the root text&#39;) grants that the world could also be divided in two as existent/non-existent (bhāva/abhāva), sentient/insentient, or eternal/non-eternal. Even so, because the other divisions would be vain (vaiyarthya), only the division into independent and dependent (svatantra/asvatantra) is proper (nyāyya). The reason: dependent things become known as dependent on the independent, and that knowledge brings final good (niḥśreyasa). Otherwise this counting of tattvas would be pointless (apārthaka), like counting the grains of sand of the Gaṅgā (gaṅgā-vālukā-parigaṇana). The commentary says this will be said again at the chapter&#39;s end.</p>
-            <p class="mb-2" lang="kn">ಭಾವಾಭಾವ, ಚೇತನಾಚೇತನ, ನಿತ್ಯಾನಿತ್ಯ ವಿಭಾಗಗಳೂ ಸಾಧ್ಯವಾದರೂ ವ್ಯರ್ಥವಾಗುವುದರಿಂದ ಸ್ವತಂತ್ರ-ಅಸ್ವತಂತ್ರ ವಿಭಾಗವೇ ನ್ಯಾಯ್ಯ; ಪರತಂತ್ರ ತತ್ತ್ವಗಳು ಸ್ವತಂತ್ರನ ಅಧೀನ ಎಂಬ ಅರಿವು ಮೋಕ್ಷಕ್ಕೆ ಸಾಧನ. ಇಲ್ಲದಿದ್ದರೆ ತತ್ತ್ವಸಂಖ್ಯಾನ ಗಂಗಾಮರಳೆಣಿಕೆಯಂತೆ ನಿರರ್ಥಕ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source simile: &#39;gaṅgā-vālukā-parigaṇanavat&#39; (Teeka 10).</p>
-              <p class="small text-muted mb-2">Counting without purpose is as useless as counting the sand of the Ganges; a division is valid only if it serves the goal of liberation.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Whole teeka read (it is short). It says the point is repeated at the end of the prakaraṇa; that passage was not traced here.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayatirtha, Tattvasankhyana-vyakhyana (Teeka 10)
-                    
-                     — GranthaDB Teeka id 10 (Tattvasankhyana)
-                    <span class="text-muted">(Teeka author per GranthaDB; primary passage read.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayatirtha, Tattvasankhyana-vyakhyana (Teeka 10)
+           — GranthaDB Teeka id 10 (Tattvasankhyana)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="sambandha">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">sambandha (relation or syntactic connection) · सम्बन्ध · ಸಂಬಂಧ</div>
+  <p class="mb-1">Relation or connection. In philosophical argument, sambandha denotes the ontological link between two entities—such as a property-bearer (dharmin) and its property (Teeka 5), or a pot and its ground (Teeka 15). In grammatical commentary, it denotes the syntactic construal (anvaya) linking words in a sentence (Tippani 13).</p>
+  <p class="mb-2" lang="kn">ಸಂಬಂಧ ಅಥವಾ ಅನ್ವಯ. ತಾತ್ತ್ವಿಕ ಚರ್ಚೆಯಲ್ಲಿ ಎರಡು ವಸ್ತುಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು (ಉದಾ: ಧರ್ಮಿ ಮತ್ತು ಧರ್ಮಗಳ ಸಂಬಂಧ — ತೀಕಾ ೫, ಅಥವಾ ಘಟ ಮತ್ತು ಭೂತಲಗಳ ಸಂಬಂಧ — ತೀಕಾ ೧೫) ಸೂಚಿಸುತ್ತದೆ; ವ್ಯಾಕರಣ ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ವಾಕ್ಯದ ಪದಗಳ ನಡುವಿನ ಅನ್ವಯ ಸಂಬಂಧವನ್ನು (ಟಿಪ್ಪಣಿ ೧೩) ತಿಳಿಸುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> न हि धर्मी वा रजतत्वं वा न प्रमेयम् । नापि तयोः सम्बन्धः — Neither the property-bearer nor silverness is unknowable, nor is their relation (Tattvasankhyana Teeka 5).</p>
+    <p class="text-muted mb-2">Source example from the shell-silver debate; in Tippani 13 (&#39;tat kariṣye iti sambandhaḥ&#39;), the same word indicates grammatical construal.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Distinguish ontological relation between things (as in Teekas 5 and 15) from syntactic word-connection (as in Tippani 13). See also tadatmya-samsarga-aropa.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> सम्बन्धः (sambandhaḥ): masculine noun from सम्-√बन्ध् (sam-√bandh, &#39;to bind together&#39;).
+      <span class="text-muted">Case endings indicate the relata (commonly genitive तयोः सम्बन्धः, &#39;relation between the two&#39;).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            sambandha (relation or syntactic connection) · सम्बन्ध
-             · ಸಂಬಂಧ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Relation or connection. In philosophical argument, sambandha denotes the ontological link between two entities—such as a property-bearer (dharmin) and its property (Teeka 5), or a pot and its ground (Teeka 15). In grammatical commentary, it denotes the syntactic construal (anvaya) linking words in a sentence (Tippani 13).</p>
-            <p class="mb-2" lang="kn">ಸಂಬಂಧ ಅಥವಾ ಅನ್ವಯ. ತಾತ್ತ್ವಿಕ ಚರ್ಚೆಯಲ್ಲಿ ಎರಡು ವಸ್ತುಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು (ಉದಾ: ಧರ್ಮಿ ಮತ್ತು ಧರ್ಮಗಳ ಸಂಬಂಧ — ತೀಕಾ ೫, ಅಥವಾ ಘಟ ಮತ್ತು ಭೂತಲಗಳ ಸಂಬಂಧ — ತೀಕಾ ೧೫) ಸೂಚಿಸುತ್ತದೆ; ವ್ಯಾಕರಣ ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ವಾಕ್ಯದ ಪದಗಳ ನಡುವಿನ ಅನ್ವಯ ಸಂಬಂಧವನ್ನು (ಟಿಪ್ಪಣಿ ೧೩) ತಿಳಿಸುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> न हि धर्मी वा रजतत्वं वा न प्रमेयम् । नापि तयोः सम्बन्धः — Neither the property-bearer nor silverness is unknowable, nor is their relation (Tattvasankhyana Teeka 5).</p>
-              <p class="small text-muted mb-2">Source example from the shell-silver debate; in Tippani 13 (&#39;tat kariṣye iti sambandhaḥ&#39;), the same word indicates grammatical construal.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Distinguish ontological relation between things (as in Teekas 5 and 15) from syntactic word-connection (as in Tippani 13). See also tadatmya-samsarga-aropa.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> सम्बन्धः (sambandhaḥ): masculine noun from सम्-√बन्ध् (sam-√bandh, &#39;to bind together&#39;).
-                <span class="text-muted">Case endings indicate the relata (commonly genitive तयोः सम्बन्धः, &#39;relation between the two&#39;).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teeka
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 5
-                    <span class="text-muted">(Analyzes the relation between property-bearer and property in shell-silver.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teeka
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 15
-                    <span class="text-muted">(Uses sambandhasamaye and sambandhaḥ in analyzing absence on the ground.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Pandurangi Keshava Bhattaraka, Tippani
-                    
-                     — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 13
-                    <span class="text-muted">(Uses sambandhaḥ for syntactic word connection.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teeka
+           — Grantha 2; parent Shloka id 33; Teeka id 5
+        </div>
+      
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teeka
+           — Grantha 2; parent Shloka id 33; Teeka id 15
+        </div>
+      
+        <div>
+          Sri Pandurangi Keshava Bhattaraka, Tippani
+           — Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 13
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -6637,6 +5876,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

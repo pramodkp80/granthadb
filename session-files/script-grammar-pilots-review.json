@@ -1,0 +1,580 @@
+{
+  "records": [
+    {
+      "type": "shloka",
+      "parent": {
+        "grantha": "Sri Ramastavataravali"
+      },
+      "number": "1",
+      "padaccheda": "Devanagari:\nनमः | तुभ्यम् | देव | प्रणत-जन-कारुण्य-जलधे |\nविधेहि | स्वीये | मयि | अविदुषि | दया-लेशम् | अनिशम् |\nक्षमस्व | स्वामिन् | मे | सकलम् | अपराधम् | रघुपते |\nन | सन्त्याज्यः | राज्ये | पितृभिः | अपराध्यन् | अपि | शिशुः || १ ||\nKannada:\nನಮಃ | ತುಭ್ಯಮ್ | ದೇವ | ಪ್ರಣತ-ಜನ-ಕಾರುಣ್ಯ-ಜಲಧೇ |\nವಿಧೇಹಿ | ಸ್ವೀಯೇ | ಮಯಿ | ಅವಿದುಷಿ | ದಯಾ-ಲೇಶಮ್ | ಅನಿಶಮ್ |\nಕ್ಷಮಸ್ವ | ಸ್ವಾಮಿನ್ | ಮೇ | ಸಕಲಮ್ | ಅಪರಾಧಮ್ | ರಘುಪತೇ |\nನ | ಸನ್ತ್ಯಾಜ್ಯಃ | ರಾಜ್ಯೇ | ಪಿತೃಭಿಃ | ಅಪರಾಧ್ಯನ್ | ಅಪಿ | ಶಿಶುಃ || ೧ ||\nIAST:\nnamaḥ | tubhyam | deva | praṇata-jana-kāruṇya-jaladhe |\nvidhehi | svīye | mayi | aviduṣi | dayā-leśam | aniśam |\nkṣamasva | svāmin | me | sakalam | aparādham | raghupate |\nna | santyājyaḥ | rājye | pitṛbhiḥ | aparādhyan | api | śiśuḥ || 1 ||",
+      "anvaya": "Devanagari:\nहे देव, प्रणत-जन-कारुण्य-जलधे, तुभ्यं नमः; हे रघुपते, स्वामिन्, स्वीये अविदुषि मयि अनिशं दयालेशं विधेहि; मे सकलम् अपराधं क्षमस्व। अपराध्यन् अपि शिशुः पितृभिः राज्ये न सन्त्याज्यः [अस्ति]।\nKannada:\nಎಲೈ ದೇವನೇ, ಪ್ರಣತ-ಜನ-ಕಾರುಣ್ಯ-ಜಲಧೇ, ತುಭ್ಯಂ ನಮಃ; ಎಲೈ ರಘುಪತೇ, ಸ್ವಾಮಿನ್, ಸ್ವೀಯೇ ಅವಿದುಷಿ ಮಯಿ ಅನಿಶಂ ದಯಾಲೇಶಂ ವಿಧೇಹಿ; ಮೇ ಸಕಲಮ್ ಅಪರಾಧಂ ಕ್ಷಮಸ್ವ. ಅಪರಾಧ್ಯನ್ ಅಪಿ ಶಿಶುಃ ಪಿತೃಭಿಃ ರಾಜ್ಯೇ ನ ಸನ್ತ್ಯಾಜ್ಯಃ [ಅಸ್ತಿ].\nIAST:\nhe deva, praṇata-jana-kāruṇya-jaladhe, tubhyaṃ namaḥ; he raghupate, svāmin, svīye aviduṣi mayi aniśaṃ dayāleśaṃ vidhehi; me sakalam aparādhaṃ kṣamasva. aparādhyan api śiśuḥ pitṛbhiḥ rājye na santyājyaḥ [asti].",
+      "word_meanings": [
+        {
+          "word": "Namastubhyaṃ",
+          "script_word": "ನಮಸ್ತುಭ್ಯಂ",
+          "meaning": "Salutations to You / ನಿನಗೆ ನಮಸ್ಕಾರಗಳು",
+          "devanagari": "नमस्तुभ्यम्",
+          "kannada": "ನಮಸ್ತುಭ್ಯಮ್",
+          "root": "नमस् + त्वद्-प्रातिपदिकस्य चतुर्थी तुभ्यम् / ನಮಸ್ + ತुभ್ಯಮ್; namas + dative tubhyam",
+          "grammar": "नमः अव्ययम्; तुभ्यम् द्वितीया-पुरुष-एकवचन-चतुर्थी, चतुर्थी सम्प्रदाने (Pāṇini 2.3.13) / ನಮಃ ಅವ್ಯಯ; ತುಭ್ಯಮ್ ದ್ವಿತೀಯಪುರುಷ ಏಕವಚನ ಚತುರ್ಥೀ, ಸಂಪ್ರದಾನ ಚತುರ್ಥೀ / namas is indeclinable; tubhyam is second-person singular dative; https://ashtadhyayi.com/sutraani/2/3/13",
+          "sandhi": "नमः + तुभ्यम् → नमस्तुभ्यम्; ನಮಃ + ತುಭ್ಯಮ್ → ನಮಸ್ತುಭ್ಯಮ್; visarga becomes s before t (khar): Pāṇini 8.3.34, visarjanīyasya saḥ, https://ashtadhyayi.com/sutraani/8/3/34",
+          "role": "सम्प्रदान / ಸಂಪ್ರದಾನ / dative recipient of salutation"
+        },
+        {
+          "word": "Deva",
+          "script_word": "ದೇವ",
+          "meaning": "O Lord! / ಎಲೈ ದೇವನೇ!",
+          "devanagari": "देव",
+          "kannada": "ದೇವ",
+          "root": "देव",
+          "grammar": "पुंलिङ्ग, सम्बोधन-एकवचन / ಪುಲ್ಲಿಂಗ, ಸಂಬೋಧನೆ-ಏಕವಚನ / masculine vocative singular",
+          "role": "सम्बोधन / ಸಂಬೋಧನೆ / direct address"
+        },
+        {
+          "word": "Praṇata-jana",
+          "script_word": "ಪ್ರಣತಜನ",
+          "meaning": "to those who surrender (bow down) / ಶರಣಾಗತರಾದ ಜನರಿಗೆ",
+          "devanagari": "प्रणत-जन",
+          "kannada": "ಪ್ರಣತ-ಜನ",
+          "root": "प्रणत (प्र + √नम्) + जन / ಪ್ರಣತ (ಪ್ರ + √ನಮ್) + ಜನ / praṇata (from pra-√nam) + people",
+          "grammar": "समास-पदसमूहः; जलधेः विशेषणम् / ಸಮಾಸಪದಸಮೂಹ; ಜಲಧೇಯ ವಿಶೇಷಣ / compound member-group qualifying jaladhe",
+          "samasa": "Compound chain with kāruṇya and jaladhi; subtype not asserted.",
+          "vigraha": "प्रणताः जनाः / ಪ್ರಣತ ಜನರು / people who bow or surrender",
+          "role": "विशेषणांश / ವಿಶೇಷಣಾಂಶ / modifier within the address"
+        },
+        {
+          "word": "Kāruṇya",
+          "script_word": "ಕಾರುಣ್ಯ",
+          "meaning": "of compassion/mercy / ಕರುಣೆಯ",
+          "devanagari": "कारुण्य",
+          "kannada": "ಕಾರುಣ್ಯ",
+          "root": "कारुण्य",
+          "grammar": "नपुंसकलिङ्ग-प्रातिपदिक; compound member / ನಪುಂಸಕಲಿಂಗ ನಾಮಪದ; ಸಮಾಸದ ಅಂಗ / neuter nominal stem, compound member",
+          "samasa": "Part of the compound chain praṇata-jana-kāruṇya-jaladhe; internal subtype left open.",
+          "vigraha": "प्रणतजनस्य कारुण्यम् (अर्थानुसारम्) / ಪ್ರಣತಜನರ ಮೇಲಿನ ಕಾರುಣ್ಯ (ಅರ್ಥಾನುಸಾರ) / compassion toward the bowing people (interpretive expansion)",
+          "role": "समासांश / ಸಮಾಸಾಂಶ / compound member"
+        },
+        {
+          "word": "Jaladhe",
+          "script_word": "ಜಲಧೇ",
+          "meaning": "O Ocean! / ಸಾಗರನೇ! (Together: O ocean of mercy for those who surrender! / ಶರಣಾಗತರ ಪಾಲಿನ ಕರುಣಾಸಾಗರನೇ!)",
+          "devanagari": "जलधे",
+          "kannada": "ಜಲಧೇ",
+          "root": "जलधि",
+          "grammar": "पुंलिङ्ग, सम्बोधन-एकवचन / ಪುಲ್ಲಿಂಗ, ಸಂಬೋಧನೆ-ಏಕವಚನ / masculine vocative singular",
+          "samasa": "Head of the compound chain praṇata-jana-kāruṇya-jaladhe; internal subtype not asserted.",
+          "vigraha": "प्रणतजनकारुण्यस्य जलधिः (अर्थानुसारम्) / ಪ್ರಣತಜನರ ಮೇಲಿನ ಕಾರುಣ್ಯದ ಸಾಗರ (ಅರ್ಥಾನುಸಾರ) / ocean of compassion for those who bow (interpretive expansion)",
+          "role": "सम्बोधन / ಸಂಬೋಧನೆ / vocative head of the address"
+        },
+        {
+          "word": "Vidhehi",
+          "script_word": "ವಿಧೇಹಿ",
+          "meaning": "bestow / grant / ಕರುಣಿಸು (ನೀಡು)",
+          "devanagari": "विधेहि",
+          "kannada": "ವಿಧೇಹಿ",
+          "root": "√धा with उपसर्ग वि / √ಧಾ with ವಿ-ಉಪಸರ್ಗ",
+          "grammar": "लोट्, परस्मैपद, मध्यमपुरुष-एकवचन / ಲೋಟ್, ಪರಸ್ಮೈಪದ, ಮಧ್ಯಮಪುರುಷ-ಏಕವಚನ / imperative, 2nd person singular",
+          "role": "क्रिया / ಕ್ರಿಯಾಪದ / finite verb; takes dayāleśam as object"
+        },
+        {
+          "word": "Svīye",
+          "script_word": "ಸ್ವೀಯೇ",
+          "meaning": "upon Your own / ನಿನ್ನವನೇ ಆದ",
+          "devanagari": "स्वीये",
+          "kannada": "ಸ್ವೀಯೇ",
+          "root": "स्वीय",
+          "grammar": "अविदुषि-मयि इत्यनेन सह सप्तमी-एकवचनम् / ಅವಿದುಷಿ-ಮಯಿ ಜೊತೆ ಸಪ್ತಮಿ-ಏಕವಚನ / locative singular adjective agreeing with mayi and aviduṣi",
+          "role": "विशेषण / ವಿಶೇಷಣ / adjective modifying mayi"
+        },
+        {
+          "word": "Mayi",
+          "script_word": "ಮಯಿ",
+          "meaning": "upon me / ನನ್ನ ಮೇಲೆ",
+          "devanagari": "मयि",
+          "kannada": "ಮಯಿ",
+          "root": "अस्मद्-शब्दस्य सप्तमी / ಅಸ್ಮದ್-ಶಬ್ದದ ಸಪ್ತಮಿ / locative of the first-person pronoun",
+          "grammar": "सप्तमी-एकवचन / ಸಪ್ತಮಿ-ಏಕವಚನ / locative singular",
+          "sandhi": "मयि + अविदुषि → मय्यविदुषि; ಮಯಿ + ಅವಿದುಷಿ → ಮಯ್ಯವಿದುಷಿ; iko yaṇ aci, Pāṇini 6.1.77, https://ashtadhyayi.com/sutraani/6/1/77",
+          "role": "अधिकरण / ಅಧಿಕರಣ / locus of the requested bestowal"
+        },
+        {
+          "word": "Aviduṣi",
+          "script_word": "ಅವಿದುಷಿ",
+          "meaning": "who is ignorant / ಅಜ್ಞಾನಿಯಾದ",
+          "devanagari": "अविदुषि",
+          "kannada": "ಅವಿದುಷಿ",
+          "root": "विद्वस्; अ- निषेधोपसर्गः / ವಿದ್ವಸ್; ಅ- ನಿರಾಕರಣಾರ್ಥಕ ಪೂರ್ವಪ್ರತ್ಯಯ / a- + vidvas, 'not knowing'",
+          "grammar": "पुंलिङ्ग-सप्तमी-एकवचनरूपम्; mayi-संबद्धम् / ಪುಲ್ಲಿಂಗ ಸಪ್ತಮಿ ಏಕವಚನ ರೂಪ; ಮಯಿ ಜೊತೆ ಸಂಬಂಧ / locative singular form agreeing with mayi",
+          "role": "विशेषण / ವಿಶೇಷಣ / adjective qualifying the speaker"
+        },
+        {
+          "word": "Dayā-leśam",
+          "script_word": "ದಯಾಲೇಶಮ್",
+          "meaning": "a trace (drop) of mercy / ದಯೆಯ ಒಂದು ಲವಲೇಶವನ್ನು",
+          "devanagari": "दया-लेशम्",
+          "kannada": "ದಯಾ-ಲೇಶಮ್",
+          "root": "दया + लेश / ದಯಾ + ಲೇಶ",
+          "grammar": "पुंलिङ्ग-द्वितीया-एकवचनम् / ಪುಲ್ಲಿಂಗ ದ್ವಿತೀಯಾ ಏಕವಚನ / masculine accusative singular",
+          "samasa": "Compound; internal subtype not asserted.",
+          "vigraha": "दयायाः लेशः / ದಯೆಯ ಲೇಶ / a trace of compassion",
+          "role": "कर्म / ಕರ್ಮ / direct object of vidhehi"
+        },
+        {
+          "word": "Aniśam",
+          "script_word": "ಅನಿಶಮ್",
+          "meaning": "always / constantly / ನಿರಂತರವಾಗಿ",
+          "devanagari": "अनिशम्",
+          "kannada": "ಅನಿಶಮ್",
+          "root": "अनिशम् (क्रियाविशेषणम्) / ಅನಿಶಮ್ (ಕ್ರಿಯಾವಿಶೇಷಣ)",
+          "grammar": "अव्ययम् / ಅವ್ಯಯ / indeclinable adverb",
+          "role": "क्रियाविशेषण / ಕ್ರಿಯಾವಿಶೇಷಣ / modifies vidhehi"
+        },
+        {
+          "word": "Kṣamasva",
+          "script_word": "ಕ್ಷಮಸ್ವ",
+          "meaning": "forgive / ಕ್ಷಮಿಸು",
+          "devanagari": "क्षमस्व",
+          "kannada": "ಕ್ಷಮಸ್ವ",
+          "root": "√क्षम् / √ಕ್ಷಮ್",
+          "grammar": "लोट्, आत्मनेपद, मध्यमपुरुष-एकवचन / ಲೋಟ್, ಆತ್ಮನೇಪದ, ಮಧ್ಯಮಪುರುಷ-ಏಕವಚನ / imperative, 2nd person singular",
+          "role": "क्रिया / ಕ್ರಿಯಾಪದ / finite verb"
+        },
+        {
+          "word": "Svāmin",
+          "script_word": "ಸ್ವಾಮಿನ್",
+          "meaning": "O Master! / ಎಲೈ ಸ್ವಾಮಿಯೇ!",
+          "devanagari": "स्वामिन्",
+          "kannada": "ಸ್ವಾಮಿನ್",
+          "root": "स्वामिन्",
+          "grammar": "पुंलिङ्ग, सम्बोधन-एकवचन / ಪುಲ್ಲಿಂಗ, ಸಂಬೋಧನೆ-ಏಕವಚನ / masculine vocative singular",
+          "role": "सम्बोधन / ಸಂಬೋಧನೆ / direct address"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ / genitive singular of the first-person pronoun",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor of aparādham"
+        },
+        {
+          "word": "Sakalam",
+          "script_word": "ಸಕಲಮ್",
+          "meaning": "all / ಎಲ್ಲ",
+          "devanagari": "सकलम्",
+          "kannada": "ಸಕಲಮ್",
+          "root": "सकल",
+          "grammar": "नपुंसकलिङ्ग-द्वितीया-एकवचनम्; aparādham-विशेषणम् / ನಪುಂಸಕಲಿಂಗ ದ್ವಿತೀಯಾ ಏಕವಚನ; ಅಪರಾಧಮ್‌ನ ವಿಶೇಷಣ / neuter accusative singular adjective agreeing with aparādham",
+          "role": "विशेषण / ವಿಶೇಷಣ / quantifying adjective"
+        },
+        {
+          "word": "Aparādhaṃ",
+          "script_word": "ಅಪರಾಧಂ",
+          "meaning": "faults / offenses / ಅಪರಾಧಗಳನ್ನು (ತಪ್ಪುಗಳನ್ನು)",
+          "devanagari": "अपराधम्",
+          "kannada": "ಅಪರಾಧಮ್",
+          "root": "अपराध",
+          "grammar": "पुंलिङ्ग-द्वितीया-एकवचनम् / ಪುಲ್ಲಿಂಗ ದ್ವಿತೀಯಾ ಏಕವಚನ / masculine accusative singular",
+          "role": "कर्म / ಕರ್ಮ / object of kṣamasva"
+        },
+        {
+          "word": "Raghupate",
+          "script_word": "ರಘುಪತೇ",
+          "meaning": "O Lord of the Raghus (Sri Rama)! / ಎಲೈ ರಘುಪತಿಯೇ (ಶ್ರೀರಾಮನೇ)!",
+          "devanagari": "रघुपते",
+          "kannada": "ರಘುಪತೇ",
+          "root": "रघुपति",
+          "grammar": "पुंलिङ्ग, सम्बोधन-एकवचन / ಪುಲ್ಲಿಂಗ, ಸಂಬೋಧನೆ-ಏಕವಚನ / masculine vocative singular",
+          "role": "सम्बोधन / ಸಂಬೋಧನೆ / direct address"
+        },
+        {
+          "word": "Na",
+          "script_word": "ನ",
+          "meaning": "not / ಇಲ್ಲ",
+          "devanagari": "न",
+          "kannada": "ನ",
+          "root": "न",
+          "grammar": "निषेधार्थकम् अव्ययम् / ನಿಷೇಧಾರ್ಥಕ ಅವ್ಯಯ / negative indeclinable",
+          "role": "निषेध / ನಿಷೇಧ / negates santyājyaḥ"
+        },
+        {
+          "word": "Santyājyo",
+          "script_word": "ಸನ್ತ್ಯಾಜ್ಯೋ",
+          "meaning": "to be abandoned / forsaken / ತ್ಯಜಿಸಲು ಯೋಗ್ಯನಲ್ಲ",
+          "devanagari": "सन्त्याज्यः",
+          "kannada": "ಸನ್ತ್ಯಾಜ್ಯಃ",
+          "root": "सम् + √त्यज्; त्यज् + ण्यत् → त्याज्य (Pāṇini 3.1.124, ऋहलोर्ण्यत्; 7.2.115, अचो ञ्णिति: vṛddhi) / ಸಮ್ + √ತ್ಯಜ್; ತ್ಯಜ್ + ಣ್ಯತ್ → ತ್ಯಾಜ್ಯ (3.1.124; 7.2.115)",
+          "grammar": "कृत्य-प्रत्ययान्तं gerundive, पुंलिङ्ग-प्रथमा-एकवचनम्; śiśuḥ-संबद्धम् / ಕೃತ್ಯಪ್ರತ್ಯಯಾಂತ, ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ; ಶಿಶುಃ ಜೊತೆ ಹೊಂದಿಕೆ / gerundive adjective, masculine nominative singular agreeing with śiśuḥ; affix source https://ashtadhyayi.com/sutraani/3/1/124 and vṛddhi https://ashtadhyayi.com/sutraani/7/2/115",
+          "sandhi": "सन्त्याज्यः + राज्ये → सन्त्याज्यो राज्ये; ಸನ್ತ್ಯಾಜ್ಯಃ + ರಾಜ್ಯೇ → ಸನ್ತ್ಯಾಜ್ಯೋ ರಾಜ್ಯೇ; aḥ before voiced r gives o, Pāṇini 6.1.113 (ato ror aplutād aplute), https://ashtadhyayi.com/sutraani/6/1/113",
+          "role": "विधेय-विशेषण / ವಿಧೇಯ-ವಿಶೇಷಣ / predicate gerundive of śiśuḥ",
+          "samasa": "सम् is a verbal prefix to √त्यज्, not an asserted nominal compound / ಸಮ್ ಧಾತುಪೂರ್ವಪ್ರತ್ಯಯ; ನಾಮಸಮಾಸವೆಂದು ಹೇಳಿಲ್ಲ"
+        },
+        {
+          "word": "Rājye",
+          "script_word": "ರಾಜ್ಯೇ",
+          "meaning": "in this world / kingdom / ಈ ಲೋಕದಲ್ಲಿ (ರಾಜ್ಯದಲ್ಲಿ)",
+          "devanagari": "राज्ये",
+          "kannada": "ರಾಜ್ಯೇ",
+          "root": "राज्य",
+          "grammar": "नपुंसकलिङ्ग-सप्तमी-एकवचनम् / ನಪುಂಸಕಲಿಂಗ ಸಪ್ತಮಿ ಏಕವಚನ / neuter locative singular; domain/context locative",
+          "role": "अधिकरण / ಅಧಿಕರಣ / locative domain; retain the confirmed Kannada rendering ‘ಈ ಲೋಕದಲ್ಲಿ’"
+        },
+        {
+          "word": "Pitṛbhir",
+          "script_word": "ಪಿತೃಭಿಃ",
+          "meaning": "by parents / ತಂದೆ-ತಾಯಿಗಳಿಂದ",
+          "devanagari": "पितृभिः",
+          "kannada": "ಪಿತೃಭಿಃ",
+          "root": "पितृ",
+          "grammar": "पुंलिङ्ग-तृतीया-बहुवचनम् / ಪುಲ್ಲಿಂಗ ತೃತೀಯಾ ಬಹುವಚನ / masculine instrumental plural",
+          "role": "कर्तृ / ಕರ್ತೃ / agent of the passive gerundive"
+        },
+        {
+          "word": "Aparādhyannapi",
+          "script_word": "ಅಪರಾಧ್ಯನ್ + ಅಪಿ",
+          "meaning": "even if committing offenses / ತಪ್ಪುಗಳನ್ನು ಮಾಡಿದ್ದರೂ ಸಹ",
+          "devanagari": "अपराध्यन् + अपि",
+          "kannada": "ಅಪರಾಧ್ಯನ್ + ಅಪಿ",
+          "root": "अप + √राध् (अपराध्य-); शतृ affix, not 'śat' / ಅಪ್ + √ರಾಧ್ (ಅಪರಾಧ್ಯ-); ಶತೃಪ್ರತ್ಯಯ, 'ಶತ್' ಅಲ್ಲ",
+          "grammar": "शतृ-प्रत्ययान्त present active participle, masculine nominative singular; Pāṇini 3.2.124 (लटः शतृशानचौ); aparādhyan and api are separate in confirmed padaccheda / ಶತೃಪ್ರತ್ಯಯಾಂತ ವರ್ತಮಾನ ಕರ್ತರಿ ಕೃದಂತ, ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ; 3.2.124; ದೃಢೀಕೃತ ಪದಚ್ಛೇದದಲ್ಲಿ ಅಪರಾಧ್ಯನ್ | ಅಪಿ ಪ್ರತ್ಯೇಕ; https://ashtadhyayi.com/sutraani/3/2/124",
+          "sandhi": "ಪದಚ್ಛೇದ ದೃಢೀಕರಣ: अपराध्यन्नपि → अपराध्यन् | अपि; ಅಪರಾಧ್ಯನ್ನಪಿ → ಅಪರಾಧ್ಯನ್ | ಅಪಿ. Detailed n-doubling/orthographic rule is not assigned here.",
+          "role": "विशेषण / ವಿಶೇಷಣ / participial modifier of śiśuḥ; this form is not negative"
+        },
+        {
+          "word": "Śiśuḥ",
+          "script_word": "ಶಿಶುಃ",
+          "meaning": "a child / ಮಗು",
+          "devanagari": "शिशुः",
+          "kannada": "ಶಿಶುಃ",
+          "root": "शिशु",
+          "grammar": "पुंलिङ्ग-प्रथमा-एकवचनम् / ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ / masculine nominative singular",
+          "role": "कर्ता / ಕರ್ತೃ / subject of the passive gerundive predication"
+        }
+      ]
+    },
+    {
+      "type": "shloka",
+      "parent": {
+        "grantha": "Sri Ramastavataravali"
+      },
+      "number": "2",
+      "padaccheda": "Devanagari:\nपिता | मे | माता | मे | गुरुः | अपि | च | मे | बन्धुः | अपि | मे |\nसखा | मे | स्वामी | मे | सकलम् | अपि | मे | त्वम् | रघुपते |\nत्वत्-अन्यम् | नो | जाने | तव | चरण-पाथोज-शपथः | त्वम् |\nअन्तःसाक्षी | सन् | अखिलम् | अपि | जानासि | भगवन् || २ ||\nKannada:\nಪಿತಾ | ಮೇ | ಮಾತಾ | ಮೇ | ಗುರುಃ | ಅಪಿ | ಚ | ಮೇ | ಬಂಧುಃ | ಅಪಿ | ಮೇ |\nಸಖಾ | ಮೇ | ಸ್ವಾಮೀ | ಮೇ | ಸಕಲಮ್ | ಅಪಿ | ಮೇ | ತ್ವಮ್ | ರಘುಪತೇ |\nತ್ವತ್-ಅನ್ಯಮ್ | ನೋ | ಜಾನೇ | ತವ | ಚರಣ-ಪಾಥೋಜ-ಶಪಥಃ | ತ್ವಮ್ |\nಅಂತಃಸಾಕ್ಷೀ | ಸನ್ | ಅಖಿಲಮ್ | ಅಪಿ | ಜಾನಾಸಿ | ಭಗವನ್ || ೨ ||\nIAST:\npitā | me | mātā | me | guruḥ | api | ca | me | bandhuḥ | api | me |\nsakhā | me | svāmī | me | sakalam | api | me | tvam | raghupate |\ntvat-anyam | no | jāne | tava | caraṇa-pāthoja-śapathaḥ | tvam |\nantaḥsākṣī | san | akhilam | api | jānāsi | bhagavan || 2 ||",
+      "anvaya": "Devanagari:\nहे रघुपते, त्वं मे पिता, माता, गुरुः अपि च, बन्धुः अपि, सखा, स्वामी, सकलम् अपि मे [असि]; [अहम्] त्वदन्यं नो जाने; तव चरण-पाथोज-शपथः; हे भगवन्, त्वम् अन्तःसाक्षी सन् अखिलम् अपि जानासि।\nKannada:\nಎಲೈ ರಘುಪತೇ, ತ್ವಂ ಮೇ ಪಿತಾ, ಮಾತಾ, ಗುರುಃ ಅಪಿ ಚ, ಬಂಧುಃ ಅಪಿ, ಸಖಾ, ಸ್ವಾಮೀ, ಸಕಲಮ್ ಅಪಿ ಮೇ [ಅಸಿ]; [ಅಹಮ್] ತ್ವದನ್ಯಂ ನೋ ಜಾನೇ; ತವ ಚರಣ-ಪಾಥೋಜ-ಶಪಥಃ; ಎಲೈ ಭಗವನ್, ತ್ವಮ್ ಅಂತಃಸಾಕ್ಷೀ ಸನ್ ಅಖಿಲಮ್ ಅಪಿ ಜಾನಾಸಿ.\nIAST:\nhe raghupate, tvaṃ me pitā, mātā, guruḥ api ca, bandhuḥ api, sakhā, svāmī, sakalam api me [asi]; [aham] tvadanyaṃ no jāne; tava caraṇa-pāthoja-śapathaḥ; he bhagavan, tvam antaḥsākṣī san akhilam api jānāsi.",
+      "word_meanings": [
+        {
+          "word": "Pitā",
+          "script_word": "ಪಿತಾ",
+          "meaning": "Father / ತಂದೆ",
+          "devanagari": "पिता",
+          "kannada": "ಪಿತಾ",
+          "root": "पितृ",
+          "grammar": "पुंलिङ्ग-प्रथमा-एकवचनम् / ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ / masculine nominative singular",
+          "role": "विधेय-नाम / ವಿಧೇಯನಾಮ / predicate noun with understood [asi]"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor"
+        },
+        {
+          "word": "Mātā",
+          "script_word": "ಮಾತಾ",
+          "meaning": "Mother / ತಾಯಿ",
+          "devanagari": "माता",
+          "kannada": "ಮಾತಾ",
+          "root": "मातृ",
+          "grammar": "स्त्रीलिङ्ग-प्रथमा-एकवचनम् / ಸ್ತ್ರೀಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ / feminine nominative singular",
+          "role": "विधेय-नाम / ವಿಧೇಯನಾಮ / predicate noun with understood [asi]"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor"
+        },
+        {
+          "word": "Gururapi",
+          "script_word": "ಗುರುರಪಿ = ಗುರುಃ + ಅಪಿ",
+          "meaning": "Guru (teacher) also / ಗುರುವೂ ಸಹ",
+          "devanagari": "गुरुरपि = गुरुः + अपि",
+          "kannada": "ಗುರುರಪಿ = ಗುರುಃ + ಅಪಿ",
+          "root": "गुरु",
+          "grammar": "गुरुः पुंलिङ्ग-प्रथमा-एकवचनम्; अपि अव्ययम् / ಗುರುಃ ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ; ಅಪಿ ಅವ್ಯಯ / nominative singular plus particle",
+          "sandhi": "गुरुः + अपि → गुरुरपि; ಗುರುಃ + ಅಪಿ → ಗುರುರಪಿ; visarga-before-vowel form; no rule number asserted here.",
+          "role": "विधेय-नाम + समुच्चयार्थक-अव्यय / ವಿಧೇಯನಾಮ + ಸಮುಚ್ಚಯಾರ್ಥಕ ಅವ್ಯಯ / predicate noun plus additive particle"
+        },
+        {
+          "word": "Ca",
+          "script_word": "ಚ",
+          "meaning": "and / ಮತ್ತು",
+          "devanagari": "च",
+          "kannada": "ಚ",
+          "root": "च",
+          "grammar": "समुच्चयार्थकम् अव्ययम् / ಸಮುಚ್ಚಯಾರ್ಥಕ ಅವ್ಯಯ / indeclinable conjunction",
+          "role": "समुच्चय / ಸಮುಚ್ಚಯ / coordinates the list"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor"
+        },
+        {
+          "word": "Bandhurapi",
+          "script_word": "ಬಂಧುರಪಿ = ಬಂಧುಃ + ಅಪಿ",
+          "meaning": "relative / kinsman also / ಬಂಧುವೂ ಸಹ",
+          "devanagari": "बन्धुरपि = बन्धुः + अपि",
+          "kannada": "ಬಂಧುರಪಿ = ಬಂಧುಃ + ಅಪಿ",
+          "root": "बन्धु",
+          "grammar": "बन्धुः पुंलिङ्ग-प्रथमा-एकवचनम्; अपि अव्ययम् / ಬಂಧುಃ ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ; ಅಪಿ ಅವ್ಯಯ / nominative singular plus particle",
+          "sandhi": "बन्धुः + अपि → बन्धुरपि; ಬಂಧುಃ + ಅಪಿ → ಬಂಧುರಪಿ; visarga-before-vowel form; no rule number asserted here.",
+          "role": "विधेय-नाम + समुच्चयार्थक-अव्यय / ವಿಧೇಯನಾಮ + ಸಮುಚ್ಚಯಾರ್ಥಕ ಅವ್ಯಯ"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor"
+        },
+        {
+          "word": "Sakhā",
+          "script_word": "ಸಖಾ",
+          "meaning": "friend / ಸ್ನೇಹಿತ",
+          "devanagari": "सखा",
+          "kannada": "ಸಖಾ",
+          "root": "सखि",
+          "grammar": "पुंलिङ्ग-प्रथमा-एकवचनम् / ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ / masculine nominative singular",
+          "role": "विधेय-नाम / ವಿಧೇಯನಾಮ / predicate noun with understood [asi]"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor"
+        },
+        {
+          "word": "Svāmī",
+          "script_word": "ಸ್ವಾಮೀ",
+          "meaning": "Master / Lord / ಒಡೆಯ (ಸ್ವಾಮಿ)",
+          "devanagari": "स्वामी",
+          "kannada": "ಸ್ವಾಮೀ",
+          "root": "स्वामिन्",
+          "grammar": "पुंलिङ्ग-प्रथमा-एकवचनम् / ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ / masculine nominative singular",
+          "role": "विधेय-नाम / ವಿಧೇಯನಾಮ / predicate noun with understood [asi]"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor"
+        },
+        {
+          "word": "Sakalamapi",
+          "script_word": "ಸಕಲಮಪಿ = ಸಕಲಂ + ಅಪಿ",
+          "meaning": "everything indeed / ಸರ್ವಸ್ವವೂ",
+          "devanagari": "सकलमपि = सकलम् + अपि",
+          "kannada": "ಸಕಲಮಪಿ = ಸಕಲಮ್ + ಅಪಿ",
+          "root": "सकल + अपि",
+          "grammar": "सकलम् नपुंसकलिङ्ग-द्वितीया-एकवचनम्; अपि अव्ययम् / ಸಕಲಮ್ ನಪುಂಸಕಲಿಂಗ ದ್ವಿತೀಯಾ ಏಕವಚನ; ಅಪಿ ಅವ್ಯಯ",
+          "sandhi": "सकलम् + अपि → सकलमपि; ಸಕಲಮ್ + ಅಪಿ → ಸಕಲಮಪಿ; no phoneme change at the boundary.",
+          "role": "कर्म / ಕರ್ಮ / object of the understood [asi] predicate"
+        },
+        {
+          "word": "Me",
+          "script_word": "ಮೇ",
+          "meaning": "my / ನನ್ನ",
+          "devanagari": "मे",
+          "kannada": "ಮೇ",
+          "root": "अस्मद्-शब्दस्य षष्ठी-एकवचनम् / ಅಸ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / possessive genitive",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor"
+        },
+        {
+          "word": "Tvaṃ",
+          "script_word": "ತ್ವಂ",
+          "meaning": "You (are) / ನೀನೇ",
+          "devanagari": "त्वम्",
+          "kannada": "ತ್ವಮ್",
+          "root": "युष्मद्-प्रथमा-एकवचनम् / ಯುಷ್ಮದ್-ಪ್ರಥಮಾ-ಏಕವಚನ / second-person pronoun",
+          "grammar": "प्रथमा-एकवचन / ಪ್ರಥಮಾ-ಏಕವಚನ / nominative singular",
+          "role": "कर्ता / ಕರ್ತೃ / subject of the understood [asi]"
+        },
+        {
+          "word": "Raghupate",
+          "script_word": "ರಘುಪತೇ",
+          "meaning": "O Lord of the Raghus (Sri Rama)! / ಎಲೈ ರಘುಪತಿಯೇ (ಶ್ರೀರಾಮನೇ)!",
+          "devanagari": "रघुपते",
+          "kannada": "ರಘುಪತೇ",
+          "root": "रघुपति",
+          "grammar": "पुंलिङ्ग, सम्बोधन-एकवचन / ಪುಲ್ಲಿಂಗ, ಸಂಬೋಧನೆ-ಏಕವಚನ / masculine vocative singular",
+          "role": "सम्बोधन / ಸಂಬೋಧನೆ / direct address"
+        },
+        {
+          "word": "Tvadanyaṃ",
+          "script_word": "ತ್ವದನ್ಯಂ = ತ್ವತ್ + ಅನ್ಯಂ",
+          "meaning": "anyone other than You / ನಿನ್ನನ್ನು ಹೊರತುಪಡಿಸಿ ಬೇರಾರನ್ನೂ",
+          "devanagari": "त्वदन्यम् = त्वत् + अन्यम्",
+          "kannada": "ತ್ವದನ್ಯಮ್ = ತ್ವತ್ + ಅನ್ಯಮ್",
+          "root": "त्वत् + अन्य",
+          "grammar": "अन्यम् पुंलिङ्ग-द्वितीया-एकवचनम्; त्वत्-तुलनार्थक-पूर्वपदम् / ಅನ್ಯಮ್ ಪುಲ್ಲಿಂಗ ದ್ವಿತೀಯಾ ಏಕವಚನ; ತ್ವತ್ ಹೋಲಿಕೆ ಸೂಚಕ ಪೂರ್ವಪದ / accusative object meaning another than you",
+          "sandhi": "त्वत् + अन्यम् → त्वदन्यम्; ತ್ವತ್ + ಅನ್ಯಮ್ → ತ್ವದನ्यम್; surface form retained; detailed rule not assigned here.",
+          "role": "कर्म / ಕರ್ಮ / object of jāne"
+        },
+        {
+          "word": "No",
+          "script_word": "ನೋ",
+          "meaning": "not / ಇಲ್ಲ",
+          "devanagari": "नो",
+          "kannada": "ನೋ",
+          "root": "पाठरूपम् नो; निषेधार्थे प्रयुक्तम् / ಪಾಠರೂಪ ನೋ; ನಿಷೇಧಾರ್ಥದಲ್ಲಿ ಬಳಕೆ / textual no, used negatively",
+          "grammar": "निषेधार्थकम् अव्ययम् / ನಿಷೇಧಾರ್ಥಕ ಅವ್ಯಯ / negative particle in this reading",
+          "role": "निषेध / ನಿಷೇಧ / negates jāne"
+        },
+        {
+          "word": "Jāne",
+          "script_word": "ಜಾನೇ",
+          "meaning": "I know / ನಾನು ಅರಿಯೆನು (ನನಗೆ ತಿಳಿದಿಲ್ಲ)",
+          "devanagari": "जाने",
+          "kannada": "ಜಾನೇ",
+          "root": "√ज्ञा / √ಜ್ಞಾ",
+          "grammar": "लट्, आत्मनेपद, उत्तमपुरुष-एकवचन / ಲಟ್, ಆತ್ಮನೇಪದ, ಉತ್ತಮಪುರುಷ-ಏಕವಚನ / present, 1st person singular middle",
+          "role": "क्रिया / ಕ್ರಿಯಾಪದ / finite verb; subject [aham] is supplied"
+        },
+        {
+          "word": "Tava",
+          "script_word": "ತವ",
+          "meaning": "Your / ನಿನ್ನ",
+          "devanagari": "तव",
+          "kannada": "ತವ",
+          "root": "युष्मद्-शब्दस्य षष्ठी-एकवचनम् / ಯುಷ್ಮದ್-ಶಬ್ದದ ಷಷ್ಠೀ-ಏಕವಚನ",
+          "grammar": "षष्ठी-एकवचन / ಷಷ್ಠೀ-ಏಕವಚನ / genitive singular",
+          "role": "सम्बन्ध / ಸಂಬಂಧ / possessor of the compound expression"
+        },
+        {
+          "word": "Caraṇa-pāthoja",
+          "script_word": "ಚರಣಪಾಥೋಜ",
+          "meaning": "lotus feet (caraṇa = feet, pāthoja = lotus) / ಪಾದಕಮಲಗಳ ಮೇಲೆ",
+          "devanagari": "चरण-पाथोज",
+          "kannada": "ಚರಣ-ಪಾಥೋಜ",
+          "root": "चरण + पाथोज / ಚರಣ + ಪಾಥೋಜ / feet + lotus (as given in the existing gloss)",
+          "grammar": "पाठे एकस्य चरण-पाथोज-शपथः compoundस्य पूर्वभागः / ಪಾಠದಲ್ಲಿ ಒಂದೇ ಚರಣ-ಪಾಥೋಜ-ಶಪಥಃ ಸಮಾಸದ ಪೂರ್ವಭಾಗ / first segment of the single compound in the confirmed reading",
+          "samasa": "The confirmed reading treats caraṇa-pāthoja-śapathaḥ as one compound; internal subtype is not asserted and no rūpaka classification is claimed.",
+          "vigraha": "अर्थानुसारं: तव चरण-पाथोजस्य शपथः; precise syntactic expansion remains open / ಅರ್ಥಾನುಸಾರ: ನಿನ್ನ ಚರಣ-ಪಾಥೋಜದ ಶಪಥ; ನಿಖರ ವಿಗ್ರಹವನ್ನು ಇಲ್ಲಿ ನಿರ್ಧರಿಸಿಲ್ಲ",
+          "role": "समासांश / ಸಮಾಸಾಂಶ / member of the single compound; relation in the elliptical phrase is uncertain"
+        },
+        {
+          "word": "Śapathaḥ",
+          "script_word": "ಶಪಥಃ",
+          "meaning": "oath / I swear by / ಆಣೆ (ಪ್ರಮಾಣ)",
+          "devanagari": "शपथः",
+          "kannada": "ಶಪಥಃ",
+          "root": "शपथ",
+          "grammar": "पुंलिङ्ग-प्रथमा-एकवचनरूपम्; compound-final member / ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ ರೂಪ; ಸಮಾಸದ ಅಂತಿಮ ಅಂಗ",
+          "samasa": "Together with the existing Caraṇa-pāthoja entry, represents the one confirmed compound caraṇa-pāthoja-śapathaḥ; subtype and rūpaka are not asserted.",
+          "vigraha": "अर्थानुसारं: तव चरण-पाथोजस्य शपथः; exact syntactic relation is left open / ಅರ್ಥಾನುಸಾರ: ನಿನ್ನ ಚರಣ-ಪಾಥೋಜದ ಶಪಥ; ನಿಖರ ವಾಕ್ಯಸಂಬಂಧ ತೆರೆದಿಟ್ಟಿದೆ",
+          "role": "समासस्य अन्तिमांशः / ಸಮಾಸದ ಅಂತಿಮಾಂಶ / final member of the compound; the phrase is syntactically elliptical"
+        },
+        {
+          "word": "Tvam",
+          "script_word": "ತ್ವಂ",
+          "meaning": "You / ನೀನು",
+          "devanagari": "त्वम्",
+          "kannada": "ತ್ವಮ್",
+          "root": "युष्मद्-प्रथमा-एकवचनम् / ಯುಷ್ಮದ್-ಪ್ರಥಮಾ-ಏಕವಚನ",
+          "grammar": "प्रथमा-एकवचन / ಪ್ರಥಮಾ-ಏಕವಚನ / nominative singular",
+          "role": "कर्ता / ಕರ್ತೃ / subject of jānāsi"
+        },
+        {
+          "word": "Antaḥ-sākṣī",
+          "script_word": "ಅಂತಃಸಾಕ್ಷೀ",
+          "meaning": "the inner witness / ಅಂತರಂಗದ ಸಾಕ್ಷಿಯಾಗಿ",
+          "devanagari": "अन्तःसाक्षी",
+          "kannada": "ಅಂತಃಸಾಕ್ಷೀ",
+          "root": "अन्तः + साक्षिन् / ಅಂತಃ + ಸಾಕ್ಷಿನ್",
+          "grammar": "पुंलिङ्ग-प्रथमा-एकवचनम् / ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ / masculine nominative singular",
+          "samasa": "Compound; internal subtype not asserted.",
+          "vigraha": "अन्तः स्थितः साक्षी (अर्थानुसारम्) / ಒಳಗಿರುವ ಸಾಕ್ಷಿ (ಅರ್ಥಾನುಸಾರ)",
+          "role": "विधेय-नाम / ವಿಧೇಯನಾಮ / predicate description of tvam"
+        },
+        {
+          "word": "San",
+          "script_word": "ಸನ್",
+          "meaning": "being / ಇದ್ದುಕೊಂಡು",
+          "devanagari": "सन्",
+          "kannada": "ಸನ್",
+          "root": "√अस् + शतृ / √ಅಸ್ + ಶತೃ / present participle of 'be'",
+          "grammar": "शतृ-प्रत्ययान्त, पुंलिङ्ग-प्रथमा-एकवचनम् / ಶತೃಪ್ರತ್ಯಯಾಂತ, ಪುಲ್ಲಿಂಗ ಪ್ರಥಮಾ ಏಕವಚನ / present active participle, masculine nominative singular",
+          "sandhi": "सन् + अखिलम् → सन्नखिलम्; ಸನ್ + ಅಖಿಲಮ್ → ಸನ್ನಖಿಲಮ್; confirmed word boundary only; no detailed rule number assigned.",
+          "role": "क्रियाविशेषणीय-कृदन्त / ಕ್ರಿಯಾವಿಶೇಷಣೀಯ ಕೃದಂತ / participial adjunct agreeing with tvam"
+        },
+        {
+          "word": "Akhilam",
+          "script_word": "ಅಖಿಲಂ",
+          "meaning": "everything / all / ಎಲ್ಲವನ್ನೂ",
+          "devanagari": "अखिलम्",
+          "kannada": "ಅಖಿಲಮ್",
+          "root": "अखिल",
+          "grammar": "नपुंसकलिङ्ग-द्वितीया-एकवचनम् / ನಪುಂಸಕಲಿಂಗ ದ್ವಿತೀಯಾ ಏಕವಚನ / neuter accusative singular",
+          "role": "कर्म / ಕರ್ಮ / object of jānāsi"
+        },
+        {
+          "word": "Api",
+          "script_word": "ಅಪಿ",
+          "meaning": "indeed / ಸಹ",
+          "devanagari": "अपि",
+          "kannada": "ಅಪಿ",
+          "root": "अपि",
+          "grammar": "अव्ययम् / ಅವ್ಯಯ / indeclinable particle",
+          "role": "निपात / ನಿಪಾತ / additive or emphatic particle; exact nuance is contextual"
+        },
+        {
+          "word": "Jānāsi",
+          "script_word": "ಜಾನಾಸಿ",
+          "meaning": "You know / ನೀನು ಬಲ್ಲೆ",
+          "devanagari": "जानासि",
+          "kannada": "ಜಾನಾಸಿ",
+          "root": "√ज्ञा / √ಜ್ಞಾ",
+          "grammar": "लट्, परस्मैपद, मध्यमपुरुष-एकवचन / ಲಟ್, ಪರಸ್ಮೈಪದ, ಮಧ್ಯಮಪುರುಷ-ಏಕವಚನ / present, 2nd person singular active",
+          "role": "क्रिया / ಕ್ರಿಯಾಪದ / finite verb"
+        },
+        {
+          "word": "Bhagavan",
+          "script_word": "ಭಗವನ್",
+          "meaning": "O Supreme Lord! / ಎಲೈ ಭಗವಂತನೇ!",
+          "devanagari": "भगवन्",
+          "kannada": "ಭಗವನ್",
+          "root": "भगवत्",
+          "grammar": "पुंलिङ्ग, सम्बोधन-एकवचन / ಪುಲ್ಲಿಂಗ, ಸಂಬೋಧನೆ-ಏಕವಚನ / masculine vocative singular",
+          "role": "सम्बोधन / ಸಂಬೋಧನೆ / direct address"
+        }
+      ]
+    }
+  ]
+}

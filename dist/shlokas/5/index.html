@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:5">
@@ -136,6 +151,7 @@ Vicitrā te śaktiḥ svayamaviṣayaḥ karṣasi manaḥ || 4 ||</div>
   
 
   
+
 
 
     
@@ -395,50 +411,28 @@ Vicitrā te śaktiḥ svayamaviṣayaḥ karṣasi manaḥ || 4 ||</div>
 
 
   <template data-glossary-content="avishaya-vang-manasayoh">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">aviṣaya (beyond the reach of speech, mind and reasoning) · अविषय · ಅವಿಷಯ</div>
+  <p class="mb-1">Not an object (viṣaya) of some means of knowing. In Shloka 4 the Lord&#39;s power is &#39;svayam aviṣayaḥ&#39;, not itself an object (of reasoning), yet it draws the mind. In Shloka 5 the Lord&#39;s quality (guṇa) is &#39;durūhaḥ tarkair dṛḍham aviṣayaḥ vāṅmanasayoḥ&#39;, hard to reach by reasoning and firmly beyond speech and mind, and still it captures every heart. The a- in aviṣaya negates &#39;being an object&#39;, so the line says the Lord cannot be fully grasped by ordinary knowledge, not that He does not exist.</p>
+  <p class="mb-2" lang="kn">ಯಾವುದೋ ಪ್ರಮಾಣಕ್ಕೆ ವಿಷಯವಲ್ಲದ್ದು. ಶ್ಲೋಕ ೫ರಲ್ಲಿ ಭಗವಂತನ ಗುಣ ತರ್ಕಕ್ಕೆ ದುರೂಹ, ವಾಕ್ಕು-ಮನಸ್ಸುಗಳಿಗೆ ಅವಿಷಯ; ಆದರೂ ಎಲ್ಲರ ಹೃದಯ ಸೆಳೆಯುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source line: &#39;durūho yas tarkair dṛḍham aviṣayo vāṅmanasayoḥ&#39; (Shloka 5).</p>
+    <p class="text-muted mb-2">The line says reasoning, speech and mind cannot encompass the Lord&#39;s quality; the tippani literature on &#39;Brahman beyond words&#39; should be read separately.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Read from the verse text only. The last pāda of Shloka 5 has an unclear reading in the stored text and was left out.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            aviṣaya (beyond the reach of speech, mind and reasoning) · अविषय
-             · ಅವಿಷಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Not an object (viṣaya) of some means of knowing. In Shloka 4 the Lord&#39;s power is &#39;svayam aviṣayaḥ&#39;, not itself an object (of reasoning), yet it draws the mind. In Shloka 5 the Lord&#39;s quality (guṇa) is &#39;durūhaḥ tarkair dṛḍham aviṣayaḥ vāṅmanasayoḥ&#39;, hard to reach by reasoning and firmly beyond speech and mind, and still it captures every heart. The a- in aviṣaya negates &#39;being an object&#39;, so the line says the Lord cannot be fully grasped by ordinary knowledge, not that He does not exist.</p>
-            <p class="mb-2" lang="kn">ಯಾವುದೋ ಪ್ರಮಾಣಕ್ಕೆ ವಿಷಯವಲ್ಲದ್ದು. ಶ್ಲೋಕ ೫ರಲ್ಲಿ ಭಗವಂತನ ಗುಣ ತರ್ಕಕ್ಕೆ ದುರೂಹ, ವಾಕ್ಕು-ಮನಸ್ಸುಗಳಿಗೆ ಅವಿಷಯ; ಆದರೂ ಎಲ್ಲರ ಹೃದಯ ಸೆಳೆಯುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source line: &#39;durūho yas tarkair dṛḍham aviṣayo vāṅmanasayoḥ&#39; (Shloka 5).</p>
-              <p class="small text-muted mb-2">The line says reasoning, speech and mind cannot encompass the Lord&#39;s quality; the tippani literature on &#39;Brahman beyond words&#39; should be read separately.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Read from the verse text only. The last pāda of Shloka 5 has an unclear reading in the stored text and was left out.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Ramastavataravali, Shlokas 4 and 5
-                    
-                     — GranthaDB Shloka ids 5 and 6
-                    <span class="text-muted">(Primary passages read.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Ramastavataravali, Shlokas 4 and 5
+           — GranthaDB Shloka ids 5 and 6
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -455,6 +449,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:45">
@@ -135,6 +150,7 @@ Viṣṇunā&#39;sya samastasya samāsavyāsayogataḥ |</div>
   
 
   
+
 
 
     
@@ -442,233 +458,136 @@ Viṣṇunā&#39;sya samastasya samāsavyāsayogataḥ |</div>
 
 
   <template data-glossary-content="asvatantra">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">asvatantra · अस्वतन्त्र · ಅಸ್ವತಂತ್ರ</div>
+  <p class="mb-1">Dependent, or not independent. In the verse&#39;s classification, the dependent remainder is further divided into bhāva and abhāva.</p>
+  <p class="mb-2" lang="kn">ಸ್ವತಂತ್ರವಲ್ಲದ, ಅವಲಂಬಿತವಾದದ್ದು. ಶ್ಲೋಕದ ವಿಭಾಗದಲ್ಲಿ ಅಸ್ವತಂತ್ರವನ್ನು ಭಾವ ಮತ್ತು ಅಭಾವ ಎಂದು ಮತ್ತಷ್ಟು ವಿಂಗಡಿಸಲಾಗಿದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The verse says that the &#39;other&#39; category (itarat) is twofold: bhāva and abhāva.</p>
+    <p class="text-muted mb-2">The verse supplies the classification; this entry does not enumerate every member of either class.</p>
+  
+  
+  
+    <p class="mb-2"><strong>Grammar:</strong> अस्वतन्त्रम् (asvatantram) is a neuter singular form in agreement with तत्त्वम् (tattvam).
+      <span class="text-muted">The initial a- is a privative prefix meaning &#39;not&#39; in this word.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            asvatantra · अस्वतन्त्र
-             · ಅಸ್ವತಂತ್ರ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Dependent, or not independent. In the verse&#39;s classification, the dependent remainder is further divided into bhāva and abhāva.</p>
-            <p class="mb-2" lang="kn">ಸ್ವತಂತ್ರವಲ್ಲದ, ಅವಲಂಬಿತವಾದದ್ದು. ಶ್ಲೋಕದ ವಿಭಾಗದಲ್ಲಿ ಅಸ್ವತಂತ್ರವನ್ನು ಭಾವ ಮತ್ತು ಅಭಾವ ಎಂದು ಮತ್ತಷ್ಟು ವಿಂಗಡಿಸಲಾಗಿದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The verse says that the &#39;other&#39; category (itarat) is twofold: bhāva and abhāva.</p>
-              <p class="small text-muted mb-2">The verse supplies the classification; this entry does not enumerate every member of either class.</p>
-            
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> अस्वतन्त्रम् (asvatantram) is a neuter singular form in agreement with तत्त्वम् (tattvam).
-                <span class="text-muted">The initial a- is a privative prefix meaning &#39;not&#39; in this word.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 1
-                    
-                     — First pāda and the word इतरत् in the second pāda; GranthaDB Shloka id 33
-                    <span class="text-muted">(Primary text in the app.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
-                    
-                     — Section “Dvaita Vedanta”; description of paratantra as dependent reality
-                    <span class="text-muted">(Academic overview. The entry uses paratantra; it corroborates the dependence concept, not every nuance of asvatantra; accessed 2026-10-20.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 15, Tippani 5; GranthaDB Tippani id 93
-                    <span class="text-muted">(Discusses dependent subcategories and abhāva.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 1
+           — First pāda and the word इतरत् in the second pāda; GranthaDB Shloka id 33
+        </div>
+      
+        <div>
+          
+            <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+          
+           — Section “Dvaita Vedanta”; description of paratantra as dependent reality
+        </div>
+      
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 15, Tippani 5; GranthaDB Tippani id 93
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="moksha">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">mokṣa · मोक्ष · ಮೋಕ್ಷ</div>
+  <p class="mb-1">Liberation, the release from saṃsāra and attainment of the spiritual goal. In Dvaita, the liberated self remains distinct from and dependent on Viṣṇu.</p>
+  <p class="mb-2" lang="kn">ಸಂಸಾರದಿಂದ ಮುಕ್ತಿ ಹೊಂದಿ ಪರಮ ಗುರಿಯನ್ನು ಪಡೆಯುವುದು ಮೋಕ್ಷ. ದ್ವೈತದಲ್ಲಿ ಮುಕ್ತ ಜೀವವು ವಿಷ್ಣುವಿನಿಂದ ಭಿನ್ನವಾಗಿಯೇ ಮತ್ತು ಅವನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿಯೇ ಇರುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The opening teeka says a seeker of liberation must understand the Supreme Lord and the world&#39;s relation to Him.</p>
+    <p class="text-muted mb-2">Paraphrase of Tattvasankhyana 1, Teeka 2.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Do not interpret liberation as identity with Viṣṇu in a Dvaita passage; check how the author describes the liberated self&#39;s relation to the Lord.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> मोक्ष (mokṣa) is a masculine noun. मोक्षार्थिन् (mokṣārthin) means one seeking liberation.
+      <span class="text-muted">The compound form is built from mokṣa and arthin (&#39;seeking/desiring&#39;).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            mokṣa · मोक्ष
-             · ಮೋಕ್ಷ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Liberation, the release from saṃsāra and attainment of the spiritual goal. In Dvaita, the liberated self remains distinct from and dependent on Viṣṇu.</p>
-            <p class="mb-2" lang="kn">ಸಂಸಾರದಿಂದ ಮುಕ್ತಿ ಹೊಂದಿ ಪರಮ ಗುರಿಯನ್ನು ಪಡೆಯುವುದು ಮೋಕ್ಷ. ದ್ವೈತದಲ್ಲಿ ಮುಕ್ತ ಜೀವವು ವಿಷ್ಣುವಿನಿಂದ ಭಿನ್ನವಾಗಿಯೇ ಮತ್ತು ಅವನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿಯೇ ಇರುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The opening teeka says a seeker of liberation must understand the Supreme Lord and the world&#39;s relation to Him.</p>
-              <p class="small text-muted mb-2">Paraphrase of Tattvasankhyana 1, Teeka 2.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Do not interpret liberation as identity with Viṣṇu in a Dvaita passage; check how the author describes the liberated self&#39;s relation to the Lord.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> मोक्ष (mokṣa) is a masculine noun. मोक्षार्थिन् (mokṣārthin) means one seeking liberation.
-                <span class="text-muted">The compound form is built from mokṣa and arthin (&#39;seeking/desiring&#39;).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Teeka
-                    
-                     — Tattvasankhyana 1, Teeka 2; related Sri Kashi Timmanacharya, Teeka 1, Tippani 8 (GranthaDB Tippani id 8)
-                    <span class="text-muted">(Opening argument addresses the mumukṣu and knowledge for liberation.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
-                    
-                     — Section “Dvaita Vedanta”; liberation and the soul&#39;s dependence on Viṣṇu
-                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayateertharu, Teeka
+           — Tattvasankhyana 1, Teeka 2; related Sri Kashi Timmanacharya, Teeka 1, Tippani 8 (GranthaDB Tippani id 8)
+        </div>
+      
+        <div>
+          
+            <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+          
+           — Section “Dvaita Vedanta”; liberation and the soul&#39;s dependence on Viṣṇu
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="samasa-vyasa">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">samāsa and vyāsa (compound and its expansion) · समास / व्यास · ಸಮಾಸ / ವ್ಯಾಸ</div>
+  <p class="mb-1">A samāsa joins words into one compound; its vyāsa (or vigraha) is the expanded phrase showing the relation among the parts, e.g. lakṣmīpateḥ read as &#39;of Lakṣmī&#39;s husband&#39;.</p>
+  <p class="mb-2" lang="kn">ಸಮಾಸ ಪದಗಳನ್ನು ಒಂದಾಗಿ ಸೇರಿಸುತ್ತದೆ; ವ್ಯಾಸ (ವಿಗ್ರಹ) ಅದರ ವಿಸ್ತರಿತ ವಾಕ್ಯ.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Tippani 15 discusses lakṣmīpateḥ as a vyāsa-vākya and why pada, being nityasāpekṣa (always needing another word), takes a compound. Read in part only; the audit continues.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            samāsa and vyāsa (compound and its expansion) · समास / व्यास
-             · ಸಮಾಸ / ವ್ಯಾಸ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">A samāsa joins words into one compound; its vyāsa (or vigraha) is the expanded phrase showing the relation among the parts, e.g. lakṣmīpateḥ read as &#39;of Lakṣmī&#39;s husband&#39;.</p>
-            <p class="mb-2" lang="kn">ಸಮಾಸ ಪದಗಳನ್ನು ಒಂದಾಗಿ ಸೇರಿಸುತ್ತದೆ; ವ್ಯಾಸ (ವಿಗ್ರಹ) ಅದರ ವಿಸ್ತರಿತ ವಾಕ್ಯ.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Tippani 15 discusses lakṣmīpateḥ as a vyāsa-vākya and why pada, being nityasāpekṣa (always needing another word), takes a compound. Read in part only; the audit continues.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Kashi Timmanacharya, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 1, Tippani 15 (GranthaDB Tippani id 15)
-                    <span class="text-muted">(Partial full-text check.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Kashi Timmanacharya, Tippani
+           — Tattvasankhyana 1, Teeka 1, Tippani 15 (GranthaDB Tippani id 15)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="samasa-vyasa-yoga-passage">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">samāsa–vyāsa-yoga (concision and elaboration in application) · समासव्यासयोगतः · ಸಮಾಸವ್ಯಾಸಯೋಗತಃ</div>
+  <p class="mb-1">In this commentary, samāsa means concision and vyāsa elaboration; the two are interpretive means for applying the listed attributes only where they are possible, rather than assigning every attribute to every entity.</p>
+  <p class="mb-2" lang="kn">ಈ ಟೀಕೆಯಲ್ಲಿ ಸಮಾಸ ಎಂದರೆ ಸಂಕ್ಷೇಪ, ವ್ಯಾಸ ಎಂದರೆ ವಿಸ್ತಾರ. ಪಟ್ಟಿ ಮಾಡಿದ ಧರ್ಮಗಳನ್ನು ಎಲ್ಲ ವಸ್ತುಗಳಿಗೂ ಒಂದೇ ರೀತಿಯಾಗಿ ಹೇರದೆ, ಎಲ್ಲಿ ಯಾವುವು ಸಾಧ್ಯವೋ ಅಲ್ಲಿ ಅವನ್ನು ಅನ್ವಯಿಸುವ ಅರ್ಥಘಟನೆಯ ಉಪಾಯಗಳಿವು.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> समासः सङ्क्षेपः</p>
+    <p class="text-muted mb-2">Source example: the commentary defines samāsa as concision when answering an objection about indiscriminate application; it immediately defines vyāsa as elaboration.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> This interpretive use is not automatically the same as the grammatical compound-and-expansion sense in the existing samasa-vyasa entry. Teeka 39 is attached to Shloka id 42 although it quotes the later root verses.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> समासव्यासयोगतः
+      <span class="text-muted">The ending -तः expresses &#39;by/through&#39; the stated means in this passage.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            samāsa–vyāsa-yoga (concision and elaboration in application) · समासव्यासयोगतः
-             · ಸಮಾಸವ್ಯಾಸಯೋಗತಃ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">In this commentary, samāsa means concision and vyāsa elaboration; the two are interpretive means for applying the listed attributes only where they are possible, rather than assigning every attribute to every entity.</p>
-            <p class="mb-2" lang="kn">ಈ ಟೀಕೆಯಲ್ಲಿ ಸಮಾಸ ಎಂದರೆ ಸಂಕ್ಷೇಪ, ವ್ಯಾಸ ಎಂದರೆ ವಿಸ್ತಾರ. ಪಟ್ಟಿ ಮಾಡಿದ ಧರ್ಮಗಳನ್ನು ಎಲ್ಲ ವಸ್ತುಗಳಿಗೂ ಒಂದೇ ರೀತಿಯಾಗಿ ಹೇರದೆ, ಎಲ್ಲಿ ಯಾವುವು ಸಾಧ್ಯವೋ ಅಲ್ಲಿ ಅವನ್ನು ಅನ್ವಯಿಸುವ ಅರ್ಥಘಟನೆಯ ಉಪಾಯಗಳಿವು.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> समासः सङ्क्षेपः</p>
-              <p class="small text-muted mb-2">Source example: the commentary defines samāsa as concision when answering an objection about indiscriminate application; it immediately defines vyāsa as elaboration.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> This interpretive use is not automatically the same as the grammatical compound-and-expansion sense in the existing samasa-vyasa entry. Teeka 39 is attached to Shloka id 42 although it quotes the later root verses.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> समासव्यासयोगतः
-                <span class="text-muted">The ending -तः expresses &#39;by/through&#39; the stated means in this passage.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 13
-                    
-                     — Grantha 2; Shloka id 45; second printed line, fourth pāda
-                    <span class="text-muted">(Primary verse containing the expression.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Tattvasankhyana Teeka
-                    
-                     — Grantha 2; parent Shloka id 42, Teeka 4 id 39; discussion of samāsa and vyāsa
-                    <span class="text-muted">(The stored commentary explains the terms and gives the objection and reply.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 13
+           — Grantha 2; Shloka id 45; second printed line, fourth pāda
+        </div>
+      
+        <div>
+          Sri Jayateertharu, Tattvasankhyana Teeka
+           — Grantha 2; parent Shloka id 42, Teeka 4 id 39; discussion of samāsa and vyāsa
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -685,6 +604,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

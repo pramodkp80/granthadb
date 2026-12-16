@@ -1,0 +1,28 @@
+<div class="small">
+  <div class="fw-semibold mb-1">{{ term.term }}{% if term.script %} · {{ term.script }}{% endif %}{% if term.kannada %} · {{ term.kannada }}{% endif %}</div>
+  {% if term.definition.en %}<p class="mb-1">{{ term.definition.en }}</p>{% endif %}
+  {% if term.definition.kn %}<p class="mb-2" lang="kn">{{ term.definition.kn }}</p>{% endif %}
+  {% if term.example %}
+    <p class="mb-1"><strong>Example:</strong> {{ term.example.text }}</p>
+    {% if term.example.explanation %}<p class="text-muted mb-2">{{ term.example.explanation }}</p>{% endif %}
+  {% endif %}
+  {% if term.reading_note %}<p class="mb-2"><strong>Reading note:</strong> {{ term.reading_note }}</p>{% endif %}
+  {% if term.grammar %}
+    <p class="mb-2"><strong>Grammar:</strong> {{ term.grammar.sanskrit }}
+      {% if term.grammar.explanation %}<span class="text-muted">{{ term.grammar.explanation }}</span>{% endif %}
+    </p>
+  {% endif %}
+  {% if term.sources %}
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
+      {% for source in term.sources %}
+        <div>
+          {% if source.url and source.url.startswith('http') %}
+            <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
+          {% else %}{{ source.title }}{% endif %}
+          {% if source.locator %} — {{ source.locator }}{% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+</div>

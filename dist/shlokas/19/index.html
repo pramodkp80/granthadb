@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:19">
@@ -136,6 +151,7 @@ statpādapadmamavalambya taranti pāram || 18 ||</div>
   
 
   
+
 
 
     
@@ -281,6 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

@@ -34,6 +34,7 @@
 
 <!-- Shloka content card -->
 {% include "_study_toolbar.html" %}
+{% include "_script_switcher.html" %}
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:{{ shloka.id }}">
     {% if shloka.original_text %}
@@ -284,7 +285,7 @@
 
 {% for term in glossary_terms %}
   <template data-glossary-content="{{ term.id }}">
-    {% with terms=[term] %}{% include "_related_terms.html" %}{% endwith %}
+    {% include "_glossary_content.html" %}
   </template>
 {% endfor %}
 {% endblock %}

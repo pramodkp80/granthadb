@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from config import get_db_url, SQLITE_PATH, DB_TYPE  # noqa: E402
 from models import init_db, get_session, Grantha, Shloka, Teeka, Tippani  # noqa: E402
+from sanskrit_workbench import script_variants, validate_words  # noqa: E402
 
 CONTENT = ["original_text", "transliteration", "kannada_transliteration",
            "padaccheda", "anvaya",
@@ -49,9 +50,15 @@ def validate(d):
         errs.append("number is required")
     if not any(d.get(k) for k in CONTENT):
         errs.append("no content fields provided")
-    for w in d.get("word_meanings", []):
-        if not {"word", "script_word", "meaning"} <= set(w):
-            errs.append(f"bad word_meanings entry: {w}")
+    try:
+        validate_words(d.get("word_meanings", []))
+        for field in ("padaccheda", "anvaya"):
+            if field in d:
+                if d[field] is not None and not isinstance(d[field], str):
+                    raise ValueError(f"{field} must be text or null.")
+                script_variants(d[field])
+    except ValueError as error:
+        errs.append(str(error))
     return errs
 
 

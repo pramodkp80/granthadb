@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:12">
@@ -136,6 +151,7 @@ Svabimbe sandṛṣṭe śaśitaraṇidṛṣṭe bhagavati || 11 ||</div>
   
 
   
+
 
 
     
@@ -334,55 +350,32 @@ Svabimbe sandṛṣṭe śaśitaraṇidṛṣṭe bhagavati || 11 ||</div>
 
 
   <template data-glossary-content="svabimba">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">svabimba (one&#39;s own inner Original Form) · स्वबिम्ब / बिम्ब · ಸ್ವಬಿಂಬ / ಬಿಂಬ</div>
+  <p class="mb-1">The term svabimba denotes one’s own original form (bimba). Śrī Rāmastavatārāvalī 11 states directly that when svabimba is clearly seen (svabimbe sandṛṣṭe), dense heart-knots are pierced, attachments are severed, and past faults are destroyed at once. The identification of svabimba with the Supreme Lord Viṣṇu dwelling within the heart is an interpretive Dvaita gloss, not a separate statement in this pāda.</p>
+  <p class="mb-2" lang="kn">ಸ್ವಬಿಂಬವೆಂದರೆ ತನ್ನ ಸ್ವರೂಪದ ಮೂಲರೂಪ ಅಥವಾ ಬಿಂಬ. ಶ್ರೀ ರಾಮಸ್ತವತಾರಾವಲೀ ೧೧ನೆಯ ಶ್ಲೋಕದಲ್ಲಿ ಸ್ವಬಿಂಬವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಕಂಡಾಗ (ಸ್ವಬಿಂಬೇ ಸಂದೃಷ್ಟೇ) ಹೃದಯದ ಗಾಢವಾದ ಗಂಟುಗಳು ಭೇದಗೊಳ್ಳುತ್ತವೆ, ವಿಷಯರಾಗಗಳು ಕಡಿಯುತ್ತವೆ ಮತ್ತು ಕೃತಪಾಪಗಳು ಕ್ಷಣಮಾತ್ರದಲ್ಲಿ ನಾಶವಾಗುತ್ತವೆ ಎಂದು ನೇರವಾಗಿ ಹೇಳಲಾಗಿದೆ. ಸ್ವಬಿಂಬವು ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಿರುವ ಶ್ರೀ ವಿಷ್ಣುವೇ ಎಂಬ ವಿವರಣೆಯು ಈ ಪಾದದ ನೇರ ಹೇಳಿಕೆಗಿಂತ ಕೋಷ್ಟಕ ವ್ಯಾಖ್ಯಾನಕ್ಕೆ ಸೇರಿರುವ ಅರ್ಥವಾಗಿದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> स्वबिम्बे सन्दृष्टे — “when one’s own svabimba is clearly seen” (Sri Ramastavataravali 11, fourth pāda).</p>
+    <p class="text-muted mb-2">The locative absolute sandṛṣṭe svabimbe is the direct verse wording. The further identification with Viṣṇu is interpretive context.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Source wording: realizing svabimba is followed by piercing the heart-knots, severing attachments, and destroying past faults. Interpretive gloss: locating the Bimba in the heart and identifying it with Viṣṇu is contextual Dvaita explanation.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> स्वबिम्बे (svabimbe): locative singular of स्वबिम्ब (sva-bimba, &#39;one&#39;s own original form&#39;).
+      <span class="text-muted">Construes with the past passive participle सन्दृष्टे (sandṛṣṭe) in a locative absolute clause (&#39;when svabimba is clearly seen&#39;).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            svabimba (one&#39;s own inner Original Form) · स्वबिम्ब / बिम्ब
-             · ಸ್ವಬಿಂಬ / ಬಿಂಬ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The term svabimba denotes one’s own original form (bimba). Śrī Rāmastavatārāvalī 11 states directly that when svabimba is clearly seen (svabimbe sandṛṣṭe), dense heart-knots are pierced, attachments are severed, and past faults are destroyed at once. The identification of svabimba with the Supreme Lord Viṣṇu dwelling within the heart is an interpretive Dvaita gloss, not a separate statement in this pāda.</p>
-            <p class="mb-2" lang="kn">ಸ್ವಬಿಂಬವೆಂದರೆ ತನ್ನ ಸ್ವರೂಪದ ಮೂಲರೂಪ ಅಥವಾ ಬಿಂಬ. ಶ್ರೀ ರಾಮಸ್ತವತಾರಾವಲೀ ೧೧ನೆಯ ಶ್ಲೋಕದಲ್ಲಿ ಸ್ವಬಿಂಬವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಕಂಡಾಗ (ಸ್ವಬಿಂಬೇ ಸಂದೃಷ್ಟೇ) ಹೃದಯದ ಗಾಢವಾದ ಗಂಟುಗಳು ಭೇದಗೊಳ್ಳುತ್ತವೆ, ವಿಷಯರಾಗಗಳು ಕಡಿಯುತ್ತವೆ ಮತ್ತು ಕೃತಪಾಪಗಳು ಕ್ಷಣಮಾತ್ರದಲ್ಲಿ ನಾಶವಾಗುತ್ತವೆ ಎಂದು ನೇರವಾಗಿ ಹೇಳಲಾಗಿದೆ. ಸ್ವಬಿಂಬವು ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಿರುವ ಶ್ರೀ ವಿಷ್ಣುವೇ ಎಂಬ ವಿವರಣೆಯು ಈ ಪಾದದ ನೇರ ಹೇಳಿಕೆಗಿಂತ ಕೋಷ್ಟಕ ವ್ಯಾಖ್ಯಾನಕ್ಕೆ ಸೇರಿರುವ ಅರ್ಥವಾಗಿದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> स्वबिम्बे सन्दृष्टे — “when one’s own svabimba is clearly seen” (Sri Ramastavataravali 11, fourth pāda).</p>
-              <p class="small text-muted mb-2">The locative absolute sandṛṣṭe svabimbe is the direct verse wording. The further identification with Viṣṇu is interpretive context.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Source wording: realizing svabimba is followed by piercing the heart-knots, severing attachments, and destroying past faults. Interpretive gloss: locating the Bimba in the heart and identifying it with Viṣṇu is contextual Dvaita explanation.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> स्वबिम्बे (svabimbe): locative singular of स्वबिम्ब (sva-bimba, &#39;one&#39;s own original form&#39;).
-                <span class="text-muted">Construes with the past passive participle सन्दृष्टे (sandṛṣṭe) in a locative absolute clause (&#39;when svabimba is clearly seen&#39;).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Ramastavataravali, Shloka 11
-                    
-                     — Grantha 1; Shloka id 12; fourth pāda
-                    <span class="text-muted">(Primary verse mentioning svabimbe sandṛṣṭe.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Ramastavataravali, Shloka 11
+           — Grantha 1; Shloka id 12; fourth pāda
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -399,6 +392,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

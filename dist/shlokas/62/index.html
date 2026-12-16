@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:62">
@@ -132,6 +147,7 @@ andhantamo&#39;pyalaṅkāro nityaduḥkhaṃ śiromaṇiḥ || 17 ||</div>
   
 
   
+
 
 
     
@@ -346,110 +362,62 @@ andhantamo&#39;pyalaṅkāro nityaduḥkhaṃ śiromaṇiḥ || 17 ||</div>
 
 
   <template data-glossary-content="nitya-anitya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">nitya / anitya / nityānitya · नित्य / अनित्य / नित्यानित्य · ನಿತ್ಯ / ಅನಿತ್ಯ / ನಿತ್ಯಾನಿತ್ಯ</div>
+  <p class="mb-1">Eternal (nitya), non-eternal (anitya), and both eternal/non-eternal in the classification named nityānitya. Tattvasankhyana 1 uses these categories to classify insentient reality; the referent and respect in which something is eternal must be checked in its commentary.</p>
+  <p class="mb-2" lang="kn">ನಿತ್ಯ, ಅನಿತ್ಯ ಮತ್ತು ನಿತ್ಯಾನಿತ್ಯ ಎಂಬುದು ಅಚೇತನ ತತ್ತ್ವಗಳ ಕಾಲಸಂಬಂಧಿ ವಿಭಾಗ. ಯಾವುದನ್ನು ಯಾವ ದೃಷ್ಟಿಯಿಂದ ನಿತ್ಯವೆಂದು ಹೇಳಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸಂಬಂಧಿತ ಟೀಕೆಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸಬೇಕು.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Verse 9 names the Vedas, time, and prakṛti among nitya entities and says nityānitya is threefold and anitya twofold.</p>
+    <p class="text-muted mb-2">This reports the verse&#39;s classification without enumerating all subcategories.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> These labels are used in a specific chapter taxonomy. Do not map them automatically to other schools&#39; classifications without checking the author and commentary.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> नित्यानित्य (nityānitya) is a compound of नित्य (nitya) and अनित्य (anitya).
+      <span class="text-muted">The compound signals a combined or qualified category here; the precise relation is context-dependent.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            nitya / anitya / nityānitya · नित्य / अनित्य / नित्यानित्य
-             · ನಿತ್ಯ / ಅನಿತ್ಯ / ನಿತ್ಯಾನಿತ್ಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Eternal (nitya), non-eternal (anitya), and both eternal/non-eternal in the classification named nityānitya. Tattvasankhyana 1 uses these categories to classify insentient reality; the referent and respect in which something is eternal must be checked in its commentary.</p>
-            <p class="mb-2" lang="kn">ನಿತ್ಯ, ಅನಿತ್ಯ ಮತ್ತು ನಿತ್ಯಾನಿತ್ಯ ಎಂಬುದು ಅಚೇತನ ತತ್ತ್ವಗಳ ಕಾಲಸಂಬಂಧಿ ವಿಭಾಗ. ಯಾವುದನ್ನು ಯಾವ ದೃಷ್ಟಿಯಿಂದ ನಿತ್ಯವೆಂದು ಹೇಳಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸಂಬಂಧಿತ ಟೀಕೆಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸಬೇಕು.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Verse 9 names the Vedas, time, and prakṛti among nitya entities and says nityānitya is threefold and anitya twofold.</p>
-              <p class="small text-muted mb-2">This reports the verse&#39;s classification without enumerating all subcategories.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> These labels are used in a specific chapter taxonomy. Do not map them automatically to other schools&#39; classifications without checking the author and commentary.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> नित्यानित्य (nityānitya) is a compound of नित्य (nitya) and अनित्य (anitya).
-                <span class="text-muted">The compound signals a combined or qualified category here; the precise relation is context-dependent.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 8
-                    
-                     — Second pāda; GranthaDB Shloka id 40
-                    <span class="text-muted">(Begins the nitya/anitya classification of acetana.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 9
-                    
-                     — Both pādas; GranthaDB Shloka id 41
-                    <span class="text-muted">(Lists examples of nitya and names nityānitya and anitya divisions.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 8
+           — Second pāda; GranthaDB Shloka id 40
+        </div>
+      
+        <div>
+          Tattvasankhyana, Shloka 9
+           — Both pādas; GranthaDB Shloka id 41
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="durghatatva-bhushana-reductio">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">reductio by irony: &#39;if difficulty is an ornament…&#39; (Upādi Khaṇḍana 17) · दुर्घटत्वं भूषणं चेत् · ದುರ್ಘಟತ್ವಂ ಭೂಷಣಂ ಚೇತ್</div>
+  <p class="mb-1">Verse 17 answers an Advaita defence that the theory&#39;s being hard to make consistent (durghaṭatva) is not a fault but an ornament. The verse says: if difficulty-of-making-it-fit is an ornament, then the self&#39;s being of the nature of ignorance (avidyātva) would be an ornament; thick darkness (andhantamas) too would be an ornament, and eternal suffering a crest-jewel. The effect is a reductio ad absurdum by irony: the same reasoning would praise things no one counts as virtues. Read the &#39;ornament&#39; words as sarcasm, not as the author&#39;s own praise.</p>
+  <p class="mb-2" lang="kn">&#39;ಅಸಂಗತಿಯೇ ಭೂಷಣ&#39; ಎಂಬ ವಾದಕ್ಕೆ ವ್ಯಂಗ್ಯದ ಉತ್ತರ: ಹಾಗಾದರೆ ಅವಿದ್ಯಾತ್ವ, ಅಂಧಂತಮಸ್ಸು, ನಿತ್ಯದುಃಖಗಳೂ ಭೂಷಣವೇ ಆಗುತ್ತವೆ!</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source line: &#39;durghaṭatvaṃ bhūṣaṇaṃ cet syād avidyātvam ātmanaḥ&#39; (verse 17).</p>
+    <p class="text-muted mb-2">Accepting the premise forces acceptance of absurd consequences, so the premise is rejected.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Only the verse text was read; the Advaita opponent&#39;s exact wording is not in the database record. The translation field is empty.</p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            reductio by irony: &#39;if difficulty is an ornament…&#39; (Upādi Khaṇḍana 17) · दुर्घटत्वं भूषणं चेत्
-             · ದುರ್ಘಟತ್ವಂ ಭೂಷಣಂ ಚೇತ್
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Verse 17 answers an Advaita defence that the theory&#39;s being hard to make consistent (durghaṭatva) is not a fault but an ornament. The verse says: if difficulty-of-making-it-fit is an ornament, then the self&#39;s being of the nature of ignorance (avidyātva) would be an ornament; thick darkness (andhantamas) too would be an ornament, and eternal suffering a crest-jewel. The effect is a reductio ad absurdum by irony: the same reasoning would praise things no one counts as virtues. Read the &#39;ornament&#39; words as sarcasm, not as the author&#39;s own praise.</p>
-            <p class="mb-2" lang="kn">&#39;ಅಸಂಗತಿಯೇ ಭೂಷಣ&#39; ಎಂಬ ವಾದಕ್ಕೆ ವ್ಯಂಗ್ಯದ ಉತ್ತರ: ಹಾಗಾದರೆ ಅವಿದ್ಯಾತ್ವ, ಅಂಧಂತಮಸ್ಸು, ನಿತ್ಯದುಃಖಗಳೂ ಭೂಷಣವೇ ಆಗುತ್ತವೆ!</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source line: &#39;durghaṭatvaṃ bhūṣaṇaṃ cet syād avidyātvam ātmanaḥ&#39; (verse 17).</p>
-              <p class="small text-muted mb-2">Accepting the premise forces acceptance of absurd consequences, so the premise is rejected.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Only the verse text was read; the Advaita opponent&#39;s exact wording is not in the database record. The translation field is empty.</p>
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Upadi Khandana, verse 17
-                    
-                     — GranthaDB Shloka id 62 (grantha 3)
-                    <span class="text-muted">(Primary passage read.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Upadi Khandana, verse 17
+           — GranthaDB Shloka id 62 (grantha 3)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -466,6 +434,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

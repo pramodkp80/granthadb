@@ -1,0 +1,53 @@
+{% set analysed = words|grammar_words %}
+{% if analysed %}
+<section class="sanskrit-grammar">
+  {% set sandhis = analysed|selectattr('sandhi')|list %}
+  {% if sandhis %}
+    <h6>Sandhi Breakdowns (सन्धिविच्छेदः / ಸಂಧಿ ವಿಭಾಗ)</h6>
+    <ul class="grammar-sandhi">
+      {% for w in sandhis %}
+        <li>{{ w.sandhi|highlight_glossary_terms(terms) }}
+          {% if w.source %}<a href="{{ w.source }}" target="_blank" rel="noopener noreferrer">Rule source</a>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  <h6>Word-by-Word Grammar Table (पदपरिचयः / ಪದಪರಿಚಯ)</h6>
+  <table class="table table-bordered align-middle grammar-table">
+    <caption class="small">Only reviewed grammatical annotations are shown; blank cells mean not supplied.</caption>
+    <thead><tr>
+      <th scope="col">Word / पदम् / ಪದ</th><th scope="col">Root / Dhātu</th>
+      <th scope="col">Vibhakti / Lakāra / Pratyaya</th><th scope="col">Samāsa &amp; Vigraha</th>
+      <th scope="col">Meaning / ಅರ್ಥ</th>
+    </tr></thead>
+    <tbody>
+    {% for w in analysed %}
+      <tr>
+        <th scope="row" data-label="Word">
+          {% for script, value in w|word_scripts|items %}
+            <span class="sanskrit-script d-block" data-sanskrit-script="{{ script }}" {% if script != 'devanagari' %}hidden{% endif %}>{{ value|highlight_glossary_terms(terms) }}</span>
+          {% endfor %}
+          <span class="grammar-parallel small">{{ w.devanagari or '' }}{% if w.devanagari and w.kannada %} · {% endif %}{{ w.kannada or '' }}</span>
+        </th>
+        <td data-label="Root / Dhātu">{{ (w.root or '')|highlight_glossary_terms(terms) }}</td>
+        <td data-label="Grammar">{{ (w.grammar or '')|highlight_glossary_terms(terms) }}</td>
+        <td data-label="Samāsa & Vigraha">{{ (w.samasa or '')|highlight_glossary_terms(terms) }}{% if w.vigraha %}<div>{{ w.vigraha|highlight_glossary_terms(terms) }}</div>{% endif %}</td>
+        <td data-label="Meaning">{{ w.meaning|highlight_glossary_terms(terms) }}{% if w.meaning_kn %}<div lang="kn">{{ w.meaning_kn }}</div>{% endif %}{% if w.meaning_en %}<div lang="en">{{ w.meaning_en }}</div>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% set roles = analysed|selectattr('role')|list %}
+  {% if anvaya or roles %}
+    <h6>Anvaya with Grammatical Roles (अन्वयः / ಅನ್ವಯ)</h6>
+    {% if anvaya %}<div class="shloka-text mb-2">{% with text=anvaya %}{% include "_script_text.html" %}{% endwith %}</div>{% endif %}
+    {% if roles %}
+      <ul class="grammar-roles">
+        {% for w in roles %}
+          <li><strong>{{ w.devanagari or w.word }}{% if w.kannada %} · {{ w.kannada }}{% endif %}</strong> — {{ w.role }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endif %}
+</section>
+{% endif %}

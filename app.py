@@ -16,9 +16,18 @@ from sqlalchemy.orm import subqueryload
 from sqlalchemy.exc import IntegrityError
 from config import get_db_url
 from models import init_db, get_session, Grantha, Shloka, Teeka, Tippani
+from werkzeug.exceptions import BadRequest
+from sanskrit_workbench import (
+    GRAMMAR_FIELDS, GRAMMAR_LABEL, edited_words, grammar_words,
+    script_variants, word_scripts,
+)
 
 app = Flask(__name__)
 app.secret_key = "granthadb-secret"
+app.jinja_env.filters["script_variants"] = script_variants
+app.jinja_env.filters["word_scripts"] = word_scripts
+app.jinja_env.filters["grammar_words"] = grammar_words
+app.jinja_env.globals["GRAMMAR_LABEL"] = GRAMMAR_LABEL
 
 engine = init_db(get_db_url())
 KNOWLEDGE_BASE_PATH = Path(__file__).resolve().parent / "knowledge_base" / "dvaita_terms.json"
@@ -72,6 +81,22 @@ def load_dvaita_terms() -> list:
     return terms
 
 
+def form_words(existing=None) -> list:
+    try:
+        return edited_words(request.form, existing or [], text_to_words)
+    except ValueError as error:
+        raise BadRequest(str(error)) from error
+
+
+def form_sanskrit(field: str, existing=None) -> str:
+    text = request.form.get(field, existing or "").strip()
+    try:
+        script_variants(text)
+    except ValueError as error:
+        raise BadRequest(f"{field}: {error}") from error
+    return text
+
+
 @lru_cache(maxsize=None)
 def _alias_regex(alias: str) -> re.Pattern:
     """Compiled whole-word matcher for one casefolded alias (cached across requests)."""
@@ -106,6 +131,7 @@ def related_dvaita_terms(record, terms: list) -> list:
         for value in (word.get("word", ""), word.get("script_word", ""),
                       word.get("meaning", ""))
     )
+    text_parts.extend(word.get(field, "") for word in word_meanings for field in GRAMMAR_FIELDS)
     searchable = "\n".join(text_parts).casefold()
     related = []
     for term in terms:
@@ -320,15 +346,15 @@ def shloka_new(gid):
     if request.method == "POST":
         s = Shloka(
             grantha_id=gid,
-            padaccheda=request.form.get("padaccheda", "").strip(),
-            anvaya=request.form.get("anvaya", "").strip(),
+            padaccheda=form_sanskrit("padaccheda"),
+            anvaya=form_sanskrit("anvaya"),
             shloka_number=request.form["shloka_number"].strip(),
             original_text=request.form.get("original_text", "").strip(),
             transliteration=request.form.get("transliteration", "").strip(),
             kannada_transliteration=request.form.get("kannada_transliteration", "").strip(),
             english_translation=request.form.get("english_translation", "").strip(),
             kannada_anuvada=request.form.get("kannada_anuvada", "").strip(),
-            word_meanings=text_to_words(request.form.get("word_meanings_text", "")),
+            word_meanings=form_words(),
             overall_summary=request.form.get("overall_summary", "").strip(),
         )
         db.add(s)
@@ -400,14 +426,14 @@ def shloka_edit(sid):
         return redirect(url_for("grantha_list"))
     if request.method == "POST":
         s.shloka_number = request.form["shloka_number"].strip()
-        s.padaccheda = request.form.get("padaccheda", s.padaccheda or "").strip()
-        s.anvaya = request.form.get("anvaya", s.anvaya or "").strip()
+        s.padaccheda = form_sanskrit("padaccheda", s.padaccheda)
+        s.anvaya = form_sanskrit("anvaya", s.anvaya)
         s.original_text = request.form.get("original_text", "").strip()
         s.transliteration = request.form.get("transliteration", "").strip()
         s.kannada_transliteration = request.form.get("kannada_transliteration", "").strip()
         s.english_translation = request.form.get("english_translation", "").strip()
         s.kannada_anuvada = request.form.get("kannada_anuvada", "").strip()
-        s.word_meanings = text_to_words(request.form.get("word_meanings_text", ""))
+        s.word_meanings = form_words(s.word_meanings)
         s.overall_summary = request.form.get("overall_summary", "").strip()
         db.commit()
         flash(f"Shloka #{s.shloka_number} updated.", "success")
@@ -449,8 +475,8 @@ def teeka_new(sid):
     if request.method == "POST":
         t = Teeka(
             shloka_id=sid,
-            padaccheda=request.form.get("padaccheda", "").strip(),
-            anvaya=request.form.get("anvaya", "").strip(),
+            padaccheda=form_sanskrit("padaccheda"),
+            anvaya=form_sanskrit("anvaya"),
             teeka_number=request.form["teeka_number"].strip(),
             teeka_author=request.form.get("teeka_author", "").strip(),
             original_text=request.form.get("original_text", "").strip(),
@@ -458,7 +484,7 @@ def teeka_new(sid):
             kannada_transliteration=request.form.get("kannada_transliteration", "").strip(),
             english_translation=request.form.get("english_translation", "").strip(),
             kannada_anuvada=request.form.get("kannada_anuvada", "").strip(),
-            word_meanings=text_to_words(request.form.get("word_meanings_text", "")),
+            word_meanings=form_words(),
             overall_summary=request.form.get("overall_summary", "").strip(),
         )
         db.add(t)
@@ -487,15 +513,15 @@ def teeka_edit(tid):
         return redirect(url_for("grantha_list"))
     if request.method == "POST":
         t.teeka_number = request.form["teeka_number"].strip()
-        t.padaccheda = request.form.get("padaccheda", t.padaccheda or "").strip()
-        t.anvaya = request.form.get("anvaya", t.anvaya or "").strip()
+        t.padaccheda = form_sanskrit("padaccheda", t.padaccheda)
+        t.anvaya = form_sanskrit("anvaya", t.anvaya)
         t.teeka_author = request.form.get("teeka_author", "").strip()
         t.original_text = request.form.get("original_text", "").strip()
         t.transliteration = request.form.get("transliteration", "").strip()
         t.kannada_transliteration = request.form.get("kannada_transliteration", "").strip()
         t.english_translation = request.form.get("english_translation", "").strip()
         t.kannada_anuvada = request.form.get("kannada_anuvada", "").strip()
-        t.word_meanings = text_to_words(request.form.get("word_meanings_text", ""))
+        t.word_meanings = form_words(t.word_meanings)
         t.overall_summary = request.form.get("overall_summary", "").strip()
         try:
             db.commit()
@@ -543,8 +569,8 @@ def tippani_new(tid):
     if request.method == "POST":
         tp = Tippani(
             teeka_id=tid,
-            padaccheda=request.form.get("padaccheda", "").strip(),
-            anvaya=request.form.get("anvaya", "").strip(),
+            padaccheda=form_sanskrit("padaccheda"),
+            anvaya=form_sanskrit("anvaya"),
             tippani_number=request.form["tippani_number"].strip(),
             tippani_author=request.form.get("tippani_author", "").strip(),
             original_text=request.form.get("original_text", "").strip(),
@@ -552,7 +578,7 @@ def tippani_new(tid):
             kannada_transliteration=request.form.get("kannada_transliteration", "").strip(),
             english_translation=request.form.get("english_translation", "").strip(),
             kannada_anuvada=request.form.get("kannada_anuvada", "").strip(),
-            word_meanings=text_to_words(request.form.get("word_meanings_text", "")),
+            word_meanings=form_words(),
             overall_summary=request.form.get("overall_summary", "").strip(),
         )
         db.add(tp)
@@ -582,15 +608,15 @@ def tippani_edit(tpid):
         return redirect(url_for("grantha_list"))
     if request.method == "POST":
         tp.tippani_number = request.form["tippani_number"].strip()
-        tp.padaccheda = request.form.get("padaccheda", tp.padaccheda or "").strip()
-        tp.anvaya = request.form.get("anvaya", tp.anvaya or "").strip()
+        tp.padaccheda = form_sanskrit("padaccheda", tp.padaccheda)
+        tp.anvaya = form_sanskrit("anvaya", tp.anvaya)
         tp.tippani_author = request.form.get("tippani_author", "").strip()
         tp.original_text = request.form.get("original_text", "").strip()
         tp.transliteration = request.form.get("transliteration", "").strip()
         tp.kannada_transliteration = request.form.get("kannada_transliteration", "").strip()
         tp.english_translation = request.form.get("english_translation", "").strip()
         tp.kannada_anuvada = request.form.get("kannada_anuvada", "").strip()
-        tp.word_meanings = text_to_words(request.form.get("word_meanings_text", ""))
+        tp.word_meanings = form_words(tp.word_meanings)
         tp.overall_summary = request.form.get("overall_summary", "").strip()
         try:
             db.commit()
@@ -694,6 +720,7 @@ def reader():
         "english_translation":     "English Translation",
         "kannada_anuvada":         "Kannada Anuvada",
         "word_meanings":           "Word-by-Word Meanings",
+        "grammar":                 GRAMMAR_LABEL,
         "overall_summary":         "Overall Summary",
     }
     if gid and not sections:
@@ -732,13 +759,17 @@ def reader():
                 for kind, snum, sub_num, author, obj in items:
                     data = {}
                     for sec in sections:
-                        val = getattr(obj, sec, None)
+                        val = (
+                            grammar_words(obj.word_meanings or [])
+                            if sec == "grammar" else getattr(obj, sec, None)
+                        )
                         if val:
                             data[sec] = val
                     if data:
                         rows.append({"kind": kind, "id": obj.id, "shloka_number": snum,
                                      "sub_number": sub_num, "author": author,
                                      "data": data,
+                                     "anvaya": obj.anvaya or "",
                                      "raw": {
                                          field: getattr(obj, field) or ""
                                          for field in ("original_text", "transliteration")

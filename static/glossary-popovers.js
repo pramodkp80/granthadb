@@ -43,6 +43,6 @@
   });
   // Kept for callers that re-render Reader results; disposes popovers of removed buttons.
   window.initGlossaryPopovers = () => {
-    if (current && (!document.body.contains(current) || current.closest('.study-concealed'))) hide();
+    if (current && (!document.body.contains(current) || current.closest('.study-concealed, [hidden]'))) hide();
   };
 })();

@@ -1,6 +1,10 @@
 {% for field, label in [('padaccheda', 'Padaccheda (Sandhi Split)'), ('anvaya', 'Anvaya (Prose Order)')] %}
   {% if record[field] %}
     <p class="section-label mb-1">{{ label }}</p>
-    <div class="shloka-text mb-3">{{ record[field]|highlight_glossary_terms(terms) }}</div>
+    <div class="shloka-text mb-3">{% with text=record[field] %}{% include "_script_text.html" %}{% endwith %}</div>
   {% endif %}
 {% endfor %}
+{% if record.word_meanings|grammar_words %}
+  <p class="section-label mb-1">{{ GRAMMAR_LABEL }}</p>
+  <div class="mb-3">{% with words=record.word_meanings, anvaya=record.anvaya %}{% include "_grammar.html" %}{% endwith %}</div>
+{% endif %}

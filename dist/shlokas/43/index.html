@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:43">
@@ -132,6 +147,7 @@ Kannada Script Equivalent:
   
 
   
+
 
 
     
@@ -278,63 +294,37 @@ Kannada Script Equivalent:
 
 
   <template data-glossary-content="samsrsta">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">asaṃsṛṣṭa / saṃsṛṣṭa · असंसृष्ट / संसृष्ट · ಅಸಂಸೃಷ್ಟ / ಸಂಸೃಷ್ಟ</div>
+  <p class="mb-1">The two kinds used in verse 10 for anitya: asaṃsṛṣṭa, not compounded/combined, and saṃsṛṣṭa, compounded/combined. Verse 11 identifies the cosmic aggregate and its parts under the saṃsṛṣṭa category.</p>
+  <p class="mb-2" lang="kn">ಹತ್ತನೇ ಶ್ಲೋಕದಲ್ಲಿ ಅನಿತ್ಯದ ಎರಡು ವಿಧಗಳಾಗಿ ಅಸಂಸೃಷ್ಟ (ಸಂಯೋಜಿಸದ) ಮತ್ತು ಸಂಸೃಷ್ಟ (ಸಂಯೋಜಿತ) ಎಂದು ಹೇಳಲಾಗಿದೆ. ಹನ್ನೊಂದನೇ ಶ್ಲೋಕವು ಬ್ರಹ್ಮಾಂಡ ಮತ್ತು ಅದರ ಅಂಗಗಳನ್ನು ಸಂಸೃಷ್ಟದೊಳಗೆ ಗುರುತಿಸುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The verse lists mahat, ahaṃkāra, buddhi, manas, senses, subtle elements, and gross elements in the asaṃsṛṣṭa discussion; verse 11 names the aṇḍa and its parts as saṃsṛṣṭa.</p>
+    <p class="text-muted mb-2">The lists are condensed here; read the verse and teeka for their exact interpretation.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> The terms describe the classification in these verses. Do not assume that every compound in Sanskrit grammar is meant by saṃsṛṣṭa here.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> संसृष्ट (saṃsṛṣṭa) is a past passive participle; अ-संसृष्ट (a-saṃsṛṣṭa) adds privative negation.
+      <span class="text-muted">The verse uses these forms as category names; their philosophical use follows the local classification.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            asaṃsṛṣṭa / saṃsṛṣṭa · असंसृष्ट / संसृष्ट
-             · ಅಸಂಸೃಷ್ಟ / ಸಂಸೃಷ್ಟ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The two kinds used in verse 10 for anitya: asaṃsṛṣṭa, not compounded/combined, and saṃsṛṣṭa, compounded/combined. Verse 11 identifies the cosmic aggregate and its parts under the saṃsṛṣṭa category.</p>
-            <p class="mb-2" lang="kn">ಹತ್ತನೇ ಶ್ಲೋಕದಲ್ಲಿ ಅನಿತ್ಯದ ಎರಡು ವಿಧಗಳಾಗಿ ಅಸಂಸೃಷ್ಟ (ಸಂಯೋಜಿಸದ) ಮತ್ತು ಸಂಸೃಷ್ಟ (ಸಂಯೋಜಿತ) ಎಂದು ಹೇಳಲಾಗಿದೆ. ಹನ್ನೊಂದನೇ ಶ್ಲೋಕವು ಬ್ರಹ್ಮಾಂಡ ಮತ್ತು ಅದರ ಅಂಗಗಳನ್ನು ಸಂಸೃಷ್ಟದೊಳಗೆ ಗುರುತಿಸುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The verse lists mahat, ahaṃkāra, buddhi, manas, senses, subtle elements, and gross elements in the asaṃsṛṣṭa discussion; verse 11 names the aṇḍa and its parts as saṃsṛṣṭa.</p>
-              <p class="small text-muted mb-2">The lists are condensed here; read the verse and teeka for their exact interpretation.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> The terms describe the classification in these verses. Do not assume that every compound in Sanskrit grammar is meant by saṃsṛṣṭa here.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> संसृष्ट (saṃsṛṣṭa) is a past passive participle; अ-संसृष्ट (a-saṃsṛṣṭa) adds privative negation.
-                <span class="text-muted">The verse uses these forms as category names; their philosophical use follows the local classification.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 10
-                    
-                     — First pāda; GranthaDB Shloka id 42
-                    <span class="text-muted">(Introduces asaṃsṛṣṭa/saṃsṛṣṭa and lists the categories.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      Tattvasankhyana, Shloka 11
-                    
-                     — GranthaDB Shloka id 43
-                    <span class="text-muted">(Describes saṃsṛṣṭa as the aṇḍa and its parts.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Tattvasankhyana, Shloka 10
+           — First pāda; GranthaDB Shloka id 42
+        </div>
+      
+        <div>
+          Tattvasankhyana, Shloka 11
+           — GranthaDB Shloka id 43
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -351,6 +341,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

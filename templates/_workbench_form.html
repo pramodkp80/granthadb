@@ -8,3 +8,14 @@
             placeholder="{{ hint }}">{{ request.form.get(field, record[field] or '' if record else '') }}</textarea>
 </div>
 {% endfor %}
+<details class="mb-3">
+  <summary class="fw-semibold">Word meanings &amp; Sanskrit grammar JSON (advanced)</summary>
+  <p class="small text-muted mt-2" id="grammar-json-help">
+    Optional keys: devanagari, kannada, root, grammar, sandhi, samasa, vigraha, role,
+    meaning_kn, meaning_en, source (HTTPS rule citation). Preserve word, script_word,
+    and meaning. Edit this JSON or the bullet meanings, not both at once.
+    Script blocks in Padaccheda/Anvaya may be labeled Devanagari:, Kannada:, and IAST:.
+  </p>
+  <textarea name="word_meanings_json" class="form-control" rows="8" aria-label="Word meanings and grammar JSON"
+            aria-describedby="grammar-json-help">{{ request.form.get('word_meanings_json', (record.word_meanings or [])|tojson(indent=2) if record else '[]') }}</textarea>
+</details>

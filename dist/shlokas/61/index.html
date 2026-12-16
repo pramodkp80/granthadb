@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:61">
@@ -132,6 +147,7 @@ ajñābhāvāt phalaṃ kasya yogaḥ śaśanṛśṛṅgayoḥ || 16 ||</div>
   
 
   
+
 
 
     
@@ -298,55 +314,32 @@ ajñābhāvāt phalaṃ kasya yogaḥ śaśanṛśṛṅgayoḥ || 16 ||</div>
 
 
   <template data-glossary-content="shashanrshringa">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">śaśanṛśṛṅga (a hare&#39;s horn and a human&#39;s horn) · शशनृशृङ्गयोः · ಶಶನೃಶೃಂಗಯೋಃ</div>
+  <p class="mb-1">The source line uses the compound śaśanṛśṛṅga in the dual as śaśanṛśṛṅgayoḥ, within the comparison “union of a hare’s horn and a human’s horn.” The application to joining ignorance to omniscient Brahman is an interpretation of the verse&#39;s argument. “Two utterly non-existent things” is an interpretive gloss, not an additional predicate stated by this half-verse.</p>
+  <p class="mb-2" lang="kn">ಮೂಲಪದ್ಯದ ಸಾಲಿನಲ್ಲಿ ಶಶನೃಶೃಂಗ ಎಂಬ ಸಮಸ್ತಪದದ ದ್ವಿವಚನ ರೂಪ ಶಶನೃಶೃಂಗಯೋಃ ಬಂದಿದೆ; ಅದು “ಮೊಲದ ಕೊಂಬು ಮತ್ತು ಮನುಷ್ಯನ ಕೊಂಬುಗಳನ್ನು ಕೂಡಿಸುವ” ಹೋಲಿಕೆಯಾಗಿರುತ್ತದೆ. ಸರ್ವಜ್ಞ ಬ್ರಹ್ಮನಿಗೆ ಅಜ್ಞಾನವನ್ನು ಸೇರ್ಪಡೆಗೊಳಿಸುವುದರ ಅಸಂಭವಕ್ಕೆ ಇದನ್ನು ಅನ್ವಯಿಸುವುದು ಪದ್ಯದ ವಾದದ ವ್ಯಾಖ್ಯಾನ. “ಸಂಪೂರ್ಣವಾಗಿ ಅಸತ್ತಾದ ಎರಡು ವಸ್ತುಗಳು” ಎಂಬುದೂ ವ್ಯಾಖ್ಯಾನಾರ್ಥ; ಪದ್ಯದ ಈ ಅರ್ಧದಲ್ಲಿ ನೇರವಾಗಿ ಹೇಳಿರುವುದಲ್ಲ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> अज्ञाभावात् फलं कस्य योगः शशनृशृङ्गयोः — “In the absence of an ignorant soul, whose fruit? A joining is as impossible as the joining of a hare’s horn and a human’s horn” (Upadi Kandana 16).</p>
+    <p class="text-muted mb-2">The verse uses the paired horn-simile to argue that joining ignorance to omniscient Brahman is impossible.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Source wording: yogaḥ śaśanṛśṛṅgayoḥ. Applying the comparison to joining ignorance to omniscient Brahman, and describing the two as utterly non-existent, are interpretive glosses rather than independent predicates in this half-verse.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> शशनृशृङ्गयोः (śaśanṛśṛṅgayoḥ): genitive dual of the compound शशनृशृङ्ग.
+      <span class="text-muted">Construes with योगः (yogaḥ, “joining/unity of the two”).</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            śaśanṛśṛṅga (a hare&#39;s horn and a human&#39;s horn) · शशनृशृङ्गयोः
-             · ಶಶನೃಶೃಂಗಯೋಃ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">The source line uses the compound śaśanṛśṛṅga in the dual as śaśanṛśṛṅgayoḥ, within the comparison “union of a hare’s horn and a human’s horn.” The application to joining ignorance to omniscient Brahman is an interpretation of the verse&#39;s argument. “Two utterly non-existent things” is an interpretive gloss, not an additional predicate stated by this half-verse.</p>
-            <p class="mb-2" lang="kn">ಮೂಲಪದ್ಯದ ಸಾಲಿನಲ್ಲಿ ಶಶನೃಶೃಂಗ ಎಂಬ ಸಮಸ್ತಪದದ ದ್ವಿವಚನ ರೂಪ ಶಶನೃಶೃಂಗಯೋಃ ಬಂದಿದೆ; ಅದು “ಮೊಲದ ಕೊಂಬು ಮತ್ತು ಮನುಷ್ಯನ ಕೊಂಬುಗಳನ್ನು ಕೂಡಿಸುವ” ಹೋಲಿಕೆಯಾಗಿರುತ್ತದೆ. ಸರ್ವಜ್ಞ ಬ್ರಹ್ಮನಿಗೆ ಅಜ್ಞಾನವನ್ನು ಸೇರ್ಪಡೆಗೊಳಿಸುವುದರ ಅಸಂಭವಕ್ಕೆ ಇದನ್ನು ಅನ್ವಯಿಸುವುದು ಪದ್ಯದ ವಾದದ ವ್ಯಾಖ್ಯಾನ. “ಸಂಪೂರ್ಣವಾಗಿ ಅಸತ್ತಾದ ಎರಡು ವಸ್ತುಗಳು” ಎಂಬುದೂ ವ್ಯಾಖ್ಯಾನಾರ್ಥ; ಪದ್ಯದ ಈ ಅರ್ಧದಲ್ಲಿ ನೇರವಾಗಿ ಹೇಳಿರುವುದಲ್ಲ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> अज्ञाभावात् फलं कस्य योगः शशनृशृङ्गयोः — “In the absence of an ignorant soul, whose fruit? A joining is as impossible as the joining of a hare’s horn and a human’s horn” (Upadi Kandana 16).</p>
-              <p class="small text-muted mb-2">The verse uses the paired horn-simile to argue that joining ignorance to omniscient Brahman is impossible.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Source wording: yogaḥ śaśanṛśṛṅgayoḥ. Applying the comparison to joining ignorance to omniscient Brahman, and describing the two as utterly non-existent, are interpretive glosses rather than independent predicates in this half-verse.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> शशनृशृङ्गयोः (śaśanṛśṛṅgayoḥ): genitive dual of the compound शशनृशृङ्ग.
-                <span class="text-muted">Construes with योगः (yogaḥ, “joining/unity of the two”).</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Upadi Kandana, Shloka 16
-                    
-                     — Grantha 3; Shloka id 61; third and fourth pādas
-                    <span class="text-muted">(Primary verse containing yogaḥ śaśanṛśṛṅgayoḥ.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Upadi Kandana, Shloka 16
+           — Grantha 3; Shloka id 61; third and fourth pādas
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -363,6 +356,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

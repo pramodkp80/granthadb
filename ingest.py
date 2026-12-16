@@ -31,6 +31,7 @@ import json
 from config   import get_db_url
 from models   import init_db, get_session, Grantha, Shloka, Teeka, Tippani
 from parser   import parse_shloka_block
+from sanskrit_workbench import merge_word_metadata
 
 
 def get_or_create_grantha(session, name: str, author: str = "") -> Grantha:
@@ -69,7 +70,7 @@ def upsert_shloka(session, grantha: Grantha, parsed: dict,
         existing.original_text       = parsed["original_text"]
         existing.transliteration     = parsed["transliteration"]
         existing.english_translation = parsed["english_translation"]
-        existing.word_meanings       = parsed["word_meanings"]
+        existing.word_meanings       = merge_word_metadata(parsed["word_meanings"], existing.word_meanings or [])
         existing.overall_summary     = parsed["overall_summary"]
         for field in ("padaccheda", "anvaya"):
             if field in parsed:
@@ -168,7 +169,7 @@ def _fill_content(obj, parsed: dict):
     obj.original_text       = parsed["original_text"]
     obj.transliteration     = parsed["transliteration"]
     obj.english_translation = parsed["english_translation"]
-    obj.word_meanings       = parsed["word_meanings"]
+    obj.word_meanings       = merge_word_metadata(parsed["word_meanings"], getattr(obj, "word_meanings", None) or [])
     obj.overall_summary     = parsed["overall_summary"]
     for field in ("padaccheda", "anvaya"):
         if field in parsed:

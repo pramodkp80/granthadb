@@ -12,9 +12,11 @@
           if (label.hidden || label.classList.contains('study-concealed') ||
               !value || value.hidden || value.classList.contains('study-concealed')) return;
           const pills = value.querySelectorAll('.word-pill');
+          const clone = value.cloneNode(true);
+          clone.querySelectorAll('[hidden], .study-concealed').forEach(element => element.remove());
           const text = pills.length
             ? Array.from(pills, pill => pill.textContent.trim()).join('\n')
-            : value.textContent.trim();
+            : clone.textContent.trim();
           sections.push({label: label.textContent.trim(), text});
         });
         records.push({heading, title: card.querySelector('.reader-card-title').textContent.trim(), sections});

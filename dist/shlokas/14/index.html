@@ -14,7 +14,7 @@
     .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-radius: 10px; }
     .card-header { background: #6b3d14; color: #fff; border-radius: 10px 10px 0 0 !important; }
     .badge-grantha { background: #6b3d14; }
-    .shloka-text { font-family: 'Courier New', monospace; background: #fffdf7;
+    .shloka-text { font-family: 'Noto Serif Devanagari', 'Noto Serif Kannada', 'Kohinoor Devanagari', 'Kannada MN', serif; background: #fffdf7;
                    border-left: 4px solid #c8860a; padding: 10px 16px;
                    border-radius: 4px; white-space: pre-wrap; }
     .section-label { color: #6b3d14; font-weight: 600; font-size: .8rem;
@@ -109,11 +109,26 @@
 <div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
   <div class="form-check form-switch mb-0">
     <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
-    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode (Active Recall)</label>
   </div>
   <span class="small text-muted" data-study-mode-label>Reading Mode</span>
   <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
   <span class="small text-danger" data-study-status role="status"></span>
+</div>
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="devanagari"
+            aria-pressed="true">Devanagari</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="kannada"
+            aria-pressed="false">ಕನ್ನಡ</button>
+  
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="iast"
+            aria-pressed="false">IAST</button>
+  
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
 </div>
 <div class="card mb-4">
   <div class="card-body" data-study-card="shloka:14">
@@ -136,6 +151,7 @@ Na jāne śrījāne kṛtiṣu kuruṣe kena karuṇām || 13 ||</div>
   
 
   
+
 
 
     
@@ -425,160 +441,93 @@ Na jāne śrījāne kṛtiṣu kuruṣe kena karuṇām || 13 ||</div>
 
 
   <template data-glossary-content="agama">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">āgama / śabda · आगम / शब्द · ಆಗಮ / ಶಬ್ದ</div>
+  <p class="mb-1">Authoritative verbal testimony, especially scripture in the context of Vedānta. Dvaita arguments use scriptural teaching alongside valid perception and inference; the sources should be read together rather than treated as rivals.</p>
+  <p class="mb-2" lang="kn">ವಿಶ್ವಾಸಾರ್ಹ ವಾಕ್ಯಪ್ರಮಾಣ, ವಿಶೇಷವಾಗಿ ವೇದಾಂತದಲ್ಲಿ ಶಾಸ್ತ್ರವಾಕ್ಯ. ದ್ವೈತ ವಾದದಲ್ಲಿ ಶಾಸ್ತ್ರದ ಜೊತೆಗೆ ಯಥಾರ್ಥ ಪ್ರತ್ಯಕ್ಷ ಮತ್ತು ಅನುಮಾನಗಳನ್ನೂ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> The opening teeka says the subject is to be understood from the teaching of the śāstras.</p>
+    <p class="text-muted mb-2">This is a paraphrase of the source passage; a particular statement&#39;s authority and interpretation must be examined in context.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Do not equate every use of śabda (&#39;word/sound&#39;) with śabda-pramāṇa; confirm from syntax and argument whether the passage means verbal testimony or ordinary word/sound.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> आगम (āgama) is a masculine noun; शब्द (śabda) is masculine. Their inflected forms vary with case and number.
+      <span class="text-muted">A compound such as शास्त्रप्रमाण must be parsed before assigning the role of either member.</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            āgama / śabda · आगम / शब्द
-             · ಆಗಮ / ಶಬ್ದ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Authoritative verbal testimony, especially scripture in the context of Vedānta. Dvaita arguments use scriptural teaching alongside valid perception and inference; the sources should be read together rather than treated as rivals.</p>
-            <p class="mb-2" lang="kn">ವಿಶ್ವಾಸಾರ್ಹ ವಾಕ್ಯಪ್ರಮಾಣ, ವಿಶೇಷವಾಗಿ ವೇದಾಂತದಲ್ಲಿ ಶಾಸ್ತ್ರವಾಕ್ಯ. ದ್ವೈತ ವಾದದಲ್ಲಿ ಶಾಸ್ತ್ರದ ಜೊತೆಗೆ ಯಥಾರ್ಥ ಪ್ರತ್ಯಕ್ಷ ಮತ್ತು ಅನುಮಾನಗಳನ್ನೂ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> The opening teeka says the subject is to be understood from the teaching of the śāstras.</p>
-              <p class="small text-muted mb-2">This is a paraphrase of the source passage; a particular statement&#39;s authority and interpretation must be examined in context.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Do not equate every use of śabda (&#39;word/sound&#39;) with śabda-pramāṇa; confirm from syntax and argument whether the passage means verbal testimony or ordinary word/sound.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> आगम (āgama) is a masculine noun; शब्द (śabda) is masculine. Their inflected forms vary with case and number.
-                <span class="text-muted">A compound such as शास्त्रप्रमाण must be parsed before assigning the role of either member.</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Jayateertharu, Teeka
-                    
-                     — Tattvasankhyana 1, Teeka 9; related Kashi Tippani 1, GranthaDB Tippani id 59
-                    <span class="text-muted">(Primary discussion includes āgama and scriptural teaching.)</span>
-                  </div>
-                
-                  <div>
-                    
-                      <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
-                    
-                     — Section “Dvaita Vedanta”; interpretation of the Vedas and relation to experience/inference
-                    <span class="text-muted">(Academic overview; accessed 2026-10-20.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Jayateertharu, Teeka
+           — Tattvasankhyana 1, Teeka 9; related Kashi Tippani 1, GranthaDB Tippani id 59
+        </div>
+      
+        <div>
+          
+            <a href="https://iep.utm.edu/madhva/" target="_blank" rel="noopener noreferrer">Valerie Stoker, “Madhva,” Internet Encyclopedia of Philosophy</a>
+          
+           — Section “Dvaita Vedanta”; interpretation of the Vedas and relation to experience/inference
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="anyonyasraya">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">anyonyāśraya · अन्योन्याश्रय · ಅನ್ಯೋನ್ಯಾಶ್ರಯ</div>
+  <p class="mb-1">Mutual dependence: A needs B and B needs A, so neither can be established first. Related to ātmāśraya (self-dependence).</p>
+  <p class="mb-2" lang="kn">ಪರಸ್ಪರಾಶ್ರಯ: A ಗೆ B ಬೇಕು, B ಗೆ A ಬೇಕು; ಆದ್ದರಿಂದ ಯಾವುದೂ ಮೊದಲು ಸಿದ್ಧವಾಗುವುದಿಲ್ಲ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> Source context: the opponent charges that &#39;ground with the absence of a pot&#39; makes the ground and the absence depend on each other.</p>
+    <p class="text-muted mb-2">As reported in the commentary on the abhāva debate; the Teeka then answers it.</p>
+  
+  
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            anyonyāśraya · अन्योन्याश्रय
-             · ಅನ್ಯೋನ್ಯಾಶ್ರಯ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Mutual dependence: A needs B and B needs A, so neither can be established first. Related to ātmāśraya (self-dependence).</p>
-            <p class="mb-2" lang="kn">ಪರಸ್ಪರಾಶ್ರಯ: A ಗೆ B ಬೇಕು, B ಗೆ A ಬೇಕು; ಆದ್ದರಿಂದ ಯಾವುದೂ ಮೊದಲು ಸಿದ್ಧವಾಗುವುದಿಲ್ಲ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> Source context: the opponent charges that &#39;ground with the absence of a pot&#39; makes the ground and the absence depend on each other.</p>
-              <p class="small text-muted mb-2">As reported in the commentary on the abhāva debate; the Teeka then answers it.</p>
-            
-            
-            
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Raghavendra Tirtha (Rayaru) and Bidarahalli Srinivasa Tirtha, Tippani
-                    
-                     — Tattvasankhyana 1, Teeka 15, Tippani 1 and 2 (GranthaDB Tippani ids 89, 90)
-                    <span class="text-muted">(Mentions the objection.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Raghavendra Tirtha (Rayaru) and Bidarahalli Srinivasa Tirtha, Tippani
+           — Tattvasankhyana 1, Teeka 15, Tippani 1 and 2 (GranthaDB Tippani ids 89, 90)
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
   <template data-glossary-content="avinabhava">
-    
-  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
-    <div class="small fw-semibold text-muted mb-2">
-      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
-    </div>
-    <div class="d-grid gap-2">
+    <div class="small">
+  <div class="fw-semibold mb-1">avinābhāvi / avinābhāva (invariable dependence) · अविनाभाव / अविनाभावि · ಅವಿನಾಭಾವ / ಅವಿನಾಭಾವಿ</div>
+  <p class="mb-1">Avinābhāvi or avinābhāva denotes invariable dependence or inseparable concomitance. In Śrī Rāmastavatārāvalī 13, the second pāda directly says virakti and bhakti are avinābhāvi with/by mercy (dayayā) and the third pāda sets out an anyonyāśraya situation. The paraphrase “cannot arise without grace” follows this wording but is an interpretive explanation.</p>
+  <p class="mb-2" lang="kn">ಅವಿನಾಭಾವಿ ಅಥವಾ ಅವಿನಾಭಾವ ಎಂದರೆ ಅವಿನಾಭಾವ ಅಥವಾ ಅಗತ್ಯವಾದ ಪರಸ್ಪರ ಅವಲಂಬನೆ. ಶ್ರೀ ರಾಮಸ್ತವತಾರಾವಲೀ ೧೩ನೇ ಶ್ಲೋಕದ ಎರಡನೆಯ ಪಾದದಲ್ಲಿ ವಿರಕ್ತಿ ಮತ್ತು ಭಕ್ತಿ ದಯೆಯಿಂದ/ದಯೆಯೊಡನೆ ಅವಿನಾಭಾವಿ ಎಂಬುದು ನೇರವಾಗಿ ಹೇಳಲ್ಪಟ್ಟಿದೆ; ಮೂರನೆಯ ಪಾದದಲ್ಲಿ ಅನ್ಯೋನ್ಯಾಶ್ರಯದ ಪರಿಸ್ಥಿತಿ ಸೂಚಿಸಲಾಗಿದೆ. “ದಯೆಯಿಲ್ಲದೆ ಉದ್ಭವಿಸಲಾರವು” ಎಂಬ ಪ್ರತಿಪಾದನೆ ಇದರಿಂದ ಬಂದಿರುವ ವ್ಯಾಖ್ಯಾನಾರ್ಥ.</p>
+  
+    <p class="mb-1"><strong>Example:</strong> विरक्तिर्भक्तिश्चेत्यखिलमविनाभावि दयया — Detachment and devotion are all invariably dependent upon Your mercy (Sri Ramastavataravali 13).</p>
+    <p class="text-muted mb-2">The direct verse line states dependence with/by mercy and leads into the anyonyāśraya paradox in the third pāda.</p>
+  
+  <p class="mb-2"><strong>Reading note:</strong> Source wording: virakti and bhakti are avinābhāvi by/with dayayā. The phrase “cannot arise without grace” is interpretive; the third pāda supplies the mutual-dependence formulation.</p>
+  
+    <p class="mb-2"><strong>Grammar:</strong> अविनाभावि (avinābhāvi): neuter nominative singular of अविनाभाविन् (अ + विना + भाव + इन्).
+      <span class="text-muted">Agrees with अखिलम् (akhilam, “all of it”). Instrumental दयया (dayayā) means “with/by mercy,” not “without mercy.”</span>
+    </p>
+  
+  
+    <div class="border-top pt-2">
+      <strong>Sources:</strong>
       
-        <details class="border rounded bg-white px-3 py-2">
-          <summary class="fw-semibold">
-            avinābhāvi / avinābhāva (invariable dependence) · अविनाभाव / अविनाभावि
-             · ಅವಿನಾಭಾವ / ಅವಿನಾಭಾವಿ
-          </summary>
-          <div class="pt-2">
-            <p class="mb-1">Avinābhāvi or avinābhāva denotes invariable dependence or inseparable concomitance. In Śrī Rāmastavatārāvalī 13, the second pāda directly says virakti and bhakti are avinābhāvi with/by mercy (dayayā) and the third pāda sets out an anyonyāśraya situation. The paraphrase “cannot arise without grace” follows this wording but is an interpretive explanation.</p>
-            <p class="mb-2" lang="kn">ಅವಿನಾಭಾವಿ ಅಥವಾ ಅವಿನಾಭಾವ ಎಂದರೆ ಅವಿನಾಭಾವ ಅಥವಾ ಅಗತ್ಯವಾದ ಪರಸ್ಪರ ಅವಲಂಬನೆ. ಶ್ರೀ ರಾಮಸ್ತವತಾರಾವಲೀ ೧೩ನೇ ಶ್ಲೋಕದ ಎರಡನೆಯ ಪಾದದಲ್ಲಿ ವಿರಕ್ತಿ ಮತ್ತು ಭಕ್ತಿ ದಯೆಯಿಂದ/ದಯೆಯೊಡನೆ ಅವಿನಾಭಾವಿ ಎಂಬುದು ನೇರವಾಗಿ ಹೇಳಲ್ಪಟ್ಟಿದೆ; ಮೂರನೆಯ ಪಾದದಲ್ಲಿ ಅನ್ಯೋನ್ಯಾಶ್ರಯದ ಪರಿಸ್ಥಿತಿ ಸೂಚಿಸಲಾಗಿದೆ. “ದಯೆಯಿಲ್ಲದೆ ಉದ್ಭವಿಸಲಾರವು” ಎಂಬ ಪ್ರತಿಪಾದನೆ ಇದರಿಂದ ಬಂದಿರುವ ವ್ಯಾಖ್ಯಾನಾರ್ಥ.</p>
-            
-              <p class="mb-1"><strong>Example:</strong> विरक्तिर्भक्तिश्चेत्यखिलमविनाभावि दयया — Detachment and devotion are all invariably dependent upon Your mercy (Sri Ramastavataravali 13).</p>
-              <p class="small text-muted mb-2">The direct verse line states dependence with/by mercy and leads into the anyonyāśraya paradox in the third pāda.</p>
-            
-            
-              <p class="small mb-2"><strong>Reading note:</strong> Source wording: virakti and bhakti are avinābhāvi by/with dayayā. The phrase “cannot arise without grace” is interpretive; the third pāda supplies the mutual-dependence formulation.</p>
-            
-            
-            
-              <div class="small mb-2">
-                <strong>Grammar:</strong> अविनाभावि (avinābhāvi): neuter nominative singular of अविनाभाविन् (अ + विना + भाव + इन्).
-                <span class="text-muted">Agrees with अखिलम् (akhilam, “all of it”). Instrumental दयया (dayayā) means “with/by mercy,” not “without mercy.”</span>
-              </div>
-            
-            
-              <div class="small border-top pt-2">
-                <strong>Sources:</strong>
-                
-                  <div>
-                    
-                      Sri Ramastavataravali, Shloka 13
-                    
-                     — Grantha 1; Shloka id 14; second pāda
-                    <span class="text-muted">(Primary verse using avinābhāvi.)</span>
-                  </div>
-                
-              </div>
-            
-          </div>
-        </details>
+        <div>
+          Sri Ramastavataravali, Shloka 13
+           — Grantha 1; Shloka id 14; second pāda
+        </div>
       
     </div>
-  </aside>
-
+  
+</div>
   </template>
 
 
@@ -595,6 +544,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/sanskrit-scripts.js"></script>
 <script src="/static/study-mode.js"></script>
 
 <script src="/static/glossary-popovers.js"></script>

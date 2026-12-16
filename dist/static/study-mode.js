@@ -7,6 +7,7 @@
     ['Padaccheda (Sandhi Split)', 1],
     ['Anvaya (Prose Order)', 2],
     ['Word-by-Word Meanings', 3],
+    ['Sanskrit Grammar & Pada Breakdown (व्याकरणम् / ವ್ಯಾಕರಣ)', 3],
     ['English Translation', 4],
     ['Kannada Anuvada', 4],
     ['Overall Summary', 5],
@@ -25,14 +26,14 @@
           Object.values(parsed.studied).some(value => typeof value !== 'boolean')) {
         throw new Error('Invalid saved study progress');
       }
-      state = parsed;
+      state.studied = parsed.studied;
     } catch (error) {
       status.textContent = 'Saved study progress could not be read: ' + error.message;
     }
   }
   function save() {
     try {
-      localStorage.setItem(key, JSON.stringify(state));
+      localStorage.setItem(key, JSON.stringify({mode: false, studied: state.studied}));
       status.textContent = '';
     } catch (error) {
       status.textContent = 'Progress is available for this visit but could not be saved: ' + error.message;
@@ -132,7 +133,7 @@
   });
   window.addEventListener('storage', event => {
     if (event.key === key || event.key === null) {
-      state = {mode: false, studied: {}};
+      state.studied = {};
       readState();
       init();
     }

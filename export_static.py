@@ -21,6 +21,7 @@ from sqlalchemy.orm import subqueryload
 
 from config import get_db_url
 from models import Grantha, Shloka, Teeka
+from sanskrit_workbench import grammar_words
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
@@ -28,6 +29,7 @@ MANIFEST = ".granthadb-export.json"
 SECTIONS = (
     "original_text", "transliteration", "kannada_transliteration",
     "padaccheda", "anvaya",
+    "grammar",
     "english_translation", "kannada_anuvada", "word_meanings",
     "overall_summary",
 )
@@ -145,7 +147,11 @@ def write_json(stage, relative, value):
 
 
 def fields(record):
-    return {name: getattr(record, name) for name in SECTIONS}
+    return {
+        name: grammar_words(record.word_meanings or [])
+        if name == "grammar" else getattr(record, name)
+        for name in SECTIONS
+    }
 
 
 def export(stage, web):
@@ -332,7 +338,8 @@ READER_JS = r"""
     'Kannada Transliteration':'kannada_transliteration',
     'Padaccheda (Sandhi Split)':'padaccheda', 'Anvaya (Prose Order)':'anvaya',
     'English Translation':'english_translation', 'Kannada Anuvada':'kannada_anuvada',
-    'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary'
+    'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary',
+    'Sanskrit Grammar & Pada Breakdown (व्याकरणम् / ವ್ಯಾಕರಣ)':'grammar'
   };
   const levels = {
     shloka:['shloka'], teeka:['teeka'], shloka_teeka:['shloka','teeka'],
@@ -422,6 +429,7 @@ READER_JS = r"""
     );
     output.append(header, controls, results);
     window.initGlossaryPopovers(output);
+    window.initSanskritScripts?.();
     window.initStudyMode?.();
   }
   function submit() {

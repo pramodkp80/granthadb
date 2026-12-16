@@ -10,6 +10,7 @@
 
 <!-- Filter form -->
 {% include "_study_toolbar.html" %}
+{% include "_script_switcher.html" %}
 <div class="card mb-4">
   <div class="card-header">
     <i class="bi bi-funnel me-2"></i>Select Grantha, Level &amp; Sections
@@ -67,6 +68,7 @@
             ('english_translation',    'English Translation',     'bi-globe'),
             ('kannada_anuvada',        'Kannada Anuvada',         'bi-chat-square-text'),
             ('word_meanings',          'Word-by-Word',            'bi-list-ul'),
+            ('grammar',                'Grammar / व्याकरणम् / ವ್ಯಾಕರಣ', 'bi-book'),
             ('overall_summary',        'Overall Summary',         'bi-blockquote-left'),
         ] %}
         {% for sec_id, sec_label, sec_icon in all_secs %}
@@ -189,7 +191,9 @@
           {% for sec_id in sections %}
             {% if sec_id in row.data %}
               <p class="section-label mb-1 mt-2">{{ SECTION_LABELS[sec_id] }}</p>
-              {% if sec_id == 'word_meanings' %}
+              {% if sec_id == 'grammar' %}
+                <div class="mb-2">{% with words=row.data[sec_id], anvaya=row.anvaya, terms=row.related_terms %}{% include "_grammar.html" %}{% endwith %}</div>
+              {% elif sec_id == 'word_meanings' %}
                 <div class="mb-2">
                   {% for w in row.data[sec_id] %}
                     <span class="word-pill">
@@ -199,7 +203,9 @@
                     </span>
                   {% endfor %}
                 </div>
-              {% elif sec_id in ('original_text','transliteration','kannada_transliteration','padaccheda','anvaya') %}
+              {% elif sec_id in ('padaccheda','anvaya') %}
+                <div class="shloka-text small mb-2">{% with text=row.data[sec_id], terms=row.related_terms %}{% include "_script_text.html" %}{% endwith %}</div>
+              {% elif sec_id in ('original_text','transliteration','kannada_transliteration') %}
                 <div class="shloka-text small mb-2">{{ row.data[sec_id]|highlight_glossary_terms(row.related_terms) }}</div>
               {% elif sec_id == 'overall_summary' %}
                 <p class="fst-italic text-muted mb-2">"{{ row.data[sec_id]|highlight_glossary_terms(row.related_terms) }}"</p>
@@ -218,43 +224,7 @@
       <div class="d-none glossary-popover-templates" aria-hidden="true">
         {% for term in ns.terms.values() %}
           <template data-glossary-content="{{ term.id }}">
-            <div class="small">
-              <div class="fw-semibold mb-1">
-                {{ term.term }}{% if term.script %} · {{ term.script }}{% endif %}
-                {% if term.kannada %} · {{ term.kannada }}{% endif %}
-              </div>
-              {% if term.definition.en %}<p class="mb-1">{{ term.definition.en }}</p>{% endif %}
-              {% if term.definition.kn %}<p class="mb-2" lang="kn">{{ term.definition.kn }}</p>{% endif %}
-              {% if term.example %}
-                <p class="mb-1"><strong>Example:</strong> {{ term.example.text }}</p>
-                {% if term.example.explanation %}
-                  <p class="text-muted mb-2">{{ term.example.explanation }}</p>
-                {% endif %}
-              {% endif %}
-              {% if term.reading_note %}
-                <p class="mb-2"><strong>Reading note:</strong> {{ term.reading_note }}</p>
-              {% endif %}
-              {% if term.grammar %}
-                <p class="mb-2"><strong>Grammar:</strong> {{ term.grammar.sanskrit }}
-                  {% if term.grammar.explanation %}<span class="text-muted">{{ term.grammar.explanation }}</span>{% endif %}
-                </p>
-              {% endif %}
-              {% if term.sources %}
-                <div class="border-top pt-2">
-                  <strong>Sources:</strong>
-                  {% for source in term.sources %}
-                    <div>
-                      {% if source.url and source.url.startswith('http') %}
-                        <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
-                      {% else %}
-                        {{ source.title }}
-                      {% endif %}
-                      {% if source.locator %} — {{ source.locator }}{% endif %}
-                    </div>
-                  {% endfor %}
-                </div>
-              {% endif %}
-            </div>
+            {% include "_glossary_content.html" %}
           </template>
         {% endfor %}
       </div>

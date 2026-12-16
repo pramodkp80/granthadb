@@ -82,5 +82,6 @@
   "static/glossary-popovers.js",
   "static/reader-export.js",
   "static/responsive.css",
+  "static/sanskrit-scripts.js",
   "static/study-mode.js"
 ]

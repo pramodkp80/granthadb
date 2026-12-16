@@ -1,0 +1,9 @@
+<div class="script-switcher d-flex flex-wrap gap-2 align-items-center mb-3" role="group" aria-label="Sanskrit display script">
+  <span class="small fw-semibold">Script</span>
+  {% for script, label in [('devanagari', 'Devanagari'), ('kannada', 'ಕನ್ನಡ'), ('iast', 'IAST')] %}
+    <button type="button" class="btn btn-sm btn-outline-primary" data-sanskrit-select="{{ script }}"
+            aria-pressed="{{ 'true' if script == 'devanagari' else 'false' }}">{{ label }}</button>
+  {% endfor %}
+  <span class="small text-muted">Script conversion only; source wording is unchanged.</span>
+  <span class="small text-danger" data-script-status role="status"></span>
+</div>
