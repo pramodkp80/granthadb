@@ -1,0 +1,10 @@
+{% for field, label, hint in [
+  ('padaccheda', 'Padaccheda (Sandhi Split)', 'namaḥ + tubhyam | deva ...'),
+  ('anvaya', 'Anvaya (Prose Order)', 'deva, tubhyam namaḥ [astu]')
+] %}
+<div class="mb-3">
+  <label for="f_{{ field }}" class="form-label fw-semibold">{{ label }} <span class="text-muted fw-normal">(optional)</span></label>
+  <textarea name="{{ field }}" id="f_{{ field }}" class="form-control" rows="3"
+            placeholder="{{ hint }}">{{ request.form.get(field, record[field] or '' if record else '') }}</textarea>
+</div>
+{% endfor %}

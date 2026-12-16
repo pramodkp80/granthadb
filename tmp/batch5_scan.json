@@ -1,0 +1,703 @@
+{
+  "mode": "read-only (SQLite mode=ro; dvaita_terms.json read only; dist/ untouched)",
+  "glossary_entries": 141,
+  "records_scanned": 328,
+  "fields_scanned": [
+    "original_text",
+    "transliteration",
+    "word_meanings",
+    "overall_summary"
+  ],
+  "sqlite_sha256": "af9135b3b235cb2aca898c2938274900c97a9c651a0a55d7d58230efd7fbefaf",
+  "glossary_sha256": "b68337465d6b046841bb2de514ce5f0110ce49c1847e342eed09693ab0a5f6cb",
+  "candidates": [
+    {
+      "candidate": "Śruti",
+      "record_count": 22,
+      "records_by_level": {
+        "tippani": 20,
+        "shloka": 2
+      },
+      "granthas": [
+        2,
+        3
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "श्रुतेः",
+          "श्रुतिरेषा",
+          "श्रुतौ",
+          "श्रुतिसिद्धत्वेन",
+          "मङ्गलश्रुतिरियं",
+          "इत्यादिश्रुतिविरोधः",
+          "श्रुतिसिद्धमित्यर्थः",
+          "श्रुतिविरुद्धत्वात्कथमत्र",
+          "निर्बाधसाक्ष्यादिसिद्धसत्त्ताकदुःखादिप्रपञ्चमिथ्यात्वसाधकश्रुतियुक्त्यादेः",
+          "श्रुति",
+          "स्यादित्यादिमूलश्रुतौ",
+          "श्रुतिगृहीतत्वेन"
+        ],
+        "iast_latin": [
+          "śruti",
+          "Srutis",
+          "Sruti",
+          "śrutisiddhatvena",
+          "maṅgalaśrutiriyaṃ",
+          "ityādiśrutivirodha",
+          "śrutiviruddhatvātkathamatra",
+          "nirbādhasākṣyādisiddhasattākaduḥkhādiprapañcamithyātvasādhakaśrutiyuktyādeḥ",
+          "śrutigṛhītatvena",
+          "śrutirvedaḥ",
+          "nityamuktattvaśrutivirodhaḥ",
+          "sarvajñatādiśrutistāvadaviruddhā"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded Tippani 223 overall_summary: the stored summary is not in English (appears to be Ilocano: 'Iti daytoy a pangrikep a ṭippaṇī…') — data-quality issue to fix separately.",
+      "screening_notes": "Frequent and technical: श्रुतिविरोधः, श्रुतिसिद्ध, निर्गुणश्रुतेः, 'श्रुतिर्वेदः' (Tippani 186 explicitly glosses śruti = Veda). Root Shlokas 14–15 of Upādhikhaṇḍana (ids 59, 63) also use it. Existing 'upanishad-names-in-ramastavavali-21' covers only specific Upaniṣad names, not śruti.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 3,
+          "parent_shloka_id": 59,
+          "shloka_number": "14",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Madhwacharya",
+          "source_field": "original_text",
+          "matched_form": "श्रुतिषु",
+          "snippet": "सार्वज्ञादिगुणा विष्णोः श्रुतिषु प्रतिपादिताः । सत्यः सो अस्य महिमेत्यादिवाक्यान्मृषा न च ॥ १४ ॥"
+        },
+        {
+          "level": "shloka",
+          "grantha_id": 3,
+          "parent_shloka_id": 63,
+          "shloka_number": "18",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Madhwacharya",
+          "source_field": "original_text",
+          "matched_form": "पूर्वश्रुतिनिदर्शितः",
+          "snippet": "अतः परो मात्र येति पूर्वश्रुतिनिदर्शितः । अन्यमीशमिति श्रुत्या भिन्नजीवदृशं गतः ॥ भिन्नत्वेनात्मसादृश्यदो य"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 2,
+          "tippani_id": 16,
+          "author": "Sri Raghavendra Tirtha (Rayaru)",
+          "source_field": "original_text",
+          "matched_form": "श्रुतिरेषा",
+          "snippet": "मज्ञानद्वारा प्राणिनां मुक्त्यर्थं प्रवृत्तत्वस्य तेषां दुःखप्रहाणाय श्रुतिरेषा प्रवर्तते । इत्यादौ श्रवणात् अविप्रतिपन्नोऽर्थः इत्युक्तम् । अस्त्व"
+        }
+      ]
+    },
+    {
+      "candidate": "Purāṇa",
+      "record_count": 27,
+      "records_by_level": {
+        "tippani": 24,
+        "shloka": 1,
+        "teeka": 2
+      },
+      "granthas": [
+        2,
+        3
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "पुराणानि",
+          "पुराणादेः",
+          "पुराणाद्याः",
+          "पुराणाद्या",
+          "पुराणादीनां",
+          "पुराणादि",
+          "पुराणस्य",
+          "पुराणादीनामपि",
+          "पुराणादिषु",
+          "पुराणे",
+          "पुराणादेरित्युक्तप्रकाराणां",
+          "पद्मपुराण"
+        ],
+        "iast_latin": [
+          "Purāṇas",
+          "Puranas",
+          "Purana",
+          "purāṇasya",
+          "padmapurāṇa",
+          "skāndapurāṇagatabhinnaprakaraṇagatavākyadvayaṃ",
+          "purāṇapadena",
+          "tatvasaṃkhyānaṭīkārthaniyāmakavāyupurāṇapramāṇa",
+          "purāṇavākyoktapratyabhijñāparāmarśakasya",
+          "purāṇamādyaṃ",
+          "purāṇam",
+          "purāṇasyotpattiraṅgīkārārhā"
+        ],
+        "kannada": [
+          "ಪುರಾಣಾದ್ಯಾಃ",
+          "ಪುರಾಣಾದೇರಿತ್ಯುಕ್ತಪ್ರಕಾರಾಣಾಂ",
+          "ಪುರಾಣ"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded Tippani 11 'पुराणगमित्येतद…' (purāṇagam, 'ancient-going'), not a reference to the Purāṇa texts.",
+      "screening_notes": "Technical in Tattvasaṅkhyāna Shloka 9 (id 41) 'पुराणाद्याः' — Purāṇas etc. as the class of pauruṣeya (authored) texts that are nitya-anitya; Teekas 33, 35 and Tippanis 186–201 discuss this. Pair with the apauruṣeyatva candidate. Not covered by existing entries.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 2,
+          "parent_shloka_id": 41,
+          "shloka_number": "9",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Madhwacharya",
+          "source_field": "original_text",
+          "matched_form": "पुराणाद्याः",
+          "snippet": "नित्या वेदाः पुराणाद्याः कालः प्रकृतिरेव च । नित्यानित्यं त्रिधा प्रोक्तमनित्यं द्विविधं मतम्"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 100,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "स्मृतीतिहासपुराणादौ",
+          "snippet": "वमावश्यकमिति चेत् । न ह्येषः स्थाणोरपराधो यदेनमन्धो न पश्यति । न हि स्मृतीतिहासपुराणादौ क्वचिदपि त्वदभिमताद्वैतं प्रतिपादयदेकमपि वाक्यमस्ति । दूरे बलवत्वम्"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 34,
+          "shloka_number": "2",
+          "teeka_id": 17,
+          "tippani_id": 109,
+          "author": "Sri Pandurangi Keshava Bhattaraka",
+          "source_field": "original_text",
+          "matched_form": "पुराणादेः",
+          "snippet": "यलक्षणेऽपि, सत्यन्तेन प्रागभावस्य, अवधिमत्त्वेन सदाभावस्य, अभावपदेन च पुराणादेः व्यावृत्तिः इति न कस्यापि वैयर्थ्यम् ॥ इत्याहुः । उत्तरैकावधिः इत्यस्"
+        }
+      ]
+    },
+    {
+      "candidate": "Candrikā",
+      "record_count": 11,
+      "records_by_level": {
+        "tippani": 11
+      },
+      "granthas": [
+        2
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "शेषकल्पनायर्थचन्द्रिकादिषु",
+          "भावचन्द्रिकारीत्या",
+          "भावचन्द्रिकायां",
+          "गायत्र्यधिकरणचन्द्रिकायां",
+          "चन्द्रिकाविवृतौ",
+          "चन्द्रिकायामपि",
+          "नयचन्द्रिकायां",
+          "वाक्यार्थचन्द्रिका",
+          "तत्त्वसङ्ख्यानभावचन्द्रिका",
+          "तत्वसङ्ख्यानतात्पर्यचन्द्रिका"
+        ],
+        "iast_latin": [
+          "Vākyārthacandrikā",
+          "Tattvasaṅkhyānabhāvacandrikā",
+          "Candrikā",
+          "Nayacandrikā",
+          "Tātparyacandrikā",
+          "śeṣakalpanāyarthacandrikādiṣu",
+          "bhāvacandrikārītyā",
+          "bhāvacandrikāyāṃ",
+          "Bhavachandrika",
+          "gāyatryadhikaraṇacandrikāyāṃ",
+          "candrikāvivṛtau",
+          "Chandrika"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "User draft supplied. See draft_review.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 12,
+          "tippani_id": 76,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "शेषकल्पनायर्थचन्द्रिकादिषु",
+          "snippet": "व्याख्यातानि चैतानि वाक्यान्युक्तलक्षणोपपादनमुखेन कृतशङ्कानिवर्तकतया शेषकल्पनायर्थचन्द्रिकादिषु । एवं च मन्दारमञ्जर्याम् वैतण्डिकशङ्काविषयस्य प्रमाणोपहितलक्षणस्य परा"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 35,
+          "shloka_number": "3",
+          "teeka_id": 21,
+          "tippani_id": 130,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "भावचन्द्रिकारीत्या",
+          "snippet": "व सिद्धेः । शिष्यव्युत्पादनाय फलितोक्तेर्मुक्तविभागादाविव सम्भवात् । भावचन्द्रिकारीत्या तु मुक्तेष्वतिव्याप्तिवारकतया कदापीत्यस्य सार्थक्यसम्भवाद्दुःखपदं संस"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 41,
+          "shloka_number": "9",
+          "teeka_id": 32,
+          "tippani_id": 182,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "गायत्र्यधिकरणचन्द्रिकायां",
+          "snippet": "्यानित्यत्वावेदकप्रमाणान्यप्युभयथा योज्यानीत्यविरोधसम्भवात् । यथोक्तं गायत्र्यधिकरणचन्द्रिकायां \"गायत्रीरूपवेदस्यानादिनित्यत्वात् ।\" ननु कृतकक्रमविशिष्टवर्णात्मकस्य"
+        }
+      ]
+    },
+    {
+      "candidate": "mithyātva / mithyā",
+      "record_count": 10,
+      "records_by_level": {
+        "tippani": 9,
+        "shloka": 1
+      },
+      "granthas": [
+        2,
+        3
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "मिथ्या",
+          "प्रत्यक्षग्राह्यमिथ्यात्वविरोधिसत्यत्वानिरुक्तेर्भेदमिथ्यात्वं",
+          "मिथ्याज्ञानद्वेषादिदानं",
+          "निर्बाधसाक्ष्यादिसिद्धसत्त्ताकदुःखादिप्रपञ्चमिथ्यात्वसाधकश्रुतियुक्त्यादेः",
+          "तन्मिथ्यात्वासाधकत्वादित्यर्थः",
+          "पूर्वोद्देशोऽतिशयितमिथ्याज्ञानित्वलक्षणप्राधान्यमेव",
+          "मिथ्यात्वविरोधित्वमिति",
+          "तद्विरोधिमिथ्यात्वस्य",
+          "तद्विरोधिनश्चाविरोधित्वादस्माभिरप्यशाश्वतत्वादिरूपमिथ्यात्वाङ्गीकारात्",
+          "वेदोक्तमिथ्यात्वे"
+        ],
+        "iast_latin": [
+          "mithyā",
+          "pratyakṣagrāhyamithyātvavirodhisatyatvānirukterbhedamithyātvaṃ",
+          "nirbādhasākṣyādisiddhasattākaduḥkhādiprapañcamithyātvasādhakaśrutiyuktyādeḥ",
+          "tanmithyātvāsādhakatvādityarthaḥ",
+          "tiśayitamithyājñānitvalakṣaṇaprādhānyameva",
+          "mithyājñāna",
+          "mithyātvavirodhitvamiti",
+          "tadvirodhimithyātvasya",
+          "tadvirodhinaścāvirodhitvādasmābhirapyaśāśvatatvādirūpamithyātvāṅgīkārāt",
+          "Mithyātva",
+          "vedoktamithyātve"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "User draft supplied. See draft_review.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 3,
+          "parent_shloka_id": 60,
+          "shloka_number": "15",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Madhwacharya",
+          "source_field": "original_text",
+          "matched_form": "वेदोक्तमिथ्यात्वे",
+          "snippet": "न च वेदोक्तमिथ्यात्वे मानं तन्मानताऽपि न । अतोऽज्ञानसम्भवादेव नाधिकार्यैक्यवादिनाम् ॥ १५ ॥"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 2,
+          "tippani_id": 16,
+          "author": "Sri Raghavendra Tirtha (Rayaru)",
+          "source_field": "original_text",
+          "matched_form": "मिथ्याज्ञानद्वेषादिदानं",
+          "snippet": "क्त्यादिदानं, ज्ञानादिमतां मोक्षदानं, मुक्तानां सौख्यदानं, अयोग्यानां मिथ्याज्ञानद्वेषादिदानं, तद्योग्यमुक्तिदानं, दुःखभयादिदानं, मिश्राणां सुखदुःखाद्युभयदानं, जडे"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 99,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "प्रत्यक्षग्राह्यमिथ्यात्वविरोधिसत्यत्वानिरुक्तेर्भेदमिथ्यात्वं",
+          "snippet": "कभेदस्य निरस्तत्वात् । बाधसत्यताग्राहिप्रत्यक्षानुपपत्तेश्च । यत्तु प्रत्यक्षग्राह्यमिथ्यात्वविरोधिसत्यत्वानिरुक्तेर्भेदमिथ्यात्वं नानुपपन्नमिति । तन्न । अत्यन्ताभावप्रतियोगित्वस्यैव तथात्वात् । घटा"
+        }
+      ]
+    },
+    {
+      "candidate": "Veda apauruṣeyatva",
+      "record_count": 9,
+      "records_by_level": {
+        "tippani": 8,
+        "teeka": 1
+      },
+      "granthas": [
+        2
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "पौरुषेयग्रन्था",
+          "चापौरुषेयत्वेनानाशङ्कितदोषलेशया",
+          "पौरुषेयत्वानुमानभङ्गे",
+          "वेदस्यापौरुषेयत्वमित्यारभ्य",
+          "नियतानुपूर्वीकत्वादिरूपोक्तविधापौरुषेयत्वे",
+          "नियतैकप्रकारत्वमपौरुषेयत्वम्",
+          "क्रमाकृतकत्वस्याप्यपौरुषेयत्वप्रवेशे",
+          "पुराणानामप्यपौरुषेयत्वापत्तिः",
+          "क्रमव्यत्यासाभावमात्रेणापौरुषेयत्वाभावस्य",
+          "सत्यपौरुषेयत्वसिद्धेर्दुर्वारत्वादित्युत्तरटीकायां",
+          "पुराणादिव्यावृत्तमपौरुषेयत्वमक्षतमित्यभ्युपगमवादेनेत्यर्थः",
+          "पुराणादिपौरुषेयग्रन्थस्य"
+        ],
+        "iast_latin": [
+          "Apauruṣeyatva",
+          "pauruṣeyagranthā",
+          "pauruṣeya",
+          "cāpauruṣeyatvenānāśaṅkitadoṣaleśayā",
+          "pauruṣeyatvānumānabhaṅge",
+          "vedasyāpauruṣeyatvamityārabhya",
+          "niyatānupūrvīkatvādirūpoktavidhāpauruṣeyatve",
+          "niyataikaprakāratvamapauruṣeyatvam",
+          "kramākṛtakatvasyāpyapauruṣeyatvapraveśe",
+          "purāṇānāmapyapauruṣeyatvāpattiḥ",
+          "kramavyatyāsābhāvamātreṇāpauruṣeyatvābhāvasya",
+          "satyapauruṣeyatvasiddherdurvāratvādityuttaraṭīkāyāṃ"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "Covers pauruṣeya/apauruṣeya (authored vs. unauthored). Teeka 33 'पुराणाद्याः पौरुषेयग्रन्था'; Tippanis 182–184 discuss Veda's apauruṣeyatva and fixed sequence (niyatānupūrvī). Related existing entries: 'kutastha' (kūṭastha-nityatva) — cross-reference, not duplicate.",
+      "citations": [
+        {
+          "level": "teeka",
+          "grantha_id": 2,
+          "parent_shloka_id": 41,
+          "shloka_number": "9",
+          "teeka_id": 33,
+          "tippani_id": null,
+          "author": "Sri Jayateertharu",
+          "source_field": "original_text",
+          "matched_form": "पौरुषेयग्रन्था",
+          "snippet": "ः प्रकृतिरेव च । नित्यानित्यं त्रिधा प्रोक्तं........ ॥ पुराणाद्याः पौरुषेयग्रन्था एका विधा । कालोऽपरा । प्रकृतिरन्या । नित्यत्वादिप्रकारत्रैविध्योक्ति"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 34,
+          "shloka_number": "2",
+          "teeka_id": 20,
+          "tippani_id": 123,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "चापौरुषेयत्वेनानाशङ्कितदोषलेशया",
+          "snippet": "वा चेतनौपभोगसाधनत्वादित्यर्थः । नन्वचेतनो नाम पदार्थ एव नास्ति । यया चापौरुषेयत्वेनानाशङ्कितदोषलेशया वाचा भवदभिलषितं साध्यते तत्सजातीयया \"मृदब्रवी\"दित्यादिकया श्रुत्या वच"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 41,
+          "shloka_number": "9",
+          "teeka_id": 32,
+          "tippani_id": 182,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "पौरुषेयत्वानुमानभङ्गे",
+          "snippet": "्दानां तत्स्वभावः कथं हरेरित्युन्वाख्याने प्रदर्शिते\"ति । तर्कताण्डवे पौरुषेयत्वानुमानभङ्गे \"ननु कथं वेदस्यापौरुषेयत्वमित्यारभ्य \"न चेश्वरस्य तथाविधबुद्ध्युपरमो"
+        }
+      ]
+    },
+    {
+      "candidate": "Bhāgavata",
+      "record_count": 7,
+      "records_by_level": {
+        "tippani": 7
+      },
+      "granthas": [
+        2
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "भागवतादौ",
+          "इत्याद्यामहदादिस्वरूपप्रतिपादकाश्चागमाभागवतादावुदावुदाहृताद्रष्टव्या",
+          "भागवतोक्तेः",
+          "भागवते",
+          "भागवतोक्तेश्च",
+          "भागवत"
+        ],
+        "iast_latin": [
+          "Bhāgavata",
+          "bhāgavatādau",
+          "Bhāgavatam",
+          "Bhagavata",
+          "ityādyāmahadādisvarūpapratipādakāścāgamābhāgavatādāvudāvudāhṛtādraṣṭavyā",
+          "bhāgavatokteḥ",
+          "bhāgavate",
+          "bhāgavatokteśca",
+          "bhāgavata"
+        ],
+        "kannada": [
+          "ಇತ್ಯಾದ್ಯಾಮಹದಾದಿಸ್ವರೂಪಪ್ರತಿಪಾದಕಾಶ್ಚಾಗಮಾಭಾಗವತಾದಾವುದಾವುದಾಹೃತಾದ್ರಷ್ಟವ್ಯಾ",
+          "ಭಾಗವತ"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded bhagavat-/bhagavata- forms meaning 'of/by the Lord' (e.g. Tippani 13 'bhagavata eva', word-meanings 'bhagavataḥ' in Tippanis 222, 224) and vibhāgavat- forms; kept only भागवत/bhāgavata/ಭಾಗವತ and English 'Srimad Bhagavata'/'Bhagavata Purana' references to the text.",
+      "screening_notes": "Cited text (Bhāgavata Purāṇa). Typical forms are locative भागवतादौ ('in the Bhāgavata etc.') and भागवतोक्तेः ('because of the Bhāgavata statement'). Tippani 160 summary refers to Madhva's Bhāgavata-tātparya-nirṇaya — a distinct work; keep separate or cross-reference. No overlap with the 141 entries.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 37,
+          "shloka_number": "5",
+          "teeka_id": 25,
+          "tippani_id": 148,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "भागवतादौ",
+          "snippet": "गन्धर्वाणां चात्र विवक्षाभावेन ग्रन्थान्तरविरोधाभावादित्यर्थः । यद्वा भागवतादौ पूतनाकंसनरकशिशुपालादीनां मुक्तत्वप्रतिपादनात्तेषामत्र कथनात्कथं न तद्"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 42,
+          "shloka_number": "10",
+          "teeka_id": 38,
+          "tippani_id": 212,
+          "author": "Bidarahalli Srinivasa Tirtha",
+          "source_field": "original_text",
+          "matched_form": "इत्याद्यामहदादिस्वरूपप्रतिपादकाश्चागमाभागवतादावुदावुदाहृताद्रष्टव्या",
+          "snippet": "ब्रह्मचतुर्भिर्दशभिस्तथा । एतच्चतुर्विंशतिकं गणं प्राधानिकं विदुः । इत्याद्यामहदादिस्वरूपप्रतिपादकाश्चागमाभागवतादावुदावुदाहृताद्रष्टव्या इत्यर्थः ॥ विस्तरभयादिति । ग्रन्थविस्तरभयादित्यर्थः ॥"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 42,
+          "shloka_number": "10",
+          "teeka_id": 38,
+          "tippani_id": 213,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "भागवतादौ",
+          "snippet": "वैषम्यमात्मनः । द्वितीयस्त्वहमस्तत्र द्रव्यज्ञानक्रियादय’’ इत्यादिना भागवतादौ । कुतोऽत्र नोदाहृता इत्यत आह ॥ विस्तरेति ॥ विस्तरमिति गतम् ।"
+        }
+      ]
+    },
+    {
+      "candidate": "Gītā",
+      "record_count": 9,
+      "records_by_level": {
+        "tippani": 9
+      },
+      "granthas": [
+        2
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "गीता",
+          "गीताभाष्ये",
+          "गीताभाष्यटीकायाम्",
+          "वचोगीताभाष्ये",
+          "त्रयोदशाध्यायगीतातात्पर्योदाहृत",
+          "श्रीगीताभाष्ये",
+          "गीतातात्पर्येदीरितरीत्या",
+          "व्यक्तमेतद्गीताभाष्यप्रमेय",
+          "क्रमादनुव्याख्यानगीतातात्पर्योपाधिखण्डन",
+          "पुनर्गीता",
+          "गीतावचनात्",
+          "प्रयोगप्रदर्शनपूर्वङ्गीताभाष्ये"
+        ],
+        "iast_latin": [
+          "Gītā",
+          "Gita",
+          "gītā",
+          "punargītā"
+        ],
+        "kannada": [
+          "ವಚೋಗೀತಾಭಾಷ್ಯೇ",
+          "ತ್ರಯೋದಶಾಧ್ಯಾಯಗೀತಾತಾತ್ಪರ್ಯೋದಾಹೃತ"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "Cited text (Bhagavad-gītā / Gītābhāṣya). Lower frequency; several hits are in English summaries. Consider merging with a 'Cited scriptures' entry if a standalone entry feels thin.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 1,
+          "tippani_id": 11,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "वचोगीताभाष्ये",
+          "snippet": "भगवदुपसर्जनतयैव सा वन्दनीयेति बोधयितुं लक्ष्मीपतेरित्युक्तम् । तथैव च वचोगीताभाष्ये द्वादशेऽध्याये \"क्लेशोधिकतरस्तेषामव्यक्तासक्तचेतसाम् । अव्यक्ता हि गत"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 35,
+          "shloka_number": "3",
+          "teeka_id": 22,
+          "tippani_id": 133,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "गीता",
+          "snippet": "ु हरिस्तथा । तदन्यच्चेतनं सर्वं दुःखस्पृष्टं नराधिप । इति पद्मपुराण-गीता-श्रुति-स्कान्दपुराणगतभिन्नप्रकरणगतवाक्यद्वयं चेति क्रमादागमानां प्राम"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 41,
+          "shloka_number": "9",
+          "teeka_id": 32,
+          "tippani_id": 182,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "गीताभाष्ये",
+          "snippet": "यन्तेन सव्याख्यानेन निपुणतरमयमेवार्थः प्रपञ्चितः । तथा हि तद्वाक्यानि गीताभाष्ये \"तदुत्पत्तिवचनान्यभिव्यक्त्यर्थानीत्यादौ । तदुत्पत्ति... ---"
+        }
+      ]
+    },
+    {
+      "candidate": "Smṛti",
+      "record_count": 4,
+      "records_by_level": {
+        "tippani": 4
+      },
+      "granthas": [
+        2,
+        3
+      ],
+      "attested_forms": {
+        "devanagari": [
+          "मन्वादिस्मृतिकर्तुः"
+        ],
+        "iast_latin": [
+          "smṛti",
+          "manvādismṛtikartuḥ",
+          "smṛtitihāsapurāṇādau"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded Tippani 21 'हरिस्मृतिनमउक्ति…' where smṛti means remembering Hari (mental worship), not the Smṛti scripture genre.",
+      "screening_notes": "Small but genuine: Tippani 30 'मन्वादिस्मृतिकर्तुः' (author of Smṛtis such as Manu's) and Tippani 100 'स्मृतीतिहासपुराणादौ'; Tippanis 217–218 attest 'smṛti texts' only in English summaries. Consider a combined 'Śruti / Smṛti (pramāṇa scriptures)' entry rather than a standalone Smṛti entry. No overlap with the 141 entries.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 3,
+          "tippani_id": 30,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "मन्वादिस्मृतिकर्तुः",
+          "snippet": "्ग्रन्थकृत्त्वे सति परमास्तिकः स तदादौ कृतमङ्गलः' इति सामान्यव्याप्तौ मन्वादिस्मृतिकर्तुः सपक्षत्वात् । नास्तिकादौ व्यभिचारवारकतया विशेष्यसार्थक्याच्च । 'एतद्"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 100,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "transliteration",
+          "matched_form": "smṛtitihāsapurāṇādau",
+          "snippet": "iti cet | na hyeṣaḥ sthāṇoraparādho yadenamandho na paśyati | na hi smṛtitihāsapurāṇādau kvacidapi tvadabhimatādvaitaṃ pratipādayadekamapi vākyamasti | dūre"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 42,
+          "shloka_number": "10",
+          "teeka_id": 39,
+          "tippani_id": 217,
+          "author": "Bidarahalli Srinivasa Tirtha",
+          "source_field": "overall_summary",
+          "matched_form": "smṛti",
+          "snippet": "such as \"asleep through beginningless Māyā\" (anādimāyayā suptaḥ) and smṛti texts such as \"bound by beginningless avidyā, souls do not know Hari,"
+        }
+      ]
+    }
+  ],
+  "draft_review": {
+    "candrika": {
+      "verified": [
+        "Tippani 76 (Teeka 12, Shloka id 33, Sri Satyadharma Teertharu) has शेषकल्पनायर्थचन्द्रिकादिषु.",
+        "Tippani 130 (Teeka 21, Shloka id 35, Sri Kashi Timmanacharya) has भावचन्द्रिकारीत्या.",
+        "Tippani 182 (Teeka 32, Shloka id 41, Sri Satyadharma Teertharu): example 'यथोक्तं गायत्र्यधिकरणचन्द्रिकायां \"गायत्रीरूपवेदस्यानादिनित्यत्वात् ।\"' is verbatim."
+      ],
+      "corrections_needed": [
+        "Tippani 220 (Sri Pandurangi Keshava Bhattaraka, Teeka 39, Shloka id 42) colophon: 'केशवभट्टारकेण विरचिता तत्त्वसङ्ख्यानभावचन्द्रिका समाप्ता' — the Bhāvacandrikā is Keshava Bhattaraka's own Tattvasaṅkhyāna commentary. Say so instead of leaving it unattributed.",
+        "Tippani 224 (Sri Kashi Timmanacharya, Teeka 40, Shloka id 42) colophon names 'तत्वसङ्ख्यानतात्पर्यचन्द्रिका … काशीतिम्मण्णाचार्यविरचिता' — in this corpus 'Tātparyacandrikā' is Kashi Timmanacharya's Tattvasaṅkhyāna commentary. The draft's identification of Tātparyacandrikā as Vyāsatīrtha's work is not stated in any record; either remove it or present it as an editorial note distinguishing Vyāsatīrtha's Tātparyacandrikā (on Jayatīrtha's Tattvaprakāśikā, not directly on the Brahmasūtrabhāṣya) from Timmanacharya's Tattvasaṅkhyāna-tātparyacandrikā.",
+        "Tippani 182 'गायत्र्यधिकरणचन्द्रिका' does not name its author; describe it as 'the Candrikā on the Gāyatryadhikaraṇa' and flag the Vyāsatīrtha attribution as interpretive.",
+        "Also attested and worth mentioning: चन्द्रिकाविवृतौ (Tippani 183, a sub-commentary ascribed to Śrī Satyānandatīrtha), चन्द्रिकायामपि (Tippani 185), नयचन्द्रिकायां (Tippani 199), वाक्यार्थचन्द्रिका (Tippani 218).",
+        "Alias check: 'tātparyacandrikā', 'bhavachandrika', 'candrika' and 'ಚಂದ್ರಿಕಾ' have no whole-word occurrences in the corpus; 'चन्द्रिका' occurs only inside compounds. Prefer attested forms: चन्द्रिकायामपि, नयचन्द्रिकायां, वाक्यार्थचन्द्रिका, तत्त्वसङ्ख्यानभावचन्द्रिका, Vākyārthacandrikā, Nayacandrikā (summaries)."
+      ]
+    },
+    "mithyatva": {
+      "verified": [
+        "Tippani 16 (Teeka 2, Shloka id 33, Sri Raghavendra Tirtha (Rayaru)) has मिथ्याज्ञानद्वेषादिदानं (in the list of what Hari gives: 'अयोग्यानां मिथ्याज्ञानद्वेषादिदानं').",
+        "Tippani 129 (Teeka 21, Shloka id 35, Sri Pandurangi Keshava Bhattaraka): both example segments are verbatim; the record spells 'सत्त्ताक' (sic).",
+        "Tippani 157 (Teeka 27, Shloka id 38, Sri Satyadharma Teertharu) has पूर्वोद्देशोऽतिशयितमिथ्याज्ञानित्वलक्षणप्राधान्यमेव."
+      ],
+      "corrections_needed": [
+        "Add the root-text citation: Upādhikhaṇḍana Shloka 15 (Grantha 3, Shloka id 60, Sri Madhwacharya): 'न च वेदोक्तमिथ्यात्वे मानं तन्मानताऽपि न ।' — the strongest primary source.",
+        "Add the central Advaita inference refuted in Tippanis 61–63 (Teeka 9, Shloka id 33): 'भेदो मिथ्या भेदत्वाच्चन्द्रभेदवत्' (Tippani 61, Sri Satyadharma Teertharu); also Tippani 37 ''सर्वं मिथ्या'' and Tippani 99 'भेदमिथ्यात्वं'.",
+        "Alias check: the plain 'मिथ्या' (5 records) and 'mithyā' are missing; 'mithyātva', 'mithyatva', 'मिथ्यात्व', 'mithyājñāna', 'ಮಿಥ್ಯಾತ್ವ' have no whole-word occurrences. Tippani 16's transliteration field does not contain 'mithyājñānadveṣādidānam'.",
+        "Kannada definition typo: 'ಮಿಥ್ಯತ್ವ' should be 'ಮಿಥ್ಯಾತ್ವ' for consistency with the 'kannada' field.",
+        "Separate the literal wording (Tippani 16 lists mithyājñāna among what the unfit receive) from the interpretive gloss 'erroneous cognition', per the Batch 3 ruling."
+      ]
+    }
+  },
+  "withheld": [
+    {
+      "candidate": "pariṇāma / vivarta",
+      "record_count": 7,
+      "reason": "Low frequency (Tippani 19 विवर्ताधिष्ठानत्वे, Tippani 40 vipariṇamita- grammatical). Revisit with Upādhikhaṇḍana."
+    },
+    {
+      "candidate": "Mahābhārata / Bhārata",
+      "record_count": 4,
+      "reason": "Mostly English summaries; consider merging with Purāṇa/itihāsa."
+    },
+    {
+      "candidate": "Pañcarātra, Tarkatāṇḍava, Amarakośa, vārttika, saṃśaya, svaprakāśa, māyā, vibhakti",
+      "record_count": null,
+      "reason": "≤7 records each; candidates for a later batch."
+    },
+    {
+      "candidate": "vyāpti, upādhi, upalakṣaṇa, samāsa, jīva, mokṣa, kūṭastha, tāratamya, adhikaraṇa",
+      "record_count": null,
+      "reason": "Already covered by existing entries (ativyapti/avyapti/samanya-technical, upadhi-bandha-moksha, upalakshana-itthambhuta, samasa-vyasa, jiva, moksha, kutastha, taratamya, adhikarana)."
+    }
+  ],
+  "data_quality_flags": [
+    "Tippani 223 (Sri Satyadharma Teertharu) overall_summary appears to be in Ilocano, not English."
+  ]
+}

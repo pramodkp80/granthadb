@@ -89,6 +89,15 @@
 </div>
 
 <!-- Filter form -->
+<div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
+  <div class="form-check form-switch mb-0">
+    <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+  </div>
+  <span class="small text-muted" data-study-mode-label>Reading Mode</span>
+  <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
+  <span class="small text-danger" data-study-status role="status"></span>
+</div>
 <div class="card mb-4">
   <div class="card-header">
     <i class="bi bi-funnel me-2"></i>Select Grantha, Level &amp; Sections
@@ -185,6 +194,30 @@
             <div class="form-check form-check-inline border rounded px-3 py-2"
                  style="background:#fff">
               <input class="form-check-input" type="checkbox" name="sections"
+                     value="padaccheda" id="sec_padaccheda"
+                     >
+              <label class="form-check-label small" for="sec_padaccheda">
+                <i class="bi bi-scissors me-1"></i>Padaccheda (Sandhi Split)
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
+                     value="anvaya" id="sec_anvaya"
+                     >
+              <label class="form-check-label small" for="sec_anvaya">
+                <i class="bi bi-sort-down me-1"></i>Anvaya (Prose Order)
+              </label>
+            </div>
+          </div>
+        
+          <div class="col-auto">
+            <div class="form-check form-check-inline border rounded px-3 py-2"
+                 style="background:#fff">
+              <input class="form-check-input" type="checkbox" name="sections"
                      value="english_translation" id="sec_english_translation"
                      >
               <label class="form-check-label small" for="sec_english_translation">
@@ -257,6 +290,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/study-mode.js"></script>
 
 <script src="/static/reader-export.js" defer></script>
 <script src="/static/glossary-popovers.js"></script>

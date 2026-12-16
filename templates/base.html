@@ -44,14 +44,18 @@
     }
     .glossary-popover { --bs-popover-max-width: 360px; }
   </style>
+  <link href="{{ url_for('static', filename='responsive.css') }}" rel="stylesheet">
+  <link rel="icon" href="data:,">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg mb-4">
+<nav class="navbar navbar-expand-lg mb-4" data-bs-theme="dark">
   <div class="container">
     <a class="navbar-brand fw-bold" href="{{ url_for('search') }}">
       <i class="bi bi-book-half me-2"></i>GranthaDB
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+    <a class="nav-link d-lg-none ms-auto me-2 px-2" href="{{ url_for('reader') }}"><i class="bi bi-journal-text me-1"></i>Reader</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+            aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="nav">
@@ -96,6 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="{{ url_for('static', filename='study-mode.js') }}"></script>
 {% block scripts %}{% endblock %}
 </body>
 </html>

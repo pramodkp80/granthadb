@@ -62,6 +62,9 @@ class Shloka(Base):
     transliteration         = Column(Text, default="")                  # IAST / Roman
     kannada_transliteration = Column(Text, default="")                  # Kannada script transliteration
 
+    padaccheda              = Column(Text, default="")
+    anvaya                  = Column(Text, default="")
+
     # --- Translation sections ---
     english_translation     = Column(Text, default="")                  # full verse meaning
     kannada_anuvada         = Column(Text, default="")                  # Kannada translation / anuvada
@@ -98,6 +101,8 @@ class Teeka(Base):
     original_text           = Column(Text, default="")
     transliteration         = Column(Text, default="")
     kannada_transliteration = Column(Text, default="")
+    padaccheda              = Column(Text, default="")
+    anvaya                  = Column(Text, default="")
     english_translation     = Column(Text, default="")
     kannada_anuvada         = Column(Text, default="")
     word_meanings           = Column(JSON, default=list)
@@ -133,6 +138,8 @@ class Tippani(Base):
     original_text           = Column(Text, default="")
     transliteration         = Column(Text, default="")
     kannada_transliteration = Column(Text, default="")
+    padaccheda              = Column(Text, default="")
+    anvaya                  = Column(Text, default="")
     english_translation     = Column(Text, default="")
     kannada_anuvada         = Column(Text, default="")
     word_meanings           = Column(JSON, default=list)

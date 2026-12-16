@@ -7,6 +7,7 @@ Then open http://127.0.0.1:5000
 
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 from flask import Flask, render_template, request, redirect, url_for, flash
 from markupsafe import Markup, escape
@@ -21,6 +22,7 @@ app.secret_key = "granthadb-secret"
 
 engine = init_db(get_db_url())
 KNOWLEDGE_BASE_PATH = Path(__file__).resolve().parent / "knowledge_base" / "dvaita_terms.json"
+GLOSSARY_WORD_CHARACTERS = r"\w\u0900-\u0963\u0966-\u097F\u0C80-\u0CFF"
 
 
 def get_db():
@@ -70,11 +72,31 @@ def load_dvaita_terms() -> list:
     return terms
 
 
+@lru_cache(maxsize=None)
+def _alias_regex(alias: str) -> re.Pattern:
+    """Compiled whole-word matcher for one casefolded alias (cached across requests)."""
+    return re.compile(
+        rf"(?<![{GLOSSARY_WORD_CHARACTERS}]){re.escape(alias)}"
+        rf"(?![{GLOSSARY_WORD_CHARACTERS}])"
+    )
+
+
+@lru_cache(maxsize=4096)
+def _highlight_regex(aliases: tuple) -> re.Pattern:
+    """Compiled longest-first alternation of aliases (cached per alias set)."""
+    return re.compile(
+        rf"(?<![{GLOSSARY_WORD_CHARACTERS}])(?:"
+        + "|".join(re.escape(alias) for alias in aliases)
+        + rf")(?![{GLOSSARY_WORD_CHARACTERS}])",
+        re.IGNORECASE,
+    )
+
+
 def related_dvaita_terms(record, terms: list) -> list:
     """Find glossary entries whose curated aliases occur in a record."""
     fields = (
         "original_text", "transliteration", "kannada_transliteration",
-        "english_translation", "kannada_anuvada", "overall_summary",
+        "padaccheda", "anvaya", "english_translation", "kannada_anuvada", "overall_summary",
     )
     text_parts = [getattr(record, field, "") or "" for field in fields]
     word_meanings = getattr(record, "word_meanings", None) or []
@@ -88,8 +110,9 @@ def related_dvaita_terms(record, terms: list) -> list:
     related = []
     for term in terms:
         for alias in term.get("aliases", []):
-            pattern = rf"(?<!\w){re.escape(alias.casefold())}(?!\w)"
-            if re.search(pattern, searchable):
+            alias = alias.casefold()
+            # Cheap literal pre-check; the regex only adds word-boundary rules.
+            if alias in searchable and _alias_regex(alias).search(searchable):
                 related.append(term)
                 break
     return related
@@ -109,12 +132,7 @@ def highlight_glossary_terms(text: str, terms: list) -> Markup:
     if not aliases:
         return Markup(escape(text))
 
-    alias_pattern = re.compile(
-        r"(?<!\w)(?:"
-        + "|".join(re.escape(alias) for alias in sorted(aliases, key=len, reverse=True))
-        + r")(?!\w)",
-        re.IGNORECASE,
-    )
+    alias_pattern = _highlight_regex(tuple(sorted(aliases, key=len, reverse=True)))
     parts = []
     last_end = 0
     seen = set()
@@ -302,6 +320,8 @@ def shloka_new(gid):
     if request.method == "POST":
         s = Shloka(
             grantha_id=gid,
+            padaccheda=request.form.get("padaccheda", "").strip(),
+            anvaya=request.form.get("anvaya", "").strip(),
             shloka_number=request.form["shloka_number"].strip(),
             original_text=request.form.get("original_text", "").strip(),
             transliteration=request.form.get("transliteration", "").strip(),
@@ -357,7 +377,16 @@ def shloka_view(sid):
         },
     }
     result = render_template("shloka_view.html", shloka=s,
-                             related_terms=related_terms)
+                             related_terms=related_terms,
+                             glossary_terms=list({
+                                 term["id"]: term
+                                 for group in (
+                                     [related_terms["shloka"]]
+                                     + list(related_terms["teekas"].values())
+                                     + list(related_terms["tippanis"].values())
+                                 )
+                                 for term in group
+                             }.values()))
     db.close()
     return result
 
@@ -371,6 +400,8 @@ def shloka_edit(sid):
         return redirect(url_for("grantha_list"))
     if request.method == "POST":
         s.shloka_number = request.form["shloka_number"].strip()
+        s.padaccheda = request.form.get("padaccheda", s.padaccheda or "").strip()
+        s.anvaya = request.form.get("anvaya", s.anvaya or "").strip()
         s.original_text = request.form.get("original_text", "").strip()
         s.transliteration = request.form.get("transliteration", "").strip()
         s.kannada_transliteration = request.form.get("kannada_transliteration", "").strip()
@@ -418,6 +449,8 @@ def teeka_new(sid):
     if request.method == "POST":
         t = Teeka(
             shloka_id=sid,
+            padaccheda=request.form.get("padaccheda", "").strip(),
+            anvaya=request.form.get("anvaya", "").strip(),
             teeka_number=request.form["teeka_number"].strip(),
             teeka_author=request.form.get("teeka_author", "").strip(),
             original_text=request.form.get("original_text", "").strip(),
@@ -454,6 +487,8 @@ def teeka_edit(tid):
         return redirect(url_for("grantha_list"))
     if request.method == "POST":
         t.teeka_number = request.form["teeka_number"].strip()
+        t.padaccheda = request.form.get("padaccheda", t.padaccheda or "").strip()
+        t.anvaya = request.form.get("anvaya", t.anvaya or "").strip()
         t.teeka_author = request.form.get("teeka_author", "").strip()
         t.original_text = request.form.get("original_text", "").strip()
         t.transliteration = request.form.get("transliteration", "").strip()
@@ -508,6 +543,8 @@ def tippani_new(tid):
     if request.method == "POST":
         tp = Tippani(
             teeka_id=tid,
+            padaccheda=request.form.get("padaccheda", "").strip(),
+            anvaya=request.form.get("anvaya", "").strip(),
             tippani_number=request.form["tippani_number"].strip(),
             tippani_author=request.form.get("tippani_author", "").strip(),
             original_text=request.form.get("original_text", "").strip(),
@@ -545,6 +582,8 @@ def tippani_edit(tpid):
         return redirect(url_for("grantha_list"))
     if request.method == "POST":
         tp.tippani_number = request.form["tippani_number"].strip()
+        tp.padaccheda = request.form.get("padaccheda", tp.padaccheda or "").strip()
+        tp.anvaya = request.form.get("anvaya", tp.anvaya or "").strip()
         tp.tippani_author = request.form.get("tippani_author", "").strip()
         tp.original_text = request.form.get("original_text", "").strip()
         tp.transliteration = request.form.get("transliteration", "").strip()
@@ -629,19 +668,36 @@ def reader():
     db = get_db()
     dvaita_terms = load_dvaita_terms()
     granthas = db.query(Grantha).order_by(Grantha.grantha_name).all()
+    tippani_authors_by_grantha = {}
+    for grantha_id, author in (
+        db.query(Shloka.grantha_id, Tippani.tippani_author)
+        .join(Teeka, Teeka.shloka_id == Shloka.id)
+        .join(Tippani, Tippani.teeka_id == Teeka.id)
+        .filter(Tippani.tippani_author.isnot(None), Tippani.tippani_author != "")
+        .distinct().order_by(Shloka.grantha_id, Tippani.tippani_author).all()
+    ):
+        tippani_authors_by_grantha.setdefault(str(grantha_id), []).append(author)
     gid       = request.args.get("grantha_id", "")
     sections  = request.args.getlist("sections")
     level     = request.args.get("level", "shloka")
+    tippani_authors = tippani_authors_by_grantha.get(gid, [])
+    tippani_author = request.args.get("tippani_author", "")
+    if level not in ("tippani", "all") or tippani_author not in tippani_authors:
+        tippani_author = ""
 
     SECTION_LABELS = {
         "original_text":           "Original Text",
         "transliteration":         "Transliteration (IAST)",
         "kannada_transliteration":  "Kannada Transliteration",
+        "padaccheda":              "Padaccheda (Sandhi Split)",
+        "anvaya":                  "Anvaya (Prose Order)",
         "english_translation":     "English Translation",
         "kannada_anuvada":         "Kannada Anuvada",
         "word_meanings":           "Word-by-Word Meanings",
         "overall_summary":         "Overall Summary",
     }
+    if gid and not sections:
+        sections = list(SECTION_LABELS)
 
     rows = []
     selected_grantha = None
@@ -669,6 +725,8 @@ def reader():
                 if level in ("tippani", "all"):
                     for t in s.teekas:
                         for tp in t.tippani_list:
+                            if tippani_author and tp.tippani_author != tippani_author:
+                                continue
                             items.append(("Tippani", s.shloka_number,
                                           tp.tippani_number, tp.tippani_author, tp))
                 for kind, snum, sub_num, author, obj in items:
@@ -678,9 +736,14 @@ def reader():
                         if val:
                             data[sec] = val
                     if data:
-                        rows.append({"kind": kind, "shloka_number": snum,
+                        rows.append({"kind": kind, "id": obj.id, "shloka_number": snum,
                                      "sub_number": sub_num, "author": author,
                                      "data": data,
+                                     "raw": {
+                                         field: getattr(obj, field) or ""
+                                         for field in ("original_text", "transliteration")
+                                         if field not in data
+                                     },
                                      "related_terms": related_dvaita_terms(
                                          obj, dvaita_terms)})
 
@@ -689,6 +752,9 @@ def reader():
                            granthas=granthas,
                            selected_grantha=selected_grantha,
                            selected_gid=gid,
+                           tippani_authors=tippani_authors,
+                           tippani_authors_by_grantha=tippani_authors_by_grantha,
+                           tippani_author=tippani_author,
                            sections=sections,
                            level=level,
                            rows=rows,

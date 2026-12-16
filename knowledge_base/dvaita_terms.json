@@ -1067,7 +1067,7 @@
     "term": "asaṃsṛṣṭa / saṃsṛṣṭa",
     "script": "असंसृष्ट / संसृष्ट",
     "kannada": "ಅಸಂಸೃಷ್ಟ / ಸಂಸೃಷ್ಟ",
-    "aliases": ["asaṃsṛṣṭa", "asamsrsta", "saṃsṛṣṭa", "samsrsta", "असंसृष्ट", "संसृष्ट", "ಅಸಂಸೃಷ್ಟ", "ಸಂಸೃಷ್ಟ"],
+    "aliases": ["asaṃsṛṣṭa", "asamsrsta", "saṃsṛṣṭa", "samsrsta", "असंसृष्ट", "संसृष्ट", "ಅಸಂಸೃಷ್ಟ", "ಸಂಸೃಷ್ಟ", "असंसृष्टं", "ಅಸಂಸೃಷ್ಟಂ"],
     "category": "Ontology and classification",
     "definition": {
       "en": "The two kinds used in verse 10 for anitya: asaṃsṛṣṭa, not compounded/combined, and saṃsṛṣṭa, compounded/combined. Verse 11 identifies the cosmic aggregate and its parts under the saṃsṛṣṭa category.",
@@ -2792,7 +2792,7 @@
     "term": "sṛtisaṃsthāḥ (those who will reach darkness) versus nitya-saṃsārins",
     "script": "सृतिसंस्थ / प्राप्तानन्धतमस्",
     "kannada": "ಸೃತಿಸಂಸ್ಥ / ಪ್ರಾಪ್ತಾನಂಧತಮಸ್",
-    "aliases": ["sṛtisaṃstha", "srtisamstha", "सृतिसंस्थ", "सृतिसंस्थाः", "सृतिसंस्था", "सृतिसंस्थपदेन", "सृतिसंस्थानां", "प्राप्तानन्धतमस", "प्राप्तानन्धतमसः", "नित्यसंसारी", "ಸೃತಿಸಂಸ್ಥ"],
+    "aliases": ["sṛtisaṃstha", "srtisamstha", "सृतिसंस्थ", "सृतिसंस्थाः", "सृतिसंस्था", "सृतिसंस्थपदेन", "सृतिसंस्थानां", "प्राप्तानन्धतमस", "प्राप्तानन्धतमसः", "नित्यसंसारी", "ಸೃತಿಸಂಸ್ಥ", "प्राप्तान्धतमसः", "ಪ್ರಾಪ್ತಾನ್ಧತಮಸಃ"],
     "category": "Dvaita technical",
     "definition": {
       "en": "In Tattvasankhyana Shloka 8 the tamoyogyas are divided into 'those who have reached the blinding darkness' (prāptāndhatamas) and the 'sṛtisaṃsthāḥ'. Tippani 4 (Teeka 1) shows that the second word cannot mean the eternal transmigrators (nitya-saṃsārin), who are a separate class, so the commentator explains 'saṃsāra' as 'those who will reach the darkness' (prāpsyamāna-tamasaḥ). Tippani 5 repeats the point as a caution against reading 'sṛtisaṃstha' as the eternal transmigrators, since the verse's pronoun 'te' picks up the lowest of mortals and not the daityas and the like.",
@@ -3201,6 +3201,1904 @@
         "locator": "GranthaDB Shloka id 62 (grantha 3)",
         "url": "/shlokas/62",
         "note": "Primary passage read."
+      }
+    ]
+  },
+  {
+    "id": "shravana-manana-dhyana",
+    "term": "śravaṇa, manana and dhyāna (hearing, reflection and meditation)",
+    "script": "श्रवणमननध्यान",
+    "kannada": "ಶ್ರವಣಮನನಧ್ಯಾನ",
+    "aliases": [
+      "ಶ್ರವಣಮನನಧ್ಯಾನನಿಪುಣಾ"
+    ],
+    "category": "Spiritual practice",
+    "definition": {
+      "en": "Hearing, reflection and meditation: the verse speaks of people skilled in these practices and says that bondage does not fall away until they see the Lord.",
+      "kn": "ಶ್ರವಣ, ಮನನ ಮತ್ತು ಧ್ಯಾನ: ಈ ಸಾಧನೆಗಳಲ್ಲಿ ನಿಪುಣರಾದವರಿಗೂ ಭಗವಂತನ ದರ್ಶನವಾಗುವವರೆಗೆ ಬಂಧನವು ಕಳಚುವುದಿಲ್ಲ ಎಂದು ಈ ಶ್ಲೋಕ ಹೇಳುತ್ತದೆ."
+    },
+    "example": {
+      "text": "ನ ಯಾವತ್ ಪಶ್ಯಂತಿ ಶ್ರವಣಮನನಧ್ಯಾನನಿಪುಣಾ",
+      "explanation": "Source example: the verse refers to those skilled in the three practices."
+    },
+    "reading_note": "Read alongside the preceding line, which also speaks of the Lord's grace and seeing His form. This verse does not by itself specify a complete sequence of disciplines.",
+    "grammar": {
+      "sanskrit": "ಶ್ರವಣಮನನಧ್ಯಾನನಿಪುಣಾ",
+      "explanation": "The compound describes people skilled in hearing, reflection and meditation."
+    },
+    "sources": [
+      {
+        "title": "Sri Ramastavataravali, Shloka 12",
+        "locator": "Grantha 1; Shloka id 13; third pāda",
+        "url": "/shlokas/13",
+        "note": "Primary text; source is in Kannada script."
+      }
+    ]
+  },
+  {
+    "id": "caturvimshati-tattva",
+    "term": "caturviṃśati-tattva (the twenty-four principles)",
+    "script": "चतुर्विंशतितत्त्व",
+    "kannada": "ಚತುರ್ವಿಂಶತಿತತ್ತ್ವ",
+    "aliases": [
+      "चतुर्विंशतितत्वानामसंसृष्टत्वं"
+    ],
+    "category": "Dvaita ontology",
+    "definition": {
+      "en": "The commentary calls the principles beginning with Mahat the twenty-four principles and discusses their classification as uncombined (asaṃsṛṣṭa). It contrasts them with the combined cosmic egg and its contents.",
+      "kn": "ಮಹತ್ತಿನಿಂದ ಆರಂಭವಾಗುವ ತತ್ತ್ವಗಳನ್ನು ಟೀಕೆಯು ಇಪ್ಪತ್ನಾಲ್ಕು ತತ್ತ್ವಗಳು ಎಂದು ಹೇಳಿ, ಅವುಗಳ ಅಸಂಸೃಷ್ಟತ್ವವನ್ನು ವಿಚಾರಿಸುತ್ತದೆ. ಇವುಗಳಿಗೆ ಸಂಸೃಷ್ಟವಾದ ಅಂಡ ಮತ್ತು ಅದರ ಒಳಗಿನ ವಸ್ತುಗಳನ್ನು ವಿರುದ್ಧವಾಗಿ ಇಡುತ್ತದೆ."
+    },
+    "example": {
+      "text": "चतुर्विंशतितत्वानामसंसृष्टत्वं",
+      "explanation": "Source example: the commentary raises a question about the uncombined character of these twenty-four principles."
+    },
+    "reading_note": "The root verse lists Mahat, ahaṃkāra, buddhi, manas, ten faculties, mātrā and five elements. The commentary explicitly states the total; do not infer every detail of the enumeration from the verse alone.",
+    "grammar": {
+      "sanskrit": "चतुर्विंशतितत्वानाम्",
+      "explanation": "A plural genitive expression: 'of the twenty-four principles'; it occurs within the longer source compound."
+    },
+    "sources": [
+      {
+        "title": "Tattvasankhyana, Shloka 10",
+        "locator": "Grantha 2; Shloka id 42; Teeka 2 id 37; discussion following the root verse",
+        "url": "/shlokas/42",
+        "note": "The verse lists the principles and the commentary explicitly calls them twenty-four. Its internal verse numbering differs from the DB numbering."
+      }
+    ]
+  },
+  {
+    "id": "samasa-vyasa-yoga-passage",
+    "term": "samāsa–vyāsa-yoga (concision and elaboration in application)",
+    "script": "समासव्यासयोगतः",
+    "kannada": "ಸಮಾಸವ್ಯಾಸಯೋಗತಃ",
+    "aliases": [
+      "समासव्यासयोगतः",
+      "ಸಮಾಸವ್ಯಾಸಯೋಗತಃ"
+    ],
+    "category": "Interpretive reasoning",
+    "definition": {
+      "en": "In this commentary, samāsa means concision and vyāsa elaboration; the two are interpretive means for applying the listed attributes only where they are possible, rather than assigning every attribute to every entity.",
+      "kn": "ಈ ಟೀಕೆಯಲ್ಲಿ ಸಮಾಸ ಎಂದರೆ ಸಂಕ್ಷೇಪ, ವ್ಯಾಸ ಎಂದರೆ ವಿಸ್ತಾರ. ಪಟ್ಟಿ ಮಾಡಿದ ಧರ್ಮಗಳನ್ನು ಎಲ್ಲ ವಸ್ತುಗಳಿಗೂ ಒಂದೇ ರೀತಿಯಾಗಿ ಹೇರದೆ, ಎಲ್ಲಿ ಯಾವುವು ಸಾಧ್ಯವೋ ಅಲ್ಲಿ ಅವನ್ನು ಅನ್ವಯಿಸುವ ಅರ್ಥಘಟನೆಯ ಉಪಾಯಗಳಿವು."
+    },
+    "example": {
+      "text": "समासः सङ्क्षेपः",
+      "explanation": "Source example: the commentary defines samāsa as concision when answering an objection about indiscriminate application; it immediately defines vyāsa as elaboration."
+    },
+    "reading_note": "This interpretive use is not automatically the same as the grammatical compound-and-expansion sense in the existing samasa-vyasa entry. Teeka 39 is attached to Shloka id 42 although it quotes the later root verses.",
+    "grammar": {
+      "sanskrit": "समासव्यासयोगतः",
+      "explanation": "The ending -तः expresses 'by/through' the stated means in this passage."
+    },
+    "sources": [
+      {
+        "title": "Tattvasankhyana, Shloka 13",
+        "locator": "Grantha 2; Shloka id 45; second printed line, fourth pāda",
+        "url": "/shlokas/45",
+        "note": "Primary verse containing the expression."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 42, Teeka 4 id 39; discussion of samāsa and vyāsa",
+        "url": "/shlokas/42",
+        "note": "The stored commentary explains the terms and gives the objection and reply."
+      }
+    ]
+  },
+  {
+    "id": "nanadeha-bhoga-anusandhana",
+    "term": "nānādehaga-bhogānusandhāna (connecting experiences in multiple bodies)",
+    "script": "नानादेहगभोगानुसन्धानम्",
+    "kannada": "ನಾನಾದೇಹಗಭೋಗಾನುಸಂಧಾನ",
+    "aliases": [
+      "नानादेहगभोगानुसन्धानं",
+      "ನಾನಾದೇಹಗಭೋಗಾನುಸಂಧಾನಂ"
+    ],
+    "category": "Argument and example",
+    "definition": {
+      "en": "The verse invokes a yogin's connection or awareness of experiences occurring in different bodies. It asks how a yogin could desire this if there were no such connection of experience.",
+      "kn": "ವಿವಿಧ ದೇಹಗಳಲ್ಲಿ ಉಂಟಾಗುವ ಭೋಗಗಳ ಅನುಸಂಧಾನವನ್ನು ಶ್ಲೋಕವು ಯೋಗಿಯ ಉದಾಹರಣೆಯಾಗಿ ಹೇಳುತ್ತದೆ. ಅಂತಹ ಭೋಗಾನುಸಂಧಾನವಿಲ್ಲದಿದ್ದರೆ ಯೋಗಿಗೆ ಅದರ ಇಚ್ಛೆ ಹೇಗೆ ಎಂಬ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳುತ್ತದೆ."
+    },
+    "example": {
+      "text": "नानादेहगभोगानुसन्धानं योगिनो यथा",
+      "explanation": "Source example: Upadi Kandana 08 invokes the yogin's experience as an analogy."
+    },
+    "reading_note": "The subsequent verse asks what would distinguish a yogin if mere multiplicity of bodies without such connection were already established. The name kāyavyūha is not used in the quoted root verses.",
+    "grammar": {
+      "sanskrit": "नानादेहगभोगानुसन्धानं",
+      "explanation": "The compound combines different bodies, experiences located in them, and their connection or recollection."
+    },
+    "sources": [
+      {
+        "title": "Upadi Kandana, Shloka 08",
+        "locator": "Grantha 3; Shloka id 53; first pāda",
+        "url": "/shlokas/53",
+        "note": "Primary analogy and question."
+      },
+      {
+        "title": "Upadi Kandana, Shloka 09",
+        "locator": "Grantha 3; Shloka id 54; complete verse",
+        "url": "/shlokas/54",
+        "note": "Continuation of the argument."
+      }
+    ]
+  },
+  {
+    "id": "svabimba",
+    "term": "svabimba (one's own inner Original Form)",
+    "script": "स्वबिम्ब / बिम्ब",
+    "kannada": "ಸ್ವಬಿಂಬ / ಬಿಂಬ",
+    "aliases": [
+      "svabimba",
+      "svabimbe",
+      "स्वबिम्ब",
+      "स्वबिम्बे",
+      "ಸ್ವಬಿಂಬ",
+      "ಸ್ವಬಿಂಬೇ",
+      "ಬಿಂಬರೂಪಿ"
+    ],
+    "category": "Dvaita ontology",
+    "definition": {
+      "en": "The term svabimba denotes one’s own original form (bimba). Śrī Rāmastavatārāvalī 11 states directly that when svabimba is clearly seen (svabimbe sandṛṣṭe), dense heart-knots are pierced, attachments are severed, and past faults are destroyed at once. The identification of svabimba with the Supreme Lord Viṣṇu dwelling within the heart is an interpretive Dvaita gloss, not a separate statement in this pāda.",
+      "kn": "ಸ್ವಬಿಂಬವೆಂದರೆ ತನ್ನ ಸ್ವರೂಪದ ಮೂಲರೂಪ ಅಥವಾ ಬಿಂಬ. ಶ್ರೀ ರಾಮಸ್ತವತಾರಾವಲೀ ೧೧ನೆಯ ಶ್ಲೋಕದಲ್ಲಿ ಸ್ವಬಿಂಬವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಕಂಡಾಗ (ಸ್ವಬಿಂಬೇ ಸಂದೃಷ್ಟೇ) ಹೃದಯದ ಗಾಢವಾದ ಗಂಟುಗಳು ಭೇದಗೊಳ್ಳುತ್ತವೆ, ವಿಷಯರಾಗಗಳು ಕಡಿಯುತ್ತವೆ ಮತ್ತು ಕೃತಪಾಪಗಳು ಕ್ಷಣಮಾತ್ರದಲ್ಲಿ ನಾಶವಾಗುತ್ತವೆ ಎಂದು ನೇರವಾಗಿ ಹೇಳಲಾಗಿದೆ. ಸ್ವಬಿಂಬವು ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಿರುವ ಶ್ರೀ ವಿಷ್ಣುವೇ ಎಂಬ ವಿವರಣೆಯು ಈ ಪಾದದ ನೇರ ಹೇಳಿಕೆಗಿಂತ ಕೋಷ್ಟಕ ವ್ಯಾಖ್ಯಾನಕ್ಕೆ ಸೇರಿರುವ ಅರ್ಥವಾಗಿದೆ."
+    },
+    "example": {
+      "text": "स्वबिम्बे सन्दृष्टे — “when one’s own svabimba is clearly seen” (Sri Ramastavataravali 11, fourth pāda).",
+      "explanation": "The locative absolute sandṛṣṭe svabimbe is the direct verse wording. The further identification with Viṣṇu is interpretive context."
+    },
+    "reading_note": "Source wording: realizing svabimba is followed by piercing the heart-knots, severing attachments, and destroying past faults. Interpretive gloss: locating the Bimba in the heart and identifying it with Viṣṇu is contextual Dvaita explanation.",
+    "grammar": {
+      "sanskrit": "स्वबिम्बे (svabimbe): locative singular of स्वबिम्ब (sva-bimba, 'one's own original form').",
+      "explanation": "Construes with the past passive participle सन्दृष्टे (sandṛṣṭe) in a locative absolute clause ('when svabimba is clearly seen')."
+    },
+    "sources": [
+      {
+        "title": "Sri Ramastavataravali, Shloka 11",
+        "locator": "Grantha 1; Shloka id 12; fourth pāda",
+        "url": "/shlokas/12",
+        "note": "Primary verse mentioning svabimbe sandṛṣṭe."
+      }
+    ]
+  },
+  {
+    "id": "prakaranasama",
+    "term": "prakaraṇasama (inconclusive due to counter-arguments)",
+    "script": "प्रकरणसम",
+    "kannada": "ಪ್ರಕರಣಸಮ",
+    "aliases": [
+      "prakaraṇasama",
+      "prakaranasama",
+      "prakaraṇasamā",
+      "प्रकरणसम",
+      "प्रकरणसमा",
+      "ಪ್ರಕರಣಸಮ",
+      "ಪ್ರಕರಣಸಮಾ"
+    ],
+    "category": "Logic and debate",
+    "definition": {
+      "en": "The direct verse usage describes inference (anumā) as prakaraṇasamā because it bends with desire (yathākāmā), so it cannot settle the Lord’s infinite attributes. A possible Nyāya identification is that prakaraṇasama denotes an inconclusive, counterbalanced reason whose disputed topic remains undecided. This Nyāya identification is unverified in the present local source set and should be treated only as a possible interpretive gloss.",
+      "kn": "ಈ ಶ್ಲೋಕದ ನೇರ ಪ್ರಯೋಗದಲ್ಲಿ, ಯಥಾಕಾಮವಾಗಿ ಮಾರ್ಪಡುವ ಅನುಮಾನವನ್ನು ಪ್ರಕರಣಸಮ ಎಂದು ಹೇಳಿ, ಅದು ಭಗವಂತನ ಅನಂತಗುಣಗಳನ್ನು ನಿಶ್ಚಯಿಸಲು ಸಾಕಾಗುವುದಿಲ್ಲ ಎಂದು ಹೇಳಲಾಗಿದೆ. ವಿವಾದದ ವಿಷಯವನ್ನು ನಿಶ್ಚಯಪಡಿಸದ ಸಮಬಲದ ಪ್ರತಿಕಾರಣವಾಗಿರುವ ಅನುಮಾನವೆಂಬ ನ್ಯಾಯಶಾಸ್ತ್ರದ ಗುರುತಿಸುವಿಕೆ ಸಾಧ್ಯವಾದ ವ್ಯಾಖ್ಯಾನಾರ್ಥವಾಗಿದೆ. ಪ್ರಸ್ತುತ ಸ್ಥಳೀಯ ಮೂಲಗಳಲ್ಲಿ ಈ ಸ್ವತಂತ್ರ ನ್ಯಾಯ ಗುರುತಿಸುವಿಕೆಗೆ ಪರಿಶೀಲಿತ ಉಲ್ಲೇಖ ಲಭ್ಯವಿಲ್ಲದ ಕಾರಣ ಇದನ್ನು ಸ್ಥಾಪಿತ ಅರ್ಥವೆಂದು ಪ್ರಕಟಿಸಬಾರದು."
+    },
+    "example": {
+      "text": "यथाकामा यस्मात् प्रकरणसमा नूनमनुमा — Because inference bends to human desire and is certainly inconclusive (Sri Ramastavataravali 6).",
+      "explanation": "Source line from the second pāda; “human desire bends inference either way” is the verse statement. Any broader Nyāya classification is a possible, separately unverified interpretation."
+    },
+    "reading_note": "Source wording: Shloka 6 says yathākāmā inference is prakaraṇasamā. The Nyāya identification with a fallacy of counterbalanced reasons is a possible interpretation, not established here because no independent verified citation is present.",
+    "grammar": {
+      "sanskrit": "प्रकरणसमा (prakaraṇasamā): feminine nominative singular of प्रकरणसम, agreeing with अनुमा (anumā).",
+      "explanation": "Compound of प्रकरण (topic/question under dispute) + सम (equal/leaving the issue undecided)."
+    },
+    "sources": [
+      {
+        "title": "Sri Ramastavataravali, Shloka 6",
+        "locator": "Grantha 1; Shloka id 7; second pāda",
+        "url": "/shlokas/7",
+        "note": "Primary verse describing inference as prakaraṇasamā."
+      }
+    ]
+  },
+  {
+    "id": "avinabhava",
+    "term": "avinābhāvi / avinābhāva (invariable dependence)",
+    "script": "अविनाभाव / अविनाभावि",
+    "kannada": "ಅವಿನಾಭಾವ / ಅವಿನಾಭಾವಿ",
+    "aliases": [
+      "avinābhāva",
+      "avinabhava",
+      "avinābhāvi",
+      "अविनाभाव",
+      "अविनाभावि",
+      "ಅವಿನಾಭಾವ",
+      "ಅವಿನಾಭಾವಿ"
+    ],
+    "category": "Logic and debate",
+    "definition": {
+      "en": "Avinābhāvi or avinābhāva denotes invariable dependence or inseparable concomitance. In Śrī Rāmastavatārāvalī 13, the second pāda directly says virakti and bhakti are avinābhāvi with/by mercy (dayayā) and the third pāda sets out an anyonyāśraya situation. The paraphrase “cannot arise without grace” follows this wording but is an interpretive explanation.",
+      "kn": "ಅವಿನಾಭಾವಿ ಅಥವಾ ಅವಿನಾಭಾವ ಎಂದರೆ ಅವಿನಾಭಾವ ಅಥವಾ ಅಗತ್ಯವಾದ ಪರಸ್ಪರ ಅವಲಂಬನೆ. ಶ್ರೀ ರಾಮಸ್ತವತಾರಾವಲೀ ೧೩ನೇ ಶ್ಲೋಕದ ಎರಡನೆಯ ಪಾದದಲ್ಲಿ ವಿರಕ್ತಿ ಮತ್ತು ಭಕ್ತಿ ದಯೆಯಿಂದ/ದಯೆಯೊಡನೆ ಅವಿನಾಭಾವಿ ಎಂಬುದು ನೇರವಾಗಿ ಹೇಳಲ್ಪಟ್ಟಿದೆ; ಮೂರನೆಯ ಪಾದದಲ್ಲಿ ಅನ್ಯೋನ್ಯಾಶ್ರಯದ ಪರಿಸ್ಥಿತಿ ಸೂಚಿಸಲಾಗಿದೆ. “ದಯೆಯಿಲ್ಲದೆ ಉದ್ಭವಿಸಲಾರವು” ಎಂಬ ಪ್ರತಿಪಾದನೆ ಇದರಿಂದ ಬಂದಿರುವ ವ್ಯಾಖ್ಯಾನಾರ್ಥ."
+    },
+    "example": {
+      "text": "विरक्तिर्भक्तिश्चेत्यखिलमविनाभावि दयया — Detachment and devotion are all invariably dependent upon Your mercy (Sri Ramastavataravali 13).",
+      "explanation": "The direct verse line states dependence with/by mercy and leads into the anyonyāśraya paradox in the third pāda."
+    },
+    "reading_note": "Source wording: virakti and bhakti are avinābhāvi by/with dayayā. The phrase “cannot arise without grace” is interpretive; the third pāda supplies the mutual-dependence formulation.",
+    "grammar": {
+      "sanskrit": "अविनाभावि (avinābhāvi): neuter nominative singular of अविनाभाविन् (अ + विना + भाव + इन्).",
+      "explanation": "Agrees with अखिलम् (akhilam, “all of it”). Instrumental दयया (dayayā) means “with/by mercy,” not “without mercy.”"
+    },
+    "sources": [
+      {
+        "title": "Sri Ramastavataravali, Shloka 13",
+        "locator": "Grantha 1; Shloka id 14; second pāda",
+        "url": "/shlokas/14",
+        "note": "Primary verse using avinābhāvi."
+      }
+    ]
+  },
+  {
+    "id": "cit-sat-sukha",
+    "term": "cit-sat-sukha / cit-sukhātmā (consisting of consciousness, reality, and bliss)",
+    "script": "चित्सत्सुखमयी / चित्सुखात्मा",
+    "kannada": "ಚಿತ್ಸತ್ಸುಖಮಯೀ / ಚಿತ್ಸುಖಾತ್ಮಾ",
+    "aliases": [
+      "citsatsukhamayīṃ",
+      "citsukhātmā",
+      "cit-sat-sukhamayīṃ",
+      "cit-sukhātmā",
+      "चित्सत्सुखमयीं",
+      "चित्सुखात्मा",
+      "ಚಿತ್ಸತ್ಸುಖಮಯೀಂ",
+      "ಚಿತ್ಸುಖಾತ್ಮಾ"
+    ],
+    "category": "Dvaita ontology",
+    "definition": {
+      "en": "The compound in Śrī Rāmastavatārāvalī 10 is cit-sat-sukhamayī, explicitly formed with cit “consciousness,” sat “existence/reality,” and sukha “bliss.” Shloka 26 instead uses only citsukhātmā, composed of cit and sukha; sat is not present in the Shloka 26 compound.",
+      "kn": "ಶ್ರೀ ರಾಮಸ್ತವತಾರಾವಲೀ ೧೦ನೇ ಶ್ಲೋಕದಲ್ಲಿರುವ ಚಿತ್ಸತ್ಸುಖಮಯೀ ಸಮಾಸವು ಚಿತ್ “ಚೈತನ್ಯ”, ಸತ್ “ಅಸ್ತಿತ್ವ/ವಾಸ್ತವ”, ಸುಖ “ಆನಂದ” ಎಂದು ಮೂರು ಪದಗಳನ್ನು ಹೊಂದಿದೆ. ೨೬ನೇ ಶ್ಲೋಕದಲ್ಲಿರುವ ಚಿತ್ಸುಖಾತ್ಮಾ ಸಮಾಸವು ಚಿತ್ ಮತ್ತು ಸುಖ ಎಂಬ ಎರಡು ಪದಗಳನ್ನು ಮಾತ್ರ ಹೊಂದಿದೆ; ಸತ್ ಪದವು ಈ ೨೬ನೇ ಶ್ಲೋಕದ ಸಮಾಸದಲ್ಲಿ ಇಲ್ಲ."
+    },
+    "example": {
+      "text": "स एव द्रष्टा ते तनुमतनुचित्सत्सुखमयीम् — He alone beholds Your infinite form composed of consciousness, reality, and bliss (Sri Ramastavataravali 10).",
+      "explanation": "Shloka 10 supplies cit-sat-sukha; Shloka 26 is citsukhātmā and should not be expanded to include sat."
+    },
+    "reading_note": "Source distinction: Shloka 10 uses cit-sat-sukhamayī; Shloka 26 uses citsukhātmā. The latter does not contain sat.",
+    "grammar": {
+      "sanskrit": "चित् + सत् + सुख + मयट् → चित्सत्सुखमयी (feminine accusative singular चित्सत्सुखमयीम्, agreeing with तनुम्).",
+      "explanation": "The suffix -maya (feminine -mayī) expresses 'consisting entirely of'."
+    },
+    "sources": [
+      {
+        "title": "Sri Ramastavataravali, Shloka 10",
+        "locator": "Grantha 1; Shloka id 11; third pāda",
+        "url": "/shlokas/11",
+        "note": "Uses tanum atanu-cit-sat-sukhamayīm."
+      },
+      {
+        "title": "Sri Ramastavataravali, Shloka 26",
+        "locator": "Grantha 1; Shloka id 27; third pāda",
+        "url": "/shlokas/27",
+        "note": "Uses citsukhātmā."
+      }
+    ]
+  },
+  {
+    "id": "shashanrshringa",
+    "term": "śaśanṛśṛṅga (a hare's horn and a human's horn)",
+    "script": "शशनृशृङ्गयोः",
+    "kannada": "ಶಶನೃಶೃಂಗಯೋಃ",
+    "aliases": [
+      "śaśanṛśṛṅgayoḥ",
+      "shashanrshringayoh",
+      "śaśanṛśṛṅga",
+      "शशनृशृङ्गयोः",
+      "शशनृशृङ्ग",
+      "ಶಶನೃಶೃಂಗಯೋಃ",
+      "ಶಶನೃಶೃಂಗ"
+    ],
+    "category": "Logic and debate",
+    "definition": {
+      "en": "The source line uses the compound śaśanṛśṛṅga in the dual as śaśanṛśṛṅgayoḥ, within the comparison “union of a hare’s horn and a human’s horn.” The application to joining ignorance to omniscient Brahman is an interpretation of the verse's argument. “Two utterly non-existent things” is an interpretive gloss, not an additional predicate stated by this half-verse.",
+      "kn": "ಮೂಲಪದ್ಯದ ಸಾಲಿನಲ್ಲಿ ಶಶನೃಶೃಂಗ ಎಂಬ ಸಮಸ್ತಪದದ ದ್ವಿವಚನ ರೂಪ ಶಶನೃಶೃಂಗಯೋಃ ಬಂದಿದೆ; ಅದು “ಮೊಲದ ಕೊಂಬು ಮತ್ತು ಮನುಷ್ಯನ ಕೊಂಬುಗಳನ್ನು ಕೂಡಿಸುವ” ಹೋಲಿಕೆಯಾಗಿರುತ್ತದೆ. ಸರ್ವಜ್ಞ ಬ್ರಹ್ಮನಿಗೆ ಅಜ್ಞಾನವನ್ನು ಸೇರ್ಪಡೆಗೊಳಿಸುವುದರ ಅಸಂಭವಕ್ಕೆ ಇದನ್ನು ಅನ್ವಯಿಸುವುದು ಪದ್ಯದ ವಾದದ ವ್ಯಾಖ್ಯಾನ. “ಸಂಪೂರ್ಣವಾಗಿ ಅಸತ್ತಾದ ಎರಡು ವಸ್ತುಗಳು” ಎಂಬುದೂ ವ್ಯಾಖ್ಯಾನಾರ್ಥ; ಪದ್ಯದ ಈ ಅರ್ಧದಲ್ಲಿ ನೇರವಾಗಿ ಹೇಳಿರುವುದಲ್ಲ."
+    },
+    "example": {
+      "text": "अज्ञाभावात् फलं कस्य योगः शशनृशृङ्गयोः — “In the absence of an ignorant soul, whose fruit? A joining is as impossible as the joining of a hare’s horn and a human’s horn” (Upadi Kandana 16).",
+      "explanation": "The verse uses the paired horn-simile to argue that joining ignorance to omniscient Brahman is impossible."
+    },
+    "reading_note": "Source wording: yogaḥ śaśanṛśṛṅgayoḥ. Applying the comparison to joining ignorance to omniscient Brahman, and describing the two as utterly non-existent, are interpretive glosses rather than independent predicates in this half-verse.",
+    "grammar": {
+      "sanskrit": "शशनृशृङ्गयोः (śaśanṛśṛṅgayoḥ): genitive dual of the compound शशनृशृङ्ग.",
+      "explanation": "Construes with योगः (yogaḥ, “joining/unity of the two”)."
+    },
+    "sources": [
+      {
+        "title": "Upadi Kandana, Shloka 16",
+        "locator": "Grantha 3; Shloka id 61; third and fourth pādas",
+        "url": "/shlokas/61",
+        "note": "Primary verse containing yogaḥ śaśanṛśṛṅgayoḥ."
+      }
+    ]
+  },
+  {
+    "id": "bhavarupa-avidya",
+    "term": "bhāvarūpa-avidyā (positive nescience and the seven coverings)",
+    "script": "भावरूपाविद्या / सप्तावरण",
+    "kannada": "ಭಾವರೂಪಾವಿದ್ಯಾ / ಸಪ್ತಾವರಣ",
+    "aliases": [
+      "bhāvarūpāvidyā",
+      "bhāvarūpam",
+      "ṣaḍāvaraṇāni",
+      "saptamamāvaraṇam",
+      "भावरूपाविद्या",
+      "भावरूपम्",
+      "षडावरणानि",
+      "सप्तममावरणम्",
+      "ಭಾವರೂಪಾವಿದ್ಯೆ",
+      "ಭಾವರೂಪಮ್",
+      "ಷಡಾವರಣಾನಿ"
+    ],
+    "category": "Dvaita ontology",
+    "definition": {
+      "en": "Verse 12 of Tattvasankhyana is GranthaDB Shloka id 44, whose text begins “Sṛṣṭiḥ sthitiḥ saṃhṛtiśca niyamo’jñānabodhane.” Jayatīrtha’s Teeka 39 quotes and discusses this verse 12 even though the printed marker in that Teeka reads ॥ १० ॥. The positive-nescience and covering teaching is explained in Teeka 39 and Tippanis 216–220. The six coverings are (1) bhāvarūpāvidyā, (2) desire, (3) prārabdha-karma, (4) and (5) the two tainted Prakṛtis, and (6) liṅgaśarīra; Īśvarecchā is the seventh covering.",
+      "kn": "ತತ್ತ್ವಸಂಖ್ಯಾನ ೧೨ನೇ ಶ್ಲೋಕವು GranthaDB ಶ್ಲೋಕ id 44; ಅದರ ಪದ್ಯ “ಸೃಷ್ಟಿಃ ಸ್ಥಿತಿಃ ಸಂಹೃತಿಶ್ಚ ನಿಯಮೋಽಜ್ಞಾನಬೋಧನೇ” ಎಂದು ಆರಂಭವಾಗುತ್ತದೆ. ಜಯತೀರ್ಥರ ಟೀಕಾ ೩೯ ಈ ೧೨ನೇ ಶ್ಲೋಕವನ್ನು ಉಲ್ಲೇಖಿಸಿ ವ್ಯಾಖ್ಯಾನಿಸುತ್ತದೆ, ಆದರೆ ಟೀಕಾ ಮುದ್ರಣದಲ್ಲಿ ಪದ್ಯದ ಗುರುತು “॥ ೧೦ ॥” ಎಂದು ಬಂದಿದೆ. ಭಾವರೂಪ ಅವಿದ್ಯೆ ಮತ್ತು ಆವರಣಗಳ ವ್ಯಾಖ್ಯಾನವನ್ನು ಟೀಕಾ ೩೯ ಮತ್ತು ೨೧೬–೨೨೦ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ವಿವರಿಸಲಾಗಿದೆ. ಆರು ಆವರಣಗಳು: (೧) ಭಾವರೂಪಾವಿದ್ಯೆ, (೨) ಕಾಮ, (೩) ಪ್ರಾರಬ್ಧಕರ್ಮ, (೪) ಮತ್ತು (೫) ಎರಡು ಕಲುಷಿತ ಪ್ರಕೃತಿಗಳು, ಮತ್ತು (೬) ಲಿಂಗಶರೀರ; ಏಳನೆಯ ಆವರಣ ಈಶ್ವರೇಚ್ಛೆ."
+    },
+    "example": {
+      "text": "अज्ञानं भावरूपं दुःखस्पृष्टस्य । ज्ञानाभावस्तु सर्वस्य — Positive ignorance belongs to those touched by sorrow, whereas absence of complete knowledge belongs to all (Teeka 39).",
+      "explanation": "Bidarahalli Śrīnivāsatīrtha (Tippani 217) explains why veiling requires a positive reality rather than an absence."
+    },
+    "reading_note": "Source hierarchy: Tattvasankhyana verse 12 = GranthaDB Shloka id 44. Teeka 39 quotes and discusses this verse, despite its printed marker ॥ १० ॥. In the database, Teeka 39 and Tippanis 216–220 are stored under parent Shloka id 42, numbered 10. The six coverings and seventh Īśvarecchā are explained in the commentary, not stated in the quoted verse itself.",
+    "grammar": {
+      "sanskrit": "भावरूपम् (bhāvarūpam): neuter nominative singular modifying अज्ञानम् (ajñānam).",
+      "explanation": "In Tippani 217, glossed as भावरूपाविद्या (bhāvarūpāvidyā, feminine compound)."
+    },
+    "sources": [
+      {
+        "title": "Tattvasankhyana, Shloka 12",
+        "locator": "Grantha 2; verse 12; GranthaDB Shloka id 44",
+        "url": "/shlokas/44",
+        "note": "Verse 12 text/source: GranthaDB Shloka id 44."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 39",
+        "locator": "Grantha 2; Teeka id 39; discusses/quotes Tattvasankhyana verse 12 (Shloka id 44), despite the printed marker ॥ १० ॥; local DB technical parent: Shloka id 42",
+        "url": "/shlokas/44",
+        "note": "The verse text being quoted/discussed is verse 12. The printed ॥ १० ॥ marker is retained as a source-printing/context detail."
+      },
+      {
+        "title": "Tattvasankhyana Tippanis 216–220",
+        "locator": "Grantha 2; Teeka id 39; Tippani ids 216–220; discuss/quote verse 12 (Shloka id 44); local DB technical parent: Shloka id 42",
+        "url": "/shlokas/44",
+        "note": "Raghavendra Tirtha (216), Bidarahalli Srinivasa Tirtha (217), Sri Satyadharma Teertharu (218–219), and Sri Pandurangi Keshava Bhattaraka (220)."
+      }
+    ]
+  },
+  {
+    "id": "aparoksha-jnana",
+    "term": "aparokṣajñāna (direct vision and removal of coverings)",
+    "script": "अपरोक्षज्ञान",
+    "kannada": "ಅಪರೋಕ್ಷಜ್ಞಾನ",
+    "aliases": [
+      "aparokṣajñāna",
+      "aparokshajnana",
+      "aparokṣajñānabhogābhyāṃ",
+      "aparokṣajñānavināśyam",
+      "अपरोक्षज्ञान",
+      "अपरोक्षज्ञानभोगाभ्यां",
+      "अपरोक्षज्ञानविनाश्यम्",
+      "ಅಪರೋಕ್ಷಜ್ಞಾನ",
+      "ಅಪರೋಕ್ಷಜ್ಞಾನಭೋಗಾಭ್ಯಾಂ"
+    ],
+    "category": "Liberation",
+    "definition": {
+      "en": "Immediate, direct realization of the Lord. In Bidarahalli Śrīnivāsatīrtha's Tippani on Teeka 39, direct vision (aparokṣajñāna) and experience (bhoga) together destroy the six coverings of the soul: the five coverings other than karma are destroyed by aparokṣajñāna, while prārabdha-karma is subdued by knowledge and destroyed through bhoga.",
+      "kn": "ಭಗವಂತನ ನೇರ ಸಾಕ್ಷಾತ್ಕಾರ. ತೀಕಾ ೩೯ರ ಮೇಲಿನ ಬಿದರಹಳ್ಳಿ ಶ್ರೀನಿವಾಸತೀರ್ಥರ ಟಿಪ್ಪಣಿಯಂತೆ, ಜೀವನ ಆರು ಆವರಣಗಳಲ್ಲಿ ಕರ್ಮವನ್ನು ಬಿಟ್ಟು ಉಳಿದ ಐದು ಆವರಣಗಳು ಅಪರೋಕ್ಷಜ್ಞಾನದಿಂದ ನಾಶವಾಗುತ್ತವೆ; ಪ್ರಾರಬ್ಧಕರ್ಮವು ಜ್ಞಾನದಿಂದ ಉಪಮರ್ದಗೊಂಡು ಭೋಗದಿಂದ ನಾಶವಾಗುತ್ತದೆ."
+    },
+    "example": {
+      "text": "इदमावरणषट्कमपरोक्षज्ञानभोगाभ्यां विनाश्यम् — This sixfold covering is destructible by direct vision and enjoyment (Tippani 217).",
+      "explanation": "Followed by the distribution: karmātiriktam āvaraṇapañcakam aparokṣajñānavināśyam, prārabdhaṃ karma ca bhogavināśyam."
+    },
+    "reading_note": "SOURCE: Tippani 217 expressly states the sixfold āvaraṇa and its removal: aparokṣajñāna destroys karmātirikta āvaraṇapañcaka, and bhoga destroys prārabdha-karma. INTERPRETIVE GLOSS: Virajā-bath final removal and later Śvetadvīpa sequence are also in this Tippani, but should remain attributed to that commentary rather than presented as direct verse teaching.",
+    "grammar": {
+      "sanskrit": "अपरोक्ष (aparokṣa, 'direct / not beyond the eye') + ज्ञान (jñāna, 'knowledge').",
+      "explanation": "Contrasted with परोक्षज्ञान (parokṣajñāna, mediate scriptural/inferential knowledge) in the discussion of bodhana."
+    },
+    "sources": [
+      {
+        "title": "Bidarahalli Srinivasa Tirtha, Tippani",
+        "locator": "Grantha 2; parent Shloka id 42; Teeka id 39; Tippani id 217",
+        "url": "/shlokas/42",
+        "note": "Explains the role of aparokṣajñāna and bhoga in destroying the six coverings."
+      },
+      {
+        "title": "Sri Ramastavataravali, Shlokas 11–12",
+        "locator": "Grantha 1; Shloka ids 12 and 13",
+        "url": "/shlokas/12",
+        "note": "Poetically describes direct inner vision of the Lord's form."
+      }
+    ]
+  },
+  {
+    "id": "bhedabheda-amsha-amshi",
+    "term": "bhedābheda and aṃśa–aṃśin (difference-cum-non-difference in part and whole)",
+    "script": "भेदाभेद / अंश-अंशी",
+    "kannada": "ಭೇದಾಭೇದ / ಅಂಶ-ಅಂಶೀ",
+    "aliases": [
+      "bhedābheda",
+      "bhedabheda",
+      "भेदाभेद",
+      "भेदाभेदाङ्गीकारात्",
+      "अंशांश्यादेः",
+      "ಭೇದಾಭೇದ",
+      "ಅಂಶಾಂಶ್ಯಾದೇಃ"
+    ],
+    "category": "Dvaita ontology",
+    "definition": {
+      "en": "Difference-cum-non-difference (bhedābheda) in part–whole (aṃśa–aṃśin) and modification–substrate (vikāra–vikārin) relations. In the commentaries on Tattvasaṅkhyāna 9, the absence of absolute difference (atyantabhedābhāva) between a whole and its parts—such as Time or Prakṛti and their emergent parts—is invoked to explain how a third category (nityānitya, both eternal and non-eternal) is possible.",
+      "kn": "ಅಂಶ-ಅಂಶಿ ಮತ್ತು ವಿಕಾರ-ವಿಕಾರಿಗಳ ನಡುವಿನ ಭೇದಾಭೇದ ಸಂಬಂಧ. ತತ್ತ್ವಸಂಖ್ಯಾನ ೯ರ ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ ಅಂಶ ಮತ್ತು ಅಂಶಿಗಳ ನಡುವೆ ಅತ್ಯಂತಭೇದವಿಲ್ಲದಿರುವುದರಿಂದ (ಭೇದಾಭೇದವಿರುವುದರಿಂದ) ಕಾಲ ಮತ್ತು ಪ್ರಕೃತಿಗಳಿಗೆ 'ನಿತ್ಯಾನಿತ್ಯ' ಎಂಬ ಮೂರನೆಯ ವರ್ಗವು ಸಂಭವಿಸುತ್ತದೆ ಎಂದು ಪ್ರತಿಪಾದಿಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "अंशांश्यादेरत्यन्तभेदाभावेन तृतीयराशिसम्भवात् — Because a third category [nityānitya] is possible due to the absence of absolute difference between part and whole (Tippani 201).",
+      "explanation": "Discussed across Tippanis 186, 199, 200, and 201 under Tattvasaṅkhyāna 9."
+    },
+    "reading_note": "SOURCE: Tippanis 186 and 201 (Teeka 32) and Tippanis 199 and 200 (Teeka 35), all under Tattvasankhyana Shloka 9 / parent Shloka id 41, discuss the aṃśa–aṃśin and bhedābheda dialectic. INTERPRETIVE GLOSS: the conclusion that Time or Prakṛti and emergent parts permit nityānitya is a synthesis of the cited commentary exchange, not an explicit common sentence in one verse.",
+    "grammar": {
+      "sanskrit": "भेदाभेद (भेद + अभेद, dvandva compound); अंशांशी (अंश + अंशिन्, part and whole).",
+      "explanation": "अंशिन् (aṃśin) denotes the whole possessing parts (अंश, aṃśa)."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 35",
+        "url": "/shlokas/41",
+        "note": "Discusses vikārin and the rejection of absolute difference."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippanis 186 and 201",
+        "url": "/shlokas/41",
+        "note": "Explicitly states bhedābheda and aṃśāṃśyāder atyantabhedābhāvena tṛtīyarāśisambhavāt."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu and Sri Pandurangi Keshava Bhattaraka, Tippanis",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 35; Tippanis 199 and 200",
+        "url": "/shlokas/41",
+        "note": "Further analyze aṃśin and bhedābheda."
+      }
+    ]
+  },
+  {
+    "id": "vivaksita",
+    "term": "vivakṣita (intended or meant in context)",
+    "script": "विवक्षित",
+    "kannada": "ವಿವಕ್ಷಿತ",
+    "aliases": [
+      "vivakṣita",
+      "vivakṣitam",
+      "vivakṣitaṃ",
+      "vivakṣitasya",
+      "vivakṣitatvāt",
+      "vivakṣitatvena",
+      "vivakṣitatvāditi",
+      "विवक्षित",
+      "विवक्षितम्",
+      "विवक्षितत्वात्",
+      "ವಿವಕ್ಷಿತ",
+      "ವಿವಕ್ಷಿತಮ್"
+    ],
+    "category": "Grammar and commentary conventions",
+    "definition": {
+      "en": "What is specifically intended or meant by an author or speaker (from vivakṣā, “desire to express”). Literally, the cited Sanskrit uses vivakṣita/vivakṣitatvāt to identify a specific intended referent or reason; the broader practice of using it to delimit definitions, hetus, or terms and exclude unintended consequences is a commentary-reading inference.",
+      "kn": "ಗ್ರಂಥಕಾರರು ಅಥವಾ ವಕ್ತಾರರು ನಿರ್ದಿಷ್ಟವಾಗಿ ಉದ್ದೇಶಿಸಿದ ಅರ್ಥ (ವಿವಕ್ಷೆ). ಉಲ್ಲೇಖಿತ ಮೂಲದಲ್ಲಿ vivakṣita/vivakṣitatvāt ಅನ್ನು ನಿರ್ದಿಷ್ಟ ಉದ್ದೇಶಿತ ಪದಾರ್ಥ ಅಥವಾ ಕಾರಣ ತಿಳಿಸಲು ಬಳಸಲಾಗಿದೆ; ಲಕ್ಷಣ, ಹೇತು ಅಥವಾ ಶಾಸ್ತ್ರಪದಗಳನ್ನು ಸೀಮಿತಗೊಳಿಸಿ ಅನಪೇಕ್ಷಿತ ಫಲಿತಾಂಶಗಳನ್ನು ತಡೆಗಟ್ಟುತ್ತದೆ ಎಂಬ ವಿಸ್ತೃತ ವ್ಯಾಖ್ಯಾನ—ಇದೊಂದು ವ್ಯಾಖ್ಯಾನಪಠನದ ನಿಗಮನವಾಗಿದೆ."
+    },
+    "example": {
+      "text": "साक्षान्मूलरूपस्य विवक्षितत्वात् — Because the direct root form is what is intended (Tattvasankhyana Teeka 37).",
+      "explanation": "Jayatīrtha uses vivakṣitatvāt in the source; taking this as the specification that the “eternal” category intends the unmanifest root form rather than modified evolutes is the interpretive conclusion drawn from the passage."
+    },
+    "reading_note": "Literal source: check that a commentator has in fact used X as vivakṣita. Broader interpretive reading: determine which rival reading, over-extension (ativyāpti), or counter-instance (vyabhicāra) the restriction is meant to exclude.",
+    "grammar": {
+      "sanskrit": "विवक्षित (vivakṣita): past passive participle from the desiderative stem of √वच् (√vac, 'to speak').",
+      "explanation": "Frequently appears in the ablative abstract form विवक्षितत्वात् (vivakṣitatvāt, 'because of being intended') to state a justifying reason."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 42; Teeka id 37",
+        "url": "/shlokas/42",
+        "note": "Uses sākṣānmūlarūpasya vivakṣitatvāt."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 23",
+        "url": "/shlokas/33",
+        "note": "Uses sādhyatayā vivakṣitam to delimit the inferential probandum."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 25",
+        "url": "/shlokas/33",
+        "note": "Uses hetutvena vivakṣitatvāt to prevent vyabhicāra."
+      }
+    ]
+  },
+  {
+    "id": "sambandha",
+    "term": "sambandha (relation or syntactic connection)",
+    "script": "सम्बन्ध",
+    "kannada": "ಸಂಬಂಧ",
+    "aliases": [
+      "sambandha",
+      "sambandhaḥ",
+      "sambandhasya",
+      "sambandhaṃ",
+      "sambandhasamaye",
+      "सम्बन्ध",
+      "सम्बन्धः",
+      "सम्बन्धस्य",
+      "ಸಂಬಂಧ",
+      "ಸಂಬಂಧಃ"
+    ],
+    "category": "Ontology and grammar",
+    "definition": {
+      "en": "Relation or connection. In philosophical argument, sambandha denotes the ontological link between two entities—such as a property-bearer (dharmin) and its property (Teeka 5), or a pot and its ground (Teeka 15). In grammatical commentary, it denotes the syntactic construal (anvaya) linking words in a sentence (Tippani 13).",
+      "kn": "ಸಂಬಂಧ ಅಥವಾ ಅನ್ವಯ. ತಾತ್ತ್ವಿಕ ಚರ್ಚೆಯಲ್ಲಿ ಎರಡು ವಸ್ತುಗಳ ನಡುವಿನ ಸಂಬಂಧವನ್ನು (ಉದಾ: ಧರ್ಮಿ ಮತ್ತು ಧರ್ಮಗಳ ಸಂಬಂಧ — ತೀಕಾ ೫, ಅಥವಾ ಘಟ ಮತ್ತು ಭೂತಲಗಳ ಸಂಬಂಧ — ತೀಕಾ ೧೫) ಸೂಚಿಸುತ್ತದೆ; ವ್ಯಾಕರಣ ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ವಾಕ್ಯದ ಪದಗಳ ನಡುವಿನ ಅನ್ವಯ ಸಂಬಂಧವನ್ನು (ಟಿಪ್ಪಣಿ ೧೩) ತಿಳಿಸುತ್ತದೆ."
+    },
+    "example": {
+      "text": "न हि धर्मी वा रजतत्वं वा न प्रमेयम् । नापि तयोः सम्बन्धः — Neither the property-bearer nor silverness is unknowable, nor is their relation (Tattvasankhyana Teeka 5).",
+      "explanation": "Source example from the shell-silver debate; in Tippani 13 ('tat kariṣye iti sambandhaḥ'), the same word indicates grammatical construal."
+    },
+    "reading_note": "Distinguish ontological relation between things (as in Teekas 5 and 15) from syntactic word-connection (as in Tippani 13). See also tadatmya-samsarga-aropa.",
+    "grammar": {
+      "sanskrit": "सम्बन्धः (sambandhaḥ): masculine noun from सम्-√बन्ध् (sam-√bandh, 'to bind together').",
+      "explanation": "Case endings indicate the relata (commonly genitive तयोः सम्बन्धः, 'relation between the two')."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 5",
+        "url": "/shlokas/33",
+        "note": "Analyzes the relation between property-bearer and property in shell-silver."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 15",
+        "url": "/shlokas/33",
+        "note": "Uses sambandhasamaye and sambandhaḥ in analyzing absence on the ground."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 13",
+        "url": "/shlokas/33",
+        "note": "Uses sambandhaḥ for syntactic word connection."
+      }
+    ]
+  },
+  {
+    "id": "virodha",
+    "term": "virodha (contradiction or incompatibility)",
+    "script": "विरोध",
+    "kannada": "ವಿರೋಧ",
+    "aliases": [
+      "virodha",
+      "virodhaḥ",
+      "tadvirodha",
+      "tadvirodhaḥ",
+      "pramāṇavirodha",
+      "pratyakṣādivirodhaḥ",
+      "विरोध",
+      "विरोधः",
+      "तद्विरोधः",
+      "प्रमाणविरोध",
+      "ವಿರೋಧ",
+      "ವಿರೋಧಃ"
+    ],
+    "category": "Logic and debate",
+    "definition": {
+      "en": "Contradiction, conflict, or incompatibility. Commentators invoke virodha to reject a thesis that conflicts with perception, inference, or scripture (pratyakṣādivirodha / pramāṇavirodha, Teeka 8) or to verify that a proposed definition does not clash with earlier statements (na tadvirodhaḥ, Tippanis 34–35).",
+      "kn": "ವಿರೋಧ ಅಥವಾ ಅಸಂಗತಿ. ಒಂದು ವಾದವು ಪ್ರತ್ಯಕ್ಷ, ಅನುಮಾನ ಅಥವಾ ಶಾಸ್ತ್ರಪ್ರಮಾಣಗಳಿಗೆ ವಿರುದ್ಧವಾಗಿದ್ದಾಗ (ಪ್ರತ್ಯಕ್ಷಾದಿವಿರೋಧ / ಪ್ರಮಾಣವಿರೋಧ — ತೀಕಾ ೮) ಅದನ್ನು ನಿರಾಕರಿಸಲು, ಅಥವಾ ಲಕ್ಷಣವು ಹಿಂದಿನ ಮಾತಿಗೆ ವಿರುದ್ಧವಲ್ಲ ಎಂದು ತೋರಿಸಲು (ನ ತದ್ವಿರೋಧಃ — ಟಿಪ್ಪಣಿ ೩೪-೩೫) ಈ ಪದವನ್ನು ಬಳಸುತ್ತಾರೆ."
+    },
+    "example": {
+      "text": "यदि तत्वमेव नास्तीति ब्रूयात्तदा प्रatyakṣādivirodhaḥ — If one were to say that reality does not exist at all, there would be contradiction with perception and the other means of knowledge (Tattvasankhyana Teeka 8).",
+      "explanation": "Direct perception of entities like a pot refutes a blanket denial of reality."
+    },
+    "reading_note": "Related to badhaka (a sublating cognition) and vyaghata (self-defeating contradiction); virodha is the broader term for conflict with an established pramāṇa or prior assertion.",
+    "grammar": {
+      "sanskrit": "विरोधः (virodhaḥ): masculine noun from वि-√रुध् (vi-√rudh, 'to oppose/obstruct').",
+      "explanation": "Often appears at the end of a tatpuruṣa compound naming the source contradicted (e.g., प्रत्यक्षादिविरोधः, प्रमाणविरोधः)."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 8",
+        "url": "/shlokas/33",
+        "note": "Raises pratyakṣādivirodhaḥ against denying all reality."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 4; Tippanis 34 and 35",
+        "url": "/shlokas/33",
+        "note": "Uses na tadvirodhaḥ to confirm doctrinal consistency."
+      }
+    ]
+  },
+  {
+    "id": "karya",
+    "term": "kārya (effect or what is to be done)",
+    "script": "कार्य",
+    "kannada": "ಕಾರ್ಯ",
+    "aliases": [
+      "kārya",
+      "kāryaḥ",
+      "kāryaṃ",
+      "kāryameva",
+      "kāryakāraṇayoriti",
+      "कार्य",
+      "कार्यः",
+      "कार्यं",
+      "कार्यकारणयोः",
+      "ಕಾರ್ಯ",
+      "ಕಾರ್ಯಃ",
+      "ಕಾರ್ಯಂ"
+    ],
+    "category": "Ontology and grammar",
+    "definition": {
+      "en": "Has two distinct uses in the commentaries: (1) as an ontological noun, an effect or produced entity contrasted with its cause (kāraṇa), as in kāryakāraṇayoḥ ('of cause and effect,' Teeka 19); and (2) as a grammatical gerundive participle, 'what ought to be done, stated, or applied' (Teeka 31; Tippani 45).",
+      "kn": "ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ ಎರಡು ಅರ್ಥಗಳಲ್ಲಿ ಬಳಕೆಯಾಗುತ್ತದೆ: (೧) ತಾತ್ತ್ವಿಕ ನಾಮಪದವಾಗಿ 'ಕಾರಣ'ಕ್ಕೆ ಪ್ರತಿಯಾದ 'ಕಾರ್ಯ' (ಉತ್ಪನ್ನ ವಸ್ತು — ಉದಾ: ಕಾರ್ಯकारणಯೋಃ, ತೀಕಾ ೧೯); ಮತ್ತು (೨) ಕೃತ್ಯಪ್ರತ್ಯಯಾಂತವಾಗಿ 'ಮಾಡಲ್ಪಡಬೇಕಾದುದು / ಹೇಳಲ್ಪಡಬೇಕಾದುದು' (ತೀಕಾ ೩೧, ಟಿಪ್ಪಣಿ ೪೫)."
+    },
+    "example": {
+      "text": "कार्यकारणयोः संसर्गस्यान्यत्र निराकृतत्वेन — Because contact/inherence between cause and effect has been refuted elsewhere (Tattvasankhyana Teeka 19).",
+      "explanation": "Here kārya means 'effect'; in Teeka 31 ('uddeśaḥ kāryaḥ', 'the enumeration ought to be made'), kāryaḥ is a gerundive."
+    },
+    "reading_note": "Check syntax to tell the two senses apart: when paired with kāraṇa or denoting a product, it means 'effect'; when agreeing with a noun like uddeśaḥ or śleṣaḥ, it is the gerundive 'to be done.' See also nimitta-upadana.",
+    "grammar": {
+      "sanskrit": "कार्य (kārya): gerundive (ṇyat) from √कृ (√kṛ, 'to do/make'), used both adjectivally ('to be done') and substantively as a neuter noun ('effect').",
+      "explanation": "In कार्यकारणयोः (kāryakāraṇayoḥ), it forms a genitive dual dvandva compound."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 19",
+        "url": "/shlokas/34",
+        "note": "Uses kāryakāraṇayoḥ in the technical sense of effect and cause."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 40; Teeka id 31",
+        "url": "/shlokas/40",
+        "note": "Uses uddeśaḥ kāryaḥ in the gerundive sense."
+      },
+      {
+        "title": "Bidarahalli Srinivasa Tirtha, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 6; Tippani id 45",
+        "url": "/shlokas/33",
+        "note": "Uses ākāraśleṣaḥ kāryaḥ in the gerundive sense."
+      }
+    ]
+  },
+  {
+    "id": "pratiti",
+    "term": "pratīti (cognition or experiential apprehension)",
+    "script": "प्रतीति",
+    "kannada": "ಪ್ರತೀತಿ",
+    "aliases": [
+      "pratīti",
+      "pratītiḥ",
+      "pratītiriti",
+      "pratītiviṣayasya",
+      "pratītiviśeṣaṇam",
+      "pratītiprasaṅga",
+      "pratītibhede",
+      "प्रतीति",
+      "प्रतीतिः",
+      "अभावप्रतीति",
+      "ಪ್ರತೀತಿ"
+    ],
+    "category": "Epistemology",
+    "definition": {
+      "en": "Cognition, apprehension, or experiential appearance in consciousness. Literally, Teeka 12 gives the source examples “अस्त्यत्र घटः” (there is a pot here) and “नास्त्यत्र घटः” (there is no pot here). Calling pratīti broader and neutral between veridical and illusory cognition is a contextual synthesis of the commentary’s usage, not a separate literal gloss; pramiti specifically denotes valid knowledge where that contrast is made.",
+      "kn": "ಅನುಭವದ ಜ್ಞಾನ, ತಿಳಿವು ಅಥವಾ ಅರಿವಿಗೆ ಬರುವ ತೋರುವಿಕೆ. ತೀಕಾ ೧೨ರಲ್ಲಿ “अस्त्यत्र घटः” ಮತ್ತು “नास्त्यत्र घटः” ಎಂಬ ಜ್ಞಾನಗಳು ನೇರ ಮೂಲ ಉದಾಹರಣೆಗಳಾಗಿವೆ. ಪ್ರತೀತಿಯನ್ನು ಯಥಾರ್ಥ ಮತ್ತು ಭ್ರಮೆಯೆರಡಕ್ಕೂ ಸಾಮಾನ್ಯ ಪದವೆಂದು ಹೇಳುವುದು ವ್ಯಾಖ್ಯಾನಗಳ ಬಳಕೆಯಿಂದ ಮಾಡಿದ ವಿಸ್ತೃತ ನಿರ್ಣಯ; ಅದು ಇಲ್ಲಿ ನೇರ ಪದಾರ್ಥವಲ್ಲ. ಪ್ರಮಿತಿಯು ಯಥಾರ್ಥಜ್ಞಾನದ ಪ್ರತ್ಯೇಕ ಪದವಾಗಿ ವ್ಯತ್ಯಾಸಕ್ಕೆ ಬರುತ್ತದೆ."
+    },
+    "example": {
+      "text": "तथा च प्रतीतिः 'अस्त्यत्र घटः, स न शुक्लः' इति । एवं 'नास्त्यत्र घटः, अस्ति घटाभावः' इति ।",
+      "explanation": "Appeals to the undeniable occurrence of negative cognition in experience."
+    },
+    "reading_note": "The quoted passage is literal source wording for positive and negative pratīti. The broader distinction between pratīti and pramiti/bhrānti is a reader-facing interpretation of the commentary context, not a definition stated by these words alone.",
+    "grammar": {
+      "sanskrit": "प्रतीतिः (pratītiḥ): feminine action noun from प्रति-√इ (prati-√i, 'to go toward / apprehend').",
+      "explanation": "Corresponds to the passive verb प्रतीयते (pratīyate, 'is cognized / appears')."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 7",
+        "url": "/shlokas/33",
+        "note": "Uses pratītiḥ for an unintended reading that would arise without supplying iti."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 12",
+        "url": "/shlokas/33",
+        "note": "Cites the experiential cognition of a pot's absence."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 5; Tippani id 42",
+        "url": "/shlokas/33",
+        "note": "Examines how pratīti arises in the shell-silver objection."
+      }
+    ]
+  },
+  {
+    "id": "vishesha",
+    "term": "viśeṣa (specific distinguishing feature)",
+    "script": "विशेष",
+    "kannada": "ವಿಶೇಷ",
+    "aliases": [
+      "viśeṣa",
+      "viśeṣaṃ",
+      "viśeṣaḥ",
+      "viśeṣastu",
+      "viśeṣāt",
+      "विशेष",
+      "विशेषं",
+      "विशेषः",
+      "विशेषस्तु",
+      "विशेषात्",
+      "ವಿಶೇಷ",
+      "ವಿಶೇಷಂ",
+      "ವಿಶೇಷಃ"
+    ],
+    "category": "Logic and debate",
+    "definition": {
+      "en": "A specific difference or distinguishing feature. Literally in Teeka 13 the passage uses viśeṣāt for the distinction based on utility/non-utility for puruṣārtha, and in Teeka 14 viśeṣābhāvāt for lack of a distinguishing ground. Reading viśeṣa as the general dialectical deciding factor (vinigamaka) is a broader interpretive synthesis; it is not the source’s literal technical label for every use of the word.",
+      "kn": "ನಿರ್ದಿಷ್ಟ ಭೇದ ಅಥವಾ ವಿಂಗಡಿಸುವ ಲಕ್ಷಣ. ತೀಕಾ ೧೩ರಲ್ಲಿ ಪುರುಷಾರ್ಥಕ್ಕೆ ಉಪಯೋಗ–ಅನುಪಯೋಗಗಳ ಆಧಾರದ “ವಿಶೇಷಾತ್” ಮತ್ತು ತೀಕಾ ೧೪ರಲ್ಲಿ ವಿಶೇಷದ ಅಭಾವವನ್ನು ಸೂಚಿಸುವ “ವಿಶೇಷಾಭಾವಾತ್” ಎಂಬ ನೇರ ಪ್ರಯೋಗಗಳಿವೆ. ವಿಶೇಷವನ್ನು ತರ್ಕದ “ವಿನಿಗಮಕ”ಕ್ಕೆ ಹೋಲಿಸುವುದು ವಿಸ್ತೃತ ವ್ಯಾಖ್ಯಾನ; ಮೂಲ ಪಠ್ಯವು ಪದದ ಎಲ್ಲ ಬಳಕೆಗಳಿಗೂ ಇದನ್ನು ತಾಂತ್ರಿಕ ಪದವೆಂದು ಹೇಳಿಲ್ಲ."
+    },
+    "example": {
+      "text": "पुरुषार्थोपयोगानुपयोगाभ्यां विशेषात् — Because of the specific distinction consisting in utility versus non-utility for the highest human goal (Tattvasankhyana Teeka 13).",
+      "explanation": "Explains why the svatantra/asvatantra division is superior to alternative twofold divisions."
+    },
+    "reading_note": "In the cited passage viśeṣa indicates a specific distinguishing reason. Its analogy to a vinigamaka is an interpretive synthesis. Do not automatically conflate it with Dvaita’s technical svarūpa-viśeṣa or arguments concerning nirviśeṣa Brahman.",
+    "grammar": {
+      "sanskrit": "विशेषः (viśeṣaḥ): masculine noun from वि-√शिष् (vi-√śiṣ, 'to distinguish/specify').",
+      "explanation": "The ablative विशेषात् (viśeṣāt, 'because of a distinction') regularly introduces the decisive reason in an argument."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 13",
+        "url": "/shlokas/33",
+        "note": "Uses viśeṣāt to justify the svatantra/asvatantra classification."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 14",
+        "url": "/shlokas/33",
+        "note": "Uses viśeṣāt in testing rival subdivisions of asvatantra."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 13; Tippani id 82",
+        "url": "/shlokas/33",
+        "note": "Explains how viśeṣāt removes parity between two alternatives."
+      }
+    ]
+  },
+  {
+    "id": "duhkhasamstha",
+    "term": "duḥkhasaṃsthāḥ (souls currently situated in sorrow)",
+    "script": "दुःखसंस्था",
+    "kannada": "ದುಃಖಸಂಸ್ಥಾ",
+    "aliases": [
+      "duḥkhasaṃsthā",
+      "duḥkhasaṃsthāḥ",
+      "duḥkhasaṃsthānāṃ",
+      "duḥkhasaṃsthānām",
+      "दुःखसंस्था",
+      "दुःखसंस्थाः",
+      "दुःखसंस्थानां",
+      "ದುಃಖಸಂಸ್ಥಾ"
+    ],
+    "category": "Dvaita ontology",
+    "definition": {
+      "en": "Souls currently situated in sorrow. Literally, Teeka 23 glosses duḥkhasaṃsthāḥ as vartamānaduḥkhāḥ, “those presently experiencing sorrow.” The broader description “unliberated souls still in saṃsāra” follows from that context, but it is an interpretive expansion rather than the exact gloss.",
+      "kn": "ಪ್ರಸ್ತುತ ದುಃಖದಲ್ಲಿರುವ ಜೀವರು. ತೀಕಾ ೨೩ “ವರ್ತಮಾನದುಃಖಾಃ” (ಪ್ರಸ್ತುತ ದುಃಖ ಅನುಭವಿಸುವವರು) ಎಂದು ನೇರ ಪದಾರ್ಥ ನೀಡುತ್ತದೆ. “ಸಂಸಾರದಲ್ಲಿರುವ ಮುಕ್ತರಾಗದ ಜೀವರು” ಎಂಬ ವಿಸ್ತೃತ ವಿವರಣೆ ಈ ಸಂದರ್ಭದಿಂದ ಬಂದಿರುವ ವ್ಯಾಖ್ಯೆಯಾಗಿದೆ; ಇದು ನೇರ ಪದಾರ್ಥವಲ್ಲ."
+    },
+    "example": {
+      "text": "स्पृष्टदुःखा विमुक्ताश्च दुःखसंस्था इति द्विधा ॥ विमुक्ता दुःखात् । दुःखसंस्था वर्तमानदुःखाः — Those touched by sorrow are twofold: the liberated and those situated in sorrow; duḥkhasaṃsthāḥ means those presently in sorrow (Tattvasankhyana 4 and Teeka 23).",
+      "explanation": "Distinguishes souls still bound in saṃsāra from liberated souls who previously experienced sorrow."
+    },
+    "reading_note": "Source wording distinguishes duḥkhasaṃsthāḥ from vimuktāḥ and glosses the former as vartamānaduḥkhāḥ. Calling every duḥkhasaṃsthā a “saṃsārin” is the broader doctrinal interpretation; keep the exact source gloss distinct.",
+    "grammar": {
+      "sanskrit": "दुःखसंस्थाः (duḥkhasaṃsthāḥ): masculine nominative plural of दुःखसंस्थ (दुःख + संस्थ, 'abiding in sorrow').",
+      "explanation": "In the verse sandhi before इति, final visarga drops: दुःखसंस्था इति (duḥkhasaṃsthā iti)."
+    },
+    "sources": [
+      {
+        "title": "Tattvasankhyana, Shloka 4",
+        "locator": "Grantha 2; Shloka id 36; first and second pādas",
+        "url": "/shlokas/36",
+        "note": "Primary verse introducing and subdividing duḥkhasaṃsthāḥ."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teekas 23 and 24",
+        "locator": "Grantha 2; parent Shloka id 36; Teeka ids 23 and 24",
+        "url": "/shlokas/36",
+        "note": "Glosses duḥkhasaṃsthāḥ as vartamānaduḥkhāḥ and introduces their twofold division."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 26",
+        "locator": "Grantha 2; parent Shloka id 37; Teeka id 26",
+        "url": "/shlokas/37",
+        "note": "Recapitulates the division of duḥkhasaṃsthāḥ."
+      }
+    ]
+  },
+  {
+    "id": "prakrti",
+    "term": "prakṛti / jaḍaprakṛti (primordial insentient nature)",
+    "script": "प्रकृति / जडप्रकृतिः",
+    "kannada": "ಪ್ರಕೃತಿ / ಜಡಪ್ರಕೃತಿ",
+    "aliases": [
+      "prakṛti",
+      "prakriti",
+      "prakṛtiḥ",
+      "prakṛtireva",
+      "prakṛtiśca",
+      "prakṛtiṃ",
+      "jaḍaprakṛtiḥ",
+      "प्रकृति",
+      "प्रकृतिः",
+      "जडप्रकृतिः",
+      "ಪ್ರಕೃತಿ",
+      "ಪ್ರಕೃತಿಃ"
+    ],
+    "category": "Dvaita ontology",
+    "definition": {
+      "en": "Primordial insentient material nature (also called pradhāna or jaḍaprakṛti, Tippani 71). In Tattvasaṅkhyāna 9 (Teeka 33), prakṛti is listed among the eternal (nitya) insentient entities; in Teeka 37, Jayatīrtha explains that in its subtle unmanifest state prior to modification, it is designated simply as prakṛti rather than by the names of its twenty-four evolutes beginning with Mahat.",
+      "kn": "ಮೂಲ ಜಡಪ್ರಕೃತಿ (ಪ್ರಧಾನ — ಟಿಪ್ಪಣಿ ೭೧). ತತ್ತ್ವಸಂಖ್ಯಾನ ೯ರಲ್ಲಿ (ತೀಕಾ ೩೩) ಪ್ರಕೃತಿಯನ್ನು ನಿತ್ಯ ಅಚೇತನ ತತ್ತ್ವಗಳಲ್ಲಿ ಎಣಿಸಲಾಗಿದೆ; ತೀಕಾ ೩೭ರಲ್ಲಿ ವಿಕಾರ ಹೊಂದುವ ಮೊದಲು ಸೂಕ್ಷ್ಮಾವಸ್ಥೆಯಲ್ಲಿರುವಾಗ ಅದನ್ನು ಮಹದಾದಿ ಹೆಸರುಗಳಿಂದ ಕರೆಯದೆ 'ಪ್ರಕೃತಿ' ಎಂದೇ ಕರೆಯಲಾಗುತ್ತದೆ ಎಂದು ವಿವರಿಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "न हि सूक्ष्मरूपे महदादिव्यवहारः स्यात् किं तु प्रकृतिरेव सोच्यते — In its subtle form, the designation 'Mahat and the rest' does not apply; rather, it is called prakṛti alone (Tattvasankhyana Teeka 37).",
+      "explanation": "Explains why unmanifest prakṛti is eternal while its twenty-four evolutes are non-eternal."
+    },
+    "reading_note": "See also nitya-anitya (on prakṛti as eternal), bhavarupa-avidya (on triguṇa prakṛti as a veil), and bhedabheda-amsha-amshi (on prakṛti as nityānitya with respect to its modifications).",
+    "grammar": {
+      "sanskrit": "प्रकृतिः (prakṛtiḥ): feminine noun from प्र-√कृ (pra-√kṛ, 'to bring forth / originate').",
+      "explanation": "In the verse, प्रकृतिः + एव + च combines by sandhi into प्रकृतिरेव च (prakṛtireva ca)."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 33",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 33",
+        "url": "/shlokas/41",
+        "note": "Comments on prakṛtireva ca among eternal insentient entities."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 37",
+        "locator": "Grantha 2; parent Shloka id 42; Teeka id 37",
+        "url": "/shlokas/42",
+        "note": "Distinguishes subtle unmanifest prakṛti from its twenty-four evolutes."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 11; Tippani id 71",
+        "url": "/shlokas/33",
+        "note": "Identifies pradhāna as jaḍaprakṛtiḥ."
+      }
+    ]
+  },
+  {
+    "id": "dharmin",
+    "term": "dharmin (property-bearer or subject)",
+    "script": "धर्मी",
+    "kannada": "ಧರ್ಮೀ",
+    "aliases": [
+      "dharmī",
+      "dharmin",
+      "taddharmīghaṭakābhāvasya",
+      "taddharmīghaṭakābhāvaparamparāsvīkāre",
+      "धर्मी",
+      "तद्धर्मीघटकाभावस्य",
+      "ಧರ್ಮೀ"
+    ],
+    "category": "Epistemology and debate",
+    "definition": {
+      "en": "The property-bearer or subject that possesses a property (dharma/prakāra). In the shell-silver analysis, the assignment depends on the view: Tippani 40 (Sri Satyadharma Teertharu) states under saṃsargāropa that the dharmin is śukti (the shell), the qualifier is rajatatva (silverness), and the relation is samavāya. Tippani 38 (Sri Raghavendra Tirtha, Rayaru) discusses silver (rajatam) and the two readings. The two passages should not be treated as making a single view-independent assignment.",
+      "kn": "ಧರ್ಮ ಅಥವಾ ಪ್ರಕಾರವನ್ನು ಹೊಂದಿರುವ ಧರ್ಮೀ ಅಥವಾ ವಿಷಯವಸ್ತು. ಶುಕ್ತಿ–ರಜತ ವಿಶ್ಲೇಷಣೆಯಲ್ಲಿ ಧರ್ಮೀ ನಿರ್ಣಯವು ಪಕ್ಷವನ್ನು ಅವಲಂಬಿಸಿದೆ: ಟಿಪ್ಪಣಿ ೪೦ (ಶ್ರೀ ಸತ್ಯಧರ್ಮ ತೀರ್ಥರು) ಸಂಸರ್ಗಾರೋಪಪಕ್ಷದಲ್ಲಿ ಧರ್ಮೀ ಶುಕ್ತಿ, ಪ್ರಕಾರ ರಜತತ್ವ, ಸಂಬಂಧ ಸಮವಾಯವೆಂದು ಹೇಳುತ್ತದೆ. ಟಿಪ್ಪಣಿ ೩೮ (ಶ್ರೀ ರಾಘವೇಂದ್ರತೀರ್ಥರು, ರಾಯರು) ರಜತವನ್ನು ಚರ್ಚಿಸಿ ಎರಡೂ ಪಕ್ಷಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ. ಈ ಹೇಳಿಕೆಗಳನ್ನು ಪಕ್ಷನಿರಪೇಕ್ಷವಾದ ಒಂದೇ ನಿರ್ಣಯವೆಂದು ತಿಳಿಯಬಾರದು."
+    },
+    "example": {
+      "text": "इदं रजतमिति प्रतीतौ संसर्गारोपपक्षे धर्मी शुक्तिकादिः, प्रकारस्तु रजतत्वं, सम्बन्धः समवायः — In the cognition 'this is silver,' on the saṃsargāropa view the property-bearer (dharmin) is the shell, the qualifier is silverness, and the relation is inherence (Tippani 40).",
+      "explanation": "Analyzes the three components of a relational cognition."
+    },
+    "reading_note": "Compare adhikarana (the spatial or conceptual locus in which an absence is stated); dharmin specifically denotes the subject bearing a property or attribute.",
+    "grammar": {
+      "sanskrit": "धर्मी (dharmī): masculine nominative singular of धर्मिन् (dharmin = धर्म + इन्, 'possessing a property').",
+      "explanation": "In compounds, the stem appears as धर्मि- (dharmi-), though some printed texts retain धर्मी-."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 5",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 5",
+        "url": "/shlokas/33",
+        "note": "Mentions dharmī alongside silverness and their relation."
+      },
+      {
+        "title": "Sri Raghavendra Tirtha (Rayaru), Tippani 38, and Sri Satyadharma Teertharu, Tippani 40",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 5; Tippanis 38 and 40",
+        "url": "/shlokas/33",
+        "note": "Tippani 38 (Rayaru) explains both tādātmyāropa and saṃsargāropa; Tippani 40 (Sri Satyadharma Teertharu) explicitly assigns dharmin, prakāra, and sambandha under saṃsargāropa."
+      }
+    ]
+  },
+  {
+    "id": "vyakti",
+    "term": "vyakti (individual instance or manifestation)",
+    "script": "व्यक्ति",
+    "kannada": "ವ್ಯಕ್ತಿ",
+    "aliases": [
+      "vyakti",
+      "vyaktireva",
+      "vyaktikramaṃ",
+      "vyaktidvayamātravṛttitvāditi",
+      "व्यक्तिरिति",
+      "व्यक्तिक्रमं",
+      "ವ್ಯಕ್ತಿಕ್ರಮಂ"
+    ],
+    "category": "Ontology and grammar",
+    "definition": {
+      "en": "Primarily denotes a concrete individual instance or particular entity (contrasted with a general class or division-mark, prakāra). In Tattvasaṅkhyāna Teeka 11 and Tippani 73, Jayatīrtha and Kāśī Timmaṇācārya use vyakti to argue that saying 'two tattvas' instead of 'twofold tattva' would wrongly imply that dependent reality is a single individual like the independent Lord.",
+      "kn": "ಪ್ರಧಾನವಾಗಿ ಒಂದು ವರ್ಗ ಅಥವಾ ಪ್ರಕಾರದೊಳಗಿನ ನಿರ್ದಿಷ್ಟ ಏಕವ್ಯಕ್ತಿ ಅಥವಾ ಪದಾರ್ಥ (ವ್ಯಕ್ತಿ). ತತ್ತ್ವಸಂಖ್ಯಾನ ತೀಕಾ ೧೧ ಮತ್ತು ಟಿಪ್ಪಣಿ ೭೩ರಲ್ಲಿ 'ದ್ವಿವಿಧಂ ತತ್ತ್ವಮ್' ಎನ್ನುವುದಕ್ಕೆ ಬದಲಾಗಿ 'ದ್ವೇ ತತ್ತ್ವೇ' ಎಂದಿದ್ದರೆ, ಸ್ವತಂತ್ರ ತತ್ತ್ವದಂತೆಯೇ ಪರತಂತ್ರ ತತ್ತ್ವವೂ ಒಂದೇ ವ್ಯಕ್ತಿಯಾಗಿಬಿಡುತ್ತಿತ್ತು ಎಂಬ ತರ್ಕದಲ್ಲಿ ಈ ಪದವನ್ನು ಬಳಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "स्वतन्त्रमिव परतन्त्रमेका व्यक्तिरेव प्रसज्येत — Like the independent [Lord], the dependent [reality] too would turn out to be a single individual (Tattvasankhyana Teeka 11).",
+      "explanation": "Explains why the verse uses dvividham ('twofold') rather than dve ('two')."
+    },
+    "reading_note": "In Tippani 185 (under Shloka 9, /shlokas/41), the compound vyaktikrama uses vyakti in a distinct sense—'order of manifestation' of eternal phonemes in Brahman's cognition—rather than 'individual particular.'",
+    "grammar": {
+      "sanskrit": "व्यक्तिः (vyaktiḥ): feminine noun from वि-√अञ्ज् (vi-√añj, 'to make distinct / manifest').",
+      "explanation": "Hence the dual usage: 'distinct individual particular' (Teeka 11) and 'manifestation' (Tippani 185)."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 11",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 11",
+        "url": "/shlokas/33",
+        "note": "Uses ekā vyaktireva for a single individual entity."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 11; Tippani id 73",
+        "url": "/shlokas/33",
+        "note": "Uses vyaktidvayamātravṛttitvāt to explain duality."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 185",
+        "url": "/shlokas/41",
+        "note": "Uses vyaktikrama in the sense of sequence of manifestation."
+      }
+    ]
+  },
+  {
+    "id": "purvapaksha-siddhanta",
+    "term": "pūrvapakṣa and siddhānta (prima facie view and established conclusion)",
+    "script": "पूर्वपक्ष / सिद्धान्त",
+    "kannada": "ಪೂರ್ವಪಕ್ಷ / ಸಿದ್ಧಾಂತ",
+    "aliases": [
+      "pūrvapakṣa",
+      "purvapaksha",
+      "pūrvapakṣe",
+      "siddhānta",
+      "siddhanta",
+      "siddhānte",
+      "siddhāntaḥ",
+      "siddhāntī",
+      "पूर्वपक्ष",
+      "पूर्वपक्षे",
+      "सिद्धान्त",
+      "सिद्धान्ते",
+      "सिद्धान्तः",
+      "सिद्धान्ती",
+      "ಪೂರ್ವಪಕ್ಷ",
+      "ಸಿದ್ಧಾಂತ",
+      "ಸಿದ್ಧಾಂತೇ"
+    ],
+    "category": "Debate and method",
+    "definition": {
+      "en": "In dialectical exposition, pūrvapakṣa is the prima facie position or objection raised for examination (with pūrvapakṣin denoting its proponent), and siddhānta is the established conclusion or doctrinal position upheld (with siddhāntin denoting its proponent).",
+      "kn": "ವಾದಸಂಪ್ರದಾಯದಲ್ಲಿ ವಿಮರ್ಶೆಗಾಗಿ ಮಂಡಿಸುವ ಪ್ರತಿಪಕ್ಷ ಅಥವಾ ಆಕ್ಷೇಪವೇ 'ಪೂರ್ವಪಕ್ಷ' (ಅದರ ಪ್ರತಿಪಾದಕ ಪೂರ್ವಪಕ್ಷಿ); ಸ್ಥಾಪಿತವಾದ ನಿರ್ಣಯ ಅಥವಾ ಸಿದ್ಧಾಂತವೇ 'ಸಿದ್ಧಾಂತ' (ಅದರ ಪ್ರತಿಪಾದಕ ಸಿದ್ಧಾಂತಿ)."
+    },
+    "example": {
+      "text": "…इत्युक्तावनत्यन्तसमाहितमनस्कं पूर्वपक्षिणमिदानीं तन्मङ्गलस्य ग्रन्थे निवेशनमपि प्रात्यक्षिकमित्युक्त्या तोषयति — Tippani 24 (Teeka 3).",
+      "explanation": "Shows the commentator answering a pūrvapakṣin's objection regarding the inclusion of maṅgala in the text."
+    },
+    "reading_note": "In Dvaita commentaries, siddhānta refers to the school's established position, while pūrvapakṣa states the objection or rival view being tested in that step of the argument.",
+    "grammar": {
+      "sanskrit": "पूर्वपक्ष (pūrva-pakṣa, 'prior/prima facie side') and सिद्धान्त (siddhānta, 'established end/conclusion').",
+      "explanation": "Agent nouns in -in (-पक्षिन्, -सिद्धान्तिन्) designate the person holding the respective view."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 24",
+        "url": "/shlokas/33",
+        "note": "Refers to the pūrvapakṣin's objection on maṅgala."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 20; Tippani id 123",
+        "url": "/shlokas/34",
+        "note": "Uses ānuṣaṅgikasiddhāntatvena in refuting a rival view."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 128",
+        "url": "/shlokas/35",
+        "note": "States a pūrvapakṣyāśaya regarding co-location of dependence and sorrowlessness."
+      }
+    ]
+  },
+  {
+    "id": "pratyaya-affix-cognition",
+    "term": "pratyaya (grammatical affix; also cognition)",
+    "script": "प्रत्यय",
+    "kannada": "ಪ್ರತ್ಯಯ",
+    "aliases": [
+      "pratyaya",
+      "pratyayaḥ",
+      "pratyayasya",
+      "धाप्रत्ययेन",
+      "धाप्रत्ययः",
+      "क्त्वाप्रत्ययेन",
+      "प्रत्यय",
+      "प्रत्ययः",
+      "प्रत्ययस्य",
+      "प्रत्यये",
+      "ಪ್ರತ್ಯಯ",
+      "ಕ್ತ್ವಾಪ್ರತ್ಯಯೇನ"
+    ],
+    "category": "Grammar and epistemology",
+    "definition": {
+      "en": "Primarily a grammatical affix or suffix added to a root or stem to form words or express grammatical categories (such as ap-pratyaya, ktvā-pratyaya, or dhā-pratyaya in the commentaries). In philosophical discussion, pratyaya can also mean cognition or apprehension.",
+      "kn": "ಪ್ರಧಾನವಾಗಿ ಧಾತು ಅಥವಾ ಪ್ರಕೃತಿಗೆ ಸೇರಿ ಪದ ಅಥವಾ ಅರ್ಥವನ್ನು ನಿಷ್ಪನ್ನಗೊಳಿಸುವ ವ್ಯಾಕರಣ ಪ್ರತ್ಯಯ (ಉದಾ: ಅಪ್, ಕ್ತ್ವಾ, ಧಾ ಪ್ರತ್ಯಯಗಳು). ತಾತ್ತ್ವಿಕ ಚರ್ಚೆಯಲ್ಲಿ 'ಪ್ರತ್ಯಯ' ಎಂಬುದು ಜ್ಞಾನ ಅಥವಾ ಪ್ರತೀತಿ ಎಂಬ ಅರ್ಥದಲ್ಲೂ ಬರುತ್ತದೆ."
+    },
+    "example": {
+      "text": "'ऋदोरप्' इति अप्प्रत्यय एव भवतीत्युक्त्या … — Tippani 2 (Teeka 1).",
+      "explanation": "Cites the grammatical suffix ap rather than ghañ in deriving a word from the root √stṛ."
+    },
+    "reading_note": "See the dedicated entry on -dhā / -vidha (dha-pratyaya) for the suffix forming division words such as dvidhā and pañcadhā.",
+    "grammar": {
+      "sanskrit": "प्रत्ययः (pratyayaḥ): masculine noun from प्रति-√इ (prati-√i).",
+      "explanation": "Often compounded with the name of the specific suffix (e.g., अप्प्रत्यय, क्त्वाप्रत्ययेन, धाप्रत्ययेन)."
+    },
+    "sources": [
+      {
+        "title": "Sri Raghavendra Tirtha (Rayaru), Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 2",
+        "url": "/shlokas/33",
+        "note": "Discusses the ap-pratyaya on √stṛ."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 17; Tippani id 108",
+        "url": "/shlokas/34",
+        "note": "Notes the force of the dhā-pratyaya."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 22",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 22",
+        "url": "/shlokas/35",
+        "note": "Explains how the dhā-pratyaya applies."
+      }
+    ]
+  },
+  {
+    "id": "samanya-technical",
+    "term": "sāmānya (general definition, prior division, or common class)",
+    "script": "सामान्य",
+    "kannada": "ಸಾಮಾನ್ಯ",
+    "aliases": [
+      "sāmānyaviśeṣāṇām",
+      "sāmānyavyāptau",
+      "tattvasāmānyalakṣaṇābhidhānena",
+      "tattvasāmānyalakṣaṇamaṅgīkartuṃ",
+      "saṃsargasāmānyasya",
+      "सामान्यविशेषाणाम्",
+      "सामान्यव्याप्तौ",
+      "तत्त्वसामान्यलक्षणाभिधानेन",
+      "तत्त्वसामान्यलक्षणमङ्गीकर्तुं",
+      "संसर्गसामान्यस्य",
+      "ಸಾಮಾನ್ಯವಿಶೇಷಾಣಾಮ್",
+      "ತತ್ತ್ವಸಾಮಾನ್ಯಲಕ್ಷಣಾಭಿಧಾನೇನ"
+    ],
+    "category": "Method and logic",
+    "definition": {
+      "en": "In technical commentary usage—distinct from ordinary adverbial sāmānyataḥ/sāmānyena ('in general')—sāmānya denotes a general or common aspect, such as a general definition (sāmānya-lakṣaṇa / tattva-sāmānya-lakṣaṇa), a general statement/division prior to specific subdivisions (sāmānyoddeśa / sāmānya-vibhāga), a general rule or concomitance (sāmānya-vyāpti), or a generic class/property (as in saṃsarga-sāmānya).",
+      "kn": "ಸಾಮಾನ್ಯವಾದ 'ಸಾಮಾನ್ಯತಃ / ಸಾಮಾನ್ಯೇನ' (ಸಾಮಾನ್ಯವಾಗಿ) ಎಂಬ ಕ್ರಿಯಾವಿಶೇಷಣಕ್ಕಿಂತ ಭಿನ್ನವಾಗಿ, ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ 'ಸಾಮಾನ್ಯ' ಎಂಬುದು ಸಾಮಾನ್ಯ ಲಕ್ಷಣ (ತತ್ತ್ವಸಾಮಾನ್ಯಲಕ್ಷಣ), ವಿಶೇಷ ವಿಭಾಗಕ್ಕಿಂತ ಮೊದಲಿನ ಸಾಮಾನ್ಯ ಉದ್ದೇಶ-ವಿಭಾಗ (ಸಾಮಾನ್ಯೋದ್ದೇಶ/ವಿಭಾಗ), ಸಾಮಾನ್ಯ ವ್ಯಾಪ್ತಿ, ಅಥವಾ ವರ್ಗ/ಸಾಮಾನ್ಯ ಧರ್ಮ (ಉದಾ: ಸಂಸರ್ಗಸಾಮಾನ್ಯ) ಎಂಬ ಅರ್ಥಗಳಲ್ಲಿ ಬಳಕೆಯಾಗುತ್ತದೆ."
+    },
+    "example": {
+      "text": "संसर्गसामान्यस्य सत्त्वेन आरोपासम्भवात् — Tippani 117 (Teeka 19).",
+      "explanation": "Uses saṃsarga-sāmānya ('generality of relation') in arguing against an objection on superimposition."
+    },
+    "reading_note": "Adverbial occurrences like sāmānyataḥ and sāmānyena are excluded from this entry's aliases; see also uddeśa, lakshana, vishesha, and vyāpti.",
+    "grammar": {
+      "sanskrit": "सामान्य (sāmānya): neuter noun/adjective from समान (samāna, 'same/common').",
+      "explanation": "Frequently forms tatpuruṣa or karmadhāraya compounds such as तत्त्वसामान्यलक्षण, सामान्यव्याप्ति, and संसर्गसामान्य."
+    },
+    "sources": [
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 2; Tippani id 19",
+        "url": "/shlokas/33",
+        "note": "Contrasts unstated general cause with specific efficient cause."
+      },
+      {
+        "title": "Bidarahalli Srinivasa Tirtha, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 19; Tippani id 117",
+        "url": "/shlokas/34",
+        "note": "Discusses saṃsargasāmānyasya."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 130",
+        "url": "/shlokas/35",
+        "note": "Discusses pratiyogitvasāmānyasya."
+      }
+    ]
+  },
+  {
+    "id": "sutra",
+    "term": "sūtra (Pāṇinian grammatical rule or Brahmasūtra)",
+    "script": "सूत्र",
+    "kannada": "ಸೂತ್ರ",
+    "aliases": [
+      "sūtra",
+      "sutra",
+      "sūtrakṛtā",
+      "सूत्र",
+      "सूत्रे",
+      "सूत्रकृता",
+      "ಸೂತ್ರ",
+      "ಸೂತ್ರೇ",
+      "ಸೂತ್ರಾರ್ಥಃ"
+    ],
+    "category": "Grammar and scripture",
+    "definition": {
+      "en": "A concise aphoristic rule. In the commentaries, sūtra refers either to a rule of Pāṇinian grammar (such as 'prathane vāvaśabde' in Tippani 2) or to the Brahmasūtras (Bādarāyaṇa's sūtras, referenced via sūtrakṛt or sūtrabhāṣya).",
+      "kn": "ಸಂಕ್ಷಿಪ್ತವಾದ ಶಾಸ್ತ್ರಸೂತ್ರ. ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ 'ಸೂತ್ರ' ಎಂಬುದು ಪಾಣಿನಿ ವ್ಯಾಕರಣದ ಸೂತ್ರವನ್ನಾಗಲೀ (ಉದಾ: 'ಪ್ರಥನೇ ವಾವಶಬ್ದೇ' — ಟಿಪ್ಪಣಿ ೨) ಅಥವಾ ಬಾದರಾಯಣರ ಬ್ರಹ್ಮಸೂತ್ರಗಳನ್ನಾಗಲೀ (ಸೂತ್ರಕೃತ, ಸೂತ್ರಭಾಷ್ಯ) ಸೂಚಿಸುತ್ತದೆ."
+    },
+    "example": {
+      "text": "'प्रथने वावशब्दे' इति सूत्रे शब्दविषयविस्तृतिविवक्षायां स्तृ धातोर्घञ् न भवति — Tippani 2 (Teeka 1).",
+      "explanation": "Cites a grammatical sūtra to explain word derivation."
+    },
+    "reading_note": "Verify from context whether a passage cites a Pāṇinian grammatical rule or a Brahmasūtra / sūtrabhāṣya passage.",
+    "grammar": {
+      "sanskrit": "सूत्रम् (sūtram): neuter noun (lit. 'thread/rule'), commonly appearing in locative सूत्रे (sūtre, 'in the sūtra').",
+      "explanation": "Compounds such as सूत्रकृता (sūtrakṛtā, 'by the sūtra-author') and सूत्रभाष्यादौ (sūtrabhāṣyādau) clarify which tradition is meant."
+    },
+    "sources": [
+      {
+        "title": "Sri Raghavendra Tirtha (Rayaru), Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 2",
+        "url": "/shlokas/33",
+        "note": "Cites a grammatical sūtra on suffix selection."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 19; Tippani id 118",
+        "url": "/shlokas/34",
+        "note": "Refers to sūtrabhāṣyādau."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 128",
+        "url": "/shlokas/35",
+        "note": "Notes alignment with a sūtra statement."
+      }
+    ]
+  },
+  {
+    "id": "tatparya",
+    "term": "tātparya (intended purport of a statement or work)",
+    "script": "तात्पर्य",
+    "kannada": "ತಾತ್ಪರ್ಯ",
+    "aliases": [
+      "tātparya",
+      "tatparya",
+      "tātparyam",
+      "tātparyaṃ",
+      "tātparyāt",
+      "तात्पर्य",
+      "तात्पर्यम्",
+      "तात्पर्यं",
+      "तात्पर्यात्",
+      "ತಾತ್ಪರ್ಯ",
+      "ತಾತ್ಪರ್ಯಂ"
+    ],
+    "category": "Exegesis and texts",
+    "definition": {
+      "en": "The intended purport or drift of a text, rule, or expression (from tat-para, 'aimed at that'). In the commentaries, tātparya / tātparyāt indicates what a passage is meant to convey, and also appears in titles of Madhva's works such as Gītātātparya.",
+      "kn": "ಒಂದು ವಾಕ್ಯ, ಸೂತ್ರ ಅಥವಾ ಗ್ರಂಥದ ಮುಖ್ಯ ಉದ್ದೇಶ ಅಥವಾ ಭಾವಾರ್ಥ (ತತ್ಪರ). ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ 'ತಾತ್ಪರ್ಯ / ತಾತ್ಪರ್ಯಾತ್' ಎಂಬುದು ವಾಕ್ಯದ ವಿವಕ್ಷಿತ ಅರ್ಥವನ್ನು ಸೂಚಿಸುತ್ತದೆ; 'ಗೀತಾತಾತ್ಪರ್ಯ' ಮುಂತಾದ ಗ್ರಂಥನಾಮಗಳಲ್ಲೂ ಬರುತ್ತದೆ."
+    },
+    "example": {
+      "text": "दुःखसंसर्गात्यन्ताभावाधिकरणत्वञ्च दुःखास्पृष्टत्वम्' इत्यत्र तात्पर्यात् — Tippani 129 (Teeka 21).",
+      "explanation": "States the intended purport of the definition of duḥkhāspṛṣṭatva."
+    },
+    "reading_note": "Distinguish exegetical tātparya ('purport') from book titles such as Gītātātparya or Tātparyacandrikā when reading compound citations.",
+    "grammar": {
+      "sanskrit": "तात्पर्यम् (tātparyam): neuter abstract noun from तत्पर (tat-para, 'intent on that') + -य (-ya).",
+      "explanation": "Ablative तात्पर्यात् (tātparyāt) often means 'in view of the purport of'."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11",
+        "url": "/shlokas/33",
+        "note": "Cites the thirteenth-chapter Gītātātparya."
+      },
+      {
+        "title": "Bidarahalli Srinivasa Tirtha, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 18; Tippani id 112",
+        "url": "/shlokas/34",
+        "note": "Discusses tātparya regarding sadā."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 129",
+        "url": "/shlokas/35",
+        "note": "States the purport of duḥkhāspṛṣṭatva."
+      }
+    ]
+  },
+  {
+    "id": "bhashya",
+    "term": "bhāṣya (authoritative commentary, especially of Madhva)",
+    "script": "भाष्य",
+    "kannada": "ಭಾಷ್ಯ",
+    "aliases": [
+      "bhāṣya",
+      "bhashya",
+      "bhāṣye",
+      "भाष्य",
+      "भाष्ये",
+      "बृहद्भाष्ये",
+      "सूत्रभाष्यादौ",
+      "ಭಾಷ್ಯ",
+      "ಬೃಹದ್ಭಾಷ್ಯೇ"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "An authoritative explanatory commentary on foundational texts. In these tippanis, bhāṣya (and bhāṣyakṛt for the commentary's author) refers to Śrī Madhvācārya's foundational bhāṣyas, such as the Brahmasūtrabhāṣya, Gītābhāṣya, and Bṛhadāraṇyakabhāṣya (Bṛhadbhāṣya).",
+      "kn": "ಮೂಲಗ್ರಂಥಗಳ ವಿಸ್ತೃತ ವ್ಯಾಖ್ಯಾನ. ಈ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ 'ಭಾಷ್ಯ' (ಮತ್ತು ಭಾಷ್ಯಕೃತ್) ಎಂಬುದು ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ ಬ್ರಹ್ಮಸೂತ್ರಭಾಷ್ಯ, ಗೀತಾಭಾಷ್ಯ, ಬೃಹದಾರಣ್ಯಕಭಾಷ್ಯ (ಬೃಹದ್ಭಾಷ್ಯ) ಮುಂತಾದ ಭಾಷ್ಯಗ್ರಂಥಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ."
+    },
+    "example": {
+      "text": "यथोक्तं बृहद्भाष्ये । सुवरिति प्रतिष्ठा द्वे प्रतिष्ठे द्वे एते अक्षर इत्यत्र — Tippani 7 (Teeka 1).",
+      "explanation": "Cites the Bṛhadbhāṣya in explaining a scriptural passage."
+    },
+    "reading_note": "Check the qualifying word or context to see whether a specific bhāṣya (such as Bṛhadbhāṣya or Sūtrabhāṣya) is being cited.",
+    "grammar": {
+      "sanskrit": "भाष्यम् (bhāṣyam): neuter noun from √भाष् (√bhāṣ, 'to speak/explain').",
+      "explanation": "Locative singular भाष्ये (bhāṣye) means 'in the Bhāṣya'."
+    },
+    "sources": [
+      {
+        "title": "Bidarahalli Srinivasa Tirtha, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 7",
+        "url": "/shlokas/33",
+        "note": "Quotes the Bṛhadbhāṣya."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 19; Tippani id 118",
+        "url": "/shlokas/34",
+        "note": "Refers to sūtrabhāṣyādau."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 22; Tippani id 133",
+        "url": "/shlokas/35",
+        "note": "Refers to bhāṣyakṛt."
+      }
+    ]
+  },
+  {
+    "id": "panini-rules",
+    "term": "Pāṇini (grammarian and rules of Sanskrit grammar)",
+    "script": "पाणिनि",
+    "kannada": "ಪಾಣಿನಿ",
+    "aliases": [
+      "pāṇini",
+      "panini",
+      "pāṇininā",
+      "पाणिनि",
+      "पाणिनिना",
+      "ಪಾಣಿನಿ"
+    ],
+    "category": "Grammar",
+    "definition": {
+      "en": "The ancient Sanskrit grammarian Pāṇini, author of the Aṣṭādhyāyī, and the grammatical rules of his system invoked in the commentaries and word-meaning notes to explain roots, affixes, compounds, and word ordering.",
+      "kn": "ಅಷ್ಟಾಧ್ಯಾಯಿಯ ಕರ್ತೃವಾದ ಪ್ರಾಚೀನ ಸಂಸ್ಕೃತ ವ್ಯಾಕರಣಕಾರ ಪಾಣಿನಿ ಮತ್ತು ಧಾತು, ಪ್ರತ್ಯಯ, ಸಮಾಸ, ಪದಕ್ರಮಗಳನ್ನು ವಿವರಿಸಲು ವ್ಯಾಖ್ಯಾನ ಹಾಗೂ ಪದಾರ್ಥಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿಸುವ ಪಾಣಿನಿ ವ್ಯಾಕರಣ ನಿಯಮಗಳು."
+    },
+    "example": {
+      "text": "स्तृणातेः \"प्रथनेवावशब्दे\" इति घञो निषेधात् — Tippani 11 (Teeka 1).",
+      "explanation": "The ṭippaṇī cites the grammatical rule 'prathane vāv aśabde' to explain why the ghañ suffix is barred for √stṛ in the sense of verbal expansion. The record quotes the rule but does not name Pāṇini; identifying it as a Pāṇinian sūtra is an editorial gloss."
+    },
+    "reading_note": "See also related grammar entries such as dha-pratyaya, samasa-vyasa, and upalakshana-itthambhuta.",
+    "grammar": {
+      "sanskrit": "पाणिनिः (pāṇiniḥ): masculine proper noun; instrumental singular पाणिनिना (pāṇininā, 'by Pāṇini').",
+      "explanation": "In the corpus, references appear in both Sanskrit/transliterated notes and English word-meaning notes."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11",
+        "url": "/shlokas/33",
+        "note": "Quotes the rule \"प्रथनेवावशब्दे\" (ghañ prohibited) in deriving a word from √stṛ; the record's English summary calls this Paninian grammar."
+      },
+      {
+        "title": "Sri Raghavendra Tirtha (Rayaru), Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 22; Tippani id 131",
+        "url": "/shlokas/35",
+        "note": "Pāṇini (5.3.42) is named only in the editorial word-meaning gloss on the dhā suffix for numerals, not in the original ṭippaṇī text."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 36; Teeka id 23; Tippani id 139",
+        "url": "/shlokas/36",
+        "note": "Pāṇini is named only in the editorial word-meaning gloss on word ordering, not in the original ṭippaṇī text."
+      }
+    ]
+  },
+  {
+    "id": "tattvanirnaya",
+    "term": "Tattvanirṇaya / Viṣṇutattvanirṇaya (and its commentary)",
+    "script": "तत्त्वनिर्णय",
+    "kannada": "ತತ್ತ್ವನಿರ್ಣಯ",
+    "aliases": [
+      "tattvanirṇaya",
+      "tattvanirnaya",
+      "viṣṇutattvanirṇaya",
+      "vishnutattvanirnaya",
+      "तत्त्वनिर्णय",
+      "तत्त्वनिर्णयटीकायाम्",
+      "तत्त्वनिर्णयटीकायां",
+      "ವಿಷ್ಣುತತ್ತ್ವನಿರ್ಣಯ",
+      "ತತ್ತ್ವನಿರ್ಣಯ"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "Śrī Madhvācārya's treatise (Viṣṇu)tattvanirṇaya—which establishes the reality of the world and the supremacy of Viṣṇu from scripture and reasoning—and its commentary (Ṭīkā / Ṭippaṇī) cited in the Tattvasaṅkhyāna commentaries.",
+      "kn": "ಜಗತ್ತಿನ ಸತ್ಯತೆ ಮತ್ತು ವಿಷ್ಣುವಿನ ಸರ್ವೋತ್ತಮತ್ವವನ್ನು ಶಾಸ್ತ್ರ ಹಾಗೂ ಯುಕ್ತಿಗಳಿಂದ ಸ್ಥಾಪಿಸುವ ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ '(ವಿಷ್ಣು)ತತ್ತ್ವನಿರ್ಣಯ' ಗ್ರಂಥ ಮತ್ತು ತತ್ತ್ವಸಂಖ್ಯಾನ ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾದ ಅದರ ಟೀಕಾ-ಟಿಪ್ಪಣಿಗಳು."
+    },
+    "example": {
+      "text": "उक्तं च तत्त्वनिर्णयटीकायाम् “यथा हि सत्यरजते इदम् रजतमित्यभिज्ञाकारमेव ज्ञानमुत्पद्यते...” — Tippani 76 (Teeka 12).",
+      "explanation": "Cites the Tattvanirṇaya-ṭīkā on cognition in real versus illusory cases."
+    },
+    "reading_note": "Do not confuse Tattvanirṇaya / its Ṭīkā with Tattvasaṅkhyāna or its Vivaraṇa (Teeka), even where app metadata or summaries use shorthand labels.",
+    "grammar": {
+      "sanskrit": "तत्त्वनिर्णयः (tattva-nirṇayaḥ): masculine compound of तत्त्व (reality/principle) and निर्णय (ascertainment/determination).",
+      "explanation": "Locative forms such as तत्त्वनिर्णयटीकायाम् (tattvanirṇayaṭīkāyām) mean 'in the Tattvanirṇaya-ṭīkā'."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 12; Tippani id 76",
+        "url": "/shlokas/33",
+        "note": "Quotes the Tattvanirṇaya-ṭīkā."
+      },
+      {
+        "title": "Bidarahalli Srinivasa Tirtha, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 181",
+        "url": "/shlokas/41",
+        "note": "Cites the Tattvanirṇaya-ṭīkā on kūṭastha eternity."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 18; Tippani id 113",
+        "url": "/shlokas/34",
+        "note": "Refers to tatvanirṇayaṭippaṇyādito."
+      }
+    ]
+  },
+  {
+    "id": "nyayasudha",
+    "term": "Nyāyasudhā (Jayatīrtha's commentary on Anuvyākhyāna)",
+    "script": "न्यायसुधा / सुधा",
+    "kannada": "ನ್ಯಾಯಸುಧಾ / ಸುಧಾ",
+    "aliases": [
+      "nyāyasudhā",
+      "nyayasudha",
+      "sudhā",
+      "sudha",
+      "न्यायसुधा",
+      "सुधायाम्",
+      "सुधायां",
+      "ನ್ಯಾಯಸುಧಾ",
+      "ಸುಧಾ",
+      "ಸುಧಾಯಾಂ"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "Śrī Jayatīrtha's magnum opus commentary on Śrī Madhvācārya's Anuvyākhyāna, frequently cited in the Tattvasaṅkhyāna tippanis (often abbreviated as Sudhā or named by a specific Brahmasūtra adhikaraṇa, such as adṛśyatvādhikaraṇa-sudhā or viyadadhikaraṇa-sudhā).",
+      "kn": "ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ 'ಅನುವ್ಯಾಖ್ಯಾನ'ಕ್ಕೆ ಶ್ರೀ ಜಯತೀರ್ಥರು ರಚಿಸಿದ ಪ್ರಸಿದ್ಧ ವ್ಯಾಖ್ಯಾನಗ್ರಂಥ. ತತ್ತ್ವಸಂಖ್ಯಾನ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಇದನ್ನು 'ಸುಧಾ' ಎಂದಾಗಲೀ ಅಥವಾ 'ಅದೃಶ್ಯತ್ವಾಧಿಕರಣ ಸುಧಾ', 'ವಿಯದಧಿಕರಣ ಸುಧಾ' ಎಂಬ ಅಧಿಕರಣ ಹೆಸರಿನಿಂದಾಗಲೀ ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "विस्तरस्त्वदृश्यत्वाधिकरण सुधातोऽवगन्तव्यः — Tippani 118 (Teeka 19).",
+      "explanation": "Directs the reader to the Nyāyasudhā on the adṛśyatvādhikaraṇa for detailed treatment."
+    },
+    "reading_note": "In these passages, 'Sudhā' refers to the Nyāyasudhā; verify surrounding syllables so it is not confused with unrelated words like vasudhā ('earth').",
+    "grammar": {
+      "sanskrit": "न्यायसुधा (nyāya-sudhā): feminine compound of न्याय (reasoning/Mīmāṃsā) and सुधा (nectar).",
+      "explanation": "Locative forms such as सुधायाम् (sudhāyām) mean 'in the Sudhā'."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11",
+        "url": "/shlokas/33",
+        "note": "Cites the commentary on Anuvyākhyāna (Sudhā)."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 19; Tippani id 118",
+        "url": "/shlokas/34",
+        "note": "Refers to adṛśyatvādhikaraṇa-sudhā."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 183",
+        "url": "/shlokas/41",
+        "note": "Refers to viyadadhikaraṇa-sudhā on Vedic expression and manifestation."
+      }
+    ]
+  },
+  {
+    "id": "hetu-sadhya-drshtanta",
+    "term": "hetu, sādhya, and dṛṣṭānta (key terms of inference)",
+    "script": "हेतु / साध्य / दृष्टान्त",
+    "kannada": "ಹೇತು / ಸಾಧ್ಯ / ದೃಷ್ಟಾಂತ",
+    "aliases": [
+      "hetuḥ",
+      "sādhyasādhanabhāvāsiddheḥ",
+      "dṛṣṭāntaḥ",
+      "sapakṣatvāt",
+      "हेतुः",
+      "साध्यसाधनभावासिद्धेः",
+      "दृष्टान्तः",
+      "सपक्षत्वात्",
+      "ಹೇತುಃ",
+      "ದೃಷ್ಟಾಂತಃ",
+      "hetoḥ",
+      "हेतोः"
+    ],
+    "category": "Logic and debate",
+    "definition": {
+      "en": "Core elements of an inferential argument: hetu (the reason or mark adduced to establish a claim), sādhya (what is to be established or proved), and dṛṣṭānta (an example illustrating the connection between hetu and sādhya, alongside sapakṣa, a similar case where sādhya is known).",
+      "kn": "ಅನುಮಾನ ಪ್ರಕ್ರಿಯೆಯ ಪ್ರಮುಖ ಪದಗಳು: ಹೇತು (ಸಾಧ್ಯವನ್ನು ಸಾಧಿಸಲು ಕೊಡುವ ಕಾರಣ/ಲಿಂಗ), ಸಾಧ್ಯ (ಸಾಧಿಸಬೇಕಾದ ವಿಷಯ), ಮತ್ತು ದೃಷ್ಟಾಂತ (ಹೇತು-ಸಾಧ್ಯ ಸಂಬಂಧವನ್ನು ತೋರಿಸುವ ಉದಾಹರಣೆ; ಹಾಗೆಯೇ ಸಾಧ್ಯವಿರುವ ಸಪಕ್ಷ)."
+    },
+    "example": {
+      "text": "'यत् यदुद्देशेन प्रेक्षावदनुष्ठितं तत् तदफलकं न भवति' इति सामान्यव्याप्तौ स्वर्ग-फलयागादिकं दृष्टान्तः — Tippani 29 (Teeka 3).",
+      "explanation": "Gives a Vedic sacrifice with a fruit like heaven as an illustrative example (dṛṣṭānta) in the argument on maṅgala."
+    },
+    "reading_note": "See also the existing anumana entry; in grammatical discussions, words like 'hetumati' belong to causative affix (ṇic) terminology rather than inferential reason.",
+    "grammar": {
+      "sanskrit": "हेतुः (hetuḥ, masculine), साध्यम् (sādhyam, neuter), and दृष्टान्तः (dṛṣṭāntaḥ, masculine).",
+      "explanation": "साध्यसाधनभाव (sādhya-sādhana-bhāva) denotes the relation between what is to be proved and the means/reason proving it."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 2; Tippani id 18",
+        "url": "/shlokas/33",
+        "note": "Glosses इतिशब्दो हेत्वर्थे and states the reason with इति हेतोः."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 186",
+        "url": "/shlokas/41",
+        "note": "Introduces the reason for kūṭasthatva with तत्र हेतुः."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 42; Teeka id 37; Tippani id 209",
+        "url": "/shlokas/42",
+        "note": "States reasons with इति इतिहेतोः and चेति हेतोः."
+      }
+    ]
+  },
+  {
+    "id": "anuvyakhyana",
+    "term": "Anuvyākhyāna (Madhvācārya's philosophical exposition)",
+    "script": "अनुव्याख्यान",
+    "kannada": "ಅನುವ್ಯಾಖ್ಯಾನ",
+    "aliases": [
+      "anuvyākhyāna",
+      "anuvyakhyana",
+      "yathoktamanuvyākhyāne",
+      "anuvyākhyānādau",
+      "अनुव्याख्यान",
+      "अनुव्याख्यानादौ",
+      "ಅನುವ್ಯಾಖ್ಯಾನ"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "Śrī Madhvācārya's major philosophical treatise presenting the logical and scriptural defense of Dvaita Vedānta alongside the Brahmasūtras, frequently cited in the Tattvasaṅkhyāna commentaries (often together with Jayatīrtha's Nyāyasudhā).",
+      "kn": "ಬ್ರಹ್ಮಸೂತ್ರಗಳ ಜೊತೆಗೆ ದ್ವೈತ ವೇದಾಂತದ ತಾತ್ತ್ವಿಕ ಮತ್ತು ಶಾಸ್ತ್ರೀಯ ಸಮರ್ಥನೆಯನ್ನು ನಿರೂಪಿಸುವ ಶ್ರೀ ಮಧ್ವಾಚಾರ್ಯರ ಪ್ರಮುಖ ಗ್ರಂಥ 'ಅನುವ್ಯಾಖ್ಯಾನ'; ತತ್ತ್ವಸಂಖ್ಯಾನ ವ್ಯಾಖ್ಯಾನಗಳಲ್ಲಿ (ಅನೇಕ ವೇಳೆ ಸುಧಾದೊಂದಿಗೆ) ಇದನ್ನು ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "यथोक्तमनुव्याख्याने — Tippani 76 (Teeka 12).",
+      "explanation": "Cites a statement from the Anuvyākhyāna in support of the commentary's argument."
+    },
+    "reading_note": "Read alongside the nyayasudha entry, as commentators frequently cite Anuvyākhyāna and its commentary Sudhā together.",
+    "grammar": {
+      "sanskrit": "अनुव्याख्यानम् (anuvyākhyānam): neuter noun from अनु-वि-आ-√ख्या (anu-vi-ā-√khyā, 'to expound/explain in detail').",
+      "explanation": "Locative forms such as अनुव्याख्याने (anuvyākhyāne) mean 'in the Anuvyākhyāna'."
+    },
+    "sources": [
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 9; Tippani id 62",
+        "url": "/shlokas/33",
+        "note": "Refers to Anuvyākhyānādau."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 34; Teeka id 19; Tippani id 120",
+        "url": "/shlokas/34",
+        "note": "Cites Anuvyākhyāna in discussing anyonyābhāva and bheda."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 182",
+        "url": "/shlokas/41",
+        "note": "Cites Anuvyākhyāne regarding eternal words and sequence. (Attested in the IAST transliteration field; the stored original_text does not repeat the citation.)"
+      }
+    ]
+  },
+  {
+    "id": "candrika",
+    "term": "Candrikā (commentarial works in the Tattvasaṅkhyāna corpus)",
+    "script": "चन्द्रिका",
+    "kannada": "ಚಂದ್ರಿಕಾ",
+    "aliases": [
+      "चन्द्रिकायामपि",
+      "नयचन्द्रिकायां",
+      "वाक्यार्थचन्द्रिका",
+      "भावचन्द्रिकारीत्या",
+      "गायत्र्यधिकरणचन्द्रिकायां",
+      "bhāvacandrikārītyā",
+      "gāyatryadhikaraṇacandrikāyāṃ",
+      "śeṣakalpanāyarthacandrikādiṣu"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "A title shared by commentarial works referenced or colophon-identified in the Tattvasaṅkhyāna tippanis, including Kashi Timmanacharya's Tattvasaṅkhyāna-tātparyacandrikā (colophon in Tippani 224), Pandurangi Keshava Bhattaraka's Bhāvacandrikā (colophon in Tippani 220; also bhāvacandrikārītyā in Tippani 130), and cited works such as Gāyatryadhikaraṇa-candrikā (Tippani 182), Nayacandrikā, and Vākyārthacandrikā.",
+      "kn": "ತತ್ತ್ವಸಂಖ್ಯಾನ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾಗಿರುವ ಅಥವಾ ಕೊಲೋಫಾನ್‌ಗಳಲ್ಲಿ ಕಂಡುಬರುವ ವ್ಯಾಖ್ಯಾನಗ್ರಂಥಗಳ ಹೆಸರು—ಇದರಲ್ಲಿ ಕಾಶಿ ತಿಮ್ಮಣಾಚಾರ್ಯರ ತತ್ತ್ವಸಂಖ್ಯಾನ-ತಾತ್ಪರ್ಯಚಂದ್ರಿಕಾ (ಟಿಪ್ಪಣಿ ೨೨೪ರ ಕೊಲೋಫಾನ್), ಪಾಂಡುರಂಗಿ ಕೇಶವ ಭಟ್ಟಾರಕರ ಭಾವಚಂದ್ರಿಕಾ (ಟಿಪ್ಪಣಿ ೨೨೦ರ ಕೊಲೋಫಾನ್; ಟಿಪ್ಪಣಿ ೧೩೦ರಲ್ಲಿ ಭಾವಚಂದ್ರಿಕಾರೀತ್ಯಾ), ಹಾಗೂ ಗಾಯತ್ರ್ಯಧಿಕರಣ-ಚಂದ್ರಿಕಾ (ಟಿಪ್ಪಣಿ ೧೮೨), ನಯಚಂದ್ರಿಕಾ, ವಾಕ್ಯಾರ್ಥಚಂದ್ರಿಕಾ ಮೊದಲಾದ ಕೃತಿಗಳು ಸೇರಿವೆ."
+    },
+    "example": {
+      "text": "यथोक्तं गायत्र्यधिकरणचन्द्रिकायां \"गायत्रीरूपवेदस्यानादिनित्यत्वात् ।\" — Tippani 182 (Teeka 32).",
+      "explanation": "Cites the Gāyatryadhikaraṇa-candrikā regarding the beginningless eternity of the Veda in Gāyatrī form."
+    },
+    "reading_note": "The stored corpus does not name Vyāsatīrtha; editorial note: outside this corpus, Vyāsatīrtha's Tātparyacandrikā comments on Jayatīrtha's Tattvaprakāśikā, whereas Tippani 224's colophon identifies Tattvasaṅkhyāna-tātparyacandrikā as Kashi Timmanacharya's work and Tippani 220's colophon identifies Bhāvacandrikā as Pandurangi Keshava Bhattaraka's.",
+    "grammar": {
+      "sanskrit": "चन्द्रिका (candrikā): feminine noun, occurring in compounds and locative forms such as गायत्र्यधिकरणचन्द्रिकायां and नयचन्द्रिकायां.",
+      "explanation": "Only attested whole-word forms from the corpus are listed as aliases."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 12; Tippani id 76",
+        "url": "/shlokas/33",
+        "note": "Refers to śeṣakalpanāyarthacandrikādiṣu."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 130",
+        "url": "/shlokas/35",
+        "note": "Refers to bhāvacandrikārītyā."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 182",
+        "url": "/shlokas/41",
+        "note": "Quotes Gāyatryadhikaraṇa-candrikā."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka and Sri Kashi Timmanacharya, Tippanis",
+        "locator": "Grantha 2; Tippani ids 220 and 224",
+        "url": "/shlokas/42",
+        "note": "Colophons identifying Bhāvacandrikā (220) and Tattvasaṅkhyāna-tātparyacandrikā (224)."
+      }
+    ]
+  },
+  {
+    "id": "mithyatva",
+    "term": "mithyā / mithyātva (falsity or unreality in Dvaita refutations)",
+    "script": "मिथ्या / मिथ्यात्व",
+    "kannada": "ಮಿಥ್ಯಾ / ಮಿಥ್ಯಾತ್ವ",
+    "aliases": [
+      "mithyā",
+      "मिथ्या",
+      "तन्मिथ्यात्वासाधकत्वादित्यर्थः",
+      "मिथ्याज्ञानद्वेषादिदानं",
+      "ಮಿಥ್ಯಾ"
+    ],
+    "category": "Debate and ontology",
+    "definition": {
+      "en": "Falsity or unreality. In the corpus, Upādhikhaṇḍana Shloka 15 (id 60) rejects any authority for Veda-declared falsity ('na ca vedoktamithyātve mānam'), Tippani 61 refutes the Advaita inference 'bhedo mithyā bhedatvāc candrabhedavat', and Tippani 129 argues against claims asserting the mithyātva of sorrow and the world.",
+      "kn": "ಮಿಥ್ಯಾತ್ವ ಅಥವಾ ಅಸತ್ಯತೆ. ಉಪಾಧಿಖಂಡನ ೧೫ನೆಯ ಶ್ಲೋಕ (ಐಡಿ ೬೦) 'ನ ಚ ವೇದೋಕ್ತಮಿಥ್ಯಾತ್ವೇ ಮಾನಂ' ಎಂದು ವೇದೋಕ್ತ ಮಿಥ್ಯಾತ್ವಕ್ಕೆ ಪ್ರಮಾಣವಿಲ್ಲವೆಂದು ಹೇಳುತ್ತದೆ; ಟಿಪ್ಪಣಿ ೬೧ 'ಭೇದೋ ಮಿಥ್ಯಾ ಭೇದತ್ವಾಚ್ಚಂದ್ರಭೇದವತ್' ಎಂಬ ಅನುಮಾನವನ್ನು ಖಂಡಿಸುತ್ತದೆ; ಟಿಪ್ಪಣಿ ೧೨೯ ದುಃಖ ಮತ್ತು ಪ್ರಪಂಚದ ಮಿಥ್ಯಾತ್ವವನ್ನು ಸಾಧಿಸುವ ವಾದಗಳನ್ನು ನಿರಾಕರಿಸುತ್ತದೆ."
+    },
+    "example": {
+      "text": "न च वेदोक्तमिथ्यात्वे मानं — Upadi Kandana, Shloka 15 (id 60); and in Tippani 61: भेदो मिथ्या भेदत्वाच्चन्द्रभेदवत्.",
+      "explanation": "Shows both the root-verse rejection of Veda-stated mithyātva and the refuted inference regarding bheda."
+    },
+    "reading_note": "Distinguish doctrinal mithyātva (falsity of the world or bheda) from ordinary erroneous cognition (mithyājñāna, as in Devanagari मिथ्याज्ञानद्वेषादिदानं in Tippani 16 and atiśayitamithyājñānitva in Tippani 157). See also anartha-paramartha-vs-aparamartha.",
+    "grammar": {
+      "sanskrit": "मिथ्या (mithyā, indeclinable/adjective) and मिथ्यात्वम् (mithyātvam, abstract noun with -त्व).",
+      "explanation": "Only attested whole-word forms are included as aliases."
+    },
+    "sources": [
+      {
+        "title": "Upadi Kandana, Shloka 15",
+        "locator": "Grantha 3; Shloka id 60",
+        "url": "/shlokas/60",
+        "note": "States 'na ca vedoktamithyātve mānam'."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 9; Tippani id 61",
+        "url": "/shlokas/33",
+        "note": "Refutes the inference 'bhedo mithyā bhedatvāc candrabhedavat'."
+      },
+      {
+        "title": "Sri Raghavendra Tirtha (Rayaru), Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 2; Tippani id 16",
+        "url": "/shlokas/33",
+        "note": "Contains मिथ्याज्ञानद्वेषादिदानं in the Devanagari text."
+      },
+      {
+        "title": "Sri Pandurangi Keshava Bhattaraka, Tippani",
+        "locator": "Grantha 2; parent Shloka id 35; Teeka id 21; Tippani id 129",
+        "url": "/shlokas/35",
+        "note": "Examines arguments regarding prapañcamithyātva."
+      }
+    ]
+  },
+  {
+    "id": "shruti-smriti",
+    "term": "śruti and smṛti (Vedic scripture and smṛti tradition)",
+    "script": "श्रुति / स्मृति",
+    "kannada": "ಶ್ರುತಿ / ಸ್ಮೃತಿ",
+    "aliases": [
+      "śruti",
+      "sruti",
+      "श्रुतेः",
+      "श्रुतिषु",
+      "श्रुतिरेषा",
+      "श्रुतिर्वेदः",
+      "स्मृतीतिहासपुराणादौ",
+      "मन्वादिस्मृतिकर्तुः",
+      "ಶ್ರುತಿ",
+      "ಸ್ಮೃತಿ"
+    ],
+    "category": "Scripture and tradition",
+    "definition": {
+      "en": "Śruti denotes the Veda (explicitly equated with Veda in Tippani 186, 'śrutir vedaḥ', and cited in Upādhikhaṇḍana Shlokas 14 and 18, ids 59 and 63, as well as the tippanis). Smṛti refers to the smṛti tradition (such as Manu and other smṛti authors in Tippani 30 and smṛti-itihāsa-purāṇa in Tippani 100).",
+      "kn": "ಶ್ರುತಿ ಎಂದರೆ ವೇದ (ಟಿಪ್ಪಣಿ ೧೮೬ರಲ್ಲಿ 'ಶ್ರುತಿರ್ವೇದಃ' ಎಂದು ಸ್ಪಷ್ಟಪಡಿಸಲಾಗಿದೆ; ಉಪಾಧಿಖಂಡನ ಶ್ಲೋಕ ೧೪ ಮತ್ತು ೧೮ [ಐಡಿ ೫೯, ೬೩] ಮತ್ತು ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾಗಿದೆ). ಸ್ಮೃತಿ ಎಂದರೆ ಸ್ಮೃತಿ ಪರಂಪರೆ (ಟಿಪ್ಪಣಿ ೩೦ರಲ್ಲಿ ಮನ್ವಾದಿ ಸ್ಮೃತಿಕರ್ತರು, ಟಿಪ್ಪಣಿ ೧೦೦ರಲ್ಲಿ ಸ್ಮೃತಿ-ಇತಿಹಾಸ-ಪುರಾಣ)."
+    },
+    "example": {
+      "text": "श्रुतिर्वेदः — Tippani 186 (Teeka 32); and मन्वादिस्मृतिकर्तुः — Tippani 30 (Teeka 3).",
+      "explanation": "Shows śruti as Veda and smṛti in the textual sense of smṛti literature/authors."
+    },
+    "reading_note": "Excludes non-genre uses such as hari-smṛti ('remembrance of Hari') in Tippani 21. Compare agama and upanishad-names-in-ramastavavali-21.",
+    "grammar": {
+      "sanskrit": "श्रुतिः (śrutiḥ) and स्मृतिः (smṛtiḥ): feminine nouns from √श्रु (to hear) and √स्मृ (to remember/transmit).",
+      "explanation": "Compounds such as मन्वादिस्मृतिकर्तुः refer to authors of smṛti texts."
+    },
+    "sources": [
+      {
+        "title": "Upadi Kandana, Shloka 14",
+        "locator": "Grantha 3; Shloka id 59",
+        "url": "/shlokas/59",
+        "note": "States सार्वज्ञादिगुणा विष्णोः श्रुतिषु प्रतिपादिताः (Viṣṇu's omniscience and other qualities are taught in the śrutis)."
+      },
+      {
+        "title": "Upadi Kandana, Shloka 18",
+        "locator": "Grantha 3; Shloka id 63",
+        "url": "/shlokas/63",
+        "note": "Refers to पूर्वश्रुतिनिदर्शितः (shown by the earlier śruti)."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 186",
+        "url": "/shlokas/41",
+        "note": "States śrutir vedaḥ."
+      },
+      {
+        "title": "Sri Kashi Timmanacharya, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 3; Tippani id 30",
+        "url": "/shlokas/33",
+        "note": "Refers to manvādismṛtikartuḥ."
+      }
+    ]
+  },
+  {
+    "id": "purana",
+    "term": "Purāṇa (Purāṇic texts classed as authored works)",
+    "script": "पुराण",
+    "kannada": "ಪುರಾಣ",
+    "aliases": [
+      "purāṇa",
+      "purana",
+      "पुराणाद्याः",
+      "पुराण",
+      "ಪುರಾಣ"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "The Purāṇa texts. In Tattvasaṅkhyāna Shloka 9 (id 41, 'purāṇādyāḥ') and Teekas 33 and 35 (along with related tippanis), Purāṇas are classed among authored (pauruṣeya) texts that are non-eternal in their specific sequential arrangement yet eternal in their general/uninterrupted continuity as discussed in the commentary.",
+      "kn": "ಪುರಾಣ ಗ್ರಂಥಗಳು. ತತ್ತ್ವಸಂಖ್ಯಾನ ೯ನೆಯ ಶ್ಲೋಕ (ಐಡಿ ೪೧, 'ಪುರಾಣಾದ್ಯಾಃ') ಮತ್ತು ಟೀಕಾ ೩೩, ೩೫ (ಹಾಗೂ ಸಂಬಂಧಿತ ಟಿಪ್ಪಣಿಗಳು) ಪುರಾಣಗಳನ್ನು ಪೌರುಷೇಯ ಗ್ರಂಥಗಳ ವರ್ಗದಲ್ಲಿ ಇರಿಸಿ, ಅವುಗಳ ನಿತ್ಯತ್ವ-ಅನಿತ್ಯತ್ವ ವಿವೇಚನೆಯನ್ನು ಮಾಡುತ್ತವೆ."
+    },
+    "example": {
+      "text": "पुराणाद्याः कालः प्रकृतिरेव च । नित्यानित्यं त्रिधा प्रोक्तं — Tattvasankhyana Teeka 33 (Shloka 9, id 41), quoting the root verse.",
+      "explanation": "Places Purāṇas and the like at the head of the nityānitya ('eternal-and-non-eternal') division."
+    },
+    "reading_note": "Excludes non-textual occurrences such as purāṇagam ('ancient-going') in Tippani 11. See also nitya-anitya and bhedabheda-amsha-amshi.",
+    "grammar": {
+      "sanskrit": "पुराणम् (purāṇam): neuter noun, appearing in the verse compound पुराणाद्याः (purāṇādyāḥ, 'Purāṇas and so forth').",
+      "explanation": "Analyzed in the commentaries as authored compositions rather than unauthored Veda."
+    },
+    "sources": [
+      {
+        "title": "Tattvasankhyana, Shloka 9",
+        "locator": "Grantha 2; Shloka id 41",
+        "url": "/shlokas/41",
+        "note": "Introduces purāṇādyāḥ in the nityānitya classification."
+      },
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teekas 33 and 35",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka ids 33 and 35",
+        "url": "/shlokas/41",
+        "note": "Discuss Purāṇas under the nityānitya category."
+      }
+    ]
+  },
+  {
+    "id": "paurusheya-apaurusheya",
+    "term": "pauruṣeya and apauruṣeya (authored vs. unauthored texts)",
+    "script": "पौरुषेय / अपौरुषेय",
+    "kannada": "ಪೌರುಷೇಯ / ಅಪೌರುಷೇಯ",
+    "aliases": [
+      "pauruṣeya",
+      "paurusheya",
+      "apauruṣeya",
+      "apaurusheya",
+      "पौरुषेयग्रन्था",
+      "पौरुषेयत्वानुमानभङ्गे",
+      "ಪೌರುಷೇಯ",
+      "ಅಪೌರುಷೇಯ"
+    ],
+    "category": "Scripture and epistemology",
+    "definition": {
+      "en": "Authored by a person/intellect (pauruṣeya) versus not composed/authored by a human or limited agent (apauruṣeya). In Tattvasaṅkhyāna Teeka 33 (Shloka 9, id 41) and Tippanis 123 and 182–184, commentators distinguish authored compositions (such as Purāṇas) from the Veda.",
+      "kn": "ಪೌರುಷೇಯ (ಕರ್ತೃಕೃತ / ರಚಿತ) ಮತ್ತು ಅಪೌರುಷೇಯ (ಕರ್ತೃರಚಿತವಲ್ಲದ ವೇದ). ತತ್ತ್ವಸಂಖ್ಯಾನ ತೀಕಾ ೩೩ (ಶ್ಲೋಕ ೯, ಐಡಿ ೪೧) ಮತ್ತು ಟಿಪ್ಪಣಿ ೧೨೩, ೧೮೨-೧೮೪ರಲ್ಲಿ ಪುರಾಣಾದಿ ಪೌರುಷೇಯ ಗ್ರಂಥಗಳಿಗೂ ವೇದಕ್ಕೂ ಇರುವ ವ್ಯತ್ಯಾಸವನ್ನು ವಿವೇಚಿಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "पुराणाद्याः पौरुषेयग्रन्था एका विधा — Tattvasankhyana Teeka 33 (Shloka 9, id 41).",
+      "explanation": "Identifies Purāṇas and the like as pauruṣeya texts."
+    },
+    "reading_note": "Read alongside the shruti-smriti and purana entries to see how textual authorship relates to eternity and authority in the commentaries.",
+    "grammar": {
+      "sanskrit": "पौरुषेय (from पुरुष, 'person') and अपौरुषेय (negated with अ-).",
+      "explanation": "Appears in compounds such as पौरुषेयग्रन्थाः ('authored texts')."
+    },
+    "sources": [
+      {
+        "title": "Sri Jayateertharu, Tattvasankhyana Teeka 33",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 33",
+        "url": "/shlokas/41",
+        "note": "States purāṇādyāḥ pauruṣeyagranthā ekā vidhā."
+      },
+      {
+        "title": "Tippanis on Tattvasankhyana",
+        "locator": "Grantha 2; parent Shloka ids 34 and 41; Tippani ids 123 and 182–184",
+        "url": "/shlokas/41",
+        "note": "Discuss pauruṣeya/apauruṣeya and related scriptural arguments."
+      }
+    ]
+  },
+  {
+    "id": "bhagavata",
+    "term": "Bhāgavata (Bhāgavata Purāṇa cited in the tippanis)",
+    "script": "भागवत",
+    "kannada": "ಭಾಗವತ",
+    "aliases": [
+      "bhāgavata",
+      "भागवतादौ",
+      "भागवतोक्तेः",
+      "ಭಾಗವತ"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "The Bhāgavata (Śrīmad Bhāgavata Purāṇa) as a cited scripture in the Tattvasaṅkhyāna tippanis, invoked in passages such as bhāgavatādau (Tippanis 148 and 213) and bhāgavatokteḥ (Tippani 217).",
+      "kn": "ತತ್ತ್ವಸಂಖ್ಯಾನ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತವಾಗಿರುವ 'ಭಾಗವತ' (ಶ್ರೀಮದ್ಭಾಗವತ ಪುರಾಣ) ಗ್ರಂಥ; ಟಿಪ್ಪಣಿ ೧೪೮ ಮತ್ತು ೨೧೩ರಲ್ಲಿ 'ಭಾಗವತಾದೌ' ಎಂದೂ, ಟಿಪ್ಪಣಿ ೨೧೭ರಲ್ಲಿ 'ಭಾಗವತೋಕ್ತೇಃ' ಎಂದೂ ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "भागवतादौ — Tippanis 148 and 213; and भागवतोक्तेः — Tippani 217.",
+      "explanation": "Cites the Bhāgavata text in support of the commentary's exposition."
+    },
+    "reading_note": "Distinct from occurrences of bhagavat- meaning 'the Supreme Lord' (such as bhagavata eva in Tippani 13 or bhagavataḥ in Tippanis 222 and 224) and from vibhāgavat- forms.",
+    "grammar": {
+      "sanskrit": "भागवतम् (bhāgavatam): taddhita derivative from भगवत् (bhagavat).",
+      "explanation": "In these citations, it designates the Bhāgavata scripture rather than the Lord directly."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 37; Teeka id 25; Tippani id 148",
+        "url": "/shlokas/37",
+        "note": "Refers to bhāgavatādau."
+      },
+      {
+        "title": "Tippanis on Tattvasankhyana",
+        "locator": "Grantha 2; parent Shloka id 42; Tippani ids 213 and 217",
+        "url": "/shlokas/42",
+        "note": "Cite the Bhāgavata (bhāgavatādau and bhāgavatokteḥ)."
+      }
+    ]
+  },
+  {
+    "id": "gita",
+    "term": "Gītā (Bhagavad Gītā and its Bhāṣya in the tippanis)",
+    "script": "गीता / गीताभाष्य",
+    "kannada": "ಗೀತಾ / ಗೀತಾಭಾಷ್ಯ",
+    "aliases": [
+      "gītā",
+      "gita",
+      "गीताभाष्ये",
+      "त्रयोदशाध्यायगीतातात्पर्योदाहृत",
+      "ಗೀತಾ"
+    ],
+    "category": "Cited texts",
+    "definition": {
+      "en": "The Bhagavad Gītā and Madhva's commentaries on it (such as Gītābhāṣya and Gītātātparya), cited in the Tattvasaṅkhyāna tippanis—for example in Tippanis 11 and 182—to corroborate scriptural and doctrinal points.",
+      "kn": "ಭಗವದ್ಗೀತೆ ಮತ್ತು ಅದರ ಮೇಲಿನ ಮಧ್ವಾಚಾರ್ಯರ ಗೀತಾಭಾಷ್ಯ, ಗೀತಾತಾತ್ಪರ್ಯ ಮುಂತಾದ ಕೃತಿಗಳು; ತತ್ತ್ವಸಂಖ್ಯಾನ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ (ಉದಾ: ಟಿಪ್ಪಣಿ ೧೧ ಮತ್ತು ೧೮೨) ಶಾಸ್ತ್ರೀಯ ಮತ್ತು ಸಿದ್ಧಾಂತದ ಅಂಶಗಳನ್ನು ಸಮರ್ಥಿಸಲು ಇವುಗಳನ್ನು ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ."
+    },
+    "example": {
+      "text": "तथा हि तद्वाक्यानि गीताभाष्ये — Tippani 182 (Teeka 32); compare वचोगीताभाष्ये in Tippani 11 (Teeka 1).",
+      "explanation": "Invokes the Gītābhāṣya alongside other scriptural and commentarial authorities."
+    },
+    "reading_note": "See also the bhashya and tatparya entries for related commentary and purport citations.",
+    "grammar": {
+      "sanskrit": "गीता (gītā): feminine noun (lit. 'sung [teaching]'), commonly compounded in गीताभाष्ये ('in the Gītābhāṣya').",
+      "explanation": "Only attested whole-word/compound forms from the scan are listed as aliases."
+    },
+    "sources": [
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 33; Teeka id 1; Tippani id 11",
+        "url": "/shlokas/33",
+        "note": "Cites Gītātātparya and Gītā passages."
+      },
+      {
+        "title": "Sri Satyadharma Teertharu, Tippani",
+        "locator": "Grantha 2; parent Shloka id 41; Teeka id 32; Tippani id 182",
+        "url": "/shlokas/41",
+        "note": "Refers to Gītābhāṣya."
       }
     ]
   }

@@ -19,6 +19,12 @@ Shloka Transliteration
 English Translation
 <full English meaning of the shloka verse>
 
+Padaccheda (optional)
+<sandhi-split text>
+
+Anvaya (optional)
+<prose word order>
+
 Word-by-Word Meaning
 • Word (script): meaning text
 • Word (script): meaning text
@@ -39,6 +45,8 @@ _SEC_SHLOKA   = re.compile(r"shloka\s+transliteration", re.I)
 _SEC_ENGLISH  = re.compile(r"english\s+translation", re.I)
 _SEC_WORDWORD = re.compile(r"word.by.word\s+meaning", re.I)
 _SEC_SUMMARY  = re.compile(r"overall\s+summary\s+meaning", re.I)
+_SEC_PADACCHEDA = re.compile(r"^padaccheda(?:\s*\(sandhi split\))?\s*:?\s*$", re.I)
+_SEC_ANVAYA = re.compile(r"^anvaya(?:\s*\(prose (?:word )?order\))?\s*:?\s*$", re.I)
 
 # ── Title-block sub-patterns ─────────────────────────────────────────────────
 _TRANSLIT_LINE = re.compile(r"^transliteration\s*[:：]\s*(.+)$", re.I)
@@ -63,13 +71,20 @@ def _split_sections(text: str) -> dict[str, list[str]]:
     Returns dict with keys: 'title', 'shloka', 'wordword', 'summary'.
     """
     buckets: dict[str, list[str]] = {
-        "title": [], "shloka": [], "english": [], "wordword": [], "summary": []
+        "title": [], "shloka": [], "english": [], "wordword": [], "summary": [],
+        "padaccheda": [], "anvaya": [],
     }
     current = None
 
     for raw in text.splitlines():
         line = raw.strip()
         if not line:
+            continue
+        if _SEC_PADACCHEDA.fullmatch(line):
+            current = "padaccheda"
+            continue
+        if _SEC_ANVAYA.fullmatch(line):
+            current = "anvaya"
             continue
         if _SEC_TITLE.search(line):
             current = "title"
@@ -166,7 +181,8 @@ def parse_shloka_block(text: str) -> dict[str, Any]:
     Returns a dict with keys:
         grantha_name, shloka_number,
         original_text, transliteration,
-        english_translation, word_meanings (list), overall_summary
+        english_translation, word_meanings (list), overall_summary;
+        padaccheda and anvaya only when their optional blocks are supplied
     """
     buckets = _split_sections(text)
 
@@ -198,6 +214,10 @@ def parse_shloka_block(text: str) -> dict[str, Any]:
         "english_translation": eng_translation,
         "word_meanings":       words,
         "overall_summary":     summary,
+        **{
+            field: "\n".join(buckets[field]).strip()
+            for field in ("padaccheda", "anvaya") if buckets[field]
+        },
         # extras (not stored as separate columns but useful for display)
         "_original_title":     title_info["original_title"],
         "_title_translit":     title_info["title_transliteration"],

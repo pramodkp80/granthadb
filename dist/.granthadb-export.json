@@ -81,5 +81,6 @@
   "static/export-search.js",
   "static/glossary-popovers.js",
   "static/reader-export.js",
-  "static/responsive.css"
+  "static/responsive.css",
+  "static/study-mode.js"
 ]

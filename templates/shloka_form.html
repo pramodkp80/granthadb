@@ -66,6 +66,7 @@
                       placeholder="Full English meaning of the shloka…">{{ shloka.english_translation if shloka else '' }}</textarea>
           </div>
 
+          {% with record=shloka %}{% include "_workbench_form.html" %}{% endwith %}
           <div class="mb-3">
             <label class="form-label fw-semibold section-label">Kannada Transliteration</label>
             <textarea name="kannada_transliteration" class="form-control" rows="3"
@@ -133,6 +134,7 @@ function parsePaste() {
     [/english\s+transliteration/i,                    'translit'],
     [/shloka\s+transliteration/i,                     'translit'],
     [/roman\s+transliteration/i,                      'translit'],
+    [/^transliteration\s*\(\s*iast\s*\/\s*roman\s*\)\s*:?\s*$/i, 'translit'],
     // NOTE: bare /iast/i removed — too greedy, matches content words
     // Kannada transliteration — must come before generic "kannada"
     [/kannada\s+transliteration/i,                    'kn_translit'],
@@ -143,6 +145,7 @@ function parsePaste() {
     // Overall summary — "English Summary" also counts as overall summary
     [/english\s+summary/i,                            'summary'],
     [/overall\s+(?:meaning|summary|purport)/i,        'summary'],
+    [/kannada\s+(?:anuvada|translation|meaning)/i,   'kn_anuvada'],
     [/ಕನ್ನಡ\s+(?:ಅನುವಾದ|ಅರ್ಥ)/,                        'kn_anuvada'],
     // Word-by-word
     [/word.by.word/i,                                 'wordword'],
@@ -168,7 +171,15 @@ function parsePaste() {
     let matched = false;
     if (isHeaderCandidate) {
       for (const [re, key] of secs) {
-        if (re.test(trimmed)) { cur = key; matched = true; break; }
+        if (re.test(trimmed)) {
+          cur = key;
+          matched = true;
+          const inlineSummary = key === 'summary'
+            ? trimmed.match(/^overall\s+(?:meaning|summary|purport)\s*:\s*(.+)$/i)
+            : null;
+          if (inlineSummary) sections[key].push(inlineSummary[1]);
+          break;
+        }
       }
     }
     if (!matched && cur && trimmed) sections[cur].push(line);

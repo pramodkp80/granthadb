@@ -71,6 +71,9 @@ def upsert_shloka(session, grantha: Grantha, parsed: dict,
         existing.english_translation = parsed["english_translation"]
         existing.word_meanings       = parsed["word_meanings"]
         existing.overall_summary     = parsed["overall_summary"]
+        for field in ("padaccheda", "anvaya"):
+            if field in parsed:
+                setattr(existing, field, parsed[field])
         action = "updated"
         shloka = existing
     else:
@@ -82,6 +85,8 @@ def upsert_shloka(session, grantha: Grantha, parsed: dict,
             english_translation = parsed["english_translation"],
             word_meanings       = parsed["word_meanings"],
             overall_summary     = parsed["overall_summary"],
+            padaccheda          = parsed.get("padaccheda", ""),
+            anvaya              = parsed.get("anvaya", ""),
         )
         session.add(shloka)
         action = "inserted"
@@ -165,6 +170,9 @@ def _fill_content(obj, parsed: dict):
     obj.english_translation = parsed["english_translation"]
     obj.word_meanings       = parsed["word_meanings"]
     obj.overall_summary     = parsed["overall_summary"]
+    for field in ("padaccheda", "anvaya"):
+        if field in parsed:
+            setattr(obj, field, parsed[field])
 
 
 def _print_summary(label: str, number: str, word_count: int,

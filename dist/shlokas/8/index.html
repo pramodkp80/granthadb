@@ -106,8 +106,17 @@
 </div>
 
 <!-- Shloka content card -->
+<div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
+  <div class="form-check form-switch mb-0">
+    <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+  </div>
+  <span class="small text-muted" data-study-mode-label>Reading Mode</span>
+  <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
+  <span class="small text-danger" data-study-status role="status"></span>
+</div>
 <div class="card mb-4">
-  <div class="card-body">
+  <div class="card-body" data-study-card="shloka:8">
     
       <p class="section-label mb-1">Original Text</p>
       <div class="shloka-text mb-3">ಯದಾಮ್ನಾಯಾ ನಿತ್ಯಂ ನಿಜಗದುರಣೀಯಾಂಸಮಣುತೋ
@@ -123,6 +132,11 @@ Mahīyāṃsaṃ ca tvāṃ paramamahato&#39;nanyaviṣayāḥ |
 Anaśnantaṃ ca tvāmakhilajagadattāramaditiṃ
 Janaḥ ko jānīyājjagati hṛdayaṃ vedavacasām || 7 ||</div>
     
+    
+  
+
+  
+
 
     
 
@@ -301,6 +315,7 @@ Janaḥ ko jānīyājjagati hṛdayaṃ vedavacasām || 7 ||</div>
 
 
 
+
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -314,7 +329,9 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/study-mode.js"></script>
 
+<script src="/static/glossary-popovers.js"></script>
 <script>
 function toggleAccordion(accordionId, expand) {
   const acc = document.getElementById(accordionId);

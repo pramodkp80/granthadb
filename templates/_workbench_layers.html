@@ -1,0 +1,6 @@
+{% for field, label in [('padaccheda', 'Padaccheda (Sandhi Split)'), ('anvaya', 'Anvaya (Prose Order)')] %}
+  {% if record[field] %}
+    <p class="section-label mb-1">{{ label }}</p>
+    <div class="shloka-text mb-3">{{ record[field]|highlight_glossary_terms(terms) }}</div>
+  {% endif %}
+{% endfor %}

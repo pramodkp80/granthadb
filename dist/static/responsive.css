@@ -63,3 +63,25 @@
   .reader-card .card-header { min-height: 48px; }
   .glossary-term { padding: 3px 2px; }
 }
+.study-concealed,
+.study-controls[hidden] {
+  display: none !important;
+}
+.study-toolbar,
+.study-controls {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.study-controls .btn,
+.study-toolbar .form-check {
+  min-height: 44px;
+}
+.study-toolbar .form-check {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+[data-study-card] .shloka-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

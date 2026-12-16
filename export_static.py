@@ -27,6 +27,7 @@ DIST = ROOT / "dist"
 MANIFEST = ".granthadb-export.json"
 SECTIONS = (
     "original_text", "transliteration", "kannada_transliteration",
+    "padaccheda", "anvaya",
     "english_translation", "kannada_anuvada", "word_meanings",
     "overall_summary",
 )
@@ -206,7 +207,9 @@ def export(stage, web):
                 reader_shlokas.append(s)
             query = "&".join(f"sections={s}" for s in SECTIONS)
             rendered = static_html(render(f"/reader?grantha_id={grantha.id}&level=all&{query}"))
-            reader_granthas.append({**g, "shlokas": reader_shlokas, "rendered": rendered})
+            reader_granthas.append({**g, "shlokas": reader_shlokas, "rendered_url": f"/data/reader/{grantha.id}.json"})
+            write_json(stage, f"data/reader/{grantha.id}.json",
+                       {**g, "rendered": rendered})
 
         search_shlokas.sort(key=lambda s: (
             next(g["grantha_name"] for g in search_granthas if g["id"] == s["grantha_id"]),
@@ -323,10 +326,11 @@ READER_JS = r"""
   clear.className = 'btn btn-outline-secondary';
   clear.innerHTML = '<i class="bi bi-x-lg me-1"></i>Clear';
   clear.hidden = true;
-  form.querySelector('.d-flex.gap-2').append(clear);
+  form.querySelector('button[type="submit"]').parentElement.append(clear);
   const labels = {
     'Original Text':'original_text', 'Transliteration (IAST)':'transliteration',
     'Kannada Transliteration':'kannada_transliteration',
+    'Padaccheda (Sandhi Split)':'padaccheda', 'Anvaya (Prose Order)':'anvaya',
     'English Translation':'english_translation', 'Kannada Anuvada':'kannada_anuvada',
     'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary'
   };
@@ -334,12 +338,25 @@ READER_JS = r"""
     shloka:['shloka'], teeka:['teeka'], shloka_teeka:['shloka','teeka'],
     tippani:['tippani'], all:['shloka','teeka','tippani']
   };
-  let data;
+  // Each Grantha's rendered Reader is a separate file, fetched only when selected.
+  const cache = {};
+  let request = 0;
+  function load(gid) {
+    cache[gid] ||= fetch('/data/reader/' + encodeURIComponent(gid) + '.json').then(r => {
+      if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
+      return r.json();
+    });
+    return cache[gid];
+  }
   function show() {
     const params = new URLSearchParams(location.search);
     form.elements.grantha_id.value = params.get('grantha_id') || '';
     form.elements.level.value = params.get('level') || 'shloka';
-    const sections = params.getAll('sections');
+    if (!form.elements.level.value) form.elements.level.value = 'shloka';
+    window.syncTippaniAuthors(params.get('tippani_author') || '');
+    const author = form.elements.tippani_author.disabled ? '' : form.elements.tippani_author.value;
+    let sections = params.getAll('sections');
+    if (params.get('grantha_id') && !sections.length) sections = Object.values(labels);
     form.querySelectorAll('input[name="sections"]').forEach(c => {
       c.checked = sections.includes(c.value);
       c.closest('.form-check').style.background = c.checked ? '#fff3cd' : '#fff';
@@ -348,10 +365,26 @@ READER_JS = r"""
       bootstrap.Popover.getInstance(button)?.dispose();
     });
     output.replaceChildren();
+    window.initStudyMode?.();
+    output.className = '';
     clear.hidden = !params.has('grantha_id');
-    if (!data) return;
-    const grantha = data.granthas.find(g => String(g.id) === form.elements.grantha_id.value);
-    if (!grantha || !sections.length) return;
+    const gid = form.elements.grantha_id.value;
+    const mine = ++request;
+    if (!gid || !sections.length) return;
+    output.innerHTML = '<div class="text-center py-5 text-muted" role="status"><div class="spinner-border mb-2" aria-hidden="true"></div><div>Loading Reader content…</div></div>';
+    load(gid).then(grantha => {
+      if (mine !== request) return;
+      output.replaceChildren();
+      render(grantha, sections, author);
+    }).catch(error => {
+      delete cache[gid];
+      if (mine !== request) return;
+      output.className = 'alert alert-danger';
+      output.textContent = 'Unable to load the reader data. Check your connection and press Show again.';
+      console.error(error);
+    });
+  }
+  function render(grantha, sections, author) {
     const page = new DOMParser().parseFromString(grantha.rendered, 'text/html');
     const results = page.querySelector('#readerResults');
     if (!results) {
@@ -360,9 +393,7 @@ READER_JS = r"""
     }
     let count = 0;
     results.querySelectorAll('.reader-card').forEach(card => {
-      const icon = card.querySelector('.card-header i');
-      const kind = icon.classList.contains('bi-file-earmark-text') ? 'shloka' :
-        icon.classList.contains('bi-journals') ? 'teeka' : 'tippani';
+      const kind = card.dataset.kind;
       let visible = false;
       card.querySelectorAll('.reader-body > .section-label').forEach(label => {
         const section = labels[label.textContent.trim()];
@@ -372,7 +403,8 @@ READER_JS = r"""
         label.nextElementSibling.hidden = !keep;
         visible ||= keep;
       });
-      card.hidden = !visible || !(levels[form.elements.level.value] || []).includes(kind);
+      card.hidden = !visible || !(levels[form.elements.level.value] || []).includes(kind) ||
+        (kind === 'tippani' && author && card.dataset.author !== author);
       if (!card.hidden) count++;
     });
     results.querySelectorAll('.reader-group').forEach(group => {
@@ -382,23 +414,15 @@ READER_JS = r"""
       output.innerHTML = '<div class="text-center py-5 text-muted border rounded"><i class="bi bi-inbox fs-1 d-block mb-2"></i>No content found for the selected sections and level.</div>';
       return;
     }
-    const header = results.previousElementSibling;
+    const controls = page.querySelector('.reader-export-controls');
+    const header = controls.previousElementSibling;
     header.querySelector('h5').replaceChildren(
       document.createTextNode(count + ' result(s) — '),
       Object.assign(document.createElement('span'), {className:'fw-normal', textContent:grantha.grantha_name})
     );
-    output.append(header, results);
-    output.querySelectorAll('.glossary-term').forEach(button => {
-      new bootstrap.Popover(button, {
-        trigger:'focus', placement:'auto', container:'body', html:true,
-        customClass:'glossary-popover',
-        content() {
-          const templates = button.closest('.reader-card').querySelectorAll('template[data-glossary-content]');
-          const template = Array.from(templates).find(t => t.dataset.glossaryContent === button.dataset.glossaryTerm);
-          return template ? template.innerHTML : '';
-        }
-      });
-    });
+    output.append(header, controls, results);
+    window.initGlossaryPopovers(output);
+    window.initStudyMode?.();
   }
   function submit() {
     const params = new URLSearchParams(new FormData(form));
@@ -407,14 +431,7 @@ READER_JS = r"""
   }
   form.addEventListener('submit', event => { event.preventDefault(); submit(); });
   window.addEventListener('popstate', show);
-  fetch('/data/reader_data.json').then(r => {
-    if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
-    return r.json();
-  }).then(value => { data = value; show(); }).catch(error => {
-    output.className = 'alert alert-danger';
-    output.textContent = 'Unable to load the reader data. Please reload the page.';
-    console.error(error);
-  });
+  show();
 })();
 """
 

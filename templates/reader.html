@@ -9,6 +9,7 @@
 </div>
 
 <!-- Filter form -->
+{% include "_study_toolbar.html" %}
 <div class="card mb-4">
   <div class="card-header">
     <i class="bi bi-funnel me-2"></i>Select Grantha, Level &amp; Sections
@@ -20,7 +21,7 @@
         <!-- Grantha -->
         <div class="col-md-4">
           <label class="form-label fw-semibold">Grantha <span class="text-danger">*</span></label>
-          <select name="grantha_id" class="form-select" required>
+          <select name="grantha_id" id="reader_grantha" class="form-select" required>
             <option value="">— choose —</option>
             {% for g in granthas %}
               <option value="{{ g.id }}" {% if selected_gid == g.id|string %}selected{% endif %}>
@@ -33,7 +34,7 @@
         <!-- Level -->
         <div class="col-md-3">
           <label class="form-label fw-semibold">Show content from</label>
-          <select name="level" class="form-select">
+          <select name="level" id="reader_level" class="form-select">
             <option value="shloka"       {% if level=='shloka'       %}selected{% endif %}>Shloka only</option>
             <option value="teeka"        {% if level=='teeka'        %}selected{% endif %}>Teeka only</option>
             <option value="tippani"      {% if level=='tippani'      %}selected{% endif %}>Tippani only</option>
@@ -41,15 +42,28 @@
             <option value="all"          {% if level=='all'          %}selected{% endif %}>All (Shloka + Teeka + Tippani)</option>
           </select>
         </div>
+        <div class="col-md-4" id="tippani_author_field" {% if level not in ('tippani', 'all') %}hidden{% endif %}>
+          <label for="tippani_author" class="form-label fw-semibold">Tippani author</label>
+          <select id="tippani_author" name="tippani_author" class="form-select" {% if level not in ('tippani', 'all') %}disabled{% endif %}>
+            <option value="">All authors</option>
+            {% for author in tippani_authors %}
+              <option value="{{ author }}" {% if tippani_author == author %}selected{% endif %}>{{ author }}</option>
+            {% endfor %}
+          </select>
+          <div class="form-text" data-tippani-author-help>Filters Tippanis only; Shlokas and Teekas remain governed by the level.</div>
+        </div>
+        <script type="application/json" id="tippani_authors_by_grantha">{{ tippani_authors_by_grantha|tojson }}</script>
       </div>
 
       <!-- Section checkboxes -->
       <label class="form-label fw-semibold">Sections to display</label>
-      <div class="row g-2 mb-3">
+      <div class="row g-2 mb-3 reader-sections">
         {% set all_secs = [
             ('original_text',          'Original Text',           'bi-file-earmark-text'),
             ('transliteration',        'Transliteration (IAST)',  'bi-alphabet'),
             ('kannada_transliteration','Kannada Transliteration', 'bi-translate'),
+            ('padaccheda',             'Padaccheda (Sandhi Split)', 'bi-scissors'),
+            ('anvaya',                 'Anvaya (Prose Order)',     'bi-sort-down'),
             ('english_translation',    'English Translation',     'bi-globe'),
             ('kannada_anuvada',        'Kannada Anuvada',         'bi-chat-square-text'),
             ('word_meanings',          'Word-by-Word',            'bi-list-ul'),
@@ -86,7 +100,7 @@
 
 <!-- Results -->
 {% if rows %}
-  <div class="d-flex justify-content-between align-items-center mb-3">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
     <h5 class="mb-0 fw-semibold" style="color:#4a2c0a">
       {{ rows|length }} result(s)
       {% if selected_grantha %}
@@ -98,17 +112,28 @@
       <a href="{{ url_for('knowledge_base') }}">Browse glossary</a>
     </span>
     <div class="d-flex gap-2">
-      <button class="btn btn-sm btn-outline-secondary" onclick="toggleAll(true)">
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-reader-toggle="expand-all">
         <i class="bi bi-arrows-expand me-1"></i>Expand All
       </button>
-      <button class="btn btn-sm btn-outline-secondary" onclick="toggleAll(false)">
+      <button type="button" class="btn btn-sm btn-outline-secondary" data-reader-toggle="collapse-all">
         <i class="bi bi-arrows-collapse me-1"></i>Collapse All
       </button>
     </div>
   </div>
 
+  <div class="d-flex flex-wrap gap-2 align-items-center mb-3 reader-export-controls">
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-reader-select="all">Select all</button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-reader-select="none">Clear selection</button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-reader-toggle="expand-selected">Expand selected</button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-reader-toggle="collapse-selected">Collapse selected</button>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-reader-export="pdf">Print / Save PDF</button>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-reader-export="docx">Download Word (.docx)</button>
+    <span class="badge text-bg-light border" data-reader-selection-count>0 selected</span>
+    <span class="small text-muted">Tick records, or a Shloka group’s box to select the whole group; Shift-click selects a range. Exports include only selected records and displayed sections. For PDF, choose “Save as PDF” in the print dialog.</span>
+    <span class="small text-danger" role="status" data-reader-export-status></span>
+  </div>
   <div id="readerResults">
-    {% set ns = namespace(cur_shloka=None) %}
+    {% set ns = namespace(cur_shloka=None, terms={}) %}
     {% for row in rows %}
 
       {# Shloka heading separator #}
@@ -116,20 +141,27 @@
         {% if not loop.first %}</div>{% endif %}
         {% set ns.cur_shloka = row.shloka_number %}
         <div class="reader-group mb-3">
-        <div class="d-flex align-items-center mb-2 mt-3">
-          <span class="badge fs-6 me-2" style="background:#6b3d14">Shloka #{{ row.shloka_number }}</span>
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-2 mt-3 reader-group-header">
+          <input type="checkbox" class="form-check-input mt-0 reader-group-select" aria-label="Select all records in Shloka #{{ row.shloka_number }}">
+          <span class="badge fs-6" style="background:#6b3d14">Shloka #{{ row.shloka_number }}</span>
           {% if selected_grantha %}
             <span class="text-muted small">{{ selected_grantha.grantha_name }}</span>
           {% endif %}
+          <span class="ms-auto d-flex gap-1">
+            <button type="button" class="btn btn-sm btn-link py-0" data-reader-group-toggle="expand" title="Expand this Shloka group"><i class="bi bi-arrows-expand"></i></button>
+            <button type="button" class="btn btn-sm btn-link py-0" data-reader-group-toggle="collapse" title="Collapse this Shloka group"><i class="bi bi-arrows-collapse"></i></button>
+          </span>
         </div>
       {% endif %}
 
       {% set card_color = {'Shloka':'#fff','Teeka':'#fffbe6','Tippani':'#f0f7ff'}[row.kind] %}
-      <div class="reader-card card mb-2" style="background:{{ card_color }};">
+      <div class="reader-card card mb-2" data-kind="{{ row.kind|lower }}" data-author="{{ row.author or '' }}" data-study-card="{{ row.kind|lower }}:{{ row.id }}" style="background:{{ card_color }};">
         <div class="card-header d-flex justify-content-between align-items-center py-2"
              style="background:transparent;border-bottom:1px solid #e5d9c8;cursor:pointer;"
-             onclick="toggleCard(this)">
-          <span class="fw-semibold small">
+             onclick="if (!event.target.closest('.reader-select')) toggleCard(this)">
+          <span class="d-flex align-items-center gap-2" style="min-width:0">
+          <input type="checkbox" class="form-check-input reader-select flex-shrink-0" aria-label="Select {{ row.kind }} {% if row.sub_number %}{{ row.sub_number }}{% else %}{{ row.shloka_number }}{% endif %} for export">
+          <span class="fw-semibold small reader-card-title">
             {% if row.kind == 'Shloka' %}
               <i class="bi bi-file-earmark-text me-1" style="color:#6b3d14"></i>
               Shloka #{{ row.shloka_number }}
@@ -143,54 +175,17 @@
               {% if row.author %}<span class="text-muted fw-normal ms-1">— {{ row.author }}</span>{% endif %}
             {% endif %}
           </span>
+          </span>
           <i class="bi bi-chevron-up toggle-icon"></i>
         </div>
         <div class="card-body reader-body py-2">
-          {% if row.related_terms %}
-            <div class="d-none glossary-popover-templates" aria-hidden="true">
-              {% for term in row.related_terms %}
-                <template data-glossary-content="{{ term.id }}">
-                  <div class="small">
-                    <div class="fw-semibold mb-1">
-                      {{ term.term }}{% if term.script %} · {{ term.script }}{% endif %}
-                      {% if term.kannada %} · {{ term.kannada }}{% endif %}
-                    </div>
-                    {% if term.definition.en %}<p class="mb-1">{{ term.definition.en }}</p>{% endif %}
-                    {% if term.definition.kn %}<p class="mb-2" lang="kn">{{ term.definition.kn }}</p>{% endif %}
-                    {% if term.example %}
-                      <p class="mb-1"><strong>Example:</strong> {{ term.example.text }}</p>
-                      {% if term.example.explanation %}
-                        <p class="text-muted mb-2">{{ term.example.explanation }}</p>
-                      {% endif %}
-                    {% endif %}
-                    {% if term.reading_note %}
-                      <p class="mb-2"><strong>Reading note:</strong> {{ term.reading_note }}</p>
-                    {% endif %}
-                    {% if term.grammar %}
-                      <p class="mb-2"><strong>Grammar:</strong> {{ term.grammar.sanskrit }}
-                        {% if term.grammar.explanation %}<span class="text-muted">{{ term.grammar.explanation }}</span>{% endif %}
-                      </p>
-                    {% endif %}
-                    {% if term.sources %}
-                      <div class="border-top pt-2">
-                        <strong>Sources:</strong>
-                        {% for source in term.sources %}
-                          <div>
-                            {% if source.url and source.url.startswith('http') %}
-                              <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
-                            {% else %}
-                              {{ source.title }}
-                            {% endif %}
-                            {% if source.locator %} — {{ source.locator }}{% endif %}
-                          </div>
-                        {% endfor %}
-                      </div>
-                    {% endif %}
-                  </div>
-                </template>
-              {% endfor %}
-            </div>
-          {% endif %}
+          {% for field, value in row.raw.items() %}
+            {% if value %}
+              <p class="section-label mb-1 mt-2" hidden data-study-raw>{{ SECTION_LABELS[field] }}</p>
+              <div class="shloka-text small mb-2" hidden>{{ value|highlight_glossary_terms(row.related_terms) }}</div>
+            {% endif %}
+          {% endfor %}
+          {% for term in row.related_terms %}{% if ns.terms.setdefault(term.id, term) %}{% endif %}{% endfor %}
           {% for sec_id in sections %}
             {% if sec_id in row.data %}
               <p class="section-label mb-1 mt-2">{{ SECTION_LABELS[sec_id] }}</p>
@@ -204,7 +199,7 @@
                     </span>
                   {% endfor %}
                 </div>
-              {% elif sec_id in ('original_text','transliteration','kannada_transliteration') %}
+              {% elif sec_id in ('original_text','transliteration','kannada_transliteration','padaccheda','anvaya') %}
                 <div class="shloka-text small mb-2">{{ row.data[sec_id]|highlight_glossary_terms(row.related_terms) }}</div>
               {% elif sec_id == 'overall_summary' %}
                 <p class="fst-italic text-muted mb-2">"{{ row.data[sec_id]|highlight_glossary_terms(row.related_terms) }}"</p>
@@ -218,6 +213,52 @@
 
       {% if loop.last %}</div>{% endif %}
     {% endfor %}
+    {# Popover content once per page, shared by every card #}
+    {% if ns.terms %}
+      <div class="d-none glossary-popover-templates" aria-hidden="true">
+        {% for term in ns.terms.values() %}
+          <template data-glossary-content="{{ term.id }}">
+            <div class="small">
+              <div class="fw-semibold mb-1">
+                {{ term.term }}{% if term.script %} · {{ term.script }}{% endif %}
+                {% if term.kannada %} · {{ term.kannada }}{% endif %}
+              </div>
+              {% if term.definition.en %}<p class="mb-1">{{ term.definition.en }}</p>{% endif %}
+              {% if term.definition.kn %}<p class="mb-2" lang="kn">{{ term.definition.kn }}</p>{% endif %}
+              {% if term.example %}
+                <p class="mb-1"><strong>Example:</strong> {{ term.example.text }}</p>
+                {% if term.example.explanation %}
+                  <p class="text-muted mb-2">{{ term.example.explanation }}</p>
+                {% endif %}
+              {% endif %}
+              {% if term.reading_note %}
+                <p class="mb-2"><strong>Reading note:</strong> {{ term.reading_note }}</p>
+              {% endif %}
+              {% if term.grammar %}
+                <p class="mb-2"><strong>Grammar:</strong> {{ term.grammar.sanskrit }}
+                  {% if term.grammar.explanation %}<span class="text-muted">{{ term.grammar.explanation }}</span>{% endif %}
+                </p>
+              {% endif %}
+              {% if term.sources %}
+                <div class="border-top pt-2">
+                  <strong>Sources:</strong>
+                  {% for source in term.sources %}
+                    <div>
+                      {% if source.url and source.url.startswith('http') %}
+                        <a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
+                      {% else %}
+                        {{ source.title }}
+                      {% endif %}
+                      {% if source.locator %} — {{ source.locator }}{% endif %}
+                    </div>
+                  {% endfor %}
+                </div>
+              {% endif %}
+            </div>
+          </template>
+        {% endfor %}
+      </div>
+    {% endif %}
   </div>
 
 {% elif selected_gid and sections %}
@@ -229,7 +270,33 @@
 {% endblock %}
 
 {% block scripts %}
+<script src="{{ url_for('static', filename='reader-export.js') }}" defer></script>
+<script src="{{ url_for('static', filename='glossary-popovers.js') }}"></script>
 <script>
+window.syncTippaniAuthors = (() => {
+  const grantha = document.getElementById('reader_grantha');
+  const level = document.getElementById('reader_level');
+  const field = document.getElementById('tippani_author_field');
+  const select = document.getElementById('tippani_author');
+  const help = field.querySelector('[data-tippani-author-help]');
+  const authorsByGrantha = JSON.parse(document.getElementById('tippani_authors_by_grantha').textContent);
+  function sync(selected = select.value) {
+    const authors = authorsByGrantha[grantha.value] || [];
+    select.replaceChildren(new Option('All authors', ''), ...authors.map(a => new Option(a, a)));
+    select.value = authors.includes(selected) ? selected : '';
+    const show = ['tippani', 'all'].includes(level.value) && Boolean(grantha.value);
+    field.hidden = !show;
+    select.disabled = !show || !authors.length;
+    help.textContent = authors.length
+      ? 'Filters Tippanis only; Shlokas and Teekas remain governed by the level.'
+      : 'No Tippanis are available for this Grantha.';
+  }
+  grantha.addEventListener('change', () => sync());
+  level.addEventListener('change', () => sync());
+  sync();
+  return sync;
+})();
+
 function toggleCard(header) {
   const body = header.nextElementSibling;
   const icon = header.querySelector('.toggle-icon');
@@ -238,30 +305,6 @@ function toggleCard(header) {
   icon.className = 'bi toggle-icon ' + (hidden ? 'bi-chevron-up' : 'bi-chevron-down');
 }
 
-function toggleAll(expand) {
-  document.querySelectorAll('.reader-card').forEach(card => {
-    const body = card.querySelector('.reader-body');
-    const icon = card.querySelector('.toggle-icon');
-    body.style.display = expand ? '' : 'none';
-    icon.className = 'bi toggle-icon ' + (expand ? 'bi-chevron-up' : 'bi-chevron-down');
-  });
-}
-
-document.querySelectorAll('.glossary-term').forEach(button => {
-  new bootstrap.Popover(button, {
-    trigger: 'focus',
-    placement: 'auto',
-    container: 'body',
-    html: true,
-    customClass: 'glossary-popover',
-    content() {
-      const card = button.closest('.reader-card');
-      const termTemplate = Array.from(
-        card.querySelectorAll('template[data-glossary-content]')
-      ).find(template => template.dataset.glossaryContent === button.dataset.glossaryTerm);
-      return termTemplate ? termTemplate.innerHTML : '';
-    }
-  });
-});
+window.initGlossaryPopovers(document);
 </script>
 {% endblock %}

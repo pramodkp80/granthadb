@@ -70,6 +70,7 @@
                       placeholder="Sanskrit / source-script original lines">{{ tippani.original_text if tippani else '' }}</textarea>
           </div>
 
+          {% with record=tippani %}{% include "_workbench_form.html" %}{% endwith %}
           <div class="mb-3">
             <label class="form-label fw-semibold">Transliteration (IAST / Roman)</label>
             <textarea name="transliteration" id="f_transliteration" class="form-control sanskrit" rows="4"
@@ -136,6 +137,7 @@ function parsePaste() {
     [/english\s+transliteration/i,                   'translit'],
     [/shloka\s+transliteration/i,                    'translit'],
     [/roman\s+transliteration/i,                     'translit'],
+    [/^transliteration\s*\(\s*iast\s*\/\s*roman\s*\)\s*:?\s*$/i, 'translit'],
     [/kannada\s+transliteration/i,                   'kn_translit'],
     [/kannada\s+lipy/i,                              'kn_translit'],
     [/english\s+(?:translation|meaning)/i,           'english'],
@@ -154,7 +156,15 @@ function parsePaste() {
     let matched = false;
     if (isHeaderCandidate) {
       for (const [re, key] of secs) {
-        if (re.test(trimmed)) { cur = key; matched = true; break; }
+        if (re.test(trimmed)) {
+          cur = key;
+          matched = true;
+          const inlineSummary = key === 'summary'
+            ? trimmed.match(/^overall\s+(?:meaning|summary|purport)\s*:\s*(.+)$/i)
+            : null;
+          if (inlineSummary) sections[key].push(inlineSummary[1]);
+          break;
+        }
       }
     }
     if (!matched && cur && trimmed) sections[cur].push(line);

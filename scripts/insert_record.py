@@ -8,7 +8,8 @@ Usage:
 The file may hold one record (object) or a list of records applied in order.
 JSON keys: type (shloka|teeka|tippani), parent, number, author (teeka/tippani),
   original_text, transliteration, kannada_transliteration, english_translation,
-  kannada_anuvada, overall_summary, word_meanings [{word, script_word, meaning}]
+  padaccheda, anvaya, kannada_anuvada, overall_summary,
+  word_meanings [{word, script_word, meaning}]
   parent: shloka -> {"grantha": "name", "author": "", "description": ""}
           teeka  -> {"shloka_id": N}  or {"grantha": "name", "shloka_number": "1"}
           tippani-> {"teeka_id": N}   or {"grantha", "shloka_number", "teeka_number"}
@@ -25,6 +26,7 @@ from config import get_db_url, SQLITE_PATH, DB_TYPE  # noqa: E402
 from models import init_db, get_session, Grantha, Shloka, Teeka, Tippani  # noqa: E402
 
 CONTENT = ["original_text", "transliteration", "kannada_transliteration",
+           "padaccheda", "anvaya",
            "english_translation", "kannada_anuvada", "overall_summary"]
 
 

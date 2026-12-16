@@ -1,0 +1,1127 @@
+{
+  "mode": "read-only (sqlite opened with mode=ro; dvaita_terms.json and dist/ not modified)",
+  "sqlite_sha256": "af9135b3b235cb2aca898c2938274900c97a9c651a0a55d7d58230efd7fbefaf",
+  "glossary_sha256": "0a75bb2012c5e34aa48d987bf8387656cd0d5a8e0b554ee0b4374fba5486bbf8",
+  "glossary_entries": 148,
+  "records_scanned": 328,
+  "records_by_grantha": {
+    "1": "31 shlokas (original_text in Kannada script)",
+    "2": "13 shlokas, 39 teekas, 212 tippanis",
+    "3": "20 shlokas, 1 teeka, 12 tippanis"
+  },
+  "fields_scanned": [
+    "original_text",
+    "transliteration",
+    "word_meanings (JSON-decoded)",
+    "overall_summary"
+  ],
+  "candidates": [
+    {
+      "proposed_id": "isvara",
+      "candidate": "Īśvara (the Lord; jīva–Īśvara difference)",
+      "record_count": 38,
+      "records_by_level": {
+        "tippani": 34,
+        "teeka": 2,
+        "shloka": 2
+      },
+      "grantha_ids": [
+        2,
+        3
+      ],
+      "records_by_grantha": {
+        "2": 26,
+        "3": 12
+      },
+      "attested_forms": {
+        "devanagari": [
+          "ईश्वरस्य",
+          "ईश्वरो",
+          "ईश्वरप्रमा",
+          "ईश्वरातिरिक्तं",
+          "ईश्वरातिरिक्तस्य",
+          "ईश्वरः",
+          "ईश्वरबुद्धिस्थक्रमापेक्षया",
+          "ईशबुद्धिस्थो",
+          "ईश्वराचिन्त्यशक्त्यैव",
+          "ईश्वरबुद्धिस्थत्वात्",
+          "ईश्वरबुद्धिघटितो",
+          "ईश्वरप्रमासम्बन्धस्य"
+        ],
+        "iast_latin": [
+          "Ishvara",
+          "īśvarasya",
+          "Īśvara",
+          "īśvara",
+          "īśvaraḥ",
+          "īśvarapramā",
+          "īśvarabuddhisthatvāt",
+          "īśvarabuddhighaṭito",
+          "īśvarabuddhi",
+          "īśvarabuddhau",
+          "mīśvarasya",
+          "īśvarapramāsambandhasya"
+        ],
+        "kannada": [
+          "ಈಶ್ವರನು"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "Core ontological term. G3 Tippanis 95–105 argue jīva–Īśvara difference against the Advaita identity thesis (e.g. 'नाहं ईश्वरो नाहं सर्वज्ञ इत्यादिप्रत्यक्षं'); G2 Tippanis use ईश्वरप्रमा (Īśvara's valid cognition) in the definition-of-error debate. Existing 'jiva' entries cover the soul, not Īśvara. Bare ईश forms (e.g. ईशपद, ईशम्) are included in the count; consider aliasing only ईश्वर-forms to avoid ईश-substring risk.",
+      "citations": [
+        {
+          "level": "teeka",
+          "grantha_id": 2,
+          "parent_shloka_id": 35,
+          "shloka_number": "3",
+          "teeka_id": 21,
+          "tippani_id": null,
+          "author": "Sri Jayateertharu",
+          "source_field": "original_text",
+          "matched_form": "ईश्वरातिरिक्तं",
+          "snippet": "वकारकृत्यम्** कल्पितत्वाद्दुःखादीनां न किञ्चिद्दुःखस्पृष्टमित्येके । ईश्वरातिरिक्तं सर्वमपि दुःखस्पृष्टमेवेत्यन्ये । तदुभयनिरासायैवकारः । आद्यस्य प्रत्यक"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 98,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "ईश्वरो",
+          "snippet": "्षानुमानागमविरोधात् प्रमाणाभावाच्च पापीयानयमैक्यपक्षः । तथाहि । नाहं ईश्वरो नाहं सर्वज्ञ इत्यादिप्रत्यक्षं तावज्जीवेश्वरभेदे प्रमाणम् । यत्तु यो"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 2,
+          "tippani_id": 19,
+          "author": "Sri Pandurangi Keshava Bhattaraka",
+          "source_field": "original_text",
+          "matched_form": "ईश्वरस्य",
+          "snippet": "बन्धः इति शास्त्रीयमनुबन्धचतुष्टयं प्रदर्शितं भवति । ननु परमात्मपदेन ईश्वरस्य ज्ञातत्वात् न तस्य शास्त्रविषयत्वमित्यतः स्वरूपमात्रावगमेऽपि तन्मात्र"
+        }
+      ]
+    },
+    {
+      "proposed_id": "tattvaviveka",
+      "candidate": "Tattvaviveka / Tattvaviveka-ṭīkā (cited text)",
+      "record_count": 35,
+      "records_by_level": {
+        "tippani": 35
+      },
+      "grantha_ids": [
+        2
+      ],
+      "records_by_grantha": {
+        "2": 35
+      },
+      "attested_forms": {
+        "devanagari": [
+          "तत्त्वविवेके",
+          "तत्त्वविवेकादौ",
+          "तत्त्वविवेकटीकाविरुद्धत्वात्",
+          "तत्त्वविवेकटीकायामादिपदस्य",
+          "तत्त्वविवेकटीकायां",
+          "तत्त्वविवेकोक्तरीत्या",
+          "तत्त्वविवेकटीकोक्तिः",
+          "तत्त्वविवेकटीकाविसंवादोऽपि",
+          "तत्त्वविवेकानु",
+          "तत्त्वविवेकानुसरणस्य",
+          "तत्त्वविवेक",
+          "तत्त्वविवेकोक्तमुक्ततारतम्यमनुपपन्नम्"
+        ],
+        "iast_latin": [
+          "Tattvaviveka",
+          "tattvaviveke",
+          "tatvaviveke",
+          "tattvavivekādau",
+          "tatvavivekādau",
+          "Tattvavivekaṭīkā",
+          "tatvavivekaṭīkāyāṃ",
+          "tattvavivekaṭīkāviruddhatvāt",
+          "tattvaviveka",
+          "tatvavivekānte",
+          "tatvavivekena",
+          "tatvavivekasya"
+        ],
+        "kannada": [
+          "ತತ್ತ್ವವಿವೇಕೇ",
+          "ತತ್ತ್ವವಿವೇಕದಲ್ಲಿ",
+          "ತತ್ತ್ವವಿವೇಕಾದೌ",
+          "ತತ್ತ್ವವಿವೇಕ"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "Cited text: Madhva's Tattvaviveka and Jayatīrtha's ṭīkā on it, used as the comparison text for Tattvasaṅkhyāna (e.g. 'तत्त्वविवेकटीकाविरुद्धत्वात्', 'tatvavivekavirodhaḥ'). G2 only. Note both spellings tattva-/tatva- are attested and must both be aliased. No overlap.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 2,
+          "tippani_id": 20,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "transliteration",
+          "matched_form": "tatvaviveke",
+          "snippet": "disambhavādārambhaṇīyam | tataśca gahanārthatvād vyākhyeyam | yadyapi tatvaviveke vikṣiptasaṅgrahaḥ kṛtastathāpi asya tadvyākhyānarūpatvānna vaiyarthya"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 34,
+          "shloka_number": "2",
+          "teeka_id": 17,
+          "tippani_id": 110,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "तत्त्वविवेकटीकाविसंवादोऽपि",
+          "snippet": "र्वेणान्वयः । एतेन योऽभावो वस्तूत्पत्तेः प्रागेवास्ति स प्रागभावः इति तत्त्वविवेकटीकाविसंवादोऽपि निरस्तः । तस्य यथाश्रुतलक्षणत्वात् । अस्य च निष्कृष्टलक्षणत्वात् । एव"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 35,
+          "shloka_number": "3",
+          "teeka_id": 21,
+          "tippani_id": 126,
+          "author": "Sri Raghavendra Tirtha (Rayaru)",
+          "source_field": "transliteration",
+          "matched_form": "tattvavivekarūpāgametyarthaḥ",
+          "snippet": "(rā.ṭi.) || āgameti || tattvavivekarūpāgametyarthaḥ | nityānandajñānabalā devā naivaṃ tu dānavāḥ | ityādyagameti vārtha"
+        }
+      ]
+    },
+    {
+      "proposed_id": "lakshmi",
+      "candidate": "Lakṣmī (Śrī, consort of Viṣṇu; highest dependent entity)",
+      "record_count": 46,
+      "records_by_level": {
+        "shloka": 8,
+        "teeka": 8,
+        "tippani": 30
+      },
+      "grantha_ids": [
+        1,
+        2,
+        3
+      ],
+      "records_by_grantha": {
+        "1": 4,
+        "2": 38,
+        "3": 4
+      },
+      "attested_forms": {
+        "devanagari": [
+          "लक्ष्मीपतेः",
+          "लक्ष्मीपतेरिति",
+          "लक्ष्मीः",
+          "लक्ष्मीपतित्वेन",
+          "महालक्ष्मीः",
+          "लक्ष्मीपतेर्नारायणस्य",
+          "लक्ष्मीपतेरित्युक्तम्",
+          "लक्ष्मीपतिपदसापेक्षत्वेनासमर्थत्वान्न",
+          "लक्ष्मीरक्षरदेहत्वादक्षरा",
+          "श्रीर्महालक्ष्मीस्तत्पति",
+          "श्रीर्महालक्ष्मीस्तत्पतिर्भगवान्"
+        ],
+        "iast_latin": [
+          "Lakshmi",
+          "Lakshmipateh",
+          "Lakṣmī",
+          "Lakṣmīpateriti",
+          "Mahālakṣmī",
+          "Mahalakshmi",
+          "Lakṣmīpateḥ",
+          "lakṣmīḥ",
+          "mahālakṣmīḥ",
+          "lakṣmīpateḥ",
+          "lakṣmīpatitvena",
+          "Lakṣmīnāthastrijagadavitā"
+        ],
+        "kannada": [
+          "ಲಕ್ಷ್ಮೀಪತೇಃ",
+          "ಲಕ್ಷ್ಮೀಪತೇರಿತಿ",
+          "ಲಕ್ಷ್ಮೀಪತಿಯಾದ",
+          "ಲಕ್ಷ್ಮೀಪತಿಯೇ",
+          "ಲಕ್ಷ್ಮಿಯು",
+          "ಲಕ್ಷ್ಮೀಪತಿತ್ವೇನ",
+          "ಲಕ್ಷ್ಮೀಃ",
+          "ಮಹಾಲಕ್ಷ್ಮೀ",
+          "ಲಕ್ಷ್ಮಿಗೆ",
+          "ಮಹಾಲಕ್ಷ್ಮಿಯೇ",
+          "ಲಕ್ಷ್ಮೀನಾಥಸ್ತ್ರಿಜಗದವಿತಾ",
+          "ಲಕ್ಷ್ಮೀನಾಥಸ್"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Bare श्री/śrī was not searched (honorific noise).",
+      "screening_notes": "Spans all three granthas: G1 Shloka 26 'ಲಕ್ಷ್ಮೀನಾಥಸ್ತ್ರಿಜಗದವಿತಾ' and Shloka 17 (Mahālakṣmī creating Brahmā, Rudra etc. — word-meanings), G2 Teeka 1 mangala 'लक्ष्मीपतेः', and G3. Doctrinally relevant to Tattvasaṅkhyāna's asvatantra classification. Many G2 hits are repeated 'लक्ष्मीपतेः' discussions of the opening verse; G1/G3 hits are partly word_meanings/summaries.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 1,
+          "parent_shloka_id": 27,
+          "shloka_number": "26",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Kashi Timmannacharya",
+          "source_field": "original_text",
+          "matched_form": "ಲಕ್ಷ್ಮೀನಾಥಸ್ತ್ರಿಜಗದವಿತಾ",
+          "snippet": "ತೋಽಪ್ಯಂಹಸಾಂ ಸಂಹತಿಶ್ಚ | ತ್ವಂ ತು ಸ್ವಾಮಿನ್ ಸಹಜಸರಲೋ ವತ್ಸಲಶ್ಚಿತ್ಸುಖಾತ್ಮಾ ಲಕ್ಷ್ಮೀನಾಥಸ್ತ್ರಿಜಗದವಿತಾ ಮಯ್ಯುಪೇಕ್ಷಾ ಕುತಸ್ತೇ || ೨೬ ||"
+        },
+        {
+          "level": "teeka",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 1,
+          "tippani_id": null,
+          "author": "Sri Jayateertharu",
+          "source_field": "original_text",
+          "matched_form": "लक्ष्मीपतेः",
+          "snippet": "लक्ष्मीपतेः पदाम्भोजयुगं नत्वा गुरोरपि । करिष्ये तत्वसङ्ख्यानव्याख्यानं नातिविस्"
+        },
+        {
+          "level": "shloka",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Madhwacharya",
+          "source_field": "word_meanings",
+          "matched_form": "Lakshmi",
+          "snippet": "e be pleased! | कमलालयः (kamalālayaḥ): The beloved consort of Goddess Lakshmi (Kamalā).",
+          "note": "snippet from JSON-decoded word_meanings"
+        }
+      ]
+    },
+    {
+      "proposed_id": "karuna-daya",
+      "candidate": "karuṇā / kāruṇya / dayā (divine grace as means)",
+      "record_count": 12,
+      "records_by_level": {
+        "shloka": 11,
+        "tippani": 1
+      },
+      "grantha_ids": [
+        1,
+        2
+      ],
+      "records_by_grantha": {
+        "1": 11,
+        "2": 1
+      },
+      "attested_forms": {
+        "devanagari": [
+          "कारुण्यादभवमिति"
+        ],
+        "iast_latin": [
+          "karuṇā",
+          "Karuṇā",
+          "Dayā",
+          "karuṇāsnigdha",
+          "praṇatajanakāruṇyajaladhe",
+          "dayāleśamaniśam",
+          "Kāruṇya",
+          "cāruśrīcaraṇakaruṇaiveha",
+          "Karuṇaiva",
+          "karuṇayā",
+          "Karuṇayā",
+          "dayāsādhanatayā"
+        ],
+        "kannada": [
+          "ಕರುಣಾ",
+          "ಕರುಣಾಸ್ನಿಗ್ಧ",
+          "ಕರುಣಾಸಾಗರನೇ",
+          "ದಯಾಸಾಧನತಯಾ",
+          "ಕರುಣಾಸಾಧನ",
+          "ಕರುಣಾಮ್",
+          "ದಯಾಸಿಂಧೋ",
+          "ಕರುಣಾನಿಧೇ",
+          "ಪ್ರಣತಜನಕಾರುಣ್ಯಜಲಧೇ",
+          "ದಯಾಲೇಶಮನಿಶಮ್",
+          "ಕಾರುಣ್ಯ",
+          "ದಯಾಲೇಶಮ್"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded English-only hits ('mercy', 'compassion') and Tippani 46 'दयाभावादिति' (ambiguous segmentation; not a clear dayā reference).",
+      "screening_notes": "Grantha 1 theme: Shloka 1 'praṇatajanakāruṇyajaladhe', 'dayāleśam'; Shloka 13 (verse 13) 'virakti, bhakti … avinābhāvi dayayā' links grace to the means of liberation and to an anyonyāśraya; Shlokas 24–26 'dayāsindho', 'karuṇānidhe'. Not covered by any existing entry. G2 Tippani 223 'कारुण्यादभवमिति' is a minor attestation.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 1,
+          "parent_shloka_id": 1,
+          "shloka_number": "1",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Kashi Timmannacharya",
+          "source_field": "original_text",
+          "matched_form": "ಪ್ರಣತಜನಕಾರುಣ್ಯಜಲಧೇ",
+          "snippet": "ನಮಸ್ತುಭ್ಯಂ ದೇವ ಪ್ರಣತಜನಕಾರುಣ್ಯಜಲಧೇ ವಿಧೇಹಿ ಸ್ವೀಯೇ ಮಯ್ಯವಿದುಷಿ ದಯಾಲೇಶಮನಿಶಮ್ | ಕ್ಷಮಸ್ವ ಸ್ವಾಮಿನ್ ಮೇ ಸಕಲಮಪರಾ"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 42,
+          "shloka_number": "10",
+          "teeka_id": 40,
+          "tippani_id": 223,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "कारुण्यादभवमिति",
+          "snippet": "मपि च लपन्वा चपलधीः । यदात्तर्ते श्रेयोभिधविधिकलत्रोरुकरुणो गुरूणां कारुण्यादभवमिति मान्योऽधिधरणि ॥ १ ॥ यथा स्थाली स्वस्थं सरसमरसं वेत्ति न सदा भ्रमन्त"
+        },
+        {
+          "level": "shloka",
+          "grantha_id": 1,
+          "parent_shloka_id": 10,
+          "shloka_number": "9",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Kashi Timmannacharya",
+          "source_field": "transliteration",
+          "matched_form": "cāruśrīcaraṇakaruṇaiveha",
+          "snippet": "yavasitum | Akalpaḥ kenāhaṃ jagati jaḍakalpaḥ prabhavitā- smyataste cāruśrīcaraṇakaruṇaiveha śaraṇam || 9 ||"
+        }
+      ]
+    },
+    {
+      "proposed_id": "sharana-pranata",
+      "candidate": "śaraṇa / praṇata (taking refuge in the Lord)",
+      "record_count": 10,
+      "records_by_level": {
+        "shloka": 9,
+        "tippani": 1
+      },
+      "grantha_ids": [
+        1,
+        2
+      ],
+      "records_by_grantha": {
+        "1": 9,
+        "2": 1
+      },
+      "attested_forms": {
+        "devanagari": [
+          "शरणमित्यतः"
+        ],
+        "iast_latin": [
+          "śaraṇaṃ",
+          "Śaraṇaṃ",
+          "śaraṇam",
+          "Śaraṇam",
+          "praṇatajanakāruṇyajaladhe",
+          "praṇatajanabandho",
+          "śaraṇamityataḥ"
+        ],
+        "kannada": [
+          "ಶರಣಂ",
+          "ಶರಣು",
+          "ಶರಣಮ್",
+          "ಶರಣಾಗತರ",
+          "ಪ್ರಣತಜನಬಂಧೋ",
+          "ಪ್ರಣತಜನಕಾರುಣ್ಯಜಲಧೇ",
+          "ಪ್ರಣತಜನ",
+          "ಶರಣಾಗತರಾದ",
+          "ಪ್ರಣತ",
+          "ಶರಣಾಗತನಾಗಿ",
+          "ಶರಣಾಗುತ್ತೇನೆ"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded English 'refuge/surrender' hits (e.g. Shloka id 6 'takes refuge in' = śrayati) and anusaraṇa/saraṇa noise (Tippanis 114, 135).",
+      "screening_notes": "Grantha 1 refrain: Shlokas ids 10, 17, 21, 24, 25 end in 'śaraṇam' / 'śaraṇaṃ'; 'praṇatajana' in ids 1 and 13. G2 Tippani 123 'शरणमित्यतः' is a minor attestation. G2 Tippani 123 '…वाक्यालङ्कारताङ्गीकार एव शरणमित्यतः' uses śaraṇa in the idiomatic sense 'the only recourse' (not devotional) — counted but not cited. Pairs naturally with karuṇā; could be merged into one 'prapatti/śaraṇāgati and divine grace' entry if preferred.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 1,
+          "parent_shloka_id": 1,
+          "shloka_number": "1",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Kashi Timmannacharya",
+          "source_field": "original_text",
+          "matched_form": "ಪ್ರಣತಜನಕಾರುಣ್ಯಜಲಧೇ",
+          "snippet": "ನಮಸ್ತುಭ್ಯಂ ದೇವ ಪ್ರಣತಜನಕಾರುಣ್ಯಜಲಧೇ ವಿಧೇಹಿ ಸ್ವೀಯೇ ಮಯ್ಯವಿದುಷಿ ದಯಾಲೇಶಮನಿಶಮ್ | ಕ್ಷಮಸ್ವ ಸ್ವಾಮಿನ್ ಮೇ ಸಕಲಮಪರಾ"
+        },
+        {
+          "level": "shloka",
+          "grantha_id": 1,
+          "parent_shloka_id": 10,
+          "shloka_number": "9",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Kashi Timmannacharya",
+          "source_field": "original_text",
+          "matched_form": "ಶರಣಮ್",
+          "snippet": "ಅಕಲ್ಪಃ ಕೇನಾಹಂ ಜಗತಿ ಜಡಕಲ್ಪಃ ಪ್ರಭವಿತಾ- ಸ್ಮ್ಯತಸ್ತೇ ಚಾರುಶ್ರೀಚರಣಕರುಣೈವೇಹ ಶರಣಮ್ || ೯ ||"
+        },
+        {
+          "level": "shloka",
+          "grantha_id": 1,
+          "parent_shloka_id": 17,
+          "shloka_number": "16",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Kashi Timmannacharya",
+          "source_field": "original_text",
+          "matched_form": "ಶರಣಮ್",
+          "snippet": "ದಧಾನೇ ವೈಮುಖ್ಯಂ ತ್ವಯಿ ಪುನರಕಸ್ಮಾದಿವ ವಿಭೋ ಜನೋಽಯಂ ದೀನಃ ಕಂ ವ್ರಜತು ಜಗತೀನಾಥ ಶರಣಮ್ || ೧೬ ||"
+        }
+      ]
+    },
+    {
+      "proposed_id": "mangala",
+      "candidate": "maṅgala / maṅgalācaraṇa (opening benediction)",
+      "record_count": 27,
+      "records_by_level": {
+        "shloka": 3,
+        "tippani": 21,
+        "teeka": 3
+      },
+      "grantha_ids": [
+        1,
+        2,
+        3
+      ],
+      "records_by_grantha": {
+        "1": 2,
+        "2": 22,
+        "3": 3
+      },
+      "attested_forms": {
+        "devanagari": [
+          "मङ्गलं",
+          "मङ्गलम्",
+          "मङ्गलस्य",
+          "कृतमङ्गलः",
+          "मङ्गलमिति",
+          "मङ्गलाचरणं",
+          "अखिलमङ्गलानि",
+          "मङ्गलसमाप्त्योः",
+          "समङ्गलत्वेन",
+          "मङ्गलत्वात्",
+          "मङ्गलानुष्ठानस्य",
+          "मङ्गलमाचरति"
+        ],
+        "iast_latin": [
+          "maṅgalam",
+          "maṅgalaṃ",
+          "Mangalacharana",
+          "Mangala",
+          "maṅgalasya",
+          "kṛtamaṅgalaḥ",
+          "maṅgalamiti",
+          "maṅgala",
+          "mangalam",
+          "kṛtamiṣṭadevatānatirūpamaṅgalaṃ",
+          "Maṅgalaṃ",
+          "maṅgalāni"
+        ],
+        "kannada": [
+          "ಮಂಗಲಮ್",
+          "ಮಂಗಳವನ್ನು",
+          "ಮಂಗಳಗಳಿಗೆ",
+          "ಮಂಗಳಕರ",
+          "ಅತಿಮಂಗಳವಾಯಿತು"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "Exegetical term: G2 Tippanis 2, 7, 11 explain the opening verse as 'देवतागुरुनतिरूपमङ्गल' — maṅgala in the form of salutation to deity and guru — and its purpose ('शिष्यशिक्षायै'). G1 Shloka 29 'diśatu maṅgalam' is the concluding benediction (general sense). G3 hits mostly in summaries/word meanings. No overlap.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 1,
+          "parent_shloka_id": 30,
+          "shloka_number": "29",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Kashi Timmannacharya",
+          "source_field": "original_text",
+          "matched_form": "ಮಂಗಲಮ್",
+          "snippet": "ವಾಚಾದಕ್ಷೇಣ ಹಿ ಶ್ರೀಮಚ್ಛರ್ಮಣೇಯಂ ಸಮರ್ಪಿತಾ | ಸ್ತವತಾರಾವಲೀ ರಾಮಚಂದ್ರೇ ದಿಶತು ಮಂಗಲಮ್ || ೨೯ ||"
+        },
+        {
+          "level": "teeka",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 3,
+          "tippani_id": null,
+          "author": "Sri Jayateertharu",
+          "source_field": "original_text",
+          "matched_form": "मङ्गलाचरणाभावशङ्का",
+          "snippet": "ग्रन्थादौ मङ्गलाचरणाभावशङ्का तन्निरासश्च (टी.) ननु प्रकरणादौ मङ्गलं किमपि कस्मान्नानुष्ठितं? न ता"
+        },
+        {
+          "level": "teeka",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": null,
+          "author": "Sri Jayateertharu",
+          "source_field": "original_text",
+          "matched_form": "मङ्गलाचरणम्",
+          "snippet": "**मङ्गलाचरणम्** रमाया रमणं नत्वा गुणमाणिक्यमण्डनम्। तत्वप्रकाशिकाव्याख्यां करिष्य"
+        }
+      ]
+    },
+    {
+      "proposed_id": "aikya",
+      "candidate": "aikya / aikyavāda (identity thesis refuted)",
+      "record_count": 14,
+      "records_by_level": {
+        "tippani": 12,
+        "shloka": 2
+      },
+      "grantha_ids": [
+        2,
+        3
+      ],
+      "records_by_grantha": {
+        "2": 7,
+        "3": 7
+      },
+      "attested_forms": {
+        "devanagari": [
+          "ऐक्यरूपस्य",
+          "ऐक्यमापन्नं",
+          "ऐक्यप्रापकं",
+          "ऐक्यदति"
+        ],
+        "iast_latin": [
+          "aikya",
+          "vyaktyaikyaṃ",
+          "Aikya",
+          "vastvaikya",
+          "aikyarūpasya",
+          "aikyamāpannaṃ",
+          "nāmāśrayayoraikyaprāpakaprakāridvitvamanuktvā",
+          "aikyaprāpakaṃ",
+          "māyāvādyupagatacetanaikyasya",
+          "cetanaikyanirāsaḥ",
+          "evamaikyavāde",
+          "brahmaikyam"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "G3 central: Tippanis 95–102 'evamaikyavāde', 'ātmaikyapakṣe', 'aupādhikabhedāyogādaikyavāde'; G3 Shloka 15 'nādhikāryaikyavādinām'. G2 Tippani 34 'अवच्छेदकैक्येन ऐक्यमापन्नं' (unity through a common delimitor) and 'vyaktyaikya' (Tippanis 62, 71) are non-Advaita senses (identity of the individual) — keep separate or note in reading_note. Related existing entries: 'sadrishya-samya-na-abheda', 'bhedabheda-amsha-amshi' (cross-reference, no alias overlap).",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 3,
+          "parent_shloka_id": 60,
+          "shloka_number": "15",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Madhwacharya",
+          "source_field": "transliteration",
+          "matched_form": "nādhikāryaikyavādinām",
+          "snippet": "na ca vedoktamithyātve mānaṃ tanmānatā'pi na | ato'jñānasambhavādeva nādhikāryaikyavādinām || 15 ||"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 97,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "transliteration",
+          "matched_form": "evamātmaikyapakṣe",
+          "snippet": "o vyartha iti | tadasat | aṃśasamudāyāti- riktāṃśino'nabhyupagamāt | evamātmaikyapakṣe sukhaduḥkhādīnāṃ niyata- bhoktṛtvaṃ na syāt | bhogaprayojakasvarūpai"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 35,
+          "shloka_number": "3",
+          "teeka_id": 21,
+          "tippani_id": 130,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "transliteration",
+          "matched_form": "māyāvādyupagatacetanaikyasya",
+          "snippet": "tyantābhāvapratiyogitvarūpatvādityāhuḥ | adhikamanyatrānusandheyam | māyāvādyupagatacetanaikyasya tārkikādyupagataparatantracetanaikavidhyasya ca nirāsāya dvaidhaivety"
+        }
+      ]
+    },
+    {
+      "proposed_id": "ajnana-ashraya",
+      "candidate": "ajñāna and its āśraya (locus-of-ignorance debate)",
+      "record_count": 20,
+      "records_by_level": {
+        "tippani": 12,
+        "teeka": 2,
+        "shloka": 6
+      },
+      "grantha_ids": [
+        2,
+        3
+      ],
+      "records_by_grantha": {
+        "2": 11,
+        "3": 9
+      },
+      "attested_forms": {
+        "devanagari": [
+          "अज्ञानं",
+          "अज्ञानस्य",
+          "अज्ञान",
+          "अज्ञाने",
+          "अज्ञाननिवृत्तेरसत्वे",
+          "अज्ञानात्",
+          "अज्ञानबोधने",
+          "अज्ञानमिति",
+          "अज्ञानादिनिमित्तोऽयमपरमार्थ",
+          "अज्ञानाश्रयत्व",
+          "अज्ञानस्याज्ञानाधीनत्वायोगेन",
+          "अज्ञानम्"
+        ],
+        "iast_latin": [
+          "ajñāna",
+          "ajñānaṃ",
+          "ajñānasya",
+          "ajñāne",
+          "Ajñāna",
+          "ajñānabodhane",
+          "ajñānanivṛtterasatve",
+          "ajñānataḥ",
+          "ajñānāt",
+          "ajñānādeḥ",
+          "ajñānamiti",
+          "ajñānādinimitto"
+        ],
+        "kannada": [
+          "ಅಜ್ಞಾನ",
+          "ಅಜ್ಞಾನದಲ್ಲಿ",
+          "ಅಜ್ಞಾನೇ",
+          "ಅಜ್ಞಾನಂ",
+          "ಅಜ್ಞಾನವು",
+          "ಅಜ್ಞಾನಗಳ",
+          "ಅಜ್ಞಾನವನ್ನು",
+          "ಅಜ್ಞಾನದ"
+        ]
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded Grantha 1 word-meaning hits (ಅಜ್ಞಾನಿ = 'ignorant person', non-technical).",
+      "screening_notes": "G3 central: Shloka 47 word meanings 'अज्ञानम् … Avidya', Shloka 48 'अज्ञानतो', Shloka 15 'ajñāna-asambhavāt', Tippanis 94–104 (ajñāna-āśrayatva, अज्ञाननिवृत्ति, अज्ञानस्य जगदुपादानत्वम्). G2 Teeka 16 'अज्ञानादिनिमित्तोऽयमपरमार्थ'. Partial conceptual overlap with 'bhavarupa-avidya' (positive nescience, G2) — no alias overlap; propose as the G3 counterpart and cross-reference.",
+      "citations": [
+        {
+          "level": "shloka",
+          "grantha_id": 3,
+          "parent_shloka_id": 48,
+          "shloka_number": "03",
+          "teeka_id": null,
+          "tippani_id": null,
+          "author": "Sri Madhwacharya",
+          "source_field": "original_text",
+          "matched_form": "अज्ञानतो",
+          "snippet": "अज्ञानतो वा द्वैतस्य सत्यता स्वतः एव चेत् । अनवस्थितिरज्ञानहेतौ वाऽन्योन्यसिद"
+        },
+        {
+          "level": "teeka",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": null,
+          "author": "Sri Jayateertharu",
+          "source_field": "original_text",
+          "matched_form": "अज्ञानादिनिमित्तोऽयमपरमार्थ",
+          "snippet": "*मायावाद्यभिमतविषयादिनिरूपणम्** अपरे तु स्वतः परमात्मभूतस्यैव जीवस्य अज्ञानादिनिमित्तोऽयमपरमार्थ एवानर्थोऽद्वैतज्ञानैकनिबर्हणीय इत्यतोऽस्यानर्थहेतोः प्रहाणाय आत्मैकत"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 104,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "अज्ञानस्य",
+          "snippet": "पारिभाषिकभावाभावविलक्षणत्वे तु न विवादः । घटादेरपि तथात्वसम्भवात् । अज्ञानस्य जगदुपादानत्वमप्यप्रामाणिक- मेव । अजामेकामित्यादेः प्रकृतिपरत्वात् ।"
+        }
+      ]
+    },
+    {
+      "proposed_id": "vidhi-nishedha",
+      "candidate": "vidhi / niṣedha (injunction and prohibition / negation)",
+      "record_count": 42,
+      "records_by_level": {
+        "tippani": 41,
+        "teeka": 1
+      },
+      "grantha_ids": [
+        2,
+        3
+      ],
+      "records_by_grantha": {
+        "2": 39,
+        "3": 3
+      },
+      "attested_forms": {
+        "devanagari": [
+          "निषेधत्वेन",
+          "विधित्वनिषेधत्वे",
+          "निषेधात्",
+          "सत्त्वनिषेधत्वे",
+          "निषेधत्वमेव",
+          "विधित्वेन",
+          "विधिः",
+          "निषेधति",
+          "निषेधविधिरूपत्वं",
+          "विधिनिषेधरूपता",
+          "विधित्वापरपर्यायस्वरूपसत्त्वनिषेधत्वपदार्थत्वात्",
+          "निषेधधर्मिकः"
+        ],
+        "iast_latin": [
+          "vidhi",
+          "niṣedha",
+          "niṣedhatvena",
+          "vidhitvaniṣedhatve",
+          "Vidhi",
+          "niṣedhavidhirūpatvaṃ",
+          "sattvaniṣedhatve",
+          "niṣedhatvameva",
+          "vidhitvena",
+          "niṣedhāt",
+          "niṣedho",
+          "Niṣedha"
+        ],
+        "kannada": [
+          "ನಿಷೇಧಾತ್",
+          "ವಿಧಿಃ",
+          "ನಿಷೇಧೋ"
+        ]
+      },
+      "existing_glossary_overlap": [
+        "svarupa-sattva"
+      ],
+      "filter_note": "",
+      "screening_notes": "Frequent but mixed senses: Mīmāṃsā/scriptural injunction vs. prohibition (Tippani 16 'मुक्तेरुपायन्तरस्य निषेधात्'), negation in error theory (Tippani 42 'रजतनिषेधात्मनः'), and grammatical blocking of an affix (Tippanis 11, 40 'घञो निषेधात्', 'अडागम-निषेधात्'). Only overlap: compound inside 'svarupa-sattva'. Needs a reading_note separating these senses.",
+      "citations": [
+        {
+          "level": "teeka",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 12,
+          "tippani_id": null,
+          "author": "Sri Jayateertharu",
+          "source_field": "original_text",
+          "matched_form": "विधि",
+          "snippet": "रथमोपलब्धौ नास्तीति प्रतीयते सोऽभावः । कुत एतत्? स्वरूपेण हि भावाभावौ विधि-निषेधात्मानौ । रूपान्तरेण तु निषेध विधिरूपौ । तत्रापातजायां संविदि स्"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 100,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "भिन्नधर्मनिषेधपरत्वात्",
+          "snippet": "्धतया तदभावपर्यवसायि- त्वानुपपत्तेः । नेह नानास्तीत्यादेश्च ब्रह्मणि भिन्नधर्मनिषेधपरत्वात् । प्रपञ्चनिषेधपरत्वे चेहेति व्यर्थं स्यात् । एकमेवाद्वितीयमिति च सज"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 2,
+          "tippani_id": 16,
+          "author": "Sri Raghavendra Tirtha (Rayaru)",
+          "source_field": "original_text",
+          "matched_form": "निषेधात्",
+          "snippet": "ेत्यर्थः । 'नान्यः पन्थाः अयनाय विद्यते' इत्यादिना मुक्तेरुपायन्तरस्य निषेधात् अवश्यं इत्युक्तम् । 'तमेवं विद्वा-नमृतः' इत्यादौ एवं 'तस्माद्विराळजाय"
+        }
+      ]
+    },
+    {
+      "proposed_id": "sriharsha-khandana",
+      "candidate": "Śrīharṣa / Khaṇḍanakāra (Advaita opponent)",
+      "record_count": 13,
+      "records_by_level": {
+        "tippani": 12,
+        "teeka": 1
+      },
+      "grantha_ids": [
+        2
+      ],
+      "records_by_grantha": {
+        "2": 13
+      },
+      "attested_forms": {
+        "devanagari": [
+          "श्रीहर्षेण",
+          "प्रसञ्जितश्रीहर्षोक्तदूषणानवकाशेऽपि",
+          "श्रीहर्षेणोक्तं"
+        ],
+        "iast_latin": [
+          "Sriharsha",
+          "śrīharṣeṇa",
+          "prasañjitaśrīharṣoktadūṣaṇānavakāśe",
+          "śrīharṣeṇoktaṃ"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "Named opponent: Tippani 33 'खण्डनकारेण श्रीहर्षेण', Tippani 41 'श्रीहर्षोक्तदूषण'. Several hits are English summaries. G2 only. No overlap.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 4,
+          "tippani_id": 33,
+          "author": "Sri Satyadharma Teertharu",
+          "source_field": "original_text",
+          "matched_form": "श्रीहर्षेण",
+          "snippet": "शब्दस्य पारिभाषिक लक्षणकथनेनेत्यर्थः ।। खण्डनानवकाश इति ।। खण्डनकारेण श्रीहर्षेण स्वग्रन्थे \"तत्वानुभूतिः प्रमे\"ति प्रमाणलक्षणकथनावसरे \"तस्य भावस्तत्व"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 5,
+          "tippani_id": 41,
+          "author": "Sri Pandurangi Keshava Bhattaraka",
+          "source_field": "original_text",
+          "matched_form": "प्रसञ्जितश्रीहर्षोक्तदूषणानवकाशेऽपि",
+          "snippet": "्वा ननु 'तत्त्व'शब्दरूढ्या अनारोपितत्वार्थत्वाङ्गीकारेण, योगमाश्रित्य प्रसञ्जितश्रीहर्षोक्तदूषणानवकाशेऽपि, 'तत्त्व' शब्दस्य रूढिपक्षं खण्डयता तेनैवोक्तम्- “अथोच्येत अवयवार्थचि"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 6,
+          "tippani_id": 47,
+          "author": "Sri Pandurangi Keshava Bhattaraka",
+          "source_field": "original_text",
+          "matched_form": "श्रीहर्षेण",
+          "snippet": "यत् यथाभूतं प्रतीतम् तस्य तथाभूतस्य सत्त्वम्' इतिप्रमाणलक्षणं खण्डयता श्रीहर्षेण उक्तम् 'भाविपाकरागः कुम्भः' इत्यादि; तन्निराकरोति एतेनेति । परामृष्टं"
+        }
+      ]
+    },
+    {
+      "proposed_id": "tatparya-lingas",
+      "candidate": "tātparya-liṅgas (upakrama, abhyāsa, apūrvatā, phala, arthavāda, upapatti)",
+      "record_count": 4,
+      "records_by_level": {
+        "tippani": 4
+      },
+      "grantha_ids": [
+        3
+      ],
+      "records_by_grantha": {
+        "3": 4
+      },
+      "attested_forms": {
+        "devanagari": [
+          "उपक्रमे",
+          "अभ्यासे",
+          "उपक्रम",
+          "उपक्रमादीनामुक्तरीत्या"
+        ],
+        "iast_latin": [
+          "Upakrama",
+          "gamyeśvarabhedaparatvādapūrvatā",
+          "Abhyāsa",
+          "Apūrvatā",
+          "Abhyasa",
+          "bhavatītyarthavādaḥ",
+          "upakrame",
+          "abhyāse",
+          "suparṇetyupakramaḥ",
+          "mahimānamityarthavādaḥ",
+          "abhyāsa",
+          "Arthavāda"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "Excluded G2 hits: grammatical abhyāsa (Tippani 18), Śruti quotation 'sṛtyupakramau' (Tippanis 126, 128, 129) and 'niruktilabhyasya' (Tippani 52) — not the six purport-markers.",
+      "screening_notes": "G3 only (4 records): Tippani 100 applies the markers to 'tattvamasi' (navakṛtvo'bhyāsaḥ, apūrvatā), Tippanis 101–102 'उपक्रमे …', 'उपक्रमादीनामुक्तरीत्या'. Overlap: extends existing 'tatparya' entry (which covers purport generally, not the six liṅgas) — could be added as a section/aliases to 'tatparya' or a new linked entry.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 100,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "transliteration",
+          "matched_form": "gamyeśvarabhedaparatvādapūrvatā",
+          "snippet": "vāmibhāvenopasaṃhāraḥ | atattvamasīti navakṛtvo'bhyāsaḥ | śāstraika- gamyeśvarabhedaparatvādapūrvatā | atha saṃpatsyata iti phalam | yenāśrutaṃ śrutaṃ... ---"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 101,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "उपक्रमे",
+          "snippet": "भवतीत्यर्थवादः । शकुनिसूत्रादिदृष्टान्तरूपपत्तिरिति । उपक्रमे स्वेतरकालादिसत्त्वश्रवणान्न द्वितीयसामान्यनिषेधपरत्वम् । उपसंहारे च"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 102,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "original_text",
+          "matched_form": "उपक्रमादीनामुक्तरीत्या",
+          "snippet": "। तदपहसनीयमेवेति । निर्विशेषपरप्रमाणमात्राया अप्यभावस्योक्तत्वात् । उपक्रमादीनामुक्तरीत्या सविशेषनिष्ठत्वादिति संक्षेपः । तदेवमौपाधिकभेदायोगादैक्यवादे सर्वज्ञ-"
+        }
+      ]
+    },
+    {
+      "proposed_id": "apasiddhanta",
+      "candidate": "apasiddhānta (deviation from one's own doctrine)",
+      "record_count": 4,
+      "records_by_level": {
+        "tippani": 4
+      },
+      "grantha_ids": [
+        2,
+        3
+      ],
+      "records_by_grantha": {
+        "2": 1,
+        "3": 3
+      },
+      "attested_forms": {
+        "devanagari": [
+          "अपसिद्धान्तात्"
+        ],
+        "iast_latin": [
+          "apasiddhānta",
+          "sannapasiddhāntaḥ",
+          "apasiddhāntāt",
+          "Apasiddhānta"
+        ],
+        "kannada": []
+      },
+      "existing_glossary_overlap": [],
+      "filter_note": "",
+      "screening_notes": "Low count (4) but technical debate fault: G2 Tippani 62 'yadi sannapasiddhāntaḥ'; G3 Tippani 99 word-meaning 'apasiddhāntāt', Tippanis 95/103 summaries. Related existing 'purvapaksha-siddhanta' — cross-reference; no alias overlap.",
+      "citations": [
+        {
+          "level": "tippani",
+          "grantha_id": 2,
+          "parent_shloka_id": 33,
+          "shloka_number": "1",
+          "teeka_id": 9,
+          "tippani_id": 62,
+          "author": "Sri Pandurangi Keshava Bhattaraka",
+          "source_field": "transliteration",
+          "matched_form": "sannapasiddhāntaḥ",
+          "snippet": "nuvyākhyānādau ......sādhyadharmo'yaṃ sannasanvā na cobhayam | yadi sannapasiddhāntaḥ sa evāsannitīrite || ityādinā anumānasya nirastatvāt na tadapi bādha"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 95,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "overall_summary",
+          "matched_form": "apasiddhānta",
+          "snippet": "use if the Upadhi (that causes the Jiva) is real, Advaita is broken (*apasiddhānta*). If the Upadhi is an illusion, what created that illusion? Another"
+        },
+        {
+          "level": "tippani",
+          "grantha_id": 3,
+          "parent_shloka_id": 46,
+          "shloka_number": "01",
+          "teeka_id": 16,
+          "tippani_id": 99,
+          "author": "Sri Kashi Timmanacharya",
+          "source_field": "word_meanings",
+          "matched_form": "apasiddhāntāt",
+          "snippet": "ween the \"pure\" (Brahman) and the \"conditioned\" (Jiva with Upadhi). | apasiddhāntāt (अपसिद्धान्तात्)** (): Because it contradicts their own foundational",
+          "note": "snippet from JSON-decoded word_meanings"
+        }
+      ]
+    }
+  ],
+  "withheld": {
+    "already_covered": {
+      "vyāpti, upādhi, jīva, mokṣa, samāsa, upalakṣaṇa": "Covered (user exclusion list).",
+      "candrika, mithyatva, shruti-smriti, purana, paurusheya-apaurusheya, bhagavata, gita": "Published in Batch 5.",
+      "anavasthā": "anavastha",
+      "anyonyāśraya": "anyonyasraya",
+      "tamoyogya": "tamoga-tamoyogya",
+      "muktiyogya": "yogyata-mukti-yogya-ayogya",
+      "nityasaṃsārin": "srtisamstha-prapta-andhatamas (alias नित्यसंसारी)",
+      "kūṭastha": "kutastha",
+      "adhikaraṇa": "adhikarana (+ abhava-adhikarana-virodha)",
+      "āvaraṇa": "bhavarupa-avidya (aliases षडावरणानि, सप्तममावरणम्)",
+      "anyonyābhāva": "abhava-vibhaga-two-four",
+      "anyathākhyāti": "anyathakhyati-nyaya-dvaita",
+      "kramollaṅghana": "teeka-31-nityanitya-rivals",
+      "asatkhyāti": "13 raw hits, but no Devanagari/IAST असत्ख्याति form in record text — only English summaries ('Asatkhyati') plus vyākhyāti noise; 7 records already contain anyathākhyāti aliases. Fold into anyathakhyati-nyaya-dvaita reading_note rather than a new entry."
+    },
+    "reserve_next_batch": {
+      "saṃsāra": "37 records (G1 6, G2 31); strong G1 imagery (Shloka id 26 'saṃsārapāthonidhau', id 17 'saṃsāre'), but G2 hits partly overlap existing srtisamstha/nityasaṃsārin and abhava entries; held to stay within 12.",
+      "pradhāna": "35 records, G2 only; mostly the compound 'pradhānāṅgabhūta' (principal/subsidiary) from Teeka 2 — consider an alias on 'pradhanya-sarvaviviktatva' rather than a new entry; Sāṅkhya pradhāna sense absent from prakrti aliases.",
+      "anvaya / vyatireka": "29 records but most hits are syntactic 'anvayaḥ' (construe) or adverbial 'vyatirekeṇa' ('without'); technical anvaya-vyatireka reasoning is rare — needs manual pruning.",
+      "indriya": "12 records (G1 4, G2 8); mostly general 'senses' — G1 Shloka id 26 'durvārendriya…'.",
+      "bhakti / virakti": "bhakti 8, virakti 5 records; G1 Shloka 13 (id 15) 'viraktirbhaktiścetyakhilamavinābhāvi' is the key locus — could be folded into karuna-daya.",
+      "āmnāya / nigama": "7 records (G1 4); synonyms for Veda — better as aliases on 'shruti-smriti'.",
+      "Puruṣottama": "3 records; low count.",
+      "avyākṛtākāśa": "10 records, G2 only; strong technical term (unmanifest space) — top reserve candidate.",
+      "atideśa": "9 records, G2 only (Tippanis on 'vimuktiyogyāścetyatideśa').",
+      "abhimānī devatā": "9 records, G2 only.",
+      "puruṣārtha": "8 records, G2 only."
+    },
+    "low_count": {
+      "kāyavyūha": 2,
+      "dvā suparṇā (śruti quote)": 3,
+      "prārabdha": 3,
+      "liṅgaśarīra": 4,
+      "prasāda": 4,
+      "upacaya / apacaya": 6,
+      "āpātaja-saṃvit": 6
+    },
+    "noise_filtered": [
+      "saṃsarga/samsarg forms excluded from saṃsāra",
+      "-ādayaḥ / upapādayati excluded from dayā",
+      "vibhakti excluded from bhakti",
+      "anusaraṇa excluded from śaraṇa",
+      "bhagavat- (= Lord) and hari-smṛti excluded per instructions",
+      "English-only gloss words not counted for karuṇā/śaraṇa"
+    ]
+  },
+  "data_quality_notes": [
+    "Tippani 223 overall_summary is not in English (appears Ilocano) — fix separately.",
+    "Grantha 1 original_text is Kannada script; Devanagari aliases will not match it — include Kannada aliases for G1 terms."
+  ]
+}

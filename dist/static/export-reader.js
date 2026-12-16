@@ -13,6 +13,7 @@
   const labels = {
     'Original Text':'original_text', 'Transliteration (IAST)':'transliteration',
     'Kannada Transliteration':'kannada_transliteration',
+    'Padaccheda (Sandhi Split)':'padaccheda', 'Anvaya (Prose Order)':'anvaya',
     'English Translation':'english_translation', 'Kannada Anuvada':'kannada_anuvada',
     'Word-by-Word Meanings':'word_meanings', 'Overall Summary':'overall_summary'
   };
@@ -47,11 +48,12 @@
       bootstrap.Popover.getInstance(button)?.dispose();
     });
     output.replaceChildren();
+    window.initStudyMode?.();
     output.className = '';
     clear.hidden = !params.has('grantha_id');
     const gid = form.elements.grantha_id.value;
-    if (!gid || !sections.length) return;
     const mine = ++request;
+    if (!gid || !sections.length) return;
     output.innerHTML = '<div class="text-center py-5 text-muted" role="status"><div class="spinner-border mb-2" aria-hidden="true"></div><div>Loading Reader content…</div></div>';
     load(gid).then(grantha => {
       if (mine !== request) return;
@@ -103,6 +105,7 @@
     );
     output.append(header, controls, results);
     window.initGlossaryPopovers(output);
+    window.initStudyMode?.();
   }
   function submit() {
     const params = new URLSearchParams(new FormData(form));

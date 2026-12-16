@@ -9,7 +9,8 @@
         const sections = [];
         card.querySelectorAll('.reader-body > .section-label').forEach(label => {
           const value = label.nextElementSibling;
-          if (label.hidden || !value || value.hidden) return;
+          if (label.hidden || label.classList.contains('study-concealed') ||
+              !value || value.hidden || value.classList.contains('study-concealed')) return;
           const pills = value.querySelectorAll('.word-pill');
           const text = pills.length
             ? Array.from(pills, pill => pill.textContent.trim()).join('\n')

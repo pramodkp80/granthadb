@@ -106,8 +106,17 @@
 </div>
 
 <!-- Shloka content card -->
+<div class="study-toolbar d-flex flex-wrap align-items-center gap-3 mb-3">
+  <div class="form-check form-switch mb-0">
+    <input class="form-check-input" type="checkbox" role="switch" id="study-mode" data-study-toggle>
+    <label class="form-check-label fw-semibold" for="study-mode">Study Mode</label>
+  </div>
+  <span class="small text-muted" data-study-mode-label>Reading Mode</span>
+  <span class="badge text-bg-light border" data-study-progress aria-live="polite"></span>
+  <span class="small text-danger" data-study-status role="status"></span>
+</div>
 <div class="card mb-4">
-  <div class="card-body">
+  <div class="card-body" data-study-card="shloka:9">
     
       <p class="section-label mb-1">Original Text</p>
       <div class="shloka-text mb-3">ಅಪಿ ದ್ರಷ್ಟವ್ಯಂ ತ್ವಾಮಭಿದಧತಿ ಚಾದ್ರೇಶ್ಯಮಿತಿ ವಾ
@@ -123,6 +132,11 @@ Api śrotavyaṃ tvāṃ śravaṇavacanānāmaviṣayam |
 Apīme durjñeyā niyatamamitā nātha nigamā
 Nirastā dūre tadgahanataratattvārthakalanā || 8 ||</div>
     
+    
+  
+
+  
+
 
     
 
@@ -371,6 +385,75 @@ Nirastā dūre tadgahanataratattvārthakalanā || 8 ||</div>
 
 
 
+  <template data-glossary-content="tattva">
+    
+  <aside class="border rounded bg-light p-3 mb-3 related-terms" aria-label="Related Dvaita knowledge">
+    <div class="small fw-semibold text-muted mb-2">
+      <i class="bi bi-lightbulb me-1"></i>Related concepts and study notes
+    </div>
+    <div class="d-grid gap-2">
+      
+        <details class="border rounded bg-white px-3 py-2">
+          <summary class="fw-semibold">
+            tattva · तत्त्व
+             · ತತ್ತ್ವ
+          </summary>
+          <div class="pt-2">
+            <p class="mb-1">The reality or principle under discussion. In Tattvasankhyana 1, tattva is classified as independent (svatantra) and dependent (asvatantra); the word does not mean that every tattva is independent.</p>
+            <p class="mb-2" lang="kn">ವಿಚಾರಕ್ಕೆ ಒಳಪಡುವ ವಾಸ್ತವ ಅಥವಾ ತತ್ತ್ವ. ತತ್ತ್ವಸಂಖ್ಯಾನ ೧ರಲ್ಲಿ ಇದನ್ನು ಸ್ವತಂತ್ರ ಮತ್ತು ಅಸ್ವತಂತ್ರ ಎಂದು ವಿಂಗಡಿಸಲಾಗಿದೆ; ಪ್ರತಿಯೊಂದು ತತ್ತ್ವವೂ ಸ್ವತಂತ್ರವೆಂದರ್ಥವಲ್ಲ.</p>
+            
+              <p class="mb-1"><strong>Example:</strong> The verse names Bhagavan Vishnu as svatantra and the remaining tattvas as asvatantra.</p>
+              <p class="small text-muted mb-2">This follows the verse&#39;s own classification and is not an added example.</p>
+            
+            
+              <p class="small mb-2"><strong>Reading note:</strong> Keep the two levels distinct: tattva is the subject being classified; svatantra/asvatantra are the two classes stated by the verse.</p>
+            
+            
+            
+              <div class="small mb-2">
+                <strong>Grammar:</strong> तत्त्वम् (tattvam) is neuter singular; द्विविधम् (dvividham) agrees with it.
+                <span class="text-muted">The first pāda presents the subject and its twofold classification.</span>
+              </div>
+            
+            
+              <div class="small border-top pt-2">
+                <strong>Sources:</strong>
+                
+                  <div>
+                    
+                      Tattvasankhyana, Shloka 1
+                    
+                     — Original verse; GranthaDB Shloka id 33
+                    <span class="text-muted">(Primary text in the app.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      <a href="https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=tattva&amp;input=slp1&amp;output=deva" target="_blank" rel="noopener noreferrer">Monier-Williams Sanskrit-English Dictionary</a>
+                    
+                     — Entry for तत्त्व, printed page 432
+                    <span class="text-muted">(Lexical gloss for &#39;true or real state, truth, reality&#39;; accessed 2026-10-20. Dictionary meaning is distinct from the passage&#39;s technical classification.)</span>
+                  </div>
+                
+                  <div>
+                    
+                      Sri Kashi Timmanacharya, Tippani
+                    
+                     — Tattvasankhyana 1, Teeka 4, Tippani 7; GranthaDB Tippani id 37
+                    <span class="text-muted">(Explains tattva as the topic (uddeśa) and discusses the definition.)</span>
+                  </div>
+                
+              </div>
+            
+          </div>
+        </details>
+      
+    </div>
+  </aside>
+
+  </template>
+
+
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -384,7 +467,9 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
+<script src="/static/study-mode.js"></script>
 
+<script src="/static/glossary-popovers.js"></script>
 <script>
 function toggleAccordion(accordionId, expand) {
   const acc = document.getElementById(accordionId);

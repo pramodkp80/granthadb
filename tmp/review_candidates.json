@@ -1,0 +1,158 @@
+{
+  "candidates": [
+    {
+      "id": "shravana-manana-dhyana",
+      "term": "śravaṇa, manana and dhyāna (hearing, reflection and meditation)",
+      "script": "श्रवणमननध्यान",
+      "kannada": "ಶ್ರವಣಮನನಧ್ಯಾನ",
+      "aliases": ["ಶ್ರವಣಮನನಧ್ಯಾನನಿಪುಣಾ"],
+      "category": "Spiritual practice",
+      "definition": {
+        "en": "Hearing, reflection and meditation: the verse speaks of people skilled in these practices and says that bondage does not fall away until they see the Lord.",
+        "kn": "ಶ್ರವಣ, ಮನನ ಮತ್ತು ಧ್ಯಾನ: ಈ ಸಾಧನೆಗಳಲ್ಲಿ ನಿಪುಣರಾದವರಿಗೂ ಭಗವಂತನ ದರ್ಶನವಾಗುವವರೆಗೆ ಬಂಧನವು ಕಳಚುವುದಿಲ್ಲ ಎಂದು ಈ ಶ್ಲೋಕ ಹೇಳುತ್ತದೆ."
+      },
+      "example": {
+        "text": "ನ ಯಾವತ್ ಪಶ್ಯಂತಿ ಶ್ರವಣಮನನಧ್ಯಾನನಿಪುಣಾ",
+        "explanation": "Source example: the verse refers to those skilled in the three practices."
+      },
+      "reading_note": "Read alongside the preceding line, which also speaks of the Lord's grace and seeing His form. This verse does not by itself specify a complete sequence of disciplines.",
+      "grammar": {
+        "sanskrit": "ಶ್ರವಣಮನನಧ್ಯಾನನಿಪುಣಾ",
+        "explanation": "The compound describes people skilled in hearing, reflection and meditation."
+      },
+      "sources": [
+        {
+          "title": "Sri Ramastavataravali, Shloka 12",
+          "locator": "Grantha 1; Shloka id 13; third pāda",
+          "url": "/shlokas/13",
+          "note": "Primary text; source is in Kannada script."
+        }
+      ]
+    },
+    {
+      "id": "caturvimshati-tattva",
+      "term": "caturviṃśati-tattva (the twenty-four principles)",
+      "script": "चतुर्विंशतितत्त्व",
+      "kannada": "ಚತುರ್ವಿಂಶತಿತತ್ತ್ವ",
+      "aliases": ["चतुर्विंशतितत्वानामसंसृष्टत्वं"],
+      "category": "Dvaita ontology",
+      "definition": {
+        "en": "The commentary calls the principles beginning with Mahat the twenty-four principles and discusses their classification as uncombined (asaṃsṛṣṭa). It contrasts them with the combined cosmic egg and its contents.",
+        "kn": "ಮಹತ್ತಿನಿಂದ ಆರಂಭವಾಗುವ ತತ್ತ್ವಗಳನ್ನು ಟೀಕೆಯು ಇಪ್ಪತ್ನಾಲ್ಕು ತತ್ತ್ವಗಳು ಎಂದು ಹೇಳಿ, ಅವುಗಳ ಅಸಂಸೃಷ್ಟತ್ವವನ್ನು ವಿಚಾರಿಸುತ್ತದೆ. ಇವುಗಳಿಗೆ ಸಂಸೃಷ್ಟವಾದ ಅಂಡ ಮತ್ತು ಅದರ ಒಳಗಿನ ವಸ್ತುಗಳನ್ನು ವಿರುದ್ಧವಾಗಿ ಇಡುತ್ತದೆ."
+      },
+      "example": {
+        "text": "चतुर्विंशतितत्वानामसंसृष्टत्वं",
+        "explanation": "Source example: the commentary raises a question about the uncombined character of these twenty-four principles."
+      },
+      "reading_note": "The root verse lists Mahat, ahaṃkāra, buddhi, manas, ten faculties, mātrā and five elements. The commentary explicitly states the total; do not infer every detail of the enumeration from the verse alone.",
+      "grammar": {
+        "sanskrit": "चतुर्विंशतितत्वानाम्",
+        "explanation": "A plural genitive expression: 'of the twenty-four principles'; it occurs within the longer source compound."
+      },
+      "sources": [
+        {
+          "title": "Tattvasankhyana, Shloka 10",
+          "locator": "Grantha 2; Shloka id 42; Teeka 2 id 37; discussion following the root verse",
+          "url": "/shlokas/42",
+          "note": "The verse lists the principles and the commentary explicitly calls them twenty-four. Its internal verse numbering differs from the DB numbering."
+        }
+      ]
+    },
+    {
+      "id": "samasa-vyasa-yoga-passage",
+      "term": "samāsa–vyāsa-yoga (concision and elaboration in application)",
+      "script": "समासव्यासयोगतः",
+      "kannada": "ಸಮಾಸವ್ಯಾಸಯೋಗತಃ",
+      "aliases": ["समासव्यासयोगतः", "ಸಮಾಸವ್ಯಾಸಯೋಗತಃ"],
+      "category": "Interpretive reasoning",
+      "definition": {
+        "en": "In this commentary, samāsa means concision and vyāsa elaboration; the two are interpretive means for applying the listed attributes only where they are possible, rather than assigning every attribute to every entity.",
+        "kn": "ಈ ಟೀಕೆಯಲ್ಲಿ ಸಮಾಸ ಎಂದರೆ ಸಂಕ್ಷೇಪ, ವ್ಯಾಸ ಎಂದರೆ ವಿಸ್ತಾರ. ಪಟ್ಟಿ ಮಾಡಿದ ಧರ್ಮಗಳನ್ನು ಎಲ್ಲ ವಸ್ತುಗಳಿಗೂ ಒಂದೇ ರೀತಿಯಾಗಿ ಹೇರದೆ, ಎಲ್ಲಿ ಯಾವುವು ಸಾಧ್ಯವೋ ಅಲ್ಲಿ ಅವನ್ನು ಅನ್ವಯಿಸುವ ಅರ್ಥಘಟನೆಯ ಉಪಾಯಗಳಿವು."
+      },
+      "example": {
+        "text": "समासः सङ्क्षेपः",
+        "explanation": "Source example: the commentary defines samāsa as concision when answering an objection about indiscriminate application; it immediately defines vyāsa as elaboration."
+      },
+      "reading_note": "This interpretive use is not automatically the same as the grammatical compound-and-expansion sense in the existing samasa-vyasa entry. Teeka 39 is attached to Shloka id 42 although it quotes the later root verses.",
+      "grammar": {
+        "sanskrit": "समासव्यासयोगतः",
+        "explanation": "The ending -तः expresses 'by/through' the stated means in this passage."
+      },
+      "sources": [
+        {
+          "title": "Tattvasankhyana, Shloka 13",
+          "locator": "Grantha 2; Shloka id 45; second printed line, fourth pāda",
+          "url": "/shlokas/45",
+          "note": "Primary verse containing the expression."
+        },
+        {
+          "title": "Sri Jayateertharu, Tattvasankhyana Teeka",
+          "locator": "Grantha 2; parent Shloka id 42, Teeka 4 id 39; discussion of samāsa and vyāsa",
+          "url": "/shlokas/42",
+          "note": "The stored commentary explains the terms and gives the objection and reply."
+        }
+      ]
+    },
+    {
+      "id": "nanadeha-bhoga-anusandhana",
+      "term": "nānādehaga-bhogānusandhāna (connecting experiences in multiple bodies)",
+      "script": "नानादेहगभोगानुसन्धानम्",
+      "kannada": "ನಾನಾದೇಹಗಭೋಗಾನುಸಂಧಾನ",
+      "aliases": ["नानादेहगभोगानुसन्धानं"],
+      "category": "Argument and example",
+      "definition": {
+        "en": "The verse invokes a yogin's connection or awareness of experiences occurring in different bodies. It asks how a yogin could desire this if there were no such connection of experience.",
+        "kn": "ವಿವಿಧ ದೇಹಗಳಲ್ಲಿ ಉಂಟಾಗುವ ಭೋಗಗಳ ಅನುಸಂಧಾನವನ್ನು ಶ್ಲೋಕವು ಯೋಗಿಯ ಉದಾಹರಣೆಯಾಗಿ ಹೇಳುತ್ತದೆ. ಅಂತಹ ಭೋಗಾನುಸಂಧಾನವಿಲ್ಲದಿದ್ದರೆ ಯೋಗಿಗೆ ಅದರ ಇಚ್ಛೆ ಹೇಗೆ ಎಂಬ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳುತ್ತದೆ."
+      },
+      "example": {
+        "text": "नानादेहगभोगानुसन्धानं योगिनो यथा",
+        "explanation": "Source example: Upadi Kandana 08 invokes the yogin's experience as an analogy."
+      },
+      "reading_note": "The subsequent verse asks what would distinguish a yogin if mere multiplicity of bodies without such connection were already established. The name kāyavyūha is not used in the quoted root verses.",
+      "grammar": {
+        "sanskrit": "नानादेहगभोगानुसन्धानं",
+        "explanation": "The compound combines different bodies, experiences located in them, and their connection or recollection."
+      },
+      "sources": [
+        {
+          "title": "Upadi Kandana, Shloka 08",
+          "locator": "Grantha 3; Shloka id 53; first pāda",
+          "url": "/shlokas/53",
+          "note": "Primary analogy and question."
+        },
+        {
+          "title": "Upadi Kandana, Shloka 09",
+          "locator": "Grantha 3; Shloka id 54; complete verse",
+          "url": "/shlokas/54",
+          "note": "Continuation of the argument."
+        }
+      ]
+    }
+  ],
+  "alias_additions": [
+    {
+      "existing_id": "samsrsta",
+      "aliases": ["असंसृष्टं", "ಅಸಂಸೃಷ್ಟಂ"],
+      "source": {
+        "grantha_id": 2,
+        "shloka_id": 42,
+        "shloka_number": "10",
+        "pada": "first",
+        "url": "/shlokas/42"
+      },
+      "note": "Both forms occur in the DB root verse. Proposed inflected source spellings only; review matching behavior and semantic context before adding."
+    },
+    {
+      "existing_id": "srtisamstha-prapta-andhatamas",
+      "aliases": ["प्राप्तान्धतमसः", "ಪ್ರಾಪ್ತಾನ್ಧತಮಸಃ"],
+      "source": {
+        "grantha_id": 2,
+        "shloka_id": 40,
+        "shloka_number": "8",
+        "pada": "first",
+        "url": "/shlokas/40"
+      },
+      "note": "Exact root-verse spellings. Existing Devanagari aliases contain a different spelling, so this is a proposed addition, not a silent correction or replacement."
+    }
+  ]
+}
