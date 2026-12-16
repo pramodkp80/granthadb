@@ -151,9 +151,10 @@ class PatternRenderingTests(unittest.TestCase):
             self.assertIn('data-grammar-pattern="yan_sandhi"', html)
             self.assertNotIn('href="/shlokas/1/edit"', html)
             reader = json.loads((root / "data/reader_data.json").read_text())
-            self.assertEqual(reader["granthas"][0]["shlokas"][0]["word_meanings"][0], self.word)
-            rendered = json.loads((root / "data/reader/1.json").read_text())["rendered"]
-            self.assertIn('data-grammar-pattern="yan_sandhi"', rendered)
+            self.assertEqual(reader["granthas"][0]["shlokas"][0]["id"], 1)
+            chunk = json.loads((root / "data/reader/1/shloka_1.json").read_text())
+            self.assertEqual(chunk["word_meanings"][0], self.word)
+            self.assertIn('data-grammar-pattern="yan_sandhi"', chunk["rendered"])
             self.assertTrue((root / "grammar/index.html").is_file())
             self.assertTrue((root / "static/grammar-reference.js").is_file())
         self.assertEqual(clean_url("/grammar?q=6.1.77"), "/grammar/?q=6.1.77")

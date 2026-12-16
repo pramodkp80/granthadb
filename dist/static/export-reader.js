@@ -23,13 +23,18 @@
     shloka:['shloka'], teeka:['teeka'], shloka_teeka:['shloka','teeka'],
     tippani:['tippani'], all:['shloka','teeka','tippani']
   };
-  // Each Grantha's rendered Reader is a separate file, fetched only when selected.
   const cache = {};
   let request = 0;
-  function load(gid) {
-    cache[gid] ||= fetch('/data/reader/' + encodeURIComponent(gid) + '.json').then(r => {
-      if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
+  function fetchJSON(url) {
+    return fetch(url).then(r => {
+      if (!r.ok) throw new Error(`Reader data ${url}: HTTP ${r.status}`);
       return r.json();
+    });
+  }
+  function load(gid) {
+    cache[gid] ||= fetchJSON('/data/reader/' + encodeURIComponent(gid) + '.json').then(async manifest => {
+      const chunks = await Promise.all(manifest.shlokas.map(item => fetchJSON(item.url)));
+      return {...manifest, chunks};
     });
     return cache[gid];
   }
@@ -76,6 +81,13 @@
       output.innerHTML = '<div class="text-center py-5 text-muted border rounded">No content found for the selected sections and level.</div>';
       return;
     }
+    const glossary = results.querySelector('.glossary-popover-templates');
+    grantha.chunks.forEach(chunk => {
+      if (!chunk.rendered) return;
+      const template = document.createElement('template');
+      template.innerHTML = chunk.rendered;
+      results.insertBefore(template.content, glossary);
+    });
     let count = 0;
     results.querySelectorAll('.reader-card').forEach(card => {
       const kind = card.dataset.kind;

@@ -109,7 +109,10 @@ class Phase4MetadataTests(unittest.TestCase):
             reader = json.loads((root / "data/reader_data.json").read_text(encoding="utf-8"))
             grantha = reader["granthas"][0]
             self.assertEqual(grantha["register"], "veda")
-            self.assertEqual(grantha["shlokas"][0]["teekas"][0]["discourse_role"], "vyakhya")
+            self.assertEqual(grantha["shlokas"][0]["url"], "/data/reader/1/shloka_1.json")
+            chunk = json.loads((root / "data/reader/1/shloka_1.json").read_text(encoding="utf-8"))
+            self.assertEqual(chunk["teekas"][0]["discourse_role"], "vyakhya")
+            self.assertIn("Vyākhyā / Gloss", chunk["rendered"])
             reader_html = json.loads(
                 (root / "data/reader/1.json").read_text(encoding="utf-8")
             )["rendered"]

@@ -27,6 +27,7 @@ from workbench_index import build_workbench_indexes
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
 MANIFEST = ".granthadb-export.json"
+ASSET_LIMIT = 20 * 1024 * 1024
 SECTIONS = (
     "original_text", "transliteration", "kannada_transliteration",
     "padaccheda", "anvaya",
@@ -147,6 +148,84 @@ def write_json(stage, relative, value):
     write_text(stage, relative, json.dumps(value, ensure_ascii=False, separators=(",", ":")))
 
 
+class ReaderGroups(HTMLParser):
+    """Locate complete pre-rendered Reader groups without changing their markup."""
+
+    VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input",
+            "link", "meta", "param", "source", "track", "wbr"}
+
+    def __init__(self, html):
+        super().__init__(convert_charrefs=False)
+        self.html = html
+        self.offsets = [0]
+        for line in html.splitlines(keepends=True):
+            self.offsets.append(self.offsets[-1] + len(line))
+        self.depth = 0
+        self.start = None
+        self.groups = []
+
+    def position(self):
+        line, column = self.getpos()
+        return self.offsets[line - 1] + column
+
+    def handle_starttag(self, tag, attrs):
+        if self.depth:
+            if tag not in self.VOID:
+                self.depth += 1
+        elif tag == "div" and "reader-group" in dict(attrs).get("class", "").split():
+            self.start = self.position()
+            self.depth = 1
+
+    def handle_startendtag(self, tag, attrs):
+        pass
+
+    def handle_endtag(self, tag):
+        if self.depth:
+            self.depth -= 1
+            if not self.depth:
+                if tag != "div":
+                    raise ValueError("Malformed Reader group markup.")
+                end = self.position() + len(f"</{tag}>")
+                self.groups.append((self.start, end, self.html[self.start:end]))
+                self.start = None
+
+
+def split_reader_groups(html, shlokas):
+    owners = {}
+    for shloka in shlokas:
+        owners[("shloka", shloka["id"])] = shloka["id"]
+        for teeka in shloka["teekas"]:
+            owners[("teeka", teeka["id"])] = shloka["id"]
+            for tippani in teeka["tippanis"]:
+                owners[("tippani", tippani["id"])] = shloka["id"]
+    parser = ReaderGroups(html)
+    parser.feed(html)
+    parser.close()
+    if parser.depth:
+        raise ValueError("Unclosed Reader group.")
+    groups = {}
+    for _, _, markup in parser.groups:
+        cards = re.findall(r'data-study-card="(shloka|teeka|tippani):(\d+)"', markup)
+        ids = {owners[(kind, int(record_id))] for kind, record_id in cards}
+        if len(ids) != 1 or next(iter(ids)) in groups:
+            raise ValueError("Reader group does not map uniquely to a Shloka.")
+        groups[ids.pop()] = markup
+    for start, end, _ in reversed(parser.groups):
+        html = html[:start] + html[end:]
+    return html, groups
+
+
+def validate_asset_sizes(stage, previous=()):
+    for path in stage.rglob("*"):
+        if path.is_file() and path.stat().st_size >= ASSET_LIMIT:
+            raise ValueError(f"Static asset exceeds the under-20 MiB limit: {path} ({path.stat().st_size} bytes)")
+    if DIST.exists():
+        for path in DIST.rglob("*"):
+            if path.is_file() and path.relative_to(DIST).as_posix() not in previous:
+                if path.stat().st_size >= ASSET_LIMIT:
+                    raise ValueError(f"Unmanaged static asset exceeds the under-20 MiB limit: {path}")
+
+
 def fields(record):
     return {
         name: grammar_words(record.word_meanings or [])
@@ -221,9 +300,20 @@ def export(stage, web):
                 reader_shlokas.append(s)
             query = "&".join(f"sections={s}" for s in SECTIONS)
             rendered = static_html(render(f"/reader?grantha_id={grantha.id}&level=all&{query}"))
-            reader_granthas.append({**g, "shlokas": reader_shlokas, "rendered_url": f"/data/reader/{grantha.id}.json"})
+            shell, groups = split_reader_groups(rendered, reader_shlokas)
+            group_order = {shloka_id: index for index, shloka_id in enumerate(groups)}
+            reader_shlokas.sort(key=lambda shloka: group_order.get(shloka["id"], len(group_order)))
+            summaries = []
+            for shloka in reader_shlokas:
+                url = f"/data/reader/{grantha.id}/shloka_{shloka['id']}.json"
+                summaries.append({"id": shloka["id"], "shloka_number": shloka["shloka_number"],
+                                  "url": url})
+                write_json(stage, url.lstrip("/"), {**shloka, "rendered": groups.pop(shloka["id"], "")})
+            if groups:
+                raise ValueError(f"Unmatched Reader groups in Grantha {grantha.id}.")
+            reader_granthas.append({**g, "shlokas": summaries, "rendered_url": f"/data/reader/{grantha.id}.json"})
             write_json(stage, f"data/reader/{grantha.id}.json",
-                       {**g, "rendered": rendered})
+                       {**g, "shlokas": summaries, "rendered": shell})
 
         search_shlokas.sort(key=lambda s: (
             next(g["grantha_name"] for g in search_granthas if g["id"] == s["grantha_id"]),
@@ -359,13 +449,18 @@ READER_JS = r"""
     shloka:['shloka'], teeka:['teeka'], shloka_teeka:['shloka','teeka'],
     tippani:['tippani'], all:['shloka','teeka','tippani']
   };
-  // Each Grantha's rendered Reader is a separate file, fetched only when selected.
   const cache = {};
   let request = 0;
-  function load(gid) {
-    cache[gid] ||= fetch('/data/reader/' + encodeURIComponent(gid) + '.json').then(r => {
-      if (!r.ok) throw new Error(`Reader data: HTTP ${r.status}`);
+  function fetchJSON(url) {
+    return fetch(url).then(r => {
+      if (!r.ok) throw new Error(`Reader data ${url}: HTTP ${r.status}`);
       return r.json();
+    });
+  }
+  function load(gid) {
+    cache[gid] ||= fetchJSON('/data/reader/' + encodeURIComponent(gid) + '.json').then(async manifest => {
+      const chunks = await Promise.all(manifest.shlokas.map(item => fetchJSON(item.url)));
+      return {...manifest, chunks};
     });
     return cache[gid];
   }
@@ -412,6 +507,13 @@ READER_JS = r"""
       output.innerHTML = '<div class="text-center py-5 text-muted border rounded">No content found for the selected sections and level.</div>';
       return;
     }
+    const glossary = results.querySelector('.glossary-popover-templates');
+    grantha.chunks.forEach(chunk => {
+      if (!chunk.rendered) return;
+      const template = document.createElement('template');
+      template.innerHTML = chunk.rendered;
+      results.insertBefore(template.content, glossary);
+    });
     let count = 0;
     results.querySelectorAll('.reader-card').forEach(card => {
       const kind = card.dataset.kind;
@@ -529,12 +631,16 @@ KNOWLEDGE_JS = r"""
 
 def publish(stage):
     generated = {p.relative_to(stage).as_posix() for p in stage.rglob("*") if p.is_file()}
+    manifest_text = json.dumps(sorted(generated), indent=2) + "\n"
+    if len(manifest_text.encode("utf-8")) >= ASSET_LIMIT:
+        raise ValueError("Static export manifest exceeds the under-20 MiB limit.")
     manifest_path = DIST / MANIFEST
     previous = set()
     if manifest_path.exists():
         previous = set(json.loads(manifest_path.read_text(encoding="utf-8")))
         if any(Path(p).is_absolute() or ".." in Path(p).parts for p in previous):
             raise ValueError("Invalid path in previous export manifest.")
+    validate_asset_sizes(stage, previous | {MANIFEST})
     for relative in generated:
         target = DIST / relative
         if target.exists() and relative not in previous:
@@ -548,7 +654,7 @@ def publish(stage):
         target = DIST / relative
         if target.is_file():
             target.unlink()
-    manifest_path.write_text(json.dumps(sorted(generated), indent=2) + "\n", encoding="utf-8")
+    manifest_path.write_text(manifest_text, encoding="utf-8")
     print(f"Exported {len(generated)} files to {DIST}")
 
 
